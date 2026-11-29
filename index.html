@@ -370,6 +370,30 @@
   .v-breve,.v-vazio{color:var(--ink-soft);font-size:.9rem}.v-vazio{padding:12px 0;margin:0}
   .v-tt{min-width:0;overflow-wrap:anywhere}
   @media (max-width:560px){.v-aula{gap:6px}.v-tt{font-size:.78rem}.v-bs{gap:3px}.v-b{padding:6px 6px;font-size:.6rem}.v-b2{padding:4.5px 4.5px}.v-aula b{min-width:18px}}
+
+
+  /* ---------- Modos de leitura (Automático segue o aparelho; botão Aa) ---------- */
+  @media (prefers-color-scheme: dark) {
+html:not([data-modo]){color-scheme:dark;--ink:#E7E3DA;--ink-soft:#A9A498;--paper:#17191D;--white:#1F2227;--grid:#1B1E22;--line:#30343B;--borda:#30343B;--acento:#86A9E6;--btn:#3B6BD6}
+  html:not([data-modo]) body{background:#17191D}
+  html:not([data-modo]) .topbar{background:rgba(31,34,39,.96);box-shadow:0 1px 0 #30343B}
+  html:not([data-modo]) .topbar .logo path{stroke:#E7E3DA}html:not([data-modo]) .topbar .logo g{fill:#E7E3DA}
+  html:not([data-modo]) .search input{background:#1F2227;color:#E7E3DA;border-color:#3A3F47}html:not([data-modo]) .search input::placeholder{color:#8D897F}
+  html:not([data-modo]) .btn-icon,html:not([data-modo]) .tm-btn{border-color:#3A3F47}html:not([data-modo]) .btn-icon:hover{background:rgba(255,255,255,.08)}
+  html:not([data-modo]) .btn-share,html:not([data-modo]) .acoes a.baixar,html:not([data-modo]) .btn-jogar,html:not([data-modo]) .v-b1,html:not([data-modo]) .v-pills a.on{background:#3B6BD6;color:#fff}
+  html:not([data-modo]) .contactos a{box-shadow:none}html:not([data-modo]) .contactos a:hover{background:#3B6BD6;border-color:#3B6BD6;color:#fff}
+  html:not([data-modo]) details.uc{box-shadow:none}html:not([data-modo]) details.uc>summary:hover{background:#262B33}html:not([data-modo]) details.uc[open]>summary{background:#1F2227}
+  html:not([data-modo]) .item,html:not([data-modo]) .quiz-card{background:#262B33;border-color:#30343B}
+  html:not([data-modo]) .acoes a.abrir{border-color:#3A3F47}html:not([data-modo]) .acoes span.breve{background:#30343B}
+  html:not([data-modo]) .grupo .acoes a.abrir{background:#262B33;color:color-mix(in srgb,var(--cor) 45%,#fff);border-color:color-mix(in srgb,var(--cor) 70%,#fff)}html:not([data-modo]) .grupo .acoes a.abrir:hover{background:#30343B}
+  html:not([data-modo]) .grupo .acoes a.baixar,html:not([data-modo]) .grupo .acoes a.yt{color:#fff}
+  html:not([data-modo]) mark{background:#3A4A6B;color:#fff}
+  html:not([data-modo]) .v-tabs{background:#262B33}html:not([data-modo]) .v-tabs a{color:#8D897F}html:not([data-modo]) .v-tabs a.on{background:#3A3F47;color:#fff;box-shadow:none}
+  html:not([data-modo]) .v-card{background:#1F2227;box-shadow:none}html:not([data-modo]) .v-row,html:not([data-modo]) .v-aula{border-top-color:#30343B}html:not([data-modo]) .v-row i{color:#8D897F}
+  html:not([data-modo]) .v-back{background:#1F2227}html:not([data-modo]) .v-pills a{background:#1F2227;color:#8D897F}
+  html:not([data-modo]) .v-b2{background:transparent;color:#A9C2F0;border-color:#3A4A6B}
+  html:not([data-modo]) .tm-pan{background:#1F2227;color:#E7E3DA;border-color:#30343B}html:not([data-modo]) .tm-pan button{background:#1F2227;color:#E7E3DA;border-color:#30343B}html:not([data-modo]) .tm-pan button.on{border-color:#86A9E6;box-shadow:0 0 0 2px #86A9E6 inset}
+  }
 </style>
 </head>
 <body>
@@ -30247,6 +30271,7 @@ function desenhar(q) {
 }
 window.addEventListener("hashchange", () => { if (lerVista() && !$("q").value.trim()) { desenhar(""); window.scrollTo(0, 0); } });
 desenhar("");
+
 </script>
 <script data-goatcounter="https://williamnascimento.goatcounter.com/count"
             async src="//gc.zgo.at/count.js"></script>
