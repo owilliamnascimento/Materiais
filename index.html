@@ -30193,7 +30193,7 @@ function vLinhas(itens) {
 }
 function vLista(itens, tipo) {
   if (!itens.length) return `<p class="v-vazio">Ainda sem materiais.</p>`;
-  const linhas = tipo === "slides" ? vLinhas(itens) : itens.map(it => ({ n: "", t: it.titulo, a: it, e: null }));
+  const linhas = itens.map(it => ({ n: "", t: it.titulo, a: it, e: null }));
   return linhas.map(l => `<div class="v-aula">${l.n ? `<b>${esc(l.n)}</b>` : ""}<span class="v-tt">${esc(l.t)}</span>` +
     `<div class="v-bs">${vBotoes(l.a)}${l.e ? vExercicios(l.e) : ""}</div></div>`).join("");
 }
