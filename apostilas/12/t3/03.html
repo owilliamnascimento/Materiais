@@ -1,0 +1,90 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Função seno · Tema 3 – Trigonometria</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">12.ª Classe</a> <span>›</span> <a href="index.html">Tema 3 – Trigonometria</a> <span>›</span> <b>Lição 3</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 3 – Trigonometria · lição 3 de 17</small><h1>Função seno</h1><p>Funções trigonométricas como funções reais de variável real</p></div><nav class="lnav"><a href="02.html">← Anterior · 2</a><a href="index.html">☰ Índice</a><a href="04.html">Seguinte · 4 →</a></nav><article class="lesson"><p>A partir do círculo trigonométrico podemos construir, geometricamente, o gráfico da função $y=\sin x$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:640px" src="../../img/12-trig/12-trig-f007.webp" alt="Construção do gráfico da função seno a partir do círculo trigonométrico"></div><figcaption>Construção do gráfico da função seno a partir do círculo trigonométrico</figcaption></figure>
+<p>Para cada valor de $x\in[0,2\pi[$, $\sin x$ é a ordenada do ponto intersecção do lado extremidade do ângulo com o círculo trigonométrico. Podemos continuar este estudo para ângulos cujas amplitudes sejam maiores ou igual a $2\pi$ e para amplitudes negativas. Assim podemos concluir que para a função seno:</p>
+<ul><li>$D_f=\mathbb R$</li><li>$D'_f=[-1,1]$</li><li>É uma função ímpar pois $\sin(-x)=-\sin x$, $\forall x\in\mathbb R$ (o gráfico é simétrico em relação à origem do referencial)</li><li>É uma função periódica pois $\sin(2k\pi+x)=\sin x$, $\forall x\in\mathbb R$, $k\in\mathbb Z$. Para $k=1$ obtém-se $2\pi$ a que se dá o nome de período mínimo</li><li>A expressão geral dos zeros é: $x=k\pi$, $k\in\mathbb Z$</li><li>A função é positiva em $]2k\pi,\pi+2k\pi[$ $k\in\mathbb Z$ e negativa em $]\pi+2k\pi,2\pi+2k\pi[$ $k\in\mathbb Z$</li><li>A função tem máximos relativos para: $x=\dfrac\pi2+2k\pi$, $k\in\mathbb Z$</li><li>A função tem mínimos relativos para: $x=\dfrac{3\pi}2+2k\pi$, $k\in\mathbb Z$</li><li>Quanto à monotonia a função é crescente em $\left]-\dfrac\pi2+2k\pi,\dfrac\pi2+2k\pi\right[$ $k\in\mathbb Z$ e decrescente em $\left]\dfrac\pi2+2k\pi,\dfrac{3\pi}2+2k\pi\right[$ $k\in\mathbb Z$</li><li>A função não é injectiva</li><li>A função é contínua em todo o seu domínio</li><li>O gráfico da função é uma sinusóide</li></ul>
+<p>Uma aplicação deste tipo de função é, por exemplo, a modelação das marés que são fenómenos periódicos. Consideremos o seguinte contexto:</p>
+<div class="box exemplo"><b class="t">Tarefa</b>
+<p>Numa praia, em determinado dia, foram feitas várias medições que permitiram chegar à seguinte função: $y=3+2\sin\left(\dfrac t2\right)$, onde $t$ representa o tempo em horas e $y$ o nível da água, em metros.</p>
+<p>1. Às vinte horas, qual era o nível da água?</p>
+<p>2. Em que momentos a água atingiu o nível de 4 m?</p>
+<p><b>Resolução.</b> Graficamente a resolução destas questões passa por, na alínea 1 determinar a imagem do objecto 20 e no segundo caso, as soluções que procuramos coincidem com as abcissas dos pontos de intersecção do gráfico da função com a recta constante $y=4$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:388px" src="../../img/12-trig/12-trig-f008.webp" alt="Gráfico da função y = 3 + 2 sin(t/2) e a recta y = 4"></div><figcaption>Gráfico da função y = 3 + 2 sin(t/2) e a recta y = 4</figcaption></figure>
+<p>Vejamos a resolução analítica.</p>
+<p><b>1.</b> Substituímos $t$ por 20 na expressão e obtemos: $y=3+2\sin\left(\dfrac{20}2\right)\iff y=3+2\sin(10)\iff y=1{,}91$ (2 c.d.). R: O nível da água era cerca de 1,9 m.</p>
+<p><b>2.</b> Neste caso é-nos dado o valor de $y$ e pedido o valor de $t$. Assim, igualamos a expressão a 4, obtendo:</p>
+<p>$$3+2\sin\left(\frac t2\right)=4\iff2\sin\left(\frac t2\right)=1\iff\sin\left(\frac t2\right)=\frac12\iff\sin\left(\frac t2\right)=\sin\left(\frac\pi6\right)$$</p>
+<p>$$\iff\frac t2=\frac\pi6+2k\pi\vee\frac t2=\pi-\frac\pi6+2k\pi,k\in\mathbb Z\iff t=\frac\pi3+4k\pi\vee t=\frac{5\pi}3+4k\pi,k\in\mathbb Z$$</p>
+<p>Substituindo: $k=0$: $t=\dfrac\pi3\approx1\vee t=\dfrac{5\pi}3\approx5{,}2$; $k=1$: $t=\dfrac{13\pi}3\approx13{,}6\vee t=\dfrac{17\pi}3\approx17{,}8$. R: Às 1 h, 5,2 h, 13,6 h e 17,8 h aproximadamente do dia em causa.</p>
+</div>
+<div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>3.</b> Considere a função $g$, definida por $g(x)=\sin x$ no intervalo $[-4\pi;-2\pi]$. Indica, em relação à função $g$: extremos; zeros; sinal; intervalos de monotonia.</p>
+<p class="q"><b>4.</b> Determine se as funções definidas pelas seguintes expressões são pares ou ímpares: 4.1 $f(x)=2\sin x+\pi$ 4.2 $g(x)=\sin\left(2x^2+\pi\right)$</p>
+<p class="q"><b>5.</b> Resolva as equações: 5.1 $\sin x=\sin\dfrac\pi7$ 5.2 $\sqrt3+2\sin(2x)=0$</p>
+<p class="q"><b>6.</b> Na figura está representado um triângulo rectângulo $[ABC]$, de hipotenusa 3. Apresente uma expressão que represente o perímetro do triângulo $[ABC]$ em função da amplitude $\alpha$. Sugestão: Expresse a medida do comprimento dos lados recorrendo a razões trigonométricas.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:294px" src="../../img/12-trig/12-trig-f009.webp" alt="Triângulo rectângulo [ABC] de hipotenusa 3"></div><figcaption>Triângulo rectângulo [ABC] de hipotenusa 3</figcaption></figure>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>3.</b> Em $[-4\pi,-2\pi]$, $g(x)=\sin(x+4\pi)$.</p>
+<ul><li>Zeros: $-4\pi,\,-3\pi,\,-2\pi$.</li><li>Extremos: máximo $1$ em $x=-\dfrac{7\pi}2$; mínimo $-1$ em $x=-\dfrac{5\pi}2$.</li><li>Sinal: $g&gt;0$ em $]-4\pi,-3\pi[$; $g&lt;0$ em $]-3\pi,-2\pi[$.</li><li>Monotonia: crescente em $\left[-4\pi,-\dfrac{7\pi}2\right]$ e em $\left[-\dfrac{5\pi}2,-2\pi\right]$; decrescente em $\left[-\dfrac{7\pi}2,-\dfrac{5\pi}2\right]$.</li></ul>
+<p><b>4.1</b> $f(-x)=-2\sin x+\pi$, que não é igual a $f(x)$ nem a $-f(x)$: $f$ não é par nem ímpar.</p>
+<p><b>4.2</b> $g(x)=\sin(2x^2+\pi)=-\sin(2x^2)$ e $g(-x)=g(x)$: $g$ é par.</p>
+<p><b>5.1</b> $\sin x=\sin\dfrac\pi7\iff x=\dfrac\pi7+2k\pi\ \lor\ x=\dfrac{6\pi}7+2k\pi,\ k\in\mathbb Z$.</p>
+<p><b>5.2</b> $\sqrt3+2\sin(2x)=0\iff\sin(2x)=-\dfrac{\sqrt3}2\iff 2x=-\dfrac\pi3+2k\pi\ \lor\ 2x=\dfrac{4\pi}3+2k\pi\iff x=-\dfrac\pi6+k\pi\ \lor\ x=\dfrac{2\pi}3+k\pi,\ k\in\mathbb Z$.</p>
+<p><b>6.</b> $\overline{AB}=3\cos\alpha$ e $\overline{BC}=3\sin\alpha$. Perímetro: $P(\alpha)=3+3\cos\alpha+3\sin\alpha$, com $\alpha\in\left]0,\dfrac\pi2\right[$.</p>
+</div>
+<h3 id="s1">Limites</h3>
+<p>A função $\sin x$ é contínua em $\mathbb R$, para qualquer número real $a$, logo $\lim\limits_{x\to a}\sin x=\sin a$. Como é uma função periódica não existe limite nos ramos infinitos ($x\to\pm\infty$). Estudamos agora uma função em particular que nos vai ser útil para o cálculo das derivadas das funções trigonométricas.</p>
+<p>Sendo $x$, o ângulo em radianos, a função definida por $f(x)=\dfrac{\sin x}x$ está definida em $\mathbb R\setminus\{0\}$. Esta assume uma indeterminação do tipo $\dfrac00$, no cálculo do limite quando $x\to0$, mas esta indeterminação pode ser levantada. Vamos fazê-lo de forma intuitiva, utilizando tabela e gráfico.</p>
+<p>Por observação gráfica o limite sugere 1 como o resultado do limite em causa. Da mesma forma, a observação da tabela dá-nos indicação que, para valores de $x$ próximos de zero, quer por aproximação à esquerda, quer por aproximação à direita, os valores tendem para 1, como seria de esperar pela paridade da função $\dfrac{\sin x}x$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:512px" src="../../img/12-trig/12-trig-f010.webp" alt="Gráfico de f(x) = sin x / x"></div><figcaption>Gráfico de f(x) = sin x / x</figcaption></figure>
+<div class="tw"><table><tr><th>$x$ (em radianos)</th><th>$\dfrac{\sin x}x$</th><th>$x$ (em radianos)</th></tr><tr><td>1</td><td>0,841470…</td><td>−1</td></tr><tr><td>0,5</td><td>0,958851…</td><td>−0,5</td></tr><tr><td>0,125</td><td>0,997397…</td><td>−0,125</td></tr><tr><td>0,0078125</td><td>0,999989…</td><td>−0,0078125</td></tr><tr><td>0,000244141</td><td>0,999999…</td><td>−0,000244141</td></tr><tr><td>$\to0^-$</td><td>1</td><td>$\to0^+$</td></tr></table></div>
+<p>$\lim\limits_{x\to0^+}\dfrac{\sin x}x=\lim\limits_{x\to0^-}\dfrac{\sin x}x=1$, donde podemos concluir que:</p>
+<div class="box def"><b class="t">Limite notável</b>
+<p>$\lim\limits_{x\to0}\dfrac{\sin x}x=1$, que, na verdade, pode ser generalizado para $\lim\limits_{nx\to0}\dfrac{\sin(nx)}{nx}=1$, com uma simples mudança de variável.</p>
+</div>
+<div class="box exemplo"><b class="t">Tarefa</b>
+<p>Determine $\lim\limits_{x\to0}\dfrac{1-\cos x}x$.</p>
+<p><b>Resolução.</b> Uma aplicação deste limite vem no cálculo de $\lim\limits_{x\to0}\dfrac{1-\cos x}x$, também ele importante no cálculo da derivada da função $\sin x$.</p>
+<p>$$\lim_{x\to0}\frac{1-\cos x}x\ \left(\tfrac00\right)=\lim_{x\to0}\frac{(1-\cos x)}x\times\frac{(1+\cos x)}{(1+\cos x)}=\lim_{x\to0}\frac{1-\cos^2x}{x(1+\cos x)}=\lim_{x\to0}\frac{\sin^2x}{x(1+\cos x)}$$</p>
+<p>$$=\lim_{x\to0}\frac{\sin x}x\times\lim_{x\to0}\frac{\sin x}{(1+\cos x)}=1\times\frac{\sin0}{1+\cos0}=1\times0=0$$</p>
+<p>Assim $\lim\limits_{x\to0}\dfrac{1-\cos x}x=0$.</p>
+</div>
+<p>No levantamento de indeterminações envolvendo o cálculo de limites com funções trigonométricas, existem alguns artifícios, como por exemplo o seguinte:</p>
+<div class="box exemplo"><b class="t">Tarefa</b>
+<p>Determine $\lim\limits_{x\to0}\dfrac{\sin(3x)}{4x}$.</p>
+<p><b>Resolução.</b> $\lim\limits_{x\to0}\dfrac{\sin(3x)}{4x}\ \left(\tfrac00\right)=\lim\limits_{x\to0}\left(\dfrac34\times\dfrac{\sin(3x)}{3x}\right)=\dfrac34\times\lim\limits_{x\to0}\dfrac{\sin(3x)}{3x}=\dfrac34$. Visto que $\lim\limits_{x\to0}\dfrac{\sin(3x)}{3x}=1$. Aqui a técnica utilizada passou por multiplicar e dividir por números que nos permitissem utilizar o limite notável $\lim\limits_{x\to0}\dfrac{\sin x}x=1$.</p>
+</div>
+<div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>7.</b> Determine os seguintes limites: 7.1 $\lim\limits_{x\to0}\dfrac{x+\sin(x)}x$ 7.2 $\lim\limits_{x\to0}\dfrac{\sin(2x)}x$ 7.3 $\lim\limits_{x\to0}\dfrac{\sin(4x)}{\sin(5x)}$ 7.4 $\lim\limits_{x\to0}\dfrac{\sin x}{x+1}$</p>
+<p class="q"><b>8.</b> Sabendo que $\lim\limits_{x\to0}\dfrac{\sin x}x=1$, mostre que: $\lim\limits_{x\to0}\dfrac x{\sin x}=1$</p>
+<p class="q"><b>9.</b> Indique o valor de $\lim\limits_{x\to0^+}\dfrac{\ln x}{\sin x}$: (A) $+\infty$ (B) 0 (C) 1 (D) $-\infty$</p>
+<p class="q"><b>10.</b> Para um certo número real $k$, é contínua a função $m$ definida por: $m(x)=\begin{cases}e^{2x}+k&amp;\text{se }x\le0\\\dfrac{\sin x}x&amp;\text{se }x&gt;0\end{cases}$. O valor de $k$ é: (A) $-1$ (B) 1 (C) 0 (D) 2</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<ul><li><b>7.1</b> $\lim\dfrac{x+\sin x}x=1+\lim\dfrac{\sin x}x=2$.</li><li><b>7.2</b> $\lim\dfrac{\sin(2x)}x=2\lim\dfrac{\sin(2x)}{2x}=2$.</li><li><b>7.3</b> $\lim\dfrac{\sin(4x)}{\sin(5x)}=\dfrac45\lim\dfrac{\sin(4x)}{4x}\cdot\dfrac{5x}{\sin(5x)}=\dfrac45$.</li><li><b>7.4</b> $\lim\dfrac{\sin x}{x+1}=\dfrac01=0$.</li></ul>
+<p><b>8.</b> $\dfrac x{\sin x}=\dfrac1{\frac{\sin x}x}\to\dfrac11=1$.</p>
+<p><b>9.</b> $\ln x\to-\infty$ e $\sin x\to0^+$, logo o quociente tende para $-\infty$. <b>Resposta: (D).</b></p>
+<p><b>10.</b> $m(0)=1+k$ e $\lim_{x\to0^+}\dfrac{\sin x}x=1$. Continuidade em $0$: $1+k=1\iff k=0$. <b>Resposta: (C).</b></p>
+</div>
+<h3 id="s2">Derivada</h3>
+<p>Utilizando a definição de derivada, vamos determinar a função derivada de $\sin x$. Sendo $x_0$ um ponto qualquer do domínio de $\sin x$: $$(\sin x_0)'=\lim_{h\to0}\frac{\sin(x_0+h)-\sin(h)}h\overset{(1)}=\lim_{h\to0}\frac{\sin(x_0)(\cosh-1)+\sin(h)\cos(x_0)}h=\sin(x_0)\times\lim_{h\to0}\frac{\cos h-1}h+\lim_{h\to0}\frac{\sin h}h\times\cos(x_0)\overset{(2)}=\cos(x_0)$$ Em (1) utilizámos o desenvolvimento da fórmula do seno da soma. Em (2), como já vimos no cálculo de limites $\lim\limits_{h\to0}\dfrac{\cos h-1}h=0$ e $\lim\limits_{h\to0}\dfrac{\sin h}h=1$.</p>
+<div class="box nota"><b class="t">Recordar</b>
+<p>Fórmulas da soma ($\sin\alpha$): $\sin(\alpha+\beta)=\sin\alpha\cos\beta+\sin\beta\cos\alpha$</p>
+</div>
+<p>De uma maneira geral se $u=g(x)$, atendendo ao teorema da função composta, vem:</p>
+<div class="box def"><b class="t">Derivada do seno</b>
+<p>$(\sin u)'=u'\cos u$</p>
+</div>
+<div class="box exemplo"><b class="t">Tarefa</b>
+<p>Determine $(\sin(2x^2+\pi x))'$.</p>
+<p><b>Resolução.</b> $(\sin(2x^2+\pi x))'=(2x^2+\pi x)'\cos(2x^2+\pi x)=(4x+\pi)\cos(2x^2+\pi x)$</p>
+</div>
+<div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>11.</b> Determine as expressões das funções derivadas definidas pelas seguintes expressões: 11.1 $f(x)=-2\sin x+\pi$ 11.2 $h(x)=\sin(x^2+1)$ 11.3 $g(x)=\sin(2x+\pi)$ 11.4 $j(x)=\sin^2x+1$</p>
+<p class="q"><b>12.</b> Considere a função real de variável real definida por $g(x)=\sin x^2$. Sabe-se que a recta tangente ao gráfico de $g$ num ponto tem declive $-2\sqrt\pi$. Quais são as coordenadas desse ponto? (A) $(\sqrt\pi,0)$ (B) $(-\pi,0)$ (C) $(-2\sqrt\pi,0)$ (D) $(\pi,0)$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<ul><li><b>11.1</b> $f'(x)=-2\cos x$.</li><li><b>11.2</b> $h'(x)=2x\cos(x^2+1)$.</li><li><b>11.3</b> $g'(x)=2\cos(2x+\pi)\ (=-2\cos(2x))$.</li><li><b>11.4</b> $j'(x)=2\sin x\cos x=\sin(2x)$.</li></ul>
+<p><b>12.</b> $g'(x)=2x\cos(x^2)$. Em $(\sqrt\pi,0)$: $g(\sqrt\pi)=\sin\pi=0$ e $g'(\sqrt\pi)=2\sqrt\pi\cos\pi=-2\sqrt\pi$. Nos outros pontos, ou $g\ne0$ ($(-\pi,0)$ e $(\pi,0)$, pois $\sin\pi^2\ne0$) ou o declive é outro ($(-2\sqrt\pi,0)$ dá $-4\sqrt\pi$). <b>Resposta: (A).</b></p>
+</div>
+<p>Atenção, as notações por vezes não são 100% claras. Repara que: $\sin^2x=(\sin x)^2$; $\sin x^2=\sin(x^2)$; $\sin3x=\sin(3x)$</p><div class="markbar"><button class="btn" id="mark" data-lid="12-t3-03">Marcar como concluída</button></div></article><nav class="lnav"><a href="02.html">← Anterior · 2</a><a href="index.html">☰ Índice</a><a href="04.html">Seguinte · 4 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

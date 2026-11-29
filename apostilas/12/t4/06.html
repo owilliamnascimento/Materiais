@@ -1,0 +1,58 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Grupo II – resposta aberta · Exame Nacional</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">12.ª Classe</a> <span>›</span> <a href="index.html">Exame Nacional</a> <span>›</span> <b>Lição 6</b></div></div></header><main class="wrap"><div class="hero"><small>Exame Nacional · lição 6 de 8</small><h1>Grupo II – resposta aberta</h1><p>2018 - 2.ª fase</p></div><nav class="lnav"><a href="05.html">← Anterior · 5</a><a href="index.html">☰ Índice</a><a href="07.html">Seguinte · 7 →</a></nav><article class="lesson"><div class="box ex"><b class="t">Questão 1 (15 pontos)</b>
+<p>Uma pessoa lança um dado cúbico, com as faces numeradas de 1 a 6, e regista o número da face voltada para cima. Outra pessoa lança um dado com a forma de um tetraedro regular, com as faces numeradas de 1 a 4, e regista o número da face que ficou voltada para baixo. Admita que ambos os dados são equilibrados. Qual é a probabilidade de, pelo menos, uma dessas pessoas registar o número 4? Apresente o resultado na forma de fracção irredutível.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p>Acontecimento contrário: nenhuma das pessoas obtém 4.</p>
+<p>$$P=1-\dfrac56\times\dfrac34=1-\dfrac{15}{24}=\dfrac{9}{24}=\dfrac38$$</p>
+</div>
+<div class="box ex"><b class="t">Questão 2 (15 pontos)</b>
+<p>Escolhe-se, ao acaso, um aluno de uma escola secundária. Seja $A$ o acontecimento «o aluno escolhido é rapariga» e $B$ o acontecimento «o aluno escolhido frequenta o 10.º ano». Sabe-se que a probabilidade de o aluno ser rapaz ou não frequentar o 10.º ano é 0,82 e que a probabilidade de frequentar o 10.º ano, sabendo que é rapariga, é $\dfrac13$. Determine $P(A)$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p>«Rapaz ou não frequenta o 10.º ano» = $\overline A\cup\overline B=\overline{A\cap B}$, logo</p>
+<p>$P(\overline{A\cap B})=0{,}82\iff P(A\cap B)=1-0{,}82=0{,}18$.</p>
+<p>$P(B\mid A)=\dfrac{P(A\cap B)}{P(A)}\iff\dfrac13=\dfrac{0{,}18}{P(A)}\iff P(A)=3\times0{,}18=0{,}54=54\%$.</p>
+</div>
+<div class="box ex"><b class="t">Questão 3 (26 pontos)</b>
+<p>Considere a função $g$, de domínio $\mathbb{R}$, definida por</p>
+<p>$$g(x)=\begin{cases}\dfrac{e^x-1}{2x}, &amp; x&lt;0\\[2mm] 2, &amp; x=0\\ \dfrac{2x+1}{x}, &amp; x&gt;0\end{cases}$$</p>
+<p>Estude a continuidade de $g$ no seu domínio.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p>Em $]-\infty,0[$ e em $]0,+\infty[$, $g$ é contínua por ser quociente de funções contínuas (com denominador não nulo).</p>
+<p>Em $x=0$:</p>
+<ul><li>$\displaystyle\lim_{x\to0^-}g(x)=\dfrac12\lim_{x\to0^-}\dfrac{e^x-1}{x}=\dfrac12$</li><li>$\displaystyle\lim_{x\to0^+}g(x)=\lim_{x\to0^+}\dfrac{2x+1}{x}=\dfrac{1}{0^+}=+\infty$</li></ul>
+<p>Os limites laterais são diferentes, logo não existe $\lim_{x\to0}g(x)$ e $g$ <b>não é contínua</b> em $x=0$.</p>
+<p>Conclusão: $g$ é contínua em $\mathbb{R}\setminus\{0\}$.</p>
+</div>
+<div class="box ex"><b class="t">Questão 4 (22 pontos)</b>
+<p>Seja $f$ a função de domínio $\mathbb{R}\setminus\{0\}$ definida por $f(x)=\dfrac{e^x-1}{2x}$. Determine $\displaystyle\lim_{x\to0}\left[f(x)-\dfrac{3\operatorname{sen}(x)}{2x}\right]$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p>$$\lim_{x\to0}\left[\dfrac{e^x-1}{2x}-\dfrac{3\operatorname{sen}x}{2x}\right]=\dfrac12\lim_{x\to0}\dfrac{e^x-1}{x}-\dfrac32\lim_{x\to0}\dfrac{\operatorname{sen}x}{x}=\dfrac12-\dfrac32=-1$$</p>
+</div>
+<div class="box ex"><b class="t">Questão 5 (24 pontos)</b>
+<p>Seja $f$ a função de domínio $\mathbb{R}^+$ definida por $f(x)=2+\log_3x$ e $g$ a função de domínio $\mathbb{R}^+$ definida por $g(x)=x+f(x)$. Mostre que $\exists\,c\in\,]1,3[:\;g(c)=5$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p>$g(x)=x+2+\log_3x$ é contínua em $[1,3]$ (soma de um polinómio com uma função logarítmica).</p>
+<p>$g(1)=1+2+\log_31=3$ e $g(3)=3+2+\log_33=6$.</p>
+<p>Como $g(1)=3&lt;5&lt;6=g(3)$, pelo <b>teorema de Bolzano</b> existe $c\in]1,3[$ tal que $g(c)=5$.</p>
+</div>
+<div class="box ex"><b class="t">Questão 6 (21 + 14 pontos)</b>
+<p>A área, em hectares, afectada por uma doença das plantas é dada por $A(t)=2-t+5\ln(t+1)$, com $t$ ($0\le t&lt;16$) o tempo, em semanas, decorrido após ter sido detectada a doença.</p>
+<p class="q"><b>6.1.</b> Determine (em hectares) a área afectada quando a doença foi detectada.</p>
+<p class="q"><b>6.2.</b> Determine a área máxima afectada. Apresente o resultado em hectares, arredondado às centésimas.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>6.1.</b> $A(0)=2-0+5\ln1=2$ hectares.</p>
+<p><b>6.2.</b> $A'(t)=-1+\dfrac{5}{t+1}$. $A'(t)=0\iff t+1=5\iff t=4$. Para $t&lt;4$, $A'&gt;0$; para $t&gt;4$, $A'&lt;0$, logo $A(4)$ é o máximo:</p>
+<p>$A(4)=2-4+5\ln5=-2+5\ln5\approx6{,}05$ hectares.</p>
+</div>
+<div class="box ex"><b class="t">Questão 7 (13 pontos)</b>
+<p>Em $\mathbb{C}$, considere $z_1=1-i$. Determine o valor de $\dfrac{2z_1-i^{18}-3}{1-2i}$. Apresente o resultado na forma algébrica.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p>$i^{18}=i^{4\times4+2}=i^2=-1$. Numerador: $2(1-i)-(-1)-3=2-2i+1-3=-2i$.</p>
+<p>$$\dfrac{-2i}{1-2i}=\dfrac{-2i(1+2i)}{(1-2i)(1+2i)}=\dfrac{-2i-4i^2}{5}=\dfrac{4-2i}{5}=\dfrac45-\dfrac25i$$</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="12-t4-06">Marcar como concluída</button></div></article><nav class="lnav"><a href="05.html">← Anterior · 5</a><a href="index.html">☰ Índice</a><a href="07.html">Seguinte · 7 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

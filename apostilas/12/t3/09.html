@@ -1,0 +1,86 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Operações com números complexos · Tema 3 – Trigonometria</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">12.ª Classe</a> <span>›</span> <a href="index.html">Tema 3 – Trigonometria</a> <span>›</span> <b>Lição 9</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 3 – Trigonometria · lição 9 de 17</small><h1>Operações com números complexos</h1><p>Números complexos</p></div><nav class="lnav"><a href="08.html">← Anterior · 8</a><a href="index.html">☰ Índice</a><a href="10.html">Seguinte · 10 →</a></nav><article class="lesson"><p>As operações de adição e multiplicação de números complexos são extensões das operações com o mesmo nome de $\mathbb R$. Sejam $z_1=a+bi$ e $z_2=c+di$.</p>
+<h3 id="s1">Adição e subtracção</h3>
+<p>$z_1+z_2=(a+bi)+(c+di)=(a+c)+(b+d)i$ e $z_1-z_2=(a+bi)-(c+di)=(a-c)+(b-d)i$</p>
+<p>No plano complexo, a adição algébrica de números complexos corresponde à adição de vectores:</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:418px" src="../../img/12-trig/12-trig-f039.webp" alt="Adição de números complexos como adição de vectores"></div><figcaption>Adição de números complexos como adição de vectores</figcaption></figure>
+<p><b>Exemplos:</b> <b>1.</b> $(2+3i)+(-1+i)=2+3i-1+i=1+4i$ <b>2.</b> $-3i-(-2+5i)=-3i+2-5i=2-8i$.</p>
+<h3 id="s2">Multiplicação</h3>
+<p>Multiplicam-se os números complexos como se de números reais se tratasse tendo em conta que $i^2=-1$.</p>
+<p><b>Exemplo:</b> $(2+3i)\times(-4+i)=2\times(-4)+2\times i+3i\times(-4)+3i\times i=-8+2i-12i-3=-11-10i$</p>
+<p>No caso geral: $z_1\times z_2=(a+bi)\times(c+di)=(ac-bd)+(ad+bc)i$</p>
+<h3 id="s3">Divisão</h3>
+<p>Para dividir dois números complexos multiplicam-se ambos os termos da fracção pelo conjugado do denominador. O problema reduz-se, assim, à divisão de um número complexo por um número real.</p>
+<p><b>Exemplo:</b> $\dfrac{2+3i}{8-5i}=\dfrac{(2+3i)(8+5i)}{(8-5i)(8+5i)}=\dfrac{16+10i+24i-15}{64-(5i)^2}=\dfrac{1+43i}{89}=\dfrac1{89}+\dfrac{34}{89}i$.</p>
+<p>No caso geral: $\dfrac{z_1}{z_2}=\dfrac{a+bi}{c+di}=\dfrac{ac+bd}{c^2+d^2}+\dfrac{bc-ad}{c^2+d^2}i$</p>
+<h3 id="s4">Potenciação</h3>
+<p>As propriedades estabelecidas para as potências de números reais conservam-se em $\mathbb C$. Vamos começar por calcular potências de base $i$ e expoente natural, com as regras habituais da potenciação:</p>
+<p>$i^0=1$; $i^1=i$; $i^2=-1$; $i^3=i^2\times i=-1\times i=-i$; $i^4=i^2\times i^2=(-1)(-1)=1$; $i^5=i^4\times i=1\times i=i$; $i^6=i^4\times i^2=1\times(-1)=-1$; $i^7=i^4\times i^3=1\times(-i)=-i$</p>
+<p>Notemos que as potências de base $i$ e expoente natural só tomam os valores: $1$, $i$, $-1$, $-i$. A forma mais simples de encontrarmos uma potência de $i$, de expoente natural, é usar o conhecimento de: $i^0=1$, $i^1=i$, $i^2=-1$, $i^3=-i$</p>
+<div class="tw"><table><tr><th>$i^0=1$</th><th>$i^1=i$</th><th>$i^2=-1$</th><th>$i^3=-i$</th></tr><tr><td>$i^4=1$</td><td>$i^5=i$</td><td>$i^6=-1$</td><td>$i^7=-i$</td></tr><tr><td>$i^8=1$</td><td>$i^9=i$</td><td>$i^{10}=-1$</td><td>$i^{11}=-i$</td></tr><tr><td>…</td><td>…</td><td>…</td><td>…</td></tr><tr><td>$i^{4n}=1$</td><td>$i^{4n+1}=i$</td><td>$i^{4n+2}=-1$</td><td>$i^{4n+3}=-i$</td></tr></table></div>
+<div class="box def"><b class="t">Definição</b>
+<p>$i^n=i^r$, sendo $r$ o resto da divisão inteira de $n$ por 4 ($n\in\mathbb N_0$)</p>
+</div>
+<div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>51.</b> Determine $x$, $y\in\mathbb R$ de modo que: 51.1 $(x+2i)+yi=3$ 51.2 $\left(x^2-i\right)-(3+yi)=1+2i$ 51.3 $(1-xi)+2i=y-3xi+1$</p>
+<p class="q"><b>52.</b> Considere os números complexos $z=-2+i$, $w=3i$, $t=1-2i$. Represente na forma algébrica o resultado de: 52.1 $z\times(w+t)$ 52.2 $t\times z-w$ 52.3 $z^2+wt$</p>
+<p class="q"><b>53.</b> Considere os números complexos: $z_1=-1+3i$, $z_2=-2-i$, $z_3=1+2i$. Represente na forma algébrica o resultado de: 53.1 $z_1\times z_2$ 53.2 $z_1\times\bar z_2$ 53.3 $iz_1\times z_3-z_2$ 53.4 $z_2\times\left(\overline{z_1+z_3}\right)$ 53.5 $\dfrac{z_2}{z_1}$ 53.6 $\dfrac1{z_2}$ 53.7 $\dfrac{z_1+1}{\bar z_2}$ 53.8 $\dfrac{z_1+z_3}{z_3+z_2}$ 53.9 $\dfrac i{z_3}+\dfrac{z_3}i$</p>
+<p class="q"><b>54.</b> Seja $w=\sqrt3-i$. Represente na forma algébrica: 54.1. o inverso de $w$. 54.2. o simétrico do inverso do conjugado de $w$.</p>
+<p class="q"><b>55.</b> Na figura estão representadas, no plano complexo, as imagens geométricas de seis números complexos: $w$, $z_1$, $z_2$, $z_3$, $z_4$ e $z_5$. Qual é o número complexo que pode ser igual a $\dfrac1w$?</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:178px" src="../../img/12-trig/12-trig-f040.webp" alt="Imagens geométricas de seis números complexos"></div><figcaption>Imagens geométricas de seis números complexos</figcaption></figure>
+<p class="q"><b>56.</b> Calcule e represente na forma algébrica: 56.1 $i^{39}$ 56.2 $i^{37}+i^{999}-2i^{25}$ 56.3 $i^{85}+i^{-78}$ 56.4 $2i^3$ 56.5 $(2i)^3+(1+i)^2$ 56.6 $(1+2i)^3$ 56.7 $i^{42}$ 56.8 $i^{11}\left(i^5+3i^{74}\right)$ 56.9 $i^{4n-2}+\dfrac17$, $n\in\mathbb N$</p>
+<p class="q"><b>57.</b> Mostre que $i$ é solução da equação $\dfrac1{z^{15}}=i$.</p>
+<p class="q"><b>58.</b> Em cada caso, determine o menor número natural $k$, tal que: 58.1 $i^{5+k}+i^7=0$ 58.2 $i^{3k+2}=1$ 58.3 $i^{3k+2}=-1$</p>
+<p class="q"><b>59.</b> Mostre que $1+i+i^2+i^3+\dots+i^{190}=1$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>51.1</b> $x+(2+y)i=3\iff x=3\ \wedge\ y=-2$.</p>
+<p><b>51.2</b> $\left(x^2-3\right)+(-1-y)i=1+2i\iff x^2=4\ \wedge\ y=-3$, logo $x=\pm2$ e $y=-3$.</p>
+<p><b>51.3</b> $1+(2-x)i=(y+1)-3xi$: parte real $y=0$; parte imaginária $2-x=-3x\iff x=-1$. Logo $x=-1$ e $y=0$.</p>
+<p><b>52.</b></p>
+<ul><li><b>52.1</b> $z(w+t)=(-2+i)(1+i)=-2-2i+i-1=-3-i$.</li><li><b>52.2</b> $tz=(1-2i)(-2+i)=-2+i+4i+2=5i$; $tz-w=5i-3i=2i$.</li><li><b>52.3</b> $z^2=4-4i-1=3-4i$ e $wt=3i(1-2i)=6+3i$; soma: $9-i$.</li></ul>
+<p><b>53.</b></p>
+<ul><li><b>53.1</b> $z_1z_2=(-1+3i)(-2-i)=5-5i$.</li><li><b>53.2</b> $z_1\bar z_2=(-1+3i)(-2+i)=-1-7i$.</li><li><b>53.3</b> $iz_1=-3-i$; $(-3-i)(1+2i)=-1-7i$; $-1-7i-z_2=1-6i$.</li><li><b>53.4</b> $z_1+z_3=5i$, $\overline{5i}=-5i$; $z_2(-5i)=(-2-i)(-5i)=-5+10i$.</li><li><b>53.5</b> $\dfrac{z_2}{z_1}=\dfrac{(-2-i)(-1-3i)}{10}=\dfrac{-1+7i}{10}=-\dfrac1{10}+\dfrac7{10}i$.</li><li><b>53.6</b> $\dfrac1{z_2}=\dfrac{-2+i}5=-\dfrac25+\dfrac15i$.</li><li><b>53.7</b> $\dfrac{3i}{-2+i}=\dfrac{3i(-2-i)}5=\dfrac{3-6i}5=\dfrac35-\dfrac65i$.</li><li><b>53.8</b> $\dfrac{5i}{-1+i}=\dfrac{5i(-1-i)}2=\dfrac{5-5i}2=\dfrac52-\dfrac52i$.</li><li><b>53.9</b> $\dfrac i{1+2i}=\dfrac{2+i}5$ e $\dfrac{1+2i}i=2-i$; soma: $\dfrac{12}5-\dfrac45i$.</li></ul>
+<p><b>54.1</b> $\dfrac1w=\dfrac{\bar w}{|w|^2}=\dfrac{\sqrt3+i}4=\dfrac{\sqrt3}4+\dfrac14i$.</p>
+<p><b>54.2</b> $\bar w=\sqrt3+i$; inverso: $\dfrac{\sqrt3-i}4$; simétrico: $-\dfrac{\sqrt3}4+\dfrac14i$.</p>
+<p><b>55.</b> $w$ está no 2.º quadrante, com módulo grande. $\dfrac1w=\dfrac{\bar w}{|w|^2}$ está no 3.º quadrante (argumento simétrico) e tem módulo pequeno. Dos pontos do 3.º quadrante, o que tem módulo pequeno é $z_2$ ($z_3$ está também no 3.º quadrante, mas muito afastado da origem). **Resposta: $z_2$.**</p>
+<p><b>56.</b></p>
+<ul><li><b>56.1</b> $i^{39}=i^3=-i$.</li><li><b>56.2</b> $i^{37}=i$, $i^{999}=i^3=-i$, $i^{25}=i$: $i-i-2i=-2i$.</li><li><b>56.3</b> $i^{85}=i$ e $i^{-78}=i^2=-1$ (pois $-78\equiv2\pmod 4$): $-1+i$.</li><li><b>56.4</b> $2i^3=-2i$.</li><li><b>56.5</b> $(2i)^3=-8i$ e $(1+i)^2=2i$: $-6i$.</li><li><b>56.6</b> $(1+2i)^2=-3+4i$; $(-3+4i)(1+2i)=-11-2i$.</li><li><b>56.7</b> $i^{42}=i^2=-1$.</li><li><b>56.8</b> $i^{11}=-i$ e $i^5+3i^{74}=i-3$: $-i(i-3)=1+3i$.</li><li><b>56.9</b> $i^{4n-2}=i^{-2}=-1$: $-1+\dfrac17=-\dfrac67$.</li></ul>
+<p><b>57.</b> $i^{15}=i^3=-i$, logo $\dfrac1{i^{15}}=\dfrac1{-i}=\dfrac{i}{-i\cdot i}=i$. Portanto $z=i$ é solução.</p>
+<p><b>58.1</b> $i^{5+k}=-i^7=i\iff5+k\equiv1\pmod4\iff k\equiv0\pmod4$: $k=4$.</p>
+<p><b>58.2</b> $i^{3k+2}=1\iff3k+2\equiv0\pmod4\iff k\equiv2\pmod4$: $k=2$.</p>
+<p><b>58.3</b> $i^{3k+2}=-1\iff3k+2\equiv2\pmod4\iff k\equiv0\pmod4$: $k=4$.</p>
+<p><b>59.</b> Atenção: o enunciado tem uma gralha. Agrupando as potências quatro a quatro, $1+i+i^2+i^3=0$, e a soma até $i^{190}$ tem $191$ parcelas, ou seja, $47$ grupos de quatro mais $i^{188}+i^{189}+i^{190}=1+i-1=i$. Assim, $1+i+\dots+i^{190}=i$. É igual a $1$ a soma $1+i+\dots+i^{188}$.</p>
+</div>
+<p>Para obter as potências de expoente natural de um número complexo $z=a+bi$ qualquer podemos aplicar a fórmula do desenvolvimento do Binómio de Newton: $(a+bi)^n=\sum\limits_{p=0}^n{}^nC_p\,a^{n-p}(bi)^p$</p>
+<div class="box exemplo"><b class="t">Tarefas</b>
+<p>1. Calcule: $i^{76}-i^{82}-i^{-23}$</p>
+<p>2. Recorrendo à fórmula do desenvolvimento do Binómio de Newton simplifique $(2-i)^5$.</p>
+<p><b>Resolução.</b> <b>1.</b> $i^{76}-i^{82}-i^{-23}=i^0-i^2-\dfrac1{i^{23}}=1-(-1)-\dfrac1{i^3}=2-\dfrac1{-i}=2-\dfrac{1\times i}{-i\times i}=2-i$ (pois $76=4\times19$, $82=4\times20+2$, $23=4\times5+3$).</p>
+<p><b>2.</b> $(2-i)^5={}^5C_02^5(-i)^0+{}^5C_12^4(-i)^1+{}^5C_22^3(-i)^2+{}^5C_32^2(-i)^3+{}^5C_42^1(-i)^4+{}^5C_52^0(-i)^5=32-80i-80+40i+10-i=-38-41i$</p>
+</div>
+<h3 id="s5">Resolução de equações em ℂ</h3>
+<div class="box exemplo"><b class="t">Tarefas</b>
+<p>Resolva, em $\mathbb C$, as equações e apresente as soluções na forma algébrica. 1. $iz-2=3z$ 2. $2z-i\bar z=1+3i$ 3. $z^2+2z+17=0$.</p>
+<p><b>Resolução.</b> <b>1.</b> $iz-2=3z\iff iz-3z=2\iff z(i-3)=2\iff z=\dfrac2{i-3}\iff z=\dfrac{2(-3-i)}{(-3+i)(-3-i)}\iff z=\dfrac{-6-2i}{9+1}\iff z=-\dfrac35-\dfrac i5$. $S=\left\{-\dfrac35-\dfrac i5\right\}$</p>
+<p><b>2.</b> Fazendo $z=a+bi$ com $a$ e $b\in\mathbb R$, tem-se: $2z-i\bar z=1+3i\iff2(a+bi)-i(a-bi)=1+3i\iff2a+2bi-ia-b=1+3i\iff(2a-b)+(2b-a)i=1+3i$. Atendendo à igualdade de números complexos vem: $\begin{cases}2a-b=1\\2b-a=3\end{cases}\iff\begin{cases}b=2a-1\\2(2a-1)-a=3\end{cases}\iff\begin{cases}b=2a-1\\3a=5\end{cases}\iff\begin{cases}a=\frac53\\b=\frac73\end{cases}$. Então $z=\dfrac53+\dfrac73i$. $S=\left\{\dfrac53+\dfrac73i\right\}$</p>
+<p><b>3.</b> Aplicando a fórmula resolvente: $z^2+2z+17=0\iff z=\dfrac{-2\pm\sqrt{4-68}}2\iff z=\dfrac{-2\pm\sqrt{-64}}2\iff z=\dfrac{-2\pm8i}2\iff z=-1\pm4i$. $S=\{-1-4i,\ -1+4i\}$</p>
+</div>
+<div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>60.</b> Considere os números complexos $z_1=i^n$; $z_2=i^{n+1}$; $z_3=i^{n+2}$ e $z_4=i^{n+3}$ com $n\in\mathbb N_0$.</p>
+<p class="q"><b>60.1.</b> Mostre que, no plano complexo, as imagens geométricas de $z_1$, $z_2$, $z_3$ e $z_4$ são os vértices de um quadrado com perímetro igual a $4\sqrt2$.</p>
+<p class="q"><b>60.2.</b> Dê um exemplo de um valor de $n$ para o qual as imagens geométricas de $z_1$, $z_2$, $z_3$ e $z_4$ são as representadas na figura.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:279px" src="../../img/12-trig/12-trig-f041.webp" alt="Imagens geométricas de z₁, z₂, z₃ e z₄ formando um quadrado"></div><figcaption>Imagens geométricas de z₁, z₂, z₃ e z₄ formando um quadrado</figcaption></figure>
+<p class="q"><b>61.</b> Resolva, em $\mathbb C$, as equações: 61.1 $iz^2-z=0$ 61.2 $2z-3i=zi$ 61.3 $2z+\bar z=1$ 61.4 $z^3+3z=0$ 61.5 $z^2-z+2=0$ 61.6 $z^2+4=0$ 61.7 $z^2+10z+26=0$ 61.8 $16z^2+8z+5=0$ 61.9 $z^2-2iz-5=0$ 61.10 $z^3=-16z$ 61.11 $z^3+6z^2+13z=0$ 61.12 $z^3+6iz^2=10z$</p>
+<p class="q"><b>62.</b> Resolva a equação, dê exemplo de três soluções e represente no plano complexo o respectivo conjunto-solução. 62.1 $iz+\bar z=0$ 63.2 $\mathrm{Re}(z)-z=2i$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>60.1</b> $i^n,i^{n+1},i^{n+2},i^{n+3}$ são quatro potências consecutivas de $i$, isto é, os números $1,\,i,\,-1,\,-i$ por alguma ordem cíclica. As imagens são $(1,0),(0,1),(-1,0),(0,-1)$: vértices de um quadrado de lado $\sqrt{1^2+1^2}=\sqrt2$ e perímetro $4\sqrt2$.</p>
+<p><b>60.2</b> Na figura $z_1=-1$, $z_2=-i$, $z_3=1$, $z_4=i$: $z_1=i^n=-1$ para $n=2$. (Serve qualquer $n=2+4k$.)</p>
+<p><b>61.</b></p>
+<ul><li><b>61.1</b> $z(iz-1)=0\iff z=0\ \lor\ z=\dfrac1i=-i$.</li><li><b>61.2</b> $z(2-i)=3i\iff z=\dfrac{3i(2+i)}5=-\dfrac35+\dfrac65i$.</li><li><b>61.3</b> Com $z=a+bi$: $3a+bi=1\iff a=\dfrac13\ \wedge\ b=0$: $z=\dfrac13$.</li><li><b>61.4</b> $z(z^2+3)=0\iff z=0\ \lor\ z=\pm\sqrt3\,i$.</li><li><b>61.5</b> $z=\dfrac{1\pm\sqrt{1-8}}2=\dfrac12\pm\dfrac{\sqrt7}2i$.</li><li><b>61.6</b> $z=\pm2i$.</li><li><b>61.7</b> $z=\dfrac{-10\pm\sqrt{100-104}}2=-5\pm i$.</li><li><b>61.8</b> $z=\dfrac{-8\pm\sqrt{64-320}}{32}=-\dfrac14\pm\dfrac12i$.</li><li><b>61.9</b> $z=\dfrac{2i\pm\sqrt{-4+20}}2=\pm2+i$.</li><li><b>61.10</b> $z(z^2+16)=0\iff z=0\ \lor\ z=\pm4i$.</li><li><b>61.11</b> $z(z^2+6z+13)=0\iff z=0\ \lor\ z=-3\pm2i$.</li><li><b>61.12</b> $z(z^2+6iz-10)=0$; $z=\dfrac{-6i\pm\sqrt{-36+40}}2=-3i\pm1$. Soluções: $0,\ 1-3i,\ -1-3i$.</li></ul>
+<p><b>62.1</b> Com $z=a+bi$: $iz+\bar z=ia-b+a-bi=(a-b)+(a-b)i=0\iff a=b$. Conjunto-solução: recta $y=x$ (bissectriz dos quadrantes ímpares). Exemplos: $0$, $1+i$, $-2-2i$.</p>
+<p><b>62.2</b> $\mathrm{Re}(z)-z=a-(a+bi)=-bi=2i\iff b=-2$. Conjunto-solução: recta horizontal $\mathrm{Im}(z)=-2$. Exemplos: $-2i$, $1-2i$, $-3-2i$.</p>
+</div>
+<div class="box nota"><b class="t">Actividades de investigação/exploração</b>
+<p>1. Sejam $z=a+bi$ e $w=c+di$ quaisquer números complexos. Mostre que: 1.1. $z+\bar z$ é um número real; 1.2. $z-\bar z$ é um imaginário puro; 1.3. $\overline{z+w}=\bar z+\bar w$; 1.4. $z\times\bar z=|z|^2$; 1.5. $\overline{\left(\dfrac zw\right)}=\dfrac{\bar z}{\bar w}$ 2. Com a utilização de exemplos, verifique que: 2.1. A adição, em $\mathbb C$, goza das propriedades comutativa e associativa. 2.2. A multiplicação, em $\mathbb C$, goza das propriedades comutativa e associativa. 2.3. Em $\mathbb C$, a multiplicação é distributiva em relação à adição.</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="12-t3-09">Marcar como concluída</button></div></article><nav class="lnav"><a href="08.html">← Anterior · 8</a><a href="index.html">☰ Índice</a><a href="10.html">Seguinte · 10 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

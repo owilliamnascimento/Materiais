@@ -1,0 +1,40 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Derivada de algumas funções · Tema 2 – Funções</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">12.ª Classe</a> <span>›</span> <a href="index.html">Tema 2 – Funções</a> <span>›</span> <b>Lição 24</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 2 – Funções · lição 24 de 30</small><h1>Derivada de algumas funções</h1><p>Cálculo diferencial. Derivadas</p></div><nav class="lnav"><a href="23.html">← Anterior · 23</a><a href="index.html">☰ Índice</a><a href="25.html">Seguinte · 25 →</a></nav><article class="lesson"><h3 id="s1">Derivada de uma função constante</h3>
+<p>Consideremos a função real de variável real definida por: $f(x)=c$ ($c$ = constante). Aplicando a definição de derivada de uma função num ponto $x_0$, vem: $f'(x_0)=\lim\limits_{h\to0}\dfrac{f(x_0+h)-f(x_0)}h=\lim\limits_{h\to0}\dfrac{c-c}h=0$. Então $f'(x_0)=0$ ou $f'(x)=0$, $\forall x\in\mathbb R$.</p>
+<p>Geometricamente:</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:326px" src="../../img/12-fun/12-fun-f074.webp" alt="Gráfico da função constante y = c"></div><figcaption>Gráfico da função constante y = c</figcaption></figure>
+<p>O declive da recta tangente ao gráfico da função em qualquer ponto é igual ao declive da própria recta horizontal $y=c$ e, portanto, é igual a zero.</p>
+<div class="box def"><b class="t">Definição</b>
+<p>A derivada de uma função constante é igual a zero. $y'=c'\iff y'=0$</p>
+</div>
+<h3 id="s2">Derivada de uma função afim</h3>
+<p>Consideremos a função real de variável real definida por: $f(x)=ax+b$ ($a,b\in\mathbb R$). Aplicando a definição de derivada de uma função num ponto $x_0$, vem: $$f'(x_0)=\lim_{h\to0}\frac{f(x_0+h)-f(x_0)}h=\lim_{h\to0}\frac{a(x_0+h)+b-(ax_0+b)}h=\lim_{h\to0}\frac{ax_0+ah+b-ax_0-b}h=\lim_{h\to0}\frac{ah}h=a$$ Então $f(x)=ax+b$ e $f'(x)=a$, $\forall x\in\mathbb R$</p>
+<div class="box def"><b class="t">Definição</b>
+<p>A derivada de uma função afim é igual ao declive da recta que representa a função. $y'=(ax+b)'\iff y'=a$</p>
+</div>
+<h3 id="s3">Derivada de uma função quadrática</h3>
+<div class="box def"><b class="t">Definição</b>
+<p>Seja $f$ uma função real de variável real. Se $f(x)=ax^2+bx+c$; $a,b,c\in\mathbb R$ e $a\ne0$, então: $f'(x)=\left(ax^2+bx+c\right)'=2ax+b$</p>
+</div>
+<div class="box exemplo"><b class="t">Exemplo</b>
+<p>Consideremos as funções reais de variável real definidas por: $f(x)=x^2+4x-5$; $g(x)=5x^2$. Aplicando a definição anterior temos: $f'(x)=2x+4$; $g'(x)=10x$</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>55.</b> Para cada uma das funções, reais de variável real, seguintes indique a função derivada.</p>
+<p>55.1 $a(x)=-3$ 55.2 $b(x)=4x-3$ 55.3 $c(x)=2\sqrt2$ 55.4 $d(x)=\dfrac x2+1$ 55.5 $e(x)=1-2x$ 55.6 $f(x)=-x+3$ 55.7 $g(x)=-2x^2-3x+7$ 55.8 $h(x)=8+\dfrac{x^2}2$ 55.9 $i(x)=x-x^2$</p>
+<p class="q"><b>56.</b> Considere a função $f$ representada graficamente por:</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:209px" src="../../img/12-fun/12-fun-f075.webp" alt="Gráfico da função f do exercício 56"></div><figcaption>Gráfico da função f do exercício 56</figcaption></figure>
+<p>Represente graficamente a função derivada de $f$.</p>
+<p class="q"><b>57.</b> Seja $g$ a função definida por: $g(x)=x^2+4x$.</p>
+<p>57.1 Utilizando a definição de derivada num ponto prove que $g'(x)=2x+4$.</p>
+<p>57.2 Determine a equação reduzida da recta tangente ao gráfico de $g$: a) no ponto de abcissa 1. b) paralela ao eixo das abcissas.</p>
+<p class="q"><b>58.</b> No referencial da figura estão representadas duas funções. A função $f$ e a sua derivada, a função $f'$. O ponto A pertence ao gráfico de $f'$, tem ordenada 4 e a abcissa é igual à abcissa do ponto B que pertence ao gráfico de $f$. Determine as coordenadas do ponto B, sabendo que $f(x)=x^2-2x$</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:194px" src="../../img/12-fun/12-fun-f076.webp" alt="Gráficos de f e f′ com os pontos A e B"></div><figcaption>Gráficos de f e f′ com os pontos A e B</figcaption></figure>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>55.</b> $a'(x)=0$.</p>
+<ul><li>$b'(x)=4$.</li><li>$c'(x)=0$.</li><li>$d'(x)=\dfrac12$.</li><li>$e'(x)=-2$.</li><li>$f'(x)=-1$.</li><li>$g'(x)=-4x-3$.</li><li>$h'(x)=x$.</li><li>$i'(x)=1-2x$.</li></ul>
+<p><b>56.</b> O gráfico de $f$ são segmentos de recta: declive $1$ para $x&lt;-1$, horizontal em $]-1,1[$ e declive $1$ para $1&lt;x&lt;3$. Logo $f'(x)=1$ se $x&lt;-1$, $f'(x)=0$ se $-1&lt;x&lt;1$ e $f'(x)=1$ se $x&gt;1$ (sem valor em $x=-1$ e $x=1$). O gráfico de $f'$ é formado por: semirrecta horizontal à altura $1$ (até $-1$), segmento sobre o eixo $Ox$ (entre $-1$ e $1$) e horizontal à altura $1$ (depois de $1$), com «pontos vazios» em $x=\pm1$.</p>
+<p><b>57.1</b> $g'(x)=\lim\limits_{h\to0}\dfrac{(x+h)^2+4(x+h)-x^2-4x}h=\lim\dfrac{2xh+h^2+4h}h=\lim(2x+h+4)=2x+4$.</p>
+<ul><li><b>57.2</b> a) $g(1)=5$ e $g'(1)=6$: $y-5=6(x-1)\iff y=6x-1$.</li><li>b) Tangente paralela ao eixo das abcissas: $g'(x)=0\iff x=-2$; $g(-2)=4-8=-4$. Equação: $y=-4$.</li></ul>
+<p><b>58.</b> $f'(x)=2x-2$. O ponto $A$ tem ordenada $4$: $2x-2=4\iff x=3$. $B$ tem abcissa $3$ e $f(3)=9-6=3$. $B(3,3)$.</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="12-t2-24">Marcar como concluída</button></div></article><nav class="lnav"><a href="23.html">← Anterior · 23</a><a href="index.html">☰ Índice</a><a href="25.html">Seguinte · 25 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

@@ -1,0 +1,141 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Operações com números complexos na forma trigonométrica · Tema 3 – Trigonometria</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">12.ª Classe</a> <span>›</span> <a href="index.html">Tema 3 – Trigonometria</a> <span>›</span> <b>Lição 11</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 3 – Trigonometria · lição 11 de 17</small><h1>Operações com números complexos na forma trigonométrica</h1><p>Números complexos</p></div><nav class="lnav"><a href="10.html">← Anterior · 10</a><a href="index.html">☰ Índice</a><a href="12.html">Seguinte · 12 →</a></nav><article class="lesson"><p>Algumas operações com números complexos podem efectuar-se de forma simples quando estes estão representados na forma trigonométrica: a multiplicação, a divisão, a potenciação e a radiciação. Para efectuar a adição de números complexos, estes devem estar expressos na forma algébrica.</p>
+<h3 id="s1">Multiplicação na forma trigonométrica</h3>
+<p>Sejam os números complexos: $z_1=\rho_1\operatorname{cis}\theta_1$ e $z_2=\rho_2\operatorname{cis}\theta_2$. O seu produto será: $$z_1\times z_2=\rho_1\operatorname{cis}\theta_1\times\rho_2\operatorname{cis}\theta_2=\rho_1\times\rho_2(\cos\theta_1+i\sin\theta_1)(\cos\theta_2+i\sin\theta_2)$$ $$=\rho_1\times\rho_2\left[(\cos\theta_1\cos\theta_2-\sin\theta_1\sin\theta_2)+i(\sin\theta_1\cos\theta_2+\sin\theta_2\cos\theta_1)\right]=\rho_1\times\rho_2[\cos(\theta_1+\theta_2)+i\sin(\theta_1+\theta_2)]$$</p>
+<div class="box nota"><b class="t">Recorde</b>
+<p>$\sin(a+b)=\sin a\cos b+\cos a\sin b$; $\sin(a-b)=\sin a\cos b-\cos a\sin b$; $\cos(a+b)=\cos a\cos b-\sin a\sin b$; $\cos(a-b)=\cos a\cos b+\sin a\sin b$</p>
+</div>
+<div class="box def"><b class="t">Produto na forma trigonométrica</b>
+<p>$z_1\times z_2=\rho_1\operatorname{cis}\theta_1\times\rho_2\operatorname{cis}\theta_2=\rho_1\rho_2\operatorname{cis}(\theta_1+\theta_2)$</p>
+</div>
+<p>No plano complexo: $z=z_1\times z_2=\rho_1\operatorname{cis}\theta_1\times\rho_2\operatorname{cis}\theta_2=\rho_1\rho_2\operatorname{cis}(\theta_1+\theta_2)=\rho\operatorname{cis}\theta$, com $\rho=\rho_1\rho_2$ e $\theta=\theta_1+\theta_2$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:256px" src="../../img/12-trig/12-trig-f048.webp" alt="O produto no plano complexo: módulos multiplicam-se, argumentos somam-se"></div><figcaption>O produto no plano complexo: módulos multiplicam-se, argumentos somam-se</figcaption></figure>
+<div class="box exemplo"><b class="t">Tarefa</b>
+<p>Escreva $z_1\times z_2$ na forma trigonométrica: 1. Sendo $z_1=2\operatorname{cis}\dfrac\pi4$ e $z_2=3\operatorname{cis}\dfrac{2\pi}3$. 2. Sendo $z_1=2\operatorname{cis}\dfrac\pi4$ e $z_2=1+\sqrt3i$.</p>
+<p><b>Resolução.</b> <b>1.</b> $z_1\times z_2=2\operatorname{cis}\dfrac\pi4\times3\operatorname{cis}\dfrac{2\pi}3=6\operatorname{cis}\left(\dfrac\pi4+\dfrac{2\pi}3\right)=6\operatorname{cis}\left(\dfrac{11\pi}{12}\right)$</p>
+<p><b>2.</b> Comecemos por expressar $1+\sqrt3i$ na forma trigonométrica. $|z_2|=\sqrt{1^2+(\sqrt3)^2}=2$. Seja $\theta$ um argumento de $z_2$. $(1,\sqrt3)\in1.^\circ Q$ e $\tan\theta=\sqrt3\Rightarrow\theta=\dfrac\pi3$. $z_2=2\operatorname{cis}\dfrac\pi3$. $z_1\times z_2=2\operatorname{cis}\dfrac\pi4\times2\operatorname{cis}\dfrac\pi3=4\operatorname{cis}\left(\dfrac\pi4+\dfrac\pi3\right)=4\operatorname{cis}\left(\dfrac{7\pi}{12}\right)$</p>
+</div>
+<div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>68.</b> Calcule e apresente o resultado na forma trigonométrica: 68.1 $\left(2\operatorname{cis}\dfrac\pi3\right)\times\left(\dfrac12\operatorname{cis}\dfrac\pi6\right)$ 68.2 $(1-i)\times\operatorname{cis}\dfrac\pi5$ 68.3 $-3\operatorname{cis}\left(\dfrac\pi4\right)\times(-2i)$</p>
+<p class="q"><b>69.</b> Seja $z$ um número complexo. Indique um argumento de $z\times\bar z$.</p>
+<p class="q"><b>70.</b> Considere os números complexos $z=\sqrt3+i$ e $t=\dfrac12\operatorname{cis}\left(\dfrac\pi4\right)$.</p>
+<p class="q"><b>70.1.</b> Represente $z$ na forma trigonométrica e $t$ na forma algébrica.</p>
+<p class="q"><b>70.2.</b> Represente $z\times t$ na forma: a) algébrica b) trigonométrica</p>
+<p class="q"><b>71.</b> A imagem geométrica do número complexo $z$ situa-se no 2.º quadrante. Em que quadrante se situa a imagem geométrica de: 71.1 $iz$ 71.2 $i^2z$ 71.3 $-iz$ 71.4 $i^7\bar z$</p>
+<p class="q"><b>72.</b> Considere o número complexo $w=\dfrac12\operatorname{cis}\dfrac\pi7$. Qual dos seguintes números complexos corresponde a $\dfrac1w$? (A) $w_1=\dfrac12\operatorname{cis}\dfrac{6\pi}7$ (B) $w_2=2\operatorname{cis}\dfrac{13\pi}7$ (C) $w_3=2\operatorname{cis}\dfrac{8\pi}7$</p>
+<p class="q"><b>73.</b> Considere $z_1=-\dfrac12+\dfrac{\sqrt3}2i$ e $z_2=2\operatorname{cis}\dfrac\pi7$. Calcule e apresente o resultado na forma trigonométrica. 73.1 $\dfrac1{z_1}\times\dfrac1{z_2}$ 73.2 $z_2\times(-z_2)$</p>
+<p class="q"><b>74.</b> Considere os números complexos $z_1=\operatorname{cis}\dfrac\pi3$ e $z_2=\dfrac{\sqrt2}2+\dfrac{\sqrt2}2i$.</p>
+<p class="q"><b>74.1.</b> Represente $\dfrac{z_1}{z_2}$ na forma algébrica.</p>
+<p class="q"><b>74.2.</b> Represente $\dfrac{z_1}{z_2}$ na forma trigonométrica.</p>
+<p class="q"><b>74.3.</b> Recorrendo aos resultados anteriores, determine os valores exactos de $\sin\dfrac\pi{12}$ e $\cos\dfrac\pi{12}$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>68.1</b> $2\times\dfrac12\operatorname{cis}\left(\dfrac\pi3+\dfrac\pi6\right)=\operatorname{cis}\dfrac\pi2$.</p>
+<p><b>68.2</b> $1-i=\sqrt2\operatorname{cis}\left(-\dfrac\pi4\right)$; produto: $\sqrt2\operatorname{cis}\left(-\dfrac\pi4+\dfrac\pi5\right)=\sqrt2\operatorname{cis}\left(-\dfrac\pi{20}\right)$.</p>
+<p><b>68.3</b> $-3\operatorname{cis}\dfrac\pi4=3\operatorname{cis}\dfrac{5\pi}4$ e $-2i=2\operatorname{cis}\dfrac{3\pi}2$; produto: $6\operatorname{cis}\dfrac{11\pi}4=6\operatorname{cis}\dfrac{3\pi}4$.</p>
+<p><b>69.</b> $z\bar z=|z|^2$ é real positivo, logo um argumento é $0$.</p>
+<p><b>70.1</b> $z=\sqrt3+i=2\operatorname{cis}\dfrac\pi6$; $t=\dfrac12\left(\cos\dfrac\pi4+i\sin\dfrac\pi4\right)=\dfrac{\sqrt2}4+\dfrac{\sqrt2}4i$.</p>
+<p><b>70.2</b> $z\,t=2\times\dfrac12\operatorname{cis}\left(\dfrac\pi6+\dfrac\pi4\right)=\operatorname{cis}\dfrac{5\pi}{12}$.</p>
+<p class="q"><b>a)</b> Forma algébrica: $\cos\dfrac{5\pi}{12}+i\sin\dfrac{5\pi}{12}=\dfrac{\sqrt6-\sqrt2}4+\dfrac{\sqrt6+\sqrt2}4i$.</p>
+<p class="q"><b>b)</b> $\operatorname{cis}\dfrac{5\pi}{12}$.</p>
+<p><b>71.</b> O argumento de $z$ está em $\left]\dfrac\pi2,\pi\right[$.</p>
+<ul><li><b>71.1</b> $iz$ roda $z$ de $\dfrac\pi2$: argumento em $\left]\pi,\dfrac{3\pi}2\right[$, 3.º quadrante.</li><li><b>71.2</b> $i^2z=-z$: argumento em $\left]\dfrac{3\pi}2,2\pi\right[$, 4.º quadrante.</li><li><b>71.3</b> $-iz$ roda $z$ de $-\dfrac\pi2$: argumento em $\left]0,\dfrac\pi2\right[$, 1.º quadrante.</li><li><b>71.4</b> $i^7=-i$ e $\bar z$ está no 3.º quadrante; rodar $-\dfrac\pi2$ leva-o ao 2.º quadrante.</li></ul>
+<p><b>72.</b> $\dfrac1w=\dfrac1{\frac12}\operatorname{cis}\left(-\dfrac\pi7\right)=2\operatorname{cis}\dfrac{13\pi}7$. <b>Resposta: (B).</b></p>
+<p><b>73.</b> $z_1=\operatorname{cis}\dfrac{2\pi}3$.</p>
+<ul><li><b>73.1</b> $\dfrac1{z_1}\times\dfrac1{z_2}=\operatorname{cis}\left(-\dfrac{2\pi}3\right)\times\dfrac12\operatorname{cis}\left(-\dfrac\pi7\right)=\dfrac12\operatorname{cis}\left(-\dfrac{17\pi}{21}\right)=\dfrac12\operatorname{cis}\dfrac{25\pi}{21}$.</li><li><b>73.2</b> $z_2\times(-z_2)=-z_2^2=-4\operatorname{cis}\dfrac{2\pi}7=4\operatorname{cis}\dfrac{9\pi}7$.</li></ul>
+<p><b>74.1</b> $z_1=\dfrac12+\dfrac{\sqrt3}2i$ e $z_2=\dfrac{\sqrt2}2(1+i)$:</p>
+<p>$\dfrac{z_1}{z_2}=\left(\dfrac12+\dfrac{\sqrt3}2i\right)\left(\dfrac{\sqrt2}2-\dfrac{\sqrt2}2i\right)=\dfrac{\sqrt2+\sqrt6}4+\dfrac{\sqrt6-\sqrt2}4i$.</p>
+<p><b>74.2</b> $z_2=\operatorname{cis}\dfrac\pi4$, logo $\dfrac{z_1}{z_2}=\operatorname{cis}\left(\dfrac\pi3-\dfrac\pi4\right)=\operatorname{cis}\dfrac\pi{12}$.</p>
+<p><b>74.3</b> Igualando as partes real e imaginária de $\operatorname{cis}\dfrac\pi{12}$: $\cos\dfrac\pi{12}=\dfrac{\sqrt6+\sqrt2}4$ e $\sin\dfrac\pi{12}=\dfrac{\sqrt6-\sqrt2}4$.</p>
+</div>
+<h3 id="s2">Inverso de um número complexo na forma trigonométrica</h3>
+<p>Seja $z_1=\rho_1\operatorname{cis}\theta_1$ um número complexo, não nulo, e seja $z_2=\rho_2\operatorname{cis}\theta_2$ o seu inverso. Sabendo que $z_1\times z_2=1$ e que $\operatorname{cis}0=1$ vem: $$\rho_1\rho_2\operatorname{cis}(\theta_1+\theta_2)=\operatorname{cis}0\iff\rho_1\rho_2=1\wedge\theta_1+\theta_2=0+2k\pi,k\in\mathbb Z\iff\rho_2=\frac1{\rho_1}\wedge\theta_2=-\theta_1+2k\pi,k\in\mathbb Z$$ Pode considerar-se: $z_2=\dfrac1{\rho_1}\operatorname{cis}(-\theta_1)$</p>
+<div class="box def"><b class="t">Inverso</b>
+<p>O inverso do número complexo $z=\rho\operatorname{cis}\theta$, não nulo, é o número $\dfrac1z=\dfrac1\rho\operatorname{cis}(-\theta)$.</p>
+</div>
+<h3 id="s3">Divisão de números complexos na forma trigonométrica</h3>
+<p>Para dividirmos o número $z_1=\rho_1\operatorname{cis}\theta_1$ por $z_2=\rho_2\operatorname{cis}\theta_2$, com $z_2\ne0$, multiplicamos $z_1$ pelo inverso de $z_2$. $$\frac{z_1}{z_2}=z_1\times\frac1{z_2}=(\rho_1\operatorname{cis}\theta_1)\times\left[\frac1{\rho_2}\operatorname{cis}(-\theta_2)\right]=\frac{\rho_1}{\rho_2}\operatorname{cis}(\theta_1-\theta_2)$$</p>
+<div class="box def"><b class="t">Quociente na forma trigonométrica</b>
+<p>$\dfrac{z_1}{z_2}=\dfrac{\rho_1}{\rho_2}\operatorname{cis}(\theta_1-\theta_2)$</p>
+</div>
+<div class="box exemplo"><b class="t">Tarefa</b>
+<p>Sendo $z_1=6\sqrt2\operatorname{cis}\dfrac\pi3$ e $z_2=-1+i$. Calcule $3i\times\dfrac{z_2}{z_1}$.</p>
+<p><b>Resolução.</b> Atendendo às operações que vamos efectuar, devemos escrever na forma trigonométrica os três números envolvidos na expressão: $3i=3\operatorname{cis}\dfrac\pi2$; $z_2=-1+i=\sqrt2\operatorname{cis}\dfrac{3\pi}4$. Temos, então:</p>
+<p>$$3i\times\frac{z_2}{z_1}=3\operatorname{cis}\frac\pi2\times\frac{\sqrt2\operatorname{cis}\frac{3\pi}4}{6\sqrt2\operatorname{cis}\frac\pi3}=3\operatorname{cis}\frac\pi2\times\frac{\sqrt2}{6\sqrt2}\operatorname{cis}\left(\frac{3\pi}4-\frac\pi3\right)=3\operatorname{cis}\frac\pi2\times\frac16\operatorname{cis}\frac{5\pi}{12}=\frac36\operatorname{cis}\left(\frac\pi2+\frac{5\pi}{12}\right)=\frac12\operatorname{cis}\frac{11\pi}{12}$$</p>
+</div>
+<h3 id="s4">Potenciação na forma trigonométrica</h3>
+<p>Seja $z=\rho\operatorname{cis}\theta$ um número complexo e $n\in\mathbb N$. Temos por definição de potência: $z^n=\underbrace{z\times z\times z\times\dots\times z}_{n\text{ vezes}}$. Substituindo $z$ por $\rho\operatorname{cis}\theta$ e aplicando a fórmula da multiplicação vem: $z^n=\rho\times\rho\times\dots\times\rho\operatorname{cis}(\theta+\theta+\dots+\theta)$ ($n$ vezes). Então:</p>
+<div class="box def"><b class="t">Potência na forma trigonométrica</b>
+<p>$z^n=\rho^n\operatorname{cis}(n\theta)$, $n\in\mathbb N$</p>
+</div>
+<div class="box def"><b class="t">Fórmula de De Moivre</b>
+<p>O resultado $[\rho(\cos\theta+i\sin\theta)]^n=\rho^n[\cos(n\theta)+i\sin(n\theta)]$, $n\in\mathbb N$ é conhecido como fórmula de De Moivre.</p>
+</div>
+<div class="box exemplo"><b class="t">Tarefa</b>
+<p>Calcule e apresente o resultado na forma algébrica: $\left(\dfrac{\sqrt3}4-\dfrac14i\right)^{-9}$</p>
+<p><b>Resolução.</b> Embora o resultado seja pedido na forma algébrica, temos toda a vantagem em efectuar as operações na forma trigonométrica. Seja $z=\dfrac{\sqrt3}4-\dfrac14i$: $|z|=\sqrt{\left(\dfrac{\sqrt3}4\right)^2+\left(-\dfrac14\right)^2}=\sqrt{\dfrac3{16}+\dfrac1{16}}=\dfrac12$. Tendo $\theta$ como argumento de $z$, vem: $\left(\dfrac{\sqrt3}4,-\dfrac14\right)\in4.^\circ Q$ e $\tan\theta=-\dfrac{\sqrt3}3\Rightarrow\theta=-\dfrac\pi6$. Então: $z=\dfrac12\operatorname{cis}\left(-\dfrac\pi6\right)$.</p>
+<p>$$z^{-9}=\left(\frac12\operatorname{cis}\left(-\frac\pi6\right)\right)^{-9}=\left(\frac12\right)^{-9}\operatorname{cis}\left(9\times\frac\pi6\right)=2^9\operatorname{cis}\frac{3\pi}2=512\left(\cos\frac{3\pi}2+i\sin\frac{3\pi}2\right)=512(0-i)=-512i$$</p>
+</div>
+<div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>75.</b> Considere o número complexo $z=1+i$. Mostre que: 75.1. $z^8$ é um número real. 75.2. $\left(\dfrac1z\right)^{10}$ é um imaginário puro. 75.3. $(2-z)^5=-4+4i$</p>
+<p class="q"><b>76.</b> Considere os números complexos $z=\sqrt3+\sqrt2i$ e $w=2\operatorname{cis}\left(\dfrac\pi3\right)$. Calcule: 76.1 $\dfrac1{64}\left(z^6+w^6\right)$ 76.2 $(iz)^{10}(\bar w)^{-8}$</p>
+<p class="q"><b>77.</b> Seja $z=1-i$. Mostre que: 77.1. $z^7=8\bar z$ 77.2. $z^{-8}$ é um número real. 77.3. $(z+2i)^{14}$ é um número imaginário puro.</p>
+<p class="q"><b>78.</b> Mostre que $(\sin x-i\cos x)^4=\operatorname{cis}(4x)$, $\forall x\in\mathbb R$.</p>
+<p class="q"><b>79.</b> Calcule: 79.1. As raízes quadradas de $\sqrt3-i$. 79.2. As raízes quartas de $-\dfrac1{\sqrt2}+\dfrac1{\sqrt2}i$. 79.3. As raízes quintas de $-32i$.</p>
+<p class="q"><b>80.</b> Resolva, em $\mathbb C$, as equações: 80.1 $z^3-1=0$ 80.2 $z^4+1=0$ 80.3 $z^6+i-1=0$ 80.4 $z^3=\bar z$</p>
+<p class="q"><b>81.</b> Considere os seguintes números complexos: $z_1=2\operatorname{cis}\left(\dfrac{3\pi}4\right)$; $z_2=32\operatorname{cis}\left(\dfrac{7\pi}4\right)$; $z_3=-4i$. Mostre que: 81.1. $z_1$ é uma raiz quadrada de $z_3$. 81.2. $z_1$ é uma raiz índice 5 de $z_2$.</p>
+<p class="q"><b>82.</b> Considere os seguintes números complexos: $w_1=2\operatorname{cis}\left(\dfrac\pi6\right)$; $w_2=-\sqrt3+i$. Mostre que são duas das raízes cúbicas do mesmo número complexo $z$ e determine-o.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>75.</b> $z=1+i=\sqrt2\operatorname{cis}\dfrac\pi4$.</p>
+<ul><li><b>75.1</b> $z^8=(\sqrt2)^8\operatorname{cis}(2\pi)=16$, real.</li><li><b>75.2</b> $\left(\dfrac1z\right)^{10}=z^{-10}=\dfrac1{32}\operatorname{cis}\left(-\dfrac{5\pi}2\right)=\dfrac1{32}\operatorname{cis}\left(-\dfrac\pi2\right)=-\dfrac i{32}$, imaginário puro.</li><li><b>75.3</b> $2-z=1-i=\sqrt2\operatorname{cis}\left(-\dfrac\pi4\right)$; $(1-i)^5=4\sqrt2\operatorname{cis}\left(-\dfrac{5\pi}4\right)=4\sqrt2\left(-\dfrac{\sqrt2}2+\dfrac{\sqrt2}2i\right)=-4+4i$.</li></ul>
+<p><b>76.</b> $|z|=\sqrt5$, $z^2=1+2\sqrt6\,i$, $z^6=-71-42\sqrt6\,i$; $w^6=64\operatorname{cis}(2\pi)=64$.</p>
+<ul><li><b>76.1</b> $\dfrac1{64}\left(z^6+w^6\right)=\dfrac{-7-42\sqrt6\,i}{64}=-\dfrac7{64}-\dfrac{21\sqrt6}{32}i$.</li><li><b>76.2</b> $(iz)^{10}=i^{10}z^{10}=-z^{10}=-2641-682\sqrt6\,i$ e $(\bar w)^{-8}=\left(2\operatorname{cis}\left(-\dfrac\pi3\right)\right)^{-8}=\dfrac1{256}\operatorname{cis}\dfrac{2\pi}3=\dfrac1{512}\left(-1+\sqrt3\,i\right)$. Produto: $\dfrac{2641+2046\sqrt2}{512}+\dfrac{682\sqrt6-2641\sqrt3}{512}i$.</li></ul>
+<p><b>77.</b> $z=1-i=\sqrt2\operatorname{cis}\left(-\dfrac\pi4\right)$.</p>
+<ul><li><b>77.1</b> $z^7=8\sqrt2\operatorname{cis}\left(-\dfrac{7\pi}4\right)=8\sqrt2\operatorname{cis}\dfrac\pi4=8+8i$ e $8\bar z=8+8i$.</li><li><b>77.2</b> $z^{-8}=\dfrac1{16}\operatorname{cis}(2\pi)=\dfrac1{16}$, real.</li><li><b>77.3</b> $z+2i=1+i=\sqrt2\operatorname{cis}\dfrac\pi4$; $(1+i)^{14}=2^7\operatorname{cis}\dfrac{7\pi}2=128\operatorname{cis}\dfrac{3\pi}2=-128i$, imaginário puro.</li></ul>
+<p><b>78.</b> $\sin x-i\cos x=-i(\cos x+i\sin x)=\operatorname{cis}\left(-\dfrac\pi2\right)\operatorname{cis}x=\operatorname{cis}\left(x-\dfrac\pi2\right)$. Então $(\ldots)^4=\operatorname{cis}(4x-2\pi)=\operatorname{cis}(4x)$.</p>
+<p><b>79.1</b> $\sqrt3-i=2\operatorname{cis}\left(-\dfrac\pi6\right)$. Raízes quadradas: $\sqrt2\operatorname{cis}\left(-\dfrac\pi{12}\right)$ e $\sqrt2\operatorname{cis}\dfrac{11\pi}{12}$.</p>
+<p><b>79.2</b> $-\dfrac1{\sqrt2}+\dfrac1{\sqrt2}i=\operatorname{cis}\dfrac{3\pi}4$. Raízes quartas: $\operatorname{cis}\left(\dfrac{3\pi}{16}+\dfrac{k\pi}2\right)$, $k=0,1,2,3$: $\operatorname{cis}\dfrac{3\pi}{16}$, $\operatorname{cis}\dfrac{11\pi}{16}$, $\operatorname{cis}\dfrac{19\pi}{16}$, $\operatorname{cis}\dfrac{27\pi}{16}$.</p>
+<p><b>79.3</b> $-32i=32\operatorname{cis}\dfrac{3\pi}2$. Raízes quintas: $2\operatorname{cis}\left(\dfrac{3\pi}{10}+\dfrac{2k\pi}5\right)$, $k=0,\dots,4$: $2\operatorname{cis}\dfrac{3\pi}{10}$, $2\operatorname{cis}\dfrac{7\pi}{10}$, $2\operatorname{cis}\dfrac{11\pi}{10}$, $2\operatorname{cis}\dfrac{3\pi}2$, $2\operatorname{cis}\dfrac{19\pi}{10}$.</p>
+<p><b>80.1</b> $z^3=1$: $z=\operatorname{cis}\dfrac{2k\pi}3$, ou seja, $1,\ -\dfrac12+\dfrac{\sqrt3}2i,\ -\dfrac12-\dfrac{\sqrt3}2i$.</p>
+<p><b>80.2</b> $z^4=-1=\operatorname{cis}\pi$: $z=\operatorname{cis}\left(\dfrac\pi4+\dfrac{k\pi}2\right)$, ou seja, $\dfrac{\sqrt2}2(\pm1\pm i)$.</p>
+<p><b>80.3</b> $z^6=1-i=\sqrt2\operatorname{cis}\left(-\dfrac\pi4\right)$: $z=\sqrt[12]2\operatorname{cis}\left(-\dfrac\pi{24}+\dfrac{k\pi}3\right)$, $k=0,\dots,5$.</p>
+<p><b>80.4</b> Em módulo, $|z|^3=|z|$, logo $z=0$ ou $|z|=1$. Se $|z|=1$, multiplicando por $z$: $z^4=z\bar z=1$, logo $z\in\{1,-1,i,-i\}$ (todos verificam a equação). Conjunto-solução: $\{0,\ 1,\ -1,\ i,\ -i\}$.</p>
+<p><b>81.1</b> $z_3=-4i=4\operatorname{cis}\dfrac{3\pi}2$ e $z_1^2=4\operatorname{cis}\dfrac{3\pi}2=z_3$.</p>
+<p><b>81.2</b> $z_1^5=2^5\operatorname{cis}\dfrac{15\pi}4=32\operatorname{cis}\dfrac{7\pi}4=z_2$.</p>
+<p><b>82.</b> $w_1^3=8\operatorname{cis}\dfrac\pi2=8i$. $w_2=-\sqrt3+i=2\operatorname{cis}\dfrac{5\pi}6$ e $w_2^3=8\operatorname{cis}\dfrac{5\pi}2=8\operatorname{cis}\dfrac\pi2=8i$. Ambos são raízes cúbicas de $z=8i$.</p>
+</div>
+<h3 id="s5">Radiciação na forma trigonométrica</h3>
+<div class="box exemplo"><b class="t">Tarefa</b>
+<p>Resolva, em $\mathbb C$, a equação $z^3=8i$.</p>
+<p><b>Resolução.</b> Resolver a equação $z^3=8i$ equivale a determinar as raízes índice 3 (raízes cúbicas) do número complexo $8i$. Seja $z=\rho\operatorname{cis}\theta$. $z^3=8i\iff(\rho\operatorname{cis}\theta)^3=8\operatorname{cis}\dfrac\pi2\iff\rho^3\operatorname{cis}(3\theta)=8\operatorname{cis}\dfrac\pi2$. Atendendo ao critério de igualdade de complexos na forma trigonométrica, tem-se:</p>
+<p>$$\begin{cases}\rho^3=8\\3\theta=\frac\pi2+2k\pi\end{cases},k\in\mathbb Z\iff\begin{cases}\rho=\sqrt[3]8\\\theta=\frac\pi6+\frac{2k\pi}3\end{cases},k\in\mathbb Z\iff\begin{cases}\rho=2\\\theta=\frac\pi6+\frac{2k\pi}3\end{cases},k\in\mathbb Z$$</p>
+<p>Como $z=\rho\operatorname{cis}\theta$, este fica determinado por atribuição de valores a $k$. Se $k=0$, resulta o número complexo $z_0=2\operatorname{cis}\left(\dfrac\pi6\right)$. Se $k=1$, resulta o número complexo $z_1=2\operatorname{cis}\left(\dfrac{5\pi}6\right)$. Se $k=2$, resulta o número complexo $z_2=2\operatorname{cis}\left(\dfrac{3\pi}2\right)$.</p>
+<p>Por atribuição de qualquer outro valor inteiro a $k$ resulta um dos três números complexos $z_0$, $z_1$ ou $z_2$. Daqui resulta que a equação $z^3=8i$ tem três e só três soluções, isto é, há três e só três raízes cúbicas (índice 3) do número complexo $8i$. No plano:</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:388px" src="../../img/12-trig/12-trig-f049.webp" alt="As três raízes cúbicas de 8i no plano complexo"></div><figcaption>As três raízes cúbicas de 8i no plano complexo</figcaption></figure>
+<p>As imagens geométricas correspondem aos vértices de um triângulo equilátero inscrito numa circunferência de raio 2 e centro $O$.</p>
+</div>
+<div class="box def"><b class="t">Fórmula de De Moivre generalizada</b>
+<p>De um modo geral: Dado um complexo $z=\rho\operatorname{cis}\theta$ e $n\in\mathbb N$: $\sqrt[n]z=\sqrt[n]\rho\operatorname{cis}\left(\dfrac{\theta+k2\pi}n\right)$ com $k\in\{0,1,\dots,n-1\}$. Esta igualdade designa-se por fórmula de De Moivre generalizada.</p>
+</div>
+<div class="box nota"><b class="t">Notas</b>
+<ul><li>As imagens geométricas das raízes de índice $n$, de um número complexo $\rho\operatorname{cis}\theta$ definem, no plano complexo, um polígono regular de $n$ lados, centrado na origem, com vértices numa circunferência de raio $\sqrt[n]\rho$.</li><li>Todas as raízes têm o mesmo módulo, $\sqrt[n]\rho$, e os argumentos estão em progressão aritmética de razão $\dfrac{2\pi}n$.</li></ul>
+</div>
+<div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>83.</b> Na figura estão representados, no plano complexo, um triângulo e um quadrado inscritos numa circunferência de centro $O$. Sabe-se que o ponto $B$ é a imagem geométrica do número complexo: $2\operatorname{cis}\left(\dfrac\pi8\right)$</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:209px" src="../../img/12-trig/12-trig-f050.webp" alt="Triângulo e quadrado inscritos numa circunferência"></div><figcaption>Triângulo e quadrado inscritos numa circunferência</figcaption></figure>
+<p class="q"><b>83.1.</b> Determine o número complexo cuja imagem geométrica é o ponto $D$.</p>
+<p class="q"><b>83.2.</b> Considere os vértices do quadrado as imagens geométricas das raízes de índice 4 de um complexo $z$. Determine $z$.</p>
+<p class="q"><b>84.</b> Considere, no plano complexo, o pentágono $[ABCDE]$ inscrito numa circunferência de raio 1 e centro na origem do referencial, representado na figura. Os vértices do pentágono são as imagens geométricas das raízes de índice 5 de um complexo $z$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:232px" src="../../img/12-trig/12-trig-f051.webp" alt="Pentágono [ABCDE] inscrito numa circunferência"></div><figcaption>Pentágono [ABCDE] inscrito numa circunferência</figcaption></figure>
+<p class="q"><b>84.1.</b> Determine $z$.</p>
+<p class="q"><b>84.2.</b> Represente na forma trigonométrica o número complexo: a) cuja imagem é $A$. b) cuja imagem é $D$. c) em que a imagem do conjugado é $C$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>83.1</b> $B=2\operatorname{cis}\dfrac\pi8$ e o triângulo é equilátero inscrito na circunferência de raio $2$: os outros vértices são $2\operatorname{cis}\left(\dfrac\pi8+\dfrac{2\pi}3\right)=2\operatorname{cis}\dfrac{19\pi}{24}$ (ponto $C$) e $2\operatorname{cis}\dfrac{35\pi}{24}$ (ponto $A$). O quadrado tem o vértice $C$ em comum, e $D$ é o vértice seguinte (rotação de $\dfrac\pi2$): $D=2\operatorname{cis}\left(\dfrac{19\pi}{24}+\dfrac\pi2\right)=2\operatorname{cis}\dfrac{31\pi}{24}$.</p>
+<p><b>83.2</b> Os vértices do quadrado são as raízes quartas de $z=\left(2\operatorname{cis}\dfrac{19\pi}{24}\right)^4=16\operatorname{cis}\dfrac{19\pi}6=16\operatorname{cis}\dfrac{7\pi}6=-8\sqrt3-8i$.</p>
+<p><b>84.1</b> $B=\operatorname{cis}\dfrac\pi2$ é raiz quinta de $z$: $z=B^5=\operatorname{cis}\dfrac{5\pi}2=\operatorname{cis}\dfrac\pi2=i$.</p>
+<p><b>84.2</b> Os vértices têm argumentos $\dfrac\pi2+\dfrac{2k\pi}5$.</p>
+<p class="q"><b>a)</b> $A=\operatorname{cis}\dfrac\pi{10}$.</p>
+<p class="q"><b>b)</b> $D=\operatorname{cis}\dfrac{13\pi}{10}$.</p>
+<p class="q"><b>c)</b> O conjugado do número é $C=\operatorname{cis}\dfrac{9\pi}{10}$, logo o número é $\operatorname{cis}\left(-\dfrac{9\pi}{10}\right)=\operatorname{cis}\dfrac{11\pi}{10}$.</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="12-t3-11">Marcar como concluída</button></div></article><nav class="lnav"><a href="10.html">← Anterior · 10</a><a href="index.html">☰ Índice</a><a href="12.html">Seguinte · 12 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

@@ -1,0 +1,76 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Função tangente · Tema 3 – Trigonometria</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">12.ª Classe</a> <span>›</span> <a href="index.html">Tema 3 – Trigonometria</a> <span>›</span> <b>Lição 5</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 3 – Trigonometria · lição 5 de 17</small><h1>Função tangente</h1><p>Funções trigonométricas como funções reais de variável real</p></div><nav class="lnav"><a href="04.html">← Anterior · 4</a><a href="index.html">☰ Índice</a><a href="06.html">Seguinte · 6 →</a></nav><article class="lesson"><p>Seja $h$ com a seguinte caracterização: $h:\mathbb R\to\mathbb R$, $x\mapsto\tan x$</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:640px" src="../../img/12-trig/12-trig-f016.webp" alt="Construção do gráfico da função tangente a partir do círculo trigonométrico"></div><figcaption>Construção do gráfico da função tangente a partir do círculo trigonométrico</figcaption></figure>
+<p>Constata-se que o gráfico não é contínuo, tendo várias interrupções devido à tangente ser definida pelo quociente entre o valor da ordenada e o valor da abcissa do ponto onde o lado extremidade intersecta o eixo das tangentes. Este quociente só tem significado se a abcissa for diferente de zero, ou seja, por exemplo, no intervalo em estudo $[0,2\pi[$, a amplitude $x$ do ângulo tem que verificar a condição $x\notin\left\{\dfrac\pi2,\dfrac32\pi\right\}$.</p>
+<p>Observando o gráfico pode concluir-se:</p>
+<ul><li>$D_f=\mathbb R\setminus\left\{\dfrac\pi2+k\pi,k\in\mathbb Z\right\}$</li><li>$D'_f=\mathbb R$</li><li>É uma função ímpar pois $\tan(-x)=-\tan x$, $\forall x\in D_f$. O gráfico é simétrico em relação à origem</li><li>É uma função periódica pois $\tan(k\pi+x)=\tan x$, $\forall x\in D_f$, $k\in\mathbb Z$. Para $k=1$ obtém-se $\pi$ a que se dá o nome de período mínimo</li><li>A expressão geral dos zeros é: $x=k\pi$, $k\in\mathbb Z$</li><li>A função é positiva em $\left]2k\pi,\dfrac\pi2+2k\pi\right[$ e $\left]\pi+2k\pi,\dfrac{3\pi}2+2k\pi\right[$ $k\in\mathbb Z$ e negativa em $\left]\dfrac\pi2+2k\pi,\pi+2k\pi\right[$ e $\left]\dfrac{3\pi}2+2k\pi,2\pi+2k\pi\right[$ $k\in\mathbb Z$</li><li>A função não tem máximos relativos nem mínimos relativos</li><li>A função é crescente em qualquer intervalo do tipo: $\left]-\dfrac\pi2+k\pi,\dfrac\pi2+k\pi\right[$, $k\in\mathbb Z$</li><li>A função não é injectiva nem contínua</li><li>A função admite assímptotas verticais de equação $x=\dfrac\pi2+k\pi$, $k\in\mathbb Z$</li><li>O gráfico da função é uma tangentóide.</li></ul>
+<div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>24.</b> Considere a função $f$, real de variável real, definida por: $f(x)=1-3\tan^2(3x)$</p>
+<p class="q"><b>24.1.</b> Determine: o domínio e os zeros de $f$.</p>
+<p class="q"><b>24.2.</b> Mostre que: $f\left(x+\dfrac\pi3\right)=f(x)$</p>
+<p class="q"><b>25.</b> O gráfico seguinte representa a função $h(x)=\dfrac{\tan x}x$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:364px" src="../../img/12-trig/12-trig-f017.webp" alt="Gráfico de h(x) = tan x / x"></div><figcaption>Gráfico de h(x) = tan x / x</figcaption></figure>
+<p>Estude a função nos aspectos que lhe pareçam mais característicos e confirme analiticamente os resultados que possam levantar algumas dúvidas.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>24.1</b> Domínio: $3x\ne\dfrac\pi2+k\pi\iff x\ne\dfrac\pi6+\dfrac{k\pi}3$, ou seja, $D_f=\left\{x\in\mathbb R:\ x\ne\dfrac\pi6+\dfrac{k\pi}3,\ k\in\mathbb Z\right\}$.</p>
+<p>Zeros: $1-3\tan^2(3x)=0\iff\tan(3x)=\pm\dfrac{\sqrt3}3\iff3x=\pm\dfrac\pi6+k\pi\iff x=\pm\dfrac\pi{18}+\dfrac{k\pi}3,\ k\in\mathbb Z$.</p>
+<p><b>24.2</b> O domínio é invariante para a translação de $\dfrac\pi3$, e $f\left(x+\dfrac\pi3\right)=1-3\tan^2(3x+\pi)=1-3\tan^2(3x)=f(x)$, porque a tangente tem período $\pi$.</p>
+<p><b>25.</b> $h(x)=\dfrac{\tan x}x$.</p>
+<ul><li>Domínio: $\mathbb R\setminus\left\{0,\ \dfrac\pi2+k\pi\right\}$. $h$ é par: $h(-x)=\dfrac{\tan(-x)}{-x}=h(x)$ (gráfico simétrico em relação ao eixo $Oy$).</li><li>Em $x=0$ há uma descontinuidade removível: $\lim_{x\to0}\dfrac{\tan x}x=\lim\dfrac{\sin x}x\cdot\dfrac1{\cos x}=1$ (o gráfico tem um «buraco» em $(0,1)$).</li><li>Assímptotas verticais em $x=\dfrac\pi2+k\pi$, onde $|h|\to+\infty$.</li><li>Zeros em $x=k\pi$, $k\in\mathbb Z\setminus\{0\}$. Sinal: $h&gt;0$ em $\left]-\dfrac\pi2,0\right[\cup\left]0,\dfrac\pi2\right[$ e em $\left]\pi,\dfrac{3\pi}2\right[$; $h&lt;0$ em $\left]\dfrac\pi2,\pi\right[$, etc.</li></ul>
+</div>
+<p>Em rigor, determinar analiticamente a equação das assímptotas verticais exige estudar a vizinhança dos pontos em que a função não está definida. Consideremos, a título de exemplo, a função definida pela expressão $y=\tan(2x+\pi)$ representada graficamente na imagem ao lado. Determinar o domínio significa determinar os valores de $x$ tais que $2x+\pi\ne\dfrac\pi2+k\pi,k\in\mathbb Z$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:364px" src="../../img/12-trig/12-trig-f018.webp" alt="Gráfico de y = tan(2x + π)"></div><figcaption>Gráfico de y = tan(2x + π)</figcaption></figure>
+<p>Ou seja: $2x=-\dfrac\pi2+k\pi\iff x=-\dfrac\pi4+k\dfrac\pi2,k\in\mathbb Z$. Assim $D_y=\mathbb R\setminus\left\{-\dfrac\pi4+k\dfrac\pi2,k\in\mathbb Z\right\}$. Verificando os limites laterais no ponto $-\dfrac\pi4$: $\lim\limits_{x\to-\frac{\pi^-}4}\tan(2x+\pi)=\tan\left(\dfrac{3\pi^-}2\right)=-\infty$ e $\lim\limits_{x\to-\frac{\pi^+}4}\tan(2x+\pi)=\tan\left(\dfrac{3\pi^+}2\right)=-\infty$. Sendo ambos os limites infinitos concluímos que $x=-\dfrac\pi4$ é assímptota vertical. Estudo análogo poderia ser feito para outro(s) pontos não definidos. Repare-se que, neste caso, as assímptotas não distam $\pi$ unidades entre elas, mas sim $\dfrac\pi2$.</p>
+<div class="box exemplo"><b class="t">Tarefa</b>
+<p>O quadrado da figura onde $M$ e $N$ são pontos médios de dois lados. Admitindo que o lado do quadrado mede 5 cm, calcule com aproximação às unidades do grau, o valor de $\theta$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:225px" src="../../img/12-trig/12-trig-f019.webp" alt="Quadrado ABCD com os pontos M e N"></div><figcaption>Quadrado ABCD com os pontos M e N</figcaption></figure>
+<p><b>Resolução.</b> Seja $\alpha=M\hat BC$. Uma vez que o triângulo $[BMC]$ é rectângulo, podemos determinar $\alpha$ recorrendo à sua tangente. $\tan\alpha=\dfrac{2{,}5}5\iff\tan\alpha=0{,}5$ logo $\alpha=\tan^{-1}(0{,}5)$. Uma vez que $N\hat BA=M\hat BC$, $\theta=90^\circ-2\times\tan^{-1}(0{,}5)$ e portanto, aproximando às unidades, $\theta\approx37^\circ$.</p>
+</div>
+<h3 id="s1">Limites</h3>
+<p>Para $a\ne\dfrac\pi2+k\pi,k\in\mathbb Z$, isto é, em qualquer ponto do domínio, $\lim\limits_{x\to a}\tan x=\tan a$. Para $b=\dfrac\pi2+k\pi,k\in\mathbb Z$: $\lim\limits_{x\to b^-}\tan x=+\infty$ e $\lim\limits_{x\to b^+}\tan x=-\infty$. Como é uma função periódica não existe limite nos ramos infinitos ($x\to\pm\infty$).</p>
+<div class="box exemplo"><b class="t">Tarefa</b>
+<p>Determine $\lim\limits_{x\to0}\dfrac{2x-\tan\left(\frac x2\right)}x$.</p>
+<p><b>Resolução.</b></p>
+<p>$$\lim_{x\to0}\frac{2x-\tan\left(\frac x2\right)}x=\lim_{x\to0}\left(\frac{2x}x-\frac{\tan\left(\frac x2\right)}x\right)=2-\lim_{x\to0}\frac{\tan\left(\frac x2\right)}x\overset{(1)}=2-\lim_{x\to0}\frac{\sin\left(\frac x2\right)}{x\cos\left(\frac x2\right)}=2-\lim_{x\to0}\frac1{\cos\left(\frac x2\right)}\times\lim_{x\to0}\frac{\sin\left(\frac x2\right)}x\overset{(2)}=2-1\times\frac12\times\lim_{x\to0}\frac{\sin\left(\frac x2\right)}{\frac x2}=2-1\times\frac12\times1=2-\frac12=\frac32$$</p>
+<p>Em (1) utilizámos a igualdade $\tan x=\dfrac{\sin x}{\cos x}$; em (2) utilizámos o limite notável $\lim\limits_{x\to0}\dfrac{\sin x}x=1$</p>
+</div>
+<div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>26.</b> Indique o limite da sucessão: $u_n=\tan\left(\dfrac\pi2+\dfrac1n\right)$</p>
+<p class="q"><b>27.</b> Calcule, se existirem, cada um dos limites:</p>
+<p>27.1 $\lim\limits_{x\to\frac\pi2}\cos x$ 27.2 $\lim\limits_{x\to\pi}\sin x$ 27.3 $\lim\limits_{x\to\frac\pi4}\tan x$ 27.4 $\lim\limits_{x\to\frac\pi2}\tan x$ 27.4 $\lim\limits_{x\to+\infty}\cos x$ 27.5 $\lim\limits_{x\to-\frac\pi3}\dfrac{\sin x}{\cos x}$ 27.6 $\lim\limits_{x\to0}\dfrac x{\sin x}$ 27.7 $\lim\limits_{x\to0}\dfrac{\sin(8x)}x$ 27.8 $\lim\limits_{x\to0}\dfrac{\sin(2x)}{\tan x}$ 27.9 $\lim\limits_{x\to0}\dfrac{x-x\cos x}{\sin x}$ 27.10 $\lim\limits_{x\to\pi}\dfrac{\operatorname{tg}(\pi-x)}{\pi-x}$ 27.11 $\lim\limits_{x\to0}\dfrac{\sin(8x)}{-2x}$ 27.12 $\lim\limits_{x\to0}\dfrac x{\tan x}$ 27.13 $\lim\limits_{x\to+\infty}\left(x\sin\dfrac1x\right)$ 27.14 $\lim\limits_{t\to0}\dfrac{1-\cos t}t$ 27.15 $\lim\limits_{t\to0}\dfrac{1-e^t}{\sin t}$ 27.16 $\lim\limits_{b\to0}\dfrac{\tan b+b}{\sin b}$ 27.17 $\lim\limits_{t\to0}\dfrac{e^{2t}-1}{\sin(2t)}$ 27.18 $\lim\limits_{x\to0}\dfrac{\sin(2x)}{\ln(x+1)}$ 27.19 $\lim\limits_{x\to-1}\dfrac{\sin(x+1)}{1-x^2}$ 27.20 $\lim\limits_{x\to\frac\pi2}\dfrac{\cos x}{\frac\pi2-x}$ 27.21 $\lim\limits_{x\to0}\left(x+\tan\dfrac\pi x\right)$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>26.</b> $\tan\left(\dfrac\pi2+h\right)=-\dfrac1{\tan h}$. Com $h=\dfrac1n\to0^+$, $\tan h\to0^+$, logo $u_n\to-\infty$.</p>
+<p><b>27.</b></p>
+<ul><li><b>27.1</b> $0$. <b>27.2</b> $0$. <b>27.3</b> $\tan\dfrac\pi4=1$.</li><li><b>27.4</b> $\lim_{x\to\frac\pi2^-}\tan x=+\infty$ e $\lim_{x\to\frac\pi2^+}\tan x=-\infty$: não existe.</li><li><b>27.4 (segunda)</b> $\lim_{x\to+\infty}\cos x$ não existe (a função oscila entre $-1$ e $1$).</li><li><b>27.5</b> $\tan\left(-\dfrac\pi3\right)=-\sqrt3$.</li><li><b>27.6</b> $\dfrac x{\sin x}\to1$. <b>27.7</b> $8\cdot\dfrac{\sin(8x)}{8x}\to8$.</li><li><b>27.8</b> $\dfrac{\sin(2x)}{\tan x}=\dfrac{2\sin x\cos x\cdot\cos x}{\sin x}=2\cos^2x\to2$.</li><li><b>27.9</b> $\dfrac{x(1-\cos x)}{\sin x}=\dfrac x{\sin x}(1-\cos x)\to1\cdot0=0$.</li><li><b>27.10</b> Com $y=\pi-x\to0$: $\dfrac{\tan y}y\to1$.</li><li><b>27.11</b> $-4\cdot\dfrac{\sin(8x)}{8x}\to-4$. <b>27.12</b> $\dfrac x{\tan x}\to1$.</li><li><b>27.13</b> Com $y=\dfrac1x\to0^+$: $\dfrac{\sin y}y\to1$.</li><li><b>27.14</b> $\dfrac{1-\cos t}t=t\cdot\dfrac{1-\cos t}{t^2}\to0\cdot\dfrac12=0$.</li><li><b>27.15</b> $-\dfrac{e^t-1}t\cdot\dfrac t{\sin t}\to-1$.</li><li><b>27.16</b> $\dfrac{\tan b}{\sin b}+\dfrac b{\sin b}=\dfrac1{\cos b}+\dfrac b{\sin b}\to1+1=2$.</li><li><b>27.17</b> $\dfrac{e^{2t}-1}{2t}\cdot\dfrac{2t}{\sin(2t)}\to1$.</li><li><b>27.18</b> $2\cdot\dfrac{\sin(2x)}{2x}\cdot\dfrac x{\ln(x+1)}\to2\cdot1\cdot1=2$.</li><li><b>27.19</b> Com $y=x+1\to0$: $\dfrac{\sin y}{y}\cdot\dfrac1{1-x}\to1\cdot\dfrac12=\dfrac12$.</li><li><b>27.20</b> Com $y=\dfrac\pi2-x\to0$: $\cos x=\sin y$, logo $\dfrac{\sin y}y\to1$.</li><li><b>27.21</b> Quando $x\to0$, $\dfrac\pi x\to\pm\infty$ e $\tan\dfrac\pi x$ oscila, tomando todos os valores reais: o limite não existe.</li></ul>
+</div>
+<h3 id="s2">Derivada</h3>
+<p>Para determinarmos a função derivada de $\tan x$, consideramos a igualdade $\tan x=\dfrac{\sin x}{\cos x}$. Sendo $x_0$ um ponto qualquer do domínio de $\tan x$: $$(\tan x_0)'\overset{(1)}=\frac{(\sin x_0)'\cos x_0-\sin x_0(\cos x_0)'}{\cos^2x_0}=\frac{\cos x_0\cdot\cos x_0-\sin x_0(-\sin x_0)}{\cos^2x_0}=\frac{\cos^2x_0+\sin^2x_0}{\cos^2x_0}\overset{(2)}=\frac1{\cos^2x_0}$$ Em (1) utilizámos o desenvolvimento da regra da derivação do quociente. Em (2), pela fórmula fundamental da trigonometria.</p>
+<div class="box nota"><b class="t">Recordar</b>
+<p>Fórmula fundamental da Trigonometria (FFT): $\sin^2\alpha+\cos^2\alpha=1$</p>
+</div>
+<p>De uma maneira geral se $u=g(x)$, atendendo ao teorema da função composta, vem:</p>
+<div class="box def"><b class="t">Derivada da tangente</b>
+<p>$(\tan u)'=\dfrac{u'}{\cos^2u}$</p>
+</div>
+<div class="box exemplo"><b class="t">Tarefa</b>
+<p>Determine $\left(\sqrt{\tan x}\right)'$.</p>
+<p><b>Resolução.</b> $\left(\sqrt{\tan x}\right)'=\dfrac{(\tan x)'}{2\sqrt{\tan x}}=\dfrac1{2\cos^2x\sqrt{\tan x}}$</p>
+</div>
+<div class="box def"><b class="t">Regras de derivação das funções trigonométricas</b>
+<p>$(\sin u)'=u'\cos u$; $(\cos u)'=-u'\sin u$; $(\tan u)'=\dfrac{u'}{\cos^2u}$</p>
+</div>
+<div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>28.</b> Determine a expressão da função derivada das funções definidas pelas expressões:</p>
+<p>28.1 $x+\tan(3x)$ 28.2 $\tan^2x$ 28.3 $\tan x^2$ 28.4 $x\tan^2x$ 28.5 $\tan\left(\dfrac1x\right)$ 28.6 $\tan\left(x^2+1\right)$</p>
+<p class="q"><b>29.</b> Seja $h$ definida por $h(x)=\dfrac1{\tan x}$ no intervalo $\left]0,\pi\right[\setminus\left\{\dfrac\pi2\right\}$</p>
+<p class="q"><b>29.1.</b> Mostre que: $h'(x)=-\dfrac1{\sin^2x}$.</p>
+<p class="q"><b>29.2.</b> Estude a monotonia da função no intervalo em que está definida.</p>
+<p class="q"><b>29.3.</b> Estude a função $h$ quanto ao sentido da concavidade e pontos de inflexão.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<ul><li><b>28.1</b> $1+\dfrac3{\cos^2(3x)}$.</li><li><b>28.2</b> $\dfrac{2\tan x}{\cos^2x}$.</li><li><b>28.3</b> $\dfrac{2x}{\cos^2(x^2)}$.</li><li><b>28.4</b> $\tan^2x+\dfrac{2x\tan x}{\cos^2x}$.</li><li><b>28.5</b> $-\dfrac1{x^2\cos^2\left(\frac1x\right)}$.</li><li><b>28.6</b> $\dfrac{2x}{\cos^2(x^2+1)}$.</li></ul>
+<p><b>29.1</b> $h'(x)=-\dfrac{(\tan x)'}{\tan^2x}=-\dfrac{1}{\cos^2x}\cdot\dfrac{\cos^2x}{\sin^2x}=-\dfrac1{\sin^2x}$.</p>
+<p><b>29.2</b> $h'(x)&lt;0$ em todo o domínio, logo $h$ é estritamente decrescente em $\left]0,\dfrac\pi2\right[$ e em $\left]\dfrac\pi2,\pi\right[$.</p>
+<p><b>29.3</b> $h''(x)=\dfrac{2\cos x}{\sin^3x}$. Em $\left]0,\dfrac\pi2\right[$: $h''&gt;0$, concavidade para cima. Em $\left]\dfrac\pi2,\pi\right[$: $h''&lt;0$, concavidade para baixo. Como $\dfrac\pi2$ não pertence ao domínio, o gráfico não tem pontos de inflexão.</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="12-t3-05">Marcar como concluída</button></div></article><nav class="lnav"><a href="04.html">← Anterior · 4</a><a href="index.html">☰ Índice</a><a href="06.html">Seguinte · 6 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

@@ -1,0 +1,72 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Modelação e optimização · Tema 2 – Funções</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">12.ª Classe</a> <span>›</span> <a href="index.html">Tema 2 – Funções</a> <span>›</span> <b>Lição 30</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 2 – Funções · lição 30 de 30</small><h1>Modelação e optimização</h1><p>Cálculo diferencial. Derivadas</p></div><nav class="lnav"><a href="29.html">← Anterior · 29</a><a href="index.html">☰ Índice</a><a href="exercicios.html">Exercícios →</a></nav><article class="lesson"><p>Muitos fenómenos de Física, Economia, Sociologia e muitas outras ciências têm como modelo matemático uma função. Estes modelos matemáticos permitem resolver alguns problemas, fazer projecções a curto ou a médio prazo e/ou determinação de valores óptimos.</p>
+<div class="box exemplo"><b class="t">Exemplo 1</b>
+<p>Um agricultor tem 8100 mil dobras para gastar na vedação de duas cercas contínuas, rectangulares e iguais, junto a um rio, como se mostra na figura. A vedação dos três lados perpendiculares ao rio custa 90 mil dobras o metro, enquanto que vedar o lado paralelo ao rio custa 80 mil dobras o metro. Quais devem ser as dimensões das cercas de modo a que a área destas seja máxima?</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:232px" src="../../img/12-fun/12-fun-f109.webp" alt="Duas cercas rectangulares junto a um rio"></div><figcaption>Duas cercas rectangulares junto a um rio</figcaption></figure>
+<p><b>Resolução.</b> Pretende-se optimizar a área das cercas. Comecemos por fazer um desenho e identificar as variáveis independentes.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:279px" src="../../img/12-fun/12-fun-f110.webp" alt="Esquema das cercas com lados x e y"></div><figcaption>Esquema das cercas com lados x e y</figcaption></figure>
+<p>Seja: $x$ = comprimento de um lado perpendicular ao rio; $y$ = comp. de um lado, de uma cerca, paralelo ao rio. Estamos condicionados pelo custo da vedação e pelo dinheiro disponível.</p>
+<p>$3x\times90+2y\times80=8100\iff y=\dfrac{810-27x}{16}$ (custo da vedação dos lados perpendiculares ao rio: $3x\times90$; custo da vedação do lado paralelo ao rio: $2y\times80$).</p>
+<p>A área $A$ é dada por $A=2xy$; escrevendo a área em função de $x$, vem: $A(x)=2x\times\dfrac{810-27x}{16}$ ou $A(x)=\dfrac{810x-27x^2}8$. Calculando $A'(x)$, vem: $A'(x)=\dfrac{810-54x}8$; $A'(x)=0\iff x=15$. Estudemos a variação da função área $A$.</p>
+<div class="tw"><table><tr><th>$x$</th><th>0</th><th></th><th>15</th><th></th><th></th></tr><tr><td>$A'$</td><td></td><td>$+$</td><td>0</td><td>$-$</td></tr><tr><td>$A$</td><td></td><td>crescente</td><td>Máx</td><td>decrescente</td></tr></table></div>
+<p>$x=15$; $y=\dfrac{810-27\times15}{16}=25{,}3125$. Verificação: $3\times15\times90+2\times25{,}3125\times80=8100$. Logo as dimensões da cerca que conduzem à área máxima são $x=15$ m e $y=25{,}3125$ m.</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>100.</b> Um terreno tem a forma de um semicírculo de raio 20 m. Pretende-se fazer um jardim com a forma de um rectângulo, em que um dos lados está sobre o diâmetro do semicírculo e os vértices do lado oposto pertencem à circunferência.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:372px" src="../../img/12-fun/12-fun-f111.webp" alt="Semicírculo de raio 20 m com o jardim rectangular"></div><figcaption>Semicírculo de raio 20 m com o jardim rectangular</figcaption></figure>
+<p class="q"><b>100.1.</b> Determine as dimensões do jardim de modo que a sua área seja máxima.</p>
+<p class="q"><b>100.2.</b> Qual é a área máxima do jardim?</p>
+<p class="q"><b>101.</b> O modelo matemático encontrado para descrever o arco de entrada num túnel, representado no referencial o.n. $xOy$, é dado pela função: $f(x)=\ln\left(16-x^2\right)$</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:271px" src="../../img/12-fun/12-fun-f112.webp" alt="Arco de entrada de um túnel"></div><figcaption>Arco de entrada de um túnel</figcaption></figure>
+<p class="q"><b>101.1.</b> Resolva a equação $f'(x)=0$ e interprete o valor encontrado no contexto do problema.</p>
+<p class="q"><b>101.2.</b> Determine a distância do segmento $[A,B]$ (a largura da entrada no túnel)</p>
+<p class="q"><b>102.</b> Numa fábrica, o custo total da produção mensal de $q$ centenas de peças, expresso em milhares de dobras, é dado por $C(q)=q^3-12q^2+21q+1000$.</p>
+<p class="q"><b>102.1.</b> Determine a função $C'(q)$, custo marginal, e calcule o seu valor para 6 centenas de peças.</p>
+<p class="q"><b>102.2.</b> Estude a variação do custo total, no intervalo $]0,8[$. Qual o número de peças que aconselha ao fabricante para que o custo total seja mínimo.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>100.</b> Seja $x$ metade da base do rectângulo (a base é $2x$) e $y=\sqrt{400-x^2}$ a altura. $A(x)=2x\sqrt{400-x^2}$, $0&lt;x&lt;20$.</p>
+<p><b>100.1</b> $A'(x)=2\sqrt{400-x^2}-\dfrac{2x^2}{\sqrt{400-x^2}}=\dfrac{800-4x^2}{\sqrt{400-x^2}}=0\iff x=10\sqrt2$. $A'&gt;0$ antes e $A'&lt;0$ depois: máximo. Dimensões: base $2x=20\sqrt2\approx28{,}3$ m e altura $\sqrt{400-200}=10\sqrt2\approx14{,}1$ m.</p>
+<p><b>100.2</b> $A=20\sqrt2\times10\sqrt2=400$ m².</p>
+<p><b>101.1</b> $D_f=]-4,4[$. $f'(x)=\dfrac{-2x}{16-x^2}=0\iff x=0$. É o ponto mais alto do arco (máximo $f(0)=\ln16\approx2{,}77$), no centro da entrada do túnel.</p>
+<p><b>101.2</b> Os pontos $A$ e $B$ são os zeros de $f$: $\ln(16-x^2)=0\iff16-x^2=1\iff x=\pm\sqrt{15}$. $\overline{AB}=2\sqrt{15}\approx7{,}75$.</p>
+<p><b>102.1</b> $C'(q)=3q^2-24q+21$. $C'(6)=108-144+21=-15$ (milhares de dobras por centena de peças).</p>
+<p><b>102.2</b> $C'(q)=0\iff q^2-8q+7=0\iff q=1\ \lor\ q=7$. Em $]0,8[$: $C$ é crescente em $]0,1]$, decrescente em $[1,7]$ e crescente em $[7,8[$. $C(7)=343-588+147+1000=902&lt;C(0)=1000$ e $C(8)=912$. O custo total mínimo ($902$ milhares de dobras) obtém-se com $q=7$, isto é, com <b>700 peças</b>.</p>
+</div>
+<div class="box exemplo"><b class="t">Exemplo 2</b>
+<p>A pilha de Volta foi o primeiro gerador estático de energia eléctrica. O criador, o físico italiano Alessandro Volta, viveu entre 1745 e 1827. A potência fornecida por uma pilha de Volta é dada, em determinada unidade, por: $p=\dfrac{E^2R}{(r+R)^2}$ sendo $E\ne0$ uma força electromotriz constante. $r$ é uma resistência interna e $R$ é uma resistência externa, $r&gt;0$, $R&gt;0$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:93px" src="../../img/12-fun/12-fun-f113.webp" alt="Pilha de Volta"></div><figcaption>Pilha de Volta</figcaption></figure>
+<p>2.1. Mostre que a potência é máxima quando $R=r$.</p>
+<p>2.2. Determine a maior potência que é possível obter.</p>
+<p><b>Resolução.</b> <b>2.1.</b> Tem-se (derivando em ordem a $R$):</p>
+<p>$$p'(R)=\left(\frac{E^2R}{(r+R)^2}\right)'=\frac{\left(E^2R\right)'\times(r+R)^2-E^2R\left((r+R)^2\right)'}{\left((r+R)^2\right)^2}=\frac{E^2(r+R)^2-2(r+R)E^2R}{(r+R)^4}=\frac{E^2(r+R)(r+R-2R)}{(r+R)^4}=\frac{E^2(r-R)}{(r+R)^3}$$</p>
+<p>Atendendo a que $E\ne0$, $p'(R)=0\iff E^2(r-R)=0\iff r-R=0\iff r=R$. Se $R&lt;r$ tem-se $r-R&gt;0$ e, portanto, $p'(R)&gt;0$. Se $R&gt;r$ tem-se $r-R&lt;0$ e, portanto, $p'(R)&lt;0$. Portanto $p$ toma o valor máximo quando $R=r$.</p>
+<p><b>2.2.</b> O maior que a maior potência pode tomar é $p(r)$: $p(r)=\dfrac{E^2r}{(r+r)^2}=\dfrac{E^2r}{4r^2}=\dfrac{E^2}{4r}$</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>103.</b> Admita que a altura do nível da água, em metros, num reservatório é dada, durante 15 minutos e a partir de um certo instante, pela expressão: $h(t)=\dfrac{4t-60}{t-30}$ com $t$ em minutos.</p>
+<p class="q"><b>103.1.</b> Mostre, por processos analíticos, que durante os 15 minutos o reservatório está a esvaziar.</p>
+<p class="q"><b>103.2.</b> Qual a taxa de variação da altura do nível da água no instante $t=10$?</p>
+<p class="q"><b>104.</b> Admite que um forno eléctrico foi ligado às 11 horas de um determinado dia. Passado algum tempo após ter sido ligado, houve uma falha de energia. A temperatura dentro do forno, $C$, em graus centígrados, é dada por $C(t)=20+150t\times e^{-0{,}3t}$, $t\ge0$, em que $t$ é o tempo, em horas, a partir do instante em que o forno foi ligado.</p>
+<p class="q"><b>104.1.</b> Qual foi a temperatura a que o forno se encontrava no momento de ser ligado.</p>
+<p class="q"><b>104.2.</b> Determina a hora em que ocorreu a falha de energia (nota que a temperatura cresceu até um determinado valor e aquando da falha de energia começou a decrescer). Apresenta o resultado em horas e minutos.</p>
+<p class="q"><b>105.</b> Uma rampa de desportos radicais foi construída entre duas paredes $A$ e $B$, distanciadas de 10 metros, como se mostra na figura. Considera a função $h$ definida por $h(x)=15-4\ln\left(-x^2+10x+11\right)$. Admite que $h(x)$ é a altura, em metros, do ponto da rampa situado $x$ metros à direita da parede $A$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:232px" src="../../img/12-fun/12-fun-f114.webp" alt="Rampa entre as paredes A e B"></div><figcaption>Rampa entre as paredes A e B</figcaption></figure>
+<p class="q"><b>105.1.</b> Determina a altura da parede $A$. Apresenta o resultado em metros, arredondado às décimas.</p>
+<p class="q"><b>105.2.</b> Estuda a função $h$ quanto à monotonia e conclui daí que, tal como a figura sugere, é num ponto equidistante das duas paredes que a altura da rampa é mínima.</p>
+<p class="q"><b>106.</b> Admite que a concentração de um produto químico na água, em gramas por litro, $t$ minutos após a sua colocação na água, é dada, aproximadamente, por: $C(t)=0{,}5t^2\times e^{-0{,}1t}$, com $t\ge0$</p>
+<p class="q"><b>106.1.</b> Mostra que, durante os primeiros 15 minutos após a colocação desse produto químico na água, houve, pelo menos, um instante em que a concentração do produto foi de 13 gramas por litro. (se utilizar a calculadora para eventuais cálculos numéricos, sempre que proceder a arredondamentos use três casas decimais)</p>
+<p class="q"><b>106.2.</b> Determina o valor de $t$ para o qual a concentração desse produto químico na água é máxima.</p>
+<p class="q"><b>107.</b> Os cilindros e o cone têm a base assente no mesmo plano e as respectivas alturas contidas na mesma recta. O cone tem de altura 60 cm e raio da base 10 cm. Determine o volume máximo do cilindro que se pode inscrever o cone.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:170px" src="../../img/12-fun/12-fun-f115.webp" alt="Cilindro inscrito num cone"></div><figcaption>Cilindro inscrito num cone</figcaption></figure>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>103.1</b> $h'(t)=\dfrac{4(t-30)-(4t-60)}{(t-30)^2}=\dfrac{-60}{(t-30)^2}&lt;0$ em $[0,15]$. Logo $h$ é decrescente: o reservatório está a esvaziar.</p>
+<p><b>103.2</b> $h'(10)=\dfrac{-60}{400}=-0{,}15$ m/min.</p>
+<p><b>104.1</b> $C(0)=20+0=20$ ºC.</p>
+<p><b>104.2</b> $C'(t)=150e^{-0{,}3t}(1-0{,}3t)=0\iff t=\dfrac{10}3$ h. $C'&gt;0$ antes e $C'&lt;0$ depois: máximo. $\dfrac{10}3$ h $=3$ h $20$ min. A falha ocorreu às <b>14 h 20 min</b>.</p>
+<p><b>105.1</b> $h(0)=15-4\ln11\approx5{,}4$ m.</p>
+<p><b>105.2</b> $-x^2+10x+11=(11-x)(x+1)&gt;0$ em $[0,10]$. $h'(x)=-4\dfrac{-2x+10}{-x^2+10x+11}=\dfrac{8x-40}{-x^2+10x+11}$. $h'(x)&lt;0$ em $[0,5[$ e $h'(x)&gt;0$ em $]5,10]$: $h$ decresce até $x=5$ e cresce depois. O mínimo é em $x=5$, a meio entre as paredes ($10$ m).</p>
+<p><b>106.1</b> $C$ é contínua em $[0,15]$, $C(0)=0$ e $C(15)=0{,}5\times225\,e^{-1{,}5}\approx25{,}102$. Como $0&lt;13&lt;25{,}102$, pelo teorema de Bolzano existe $c\in]0,15[$ com $C(c)=13$.</p>
+<p><b>106.2</b> $C'(t)=0{,}5e^{-0{,}1t}(2t-0{,}1t^2)=0{,}5te^{-0{,}1t}(2-0{,}1t)=0\iff t=20$ (com $t&gt;0$). $C'&gt;0$ para $t&lt;20$ e $C'&lt;0$ para $t&gt;20$: a concentração é máxima aos $t=20$ minutos ($C(20)=200e^{-2}\approx27{,}1$ g/L).</p>
+<p><b>107.</b> Seja $r$ o raio e $h$ a altura do cilindro inscrito. Por semelhança de triângulos, $\dfrac h{60}=\dfrac{10-r}{10}\iff h=60-6r$. $V(r)=\pi r^2(60-6r)=\pi\left(60r^2-6r^3\right)$, $0&lt;r&lt;10$. $V'(r)=\pi\left(120r-18r^2\right)=0\iff r=\dfrac{20}3$. $V'&gt;0$ antes e $V'&lt;0$ depois: máximo. Então $h=20$ cm e $V_{\max}=\pi\left(\dfrac{20}3\right)^2\times20=\dfrac{8000\pi}9\approx2793$ cm³.</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="12-t2-30">Marcar como concluída</button></div></article><nav class="lnav"><a href="29.html">← Anterior · 29</a><a href="index.html">☰ Índice</a><a href="exercicios.html">Exercícios →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

@@ -1,0 +1,822 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Exercícios · Tema 2 – Funções</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">12.ª Classe</a> <span>›</span> <a href="index.html">Tema 2 – Funções</a> <span>›</span> <b>Exercícios</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 2 – Funções</small><h1>Exercícios</h1><p>Todos os exercícios do tema, por lição.</p></div><div class="exlist"><article class="lesson"><h3><a href="03.html">Lição 3 · Definição de função exponencial</a></h3><div class="box ex"><b class="t">Tarefa</b>
+<p>Considere as seguintes funções: $f(x)=2^x$, $g(x)=3^x$ e $h(x)=10^x$. As três funções estão representadas no mesmo referencial.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:488px" src="../../img/12-fun/12-fun-f004.webp" alt="Gráficos de 2^x, 3^x e 10^x"></div><figcaption>Gráficos de 2^x, 3^x e 10^x</figcaption></figure>
+<p class="q"><b>1.</b> Completa a tabela seguinte:</p>
+<div class="tw"><table><tr><th>$x$</th><th>$2^x$</th><th>$3^x$</th><th>$10^x$</th></tr><tr><td>$-4$</td><td></td><td></td><td></td></tr><tr><td>$-1$</td><td></td><td></td><td></td></tr><tr><td>0</td><td></td><td></td><td></td></tr><tr><td>1</td><td></td><td></td><td></td></tr><tr><td>2</td><td></td><td></td><td></td></tr></table></div>
+<p class="q"><b>2.</b> Compare o ritmo de crescimento das referidas funções.</p>
+<p class="q"><b>3.</b> Qual a influência da alteração da base (parâmetro $a$) no gráfico da função do tipo $y=a^x$, $a&gt;1$?</p>
+<p class="q"><b>4.</b> No referencial da figura ao lado estão as representações gráficas das funções $f$, $g$ e $h$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:388px" src="../../img/12-fun/12-fun-f005.webp" alt="Gráficos das funções f, g e h"></div><figcaption>Gráficos das funções f, g e h</figcaption></figure>
+<p>As funções representadas têm as seguintes expressões analíticas, não necessariamente por esta ordem, $y=3^x$, $y=1{,}5^x$ e $y=4^x$. Associe cada uma das funções $f$, $g$ e $h$ à sua expressão analítica.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>1.</b></p>
+<div class="tw"><table><tr><th>$x$</th><th>$2^x$</th><th>$3^x$</th><th>$10^x$</th></tr><tr><td>$-4$</td><td>$\frac1{16}$</td><td>$\frac1{81}$</td><td>$0{,}0001$</td></tr><tr><td>$-1$</td><td>$\frac12$</td><td>$\frac13$</td><td>$0{,}1$</td></tr><tr><td>0</td><td>1</td><td>1</td><td>1</td></tr><tr><td>1</td><td>2</td><td>3</td><td>10</td></tr><tr><td>2</td><td>4</td><td>9</td><td>100</td></tr></table></div>
+<p><b>2.</b> Para $x&gt;0$, $10^x$ cresce mais depressa do que $3^x$, e esta mais depressa do que $2^x$. Para $x&lt;0$, as três aproximam-se de $0$, e $10^x$ aproxima-se mais depressa.</p>
+<p><b>3.</b> Todas passam em $(0,1)$. Quanto maior é a base $a$ ($a&gt;1$), mais rápido é o crescimento para $x&gt;0$ (o gráfico fica mais «fechado» junto ao eixo $Oy$) e mais rápida é a aproximação do eixo $Ox$ para $x&lt;0$.</p>
+<p><b>4.</b> Para $x&gt;0$, quanto maior a base, mais depressa cresce a função. $f$ (a mais íngreme) é $y=4^x$; $g$ é $y=3^x$; $h$ (a menos íngreme) é $y=1{,}5^x$.</p>
+</div></article><article class="lesson"><h3><a href="04.html">Lição 4 · Propriedades da função exponencial</a></h3><div class="box ex"><b class="t">Tarefa</b>
+<p class="q"><b>1.</b> Averigue a influência do parâmetro $k$ no gráfico da função do tipo $y=a^{kx}$, $a&gt;1$, $k\in\mathbb R$.</p>
+<p><i>Sugestão:</i> analise o expoente considerando os casos em que: 1) $k$ é positivo; 2) $k$ é nulo; 3) $k$ expoente é negativo.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p>$a^{kx}=\left(a^k\right)^x$, ou seja, o parâmetro $k$ altera a base.</p>
+<ul><li>Se $k&gt;0$: a base $a^k&gt;1$ e a função é crescente; cresce mais depressa que $a^x$ se $k&gt;1$ e mais devagar se $0&lt;k&lt;1$.</li><li>Se $k=0$: $y=a^0=1$, uma função constante.</li><li>Se $k&lt;0$: a base $a^k$ está entre $0$ e $1$ e a função é decrescente. O gráfico é o de $a^{|k|x}$ reflectido no eixo $Oy$.</li></ul>
+</div></article><article class="lesson"><h3><a href="05.html">Lição 5 · Crescimento exponencial</a></h3><div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>1.</b> O crescimento de uma população de coelhos, numa dada floresta, é dado pela função: $N(t)=A_0\times e^{0{,}2t}$ em que $N(t)$ representa o número de coelhos no ano $t$ e $A_0$ a população no ano $t=0$. Sabe-se que $N(1)=2000$.</p>
+<p class="q"><b>1.1.</b> Qual é a população de coelhos para $t=0$? 1.2. Qual é a percentagem de aumento da população por ano?</p>
+<p class="q"><b>2.</b> A quantidade, $Q$, em gramas, de uma substância radioactiva decresce exponencialmente de acordo com a fórmula: $Q(t)=Q_0\times e^{-0{,}09t}$, $t$ em anos. Sabe-se que ao fim de 11 anos restavam cerca de 8,51 gramas dessa substância. Qual era a quantidade inicial?</p>
+<p><i>Desafio:</i> Se tiver possibilidade, visualize graficamente as funções dos dois exercícios anteriores. Compare as respectivas propriedades (domínio, contradomínio, monotonia, sinal, existência de zeros) e observando as expressões analíticas de ambas, conjecture a origem de tais diferenças.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>1.1</b> $N(1)=A_0e^{0{,}2}=2000\iff A_0=2000e^{-0{,}2}\approx1637$ coelhos.</p>
+<p><b>1.2</b> $\dfrac{N(t+1)}{N(t)}=e^{0{,}2}\approx1{,}221$: a população aumenta cerca de $22{,}1\%$ por ano.</p>
+<p><b>2.</b> $Q(11)=Q_0e^{-0{,}99}=8{,}51\iff Q_0=8{,}51\,e^{0{,}99}\approx22{,}9$ g.</p>
+<p><i>Desafio.</i> Ambas têm domínio $\mathbb R$, contradomínio $\mathbb R^+$, nenhum zero e são sempre positivas. $N$ é crescente (expoente $0{,}2t$ com coeficiente positivo) e $Q$ é decrescente (coeficiente $-0{,}09$ negativo).</p>
+</div></article><article class="lesson"><h3><a href="06.html">Lição 6 · Equações e inequações envolvendo funções exponenciais</a></h3><div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>3.</b> Escreve na forma de potência de base indicada, cada um dos seguintes números.</p>
+<p class="q"><b>3.1.</b> $\dfrac19$ (base 3) 3.2. $\dfrac1{32}$ (base 2) 3.3. 0,0001 (base 10) 3.4. 0,008 (base 5)</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>3.</b> 3.1 $\dfrac19=3^{-2}$. 3.2 $\dfrac1{32}=2^{-5}$. 3.3 $0{,}0001=10^{-4}$. 3.4 $0{,}008=\dfrac1{125}=5^{-3}$.</p>
+</div></article><article class="lesson"><h3><a href="06.html">Lição 6 · Equações e inequações envolvendo funções exponenciais</a></h3><div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>4.</b> Calcula o valor das seguintes expressões:</p>
+<p>$5^3\times25^2=$ $\quad2^4\times\sqrt[3]2=$ $\quad\left(\dfrac12\right)^3\times3^{-3}\div6^{-4}=$</p>
+<p>$\left(4^3\right)^{\frac12}\times\left(\dfrac12\right)^5\div2^{\frac52}=$ $\quad3^{\frac13}\times9+4^0\times3^{\frac13}=$ $\quad125^3\times5^{-2}-5^3\times(-1)^0=$</p>
+<p class="q"><b>5.</b> Sabendo que $a^2=9$ e $a^3=27$, determina $a^5$ e $a$, recorrendo às regras operatórias das potências.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>4.</b></p>
+<ul><li>$5^3\times25^2=5^3\times5^4=5^7=78\,125$.</li><li>$2^4\times\sqrt[3]2=2^{4+\frac13}=2^{\frac{13}3}=16\sqrt[3]2$.</li><li>$\left(\dfrac12\right)^3\times3^{-3}\div6^{-4}=\dfrac{6^4}{2^3\times3^3}=\dfrac{1296}{216}=6$.</li><li>$\left(4^3\right)^{\frac12}\times\left(\dfrac12\right)^5\div2^{\frac52}=2^3\times2^{-5}\times2^{-\frac52}=2^{-\frac92}=\dfrac{\sqrt2}{32}$.</li><li>$3^{\frac13}\times9+4^0\times3^{\frac13}=9\sqrt[3]3+\sqrt[3]3=10\sqrt[3]3$.</li><li>$125^3\times5^{-2}-5^3\times(-1)^0=5^9\times5^{-2}-125=5^7-125=78\,000$.</li></ul>
+<p><b>5.</b> $a=\dfrac{a^3}{a^2}=\dfrac{27}9=3$ e $a^5=a^2\times a^3=9\times27=243$.</p>
+</div></article><article class="lesson"><h3><a href="06.html">Lição 6 · Equações e inequações envolvendo funções exponenciais</a></h3><div class="box ex"><b class="t">Tarefa</b>
+<p>Resolva as seguintes equações em $\mathbb R$:</p>
+<p class="q"><b>1.</b> $2^{x-3}=\left(\dfrac1{16}\right)$ 2. $5^{x+1}=5^x+10^x$ 3. $3^{2x}=5\times3^x-6$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>1.</b> $2^{x-3}=2^{-4}\iff x-3=-4\iff x=-1$.</p>
+<p><b>2.</b> $5\cdot5^x=5^x+10^x\iff4\cdot5^x=10^x\iff4=2^x\iff x=2$.</p>
+<p><b>3.</b> Com $t=3^x$: $t^2-5t+6=0\iff t=2\ \lor\ t=3$, logo $x=\log_32$ ou $x=1$.</p>
+</div></article><article class="lesson"><h3><a href="06.html">Lição 6 · Equações e inequações envolvendo funções exponenciais</a></h3><div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>6.</b> Resolva, em $\mathbb R$, cada uma das seguintes equações:</p>
+<p>6.1 $2^x=64$ 6.2 $4^x=\dfrac1{16}$ 6.3 $125=5^{2-x}$ 6.4 $(x-1)\times4^x=0$ 6.5 $x\cdot7^{3x+1}=49x$ 6.6 $0{,}1^{x-1}-10^{2x}=0$ 6.7 $e^{x^2-5x+6}=1$ 6.8 $\dfrac8{6^x}=3^{-x}$ 6.9\* $4^x=\sqrt{2^{x+1}}$ 6.10\* $4^{2x}+5\times4^x=8$ 6.11\* $2^{x+2}+2^{-x}=5$ 6.12\* $9^x-6\cdot3^{x+1}+81=0$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<ul><li><b>6.1</b> $2^x=2^6\iff x=6$.</li><li><b>6.2</b> $4^x=4^{-2}\iff x=-2$.</li><li><b>6.3</b> $5^3=5^{2-x}\iff2-x=3\iff x=-1$.</li><li><b>6.4</b> Como $4^x&gt;0$: $x-1=0\iff x=1$.</li><li><b>6.5</b> $x\left(7^{3x+1}-49\right)=0\iff x=0\ \lor\ 3x+1=2\iff x=0\ \lor\ x=\dfrac13$.</li><li><b>6.6</b> $10^{1-x}=10^{2x}\iff1-x=2x\iff x=\dfrac13$.</li><li><b>6.7</b> $x^2-5x+6=0\iff x=2\ \lor\ x=3$.</li><li><b>6.8</b> $8=6^x\times3^{-x}=2^x\iff x=3$.</li><li><b>6.9</b> $2^{2x}=2^{\frac{x+1}2}\iff2x=\dfrac{x+1}2\iff x=\dfrac13$.</li><li><b>6.10</b> Com $t=4^x&gt;0$: $t^2+5t-8=0\iff t=\dfrac{-5+\sqrt{57}}2$ (a outra raiz é negativa). $x=\log_4\dfrac{-5+\sqrt{57}}2\approx0{,}175$.</li><li><b>6.11</b> Com $t=2^x$: $4t+\dfrac1t=5\iff4t^2-5t+1=0\iff t=1\ \lor\ t=\dfrac14$, logo $x=0$ ou $x=-2$.</li><li><b>6.12</b> Com $t=3^x$: $t^2-18t+81=0\iff(t-9)^2=0\iff t=9$, logo $x=2$.</li></ul>
+</div></article><article class="lesson"><h3><a href="06.html">Lição 6 · Equações e inequações envolvendo funções exponenciais</a></h3><div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>7.</b> O crescimento populacional de um país (em milhões de habitantes) durante um certo período de tempo é dado pela função $P(t)=10\times1{,}1^{kt}$. Observe o gráfico da função e indica uma possível expressão para $P$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:496px" src="../../img/12-fun/12-fun-f010.webp" alt="Gráfico de P(t) passando por (6,25; 11)"></div><figcaption>Gráfico de P(t) passando por (6,25; 11)</figcaption></figure>
+<p class="q"><b>8.</b> A função $h$ é uma função real de variável real definida por: $h(x)=\left(\dfrac32\right)^{2x+1}-1$</p>
+<p>8.1 Determine o domínio e contradomínio de $h$. 8.2 Determine os zeros da função. 8.3 Resolva a equação $h(x)=\dfrac12$.</p>
+<p>Se tiver possibilidade confronte os seus resultados com a representação da função numa calculadora gráfica ou computador.</p>
+<p class="q"><b>9.</b> Numa determinada floresta, existe uma árvore de fruto, cujo número de fruto, $F$, é dado pela lei $F(t)=820\times1{,}3^t$, com $t$ expressos em anos. Determine:</p>
+<p>9.1 Quantos pinheiros havia no início do estudo e ao fim de 10 anos?</p>
+<p>9.2 Ao fim de quantos anos duplicará o número inicial de frutos em relação ao valor inicial?</p>
+<p>9.3 Quantos anos completos serão necessários para o número de frutos atingir 50 mil?</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>7.</b> O ponto $(6{,}25;\,11)$ pertence ao gráfico: $10\times1{,}1^{6{,}25k}=11\iff1{,}1^{6{,}25k}=1{,}1\iff6{,}25k=1\iff k=0{,}16$. Uma expressão possível é $P(t)=10\times1{,}1^{0{,}16t}$.</p>
+<p><b>8.1</b> $D_h=\mathbb R$. Como $\left(\dfrac32\right)^{2x+1}&gt;0$, $h(x)&gt;-1$: contradomínio $]-1,+\infty[$.</p>
+<p><b>8.2</b> $h(x)=0\iff\left(\dfrac32\right)^{2x+1}=1\iff2x+1=0\iff x=-\dfrac12$.</p>
+<p><b>8.3</b> $\left(\dfrac32\right)^{2x+1}=\dfrac32\iff2x+1=1\iff x=0$.</p>
+<p><b>9.1</b> Inicialmente, $F(0)=820$ frutos. Ao fim de $10$ anos: $F(10)=820\times1{,}3^{10}\approx11\,304$ frutos.</p>
+<p><b>9.2</b> $820\times1{,}3^t=1640\iff1{,}3^t=2\iff t=\dfrac{\ln2}{\ln1{,}3}\approx2{,}64$ anos.</p>
+<p><b>9.3</b> $820\times1{,}3^t=50\,000\iff t=\dfrac{\ln(50\,000/820)}{\ln1{,}3}\approx15{,}67$. Como $F(15)\approx41\,972&lt;50\,000$ e $F(16)\approx54\,564$, são precisos $16$ anos completos.</p>
+</div></article><article class="lesson"><h3><a href="07.html">Lição 7 · Logaritmos e função logarítmica (de base superior a 1)</a></h3><div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>11.</b> Calcule o valor de: 11.1 $\log_2(64)$ 11.2 $\log_5(5)$ 11.3 $\log_4(1)$ 11.4 $\log_2\left(\dfrac1{32}\right)+\log_{\frac1{32}}(2)$ 11.5 $\log_{\frac14}(2)$ 11.6 $\log_3\left(\dfrac18\right)$</p>
+<p class="q"><b>12.</b> Calcule o valor dos números reais: 12.1 $x=\log_327$ 12.2 $y=\log_5\dfrac1{125}$ 12.3 $z=\log_2\sqrt8$ 12.4 $t=\log_{\sqrt2}4$ 12.5 $u=\log_31$ 12.6 $v=\log_55$ 12.7 $w=\log_7(7^3)$ 12.8 $r=5^{\log_5125}$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>11.</b></p>
+<ul><li><b>11.1</b> $\log_264=6$.</li><li><b>11.2</b> $\log_55=1$.</li><li><b>11.3</b> $\log_41=0$.</li><li><b>11.4</b> $\log_2\dfrac1{32}=-5$ e $\log_{\frac1{32}}2=-\dfrac15$; soma: $-\dfrac{26}5$.</li><li><b>11.5</b> $\left(\dfrac14\right)^y=2\iff2^{-2y}=2\iff y=-\dfrac12$.</li><li><b>11.6</b> $\log_3\dfrac18=-\log_38=-3\log_32\approx-1{,}89$.</li></ul>
+<p><b>12.</b></p>
+<ul><li><b>12.1</b> $x=3$. <b>12.2</b> $y=-3$. <b>12.3</b> $z=\log_22^{\frac32}=\dfrac32$. <b>12.4</b> $t=4$ (pois $(\sqrt2)^4=4$).</li><li><b>12.5</b> $u=0$. <b>12.6</b> $v=1$. <b>12.7</b> $w=3$. <b>12.8</b> $r=125$.</li></ul>
+</div></article><article class="lesson"><h3><a href="07.html">Lição 7 · Logaritmos e função logarítmica (de base superior a 1)</a></h3><div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>13.</b> Calcule o valor de:</p>
+<p>13.1 $\log(10000)$ 13.2 $\ln\left(e^5\right)$ 13.3 $\log(0{,}001)+\ln\left(\sqrt[3]{e^2}\right)$ 13.4 $\ln\left(e^{-7}\right)$ 13.5 $\ln\left(e^{-1}\right)-\ln\left(e^{\frac13}\right)+\log\left(\sqrt{10}\right)$ 13.6 $\ln e+\ln e^2+\ln e^3$ 13.7 $\ln e-\ln\left(\dfrac1e\right)$ 13.8 $\ln\left(e\sqrt2\right)$ 13.9 $\ln e^2-2\ln e$ 13.10 $\ln3+\ln(27e)-\ln\left(9e^3\right)$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<ul><li><b>13.1</b> $\log10^4=4$.</li><li><b>13.2</b> $5$.</li><li><b>13.3</b> $-3+\dfrac23=-\dfrac73$.</li><li><b>13.4</b> $-7$.</li><li><b>13.5</b> $-1-\dfrac13+\dfrac12=-\dfrac56$.</li><li><b>13.6</b> $1+2+3=6$.</li><li><b>13.7</b> $1-(-1)=2$.</li><li><b>13.8</b> $\ln e+\ln\sqrt2=1+\dfrac12\ln2$.</li><li><b>13.9</b> $2-2=0$.</li><li><b>13.10</b> $\ln3+\ln27+1-\ln9-3=(1+3-2)\ln3-2=2\ln3-2$.</li></ul>
+</div></article><article class="lesson"><h3><a href="07.html">Lição 7 · Logaritmos e função logarítmica (de base superior a 1)</a></h3><div class="box ex"><b class="t">Tarefa</b>
+<p class="q"><b>1.</b> Represente na forma tabular as funções de expressão: $f(x)=2^x$ e $g(x)=\log_2x$.</p>
+<div class="tw"><table><tr><th>$x$</th><th></th><th></th><th></th><th></th><th></th></tr><tr><td>$f(x)$</td><td></td><td></td><td></td><td></td><td></td></tr></table></div>
+<div class="tw"><table><tr><th>$x$</th><th></th><th></th><th></th><th></th><th></th></tr><tr><td>$g(x)$</td><td></td><td></td><td></td><td></td><td></td></tr></table></div>
+<p class="q"><b>1.1.</b> Compara os valores das tabelas.</p>
+<p class="q"><b>2.</b> Represente graficamente as duas funções graficamente:</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:640px" src="../../img/12-fun/12-fun-f013.webp" alt="Dois referenciais quadriculados para as funções f e g"></div><figcaption>Dois referenciais quadriculados para as funções f e g</figcaption></figure>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>1.</b></p>
+<div class="tw"><table><tr><th>$x$</th><th>$-2$</th><th>$-1$</th><th>$0$</th><th>$1$</th><th>$2$</th></tr><tr><td>$f(x)=2^x$</td><td>$\frac14$</td><td>$\frac12$</td><td>1</td><td>2</td><td>4</td></tr></table></div>
+<div class="tw"><table><tr><th>$x$</th><th>$\frac14$</th><th>$\frac12$</th><th>1</th><th>2</th><th>4</th></tr><tr><td>$g(x)=\log_2x$</td><td>$-2$</td><td>$-1$</td><td>0</td><td>1</td><td>2</td></tr></table></div>
+<p><b>1.1</b> Os pares $(x,y)$ de $f$ e de $g$ estão trocados: se $(a,b)$ pertence a $f$, então $(b,a)$ pertence a $g$. As funções são inversas uma da outra.</p>
+<p><b>2.</b> Os gráficos são simétricos em relação à recta $y=x$: $f$ passa em $(0,1)$ e tem o eixo $Ox$ como assímptota; $g$ passa em $(1,0)$ e tem o eixo $Oy$ como assímptota.</p>
+</div></article><article class="lesson"><h3><a href="07.html">Lição 7 · Logaritmos e função logarítmica (de base superior a 1)</a></h3><div class="box ex"><b class="t">Tarefa</b>
+<p class="q"><b>1.</b> Na figura abaixo estão representadas as funções definidas pelas expressões: $f(x)=\log(x)$; $g(x)=\ln(x)$. Compare o valor das bases dos logaritmos das funções representadas.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:488px" src="../../img/12-fun/12-fun-f015.webp" alt="Gráficos de f(x) = log(x) e g(x) = ln(x)"></div><figcaption>Gráficos de f(x) = log(x) e g(x) = ln(x)</figcaption></figure>
+<p class="q"><b>2.</b> Aplicando a mesma lógica da alínea anterior, ordene os valores de $a$, $b$ e $c$ por ordem crescente.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:341px" src="../../img/12-fun/12-fun-f016.webp" alt="Gráficos de y = log_a x, y = log_b x e y = log_c x"></div><figcaption>Gráficos de y = log_a x, y = log_b x e y = log_c x</figcaption></figure>
+<p class="q"><b>3.</b> Qual a influência do valor da base do logaritmo no crescimento da função?</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>1.</b> Para $x&gt;1$, o gráfico de $g(x)=\ln x$ está acima do de $f(x)=\log x$, e quanto maior é a base, mais lento é o crescimento. Logo a base de $\ln$ ($e\approx2{,}718$) é menor do que a de $\log$ ($10$).</p>
+<p><b>2.</b> Para $x&gt;1$, a curva de $\log_bx$ está acima da de $\log_ax$, que está acima da de $\log_cx$; como uma base menor dá valores maiores, $b&lt;a&lt;c$.</p>
+<p><b>3.</b> Para bases maiores do que $1$, quanto maior é a base, mais lento é o crescimento da função logarítmica.</p>
+</div></article><article class="lesson"><h3><a href="07.html">Lição 7 · Logaritmos e função logarítmica (de base superior a 1)</a></h3><div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>14.</b> \*Na figura encontra-se representada graficamente uma função $j$ tal que $j(x)=3^x$ e a sua função inversa, $j^{-1}$. Os pontos $A$ e $B$ pertencem ao gráfico de $j$ e os pontos $D$ e $C$ são as imagens de $A$ e de $B$, respectivamente, pela reflexão do eixo $y=x$. Determine as coordenadas dos pontos $A$, $B$, $C$ e $D$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:388px" src="../../img/12-fun/12-fun-f019.webp" alt="Funções j e j⁻¹ e a recta y = x"></div><figcaption>Funções j e j⁻¹ e a recta y = x</figcaption></figure>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p>$A$ está no eixo $Oy$: $j(0)=3^0=1$, logo $A(0,1)$. $B$ tem ordenada $5$: $3^x=5\iff x=\log_35$, logo $B(\log_35,\,5)$. $D$ e $C$ são as reflexões de $A$ e $B$ na recta $y=x$ (trocam-se as coordenadas): $D(1,0)$ e $C(5,\,\log_35)$.</p>
+</div></article><article class="lesson"><h3><a href="07.html">Lição 7 · Logaritmos e função logarítmica (de base superior a 1)</a></h3><div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>15.</b> Determina domínio das seguintes funções definidas pelas seguintes expressões.</p>
+<p>15.1 $f(x)=\left(\dfrac12\right)^x$ 15.2 $g(x)=\ln(x+3)$ 15.3 $h(x)=\log\left(x^2-4\right)$ 15.4 $i(x)=\log_3\left(9-x^2\right)$ 15.5 $j(x)=\ln\left(x^2+x-6\right)$ 15.6 $l(x)=\log_2\left(\dfrac{x-3}x\right)$ 15.7 $m(x)=\sqrt{\ln(x-1)}$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<ul><li><b>15.1</b> $D=\mathbb R$.</li><li><b>15.2</b> $x+3&gt;0\iff x&gt;-3$: $D=]-3,+\infty[$.</li><li><b>15.3</b> $x^2-4&gt;0$: $D=]-\infty,-2[\,\cup\,]2,+\infty[$.</li><li><b>15.4</b> $9-x^2&gt;0$: $D=]-3,3[$.</li><li><b>15.5</b> $x^2+x-6=(x+3)(x-2)&gt;0$: $D=]-\infty,-3[\,\cup\,]2,+\infty[$.</li><li><b>15.6</b> $\dfrac{x-3}x&gt;0$: $D=]-\infty,0[\,\cup\,]3,+\infty[$.</li><li><b>15.7</b> $x-1&gt;0$ e $\ln(x-1)\ge0\iff x-1\ge1$: $D=[2,+\infty[$.</li></ul>
+</div></article><article class="lesson"><h3><a href="07.html">Lição 7 · Logaritmos e função logarítmica (de base superior a 1)</a></h3><div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>16.</b> Considere a função $f$ definida por: $f(x)=\log_4(x)$. Sabendo que $4^a=256$, determine o valor de $f(a)$.</p>
+<p>16.1 Calcule o valor exacto de: a) $f(16)$ b) $f(2)$ c) $f\left(\dfrac12\right)$</p>
+<p>16.2 Determine as coordenadas do ponto de intersecção do gráfico da função $f$ com a recta de equação $y=2$.</p>
+<p class="q"><b>17.</b> Na figura está parte da representação gráfica da função $g$, de domínio $\mathbb R^+$, definida por $g(x)=\log_8(x)$. $P$ é um ponto do gráfico de $g$ que tem ordenada $\dfrac13$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:364px" src="../../img/12-fun/12-fun-f020.webp" alt="Gráfico de g(x) = log_8(x) com o ponto P"></div><figcaption>Gráfico de g(x) = log_8(x) com o ponto P</figcaption></figure>
+<p>17.1 Determine a abcissa do ponto $P$.</p>
+<p>17.2 Caracterize a função inversa de cada uma das funções injectivas, definidas por: a) $f(x)=2-e^{x-5}$ b) $g(x)=\dfrac{1-\log_3(1+2x)}4$ c) $h(x)=\dfrac53-\ln(2-3x)$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>16.</b> $4^a=256\iff a=4$, logo $f(a)=\log_44=1$.</p>
+<ul><li><b>16.1</b> a) $f(16)=\log_416=2$. b) $f(2)=\log_42=\dfrac12$. c) $f\left(\dfrac12\right)=-\dfrac12$.</li><li><b>16.2</b> $f(x)=2\iff x=4^2=16$. O ponto é $(16,\,2)$.</li></ul>
+<p><b>17.1</b> $\log_8x=\dfrac13\iff x=8^{\frac13}=2$. A abcissa de $P$ é $2$.</p>
+<p><b>17.2</b></p>
+<ul><li><b>a)</b> $y=2-e^{x-5}\iff e^{x-5}=2-y\iff x=5+\ln(2-y)$. $f^{-1}(x)=5+\ln(2-x)$, com $D_{f^{-1}}=]-\infty,2[$.</li><li><b>b)</b> $4y=1-\log_3(1+2x)\iff1+2x=3^{1-4y}$. $g^{-1}(x)=\dfrac{3^{1-4x}-1}2$, com $D_{g^{-1}}=\mathbb R$.</li><li><b>c)</b> $\ln(2-3x)=\dfrac53-y\iff x=\dfrac{2-e^{\frac53-y}}3$. $h^{-1}(x)=\dfrac{2-e^{\frac53-x}}3$, com $D_{h^{-1}}=\mathbb R$.</li></ul>
+</div></article><article class="lesson"><h3><a href="08.html">Lição 8 · Equações e inequações envolvendo funções exponenciais e logarítmicas</a></h3><div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>18.</b> Calcule, utilizando as propriedades dos logaritmos: 18.1 $\log_2(64\times16)$ 18.2 $\log_3\left(\dfrac{81}{27}\right)$ 18.3 $\log_2(32)^8$</p>
+<p class="q"><b>19.</b> Use as propriedades dos logaritmos para escrever na forma de um único logaritmo: 19.1 $\ln\left(x^2\right)+\ln(x)-\ln\left(\sqrt x\right)$ 19.2 $2\log(6)-3\log(3)$ 19.3 $\ln\left(x^6\right)-\ln\left(x^2\right)+2\ln(x)$</p>
+<p class="q"><b>20.</b> Considera $\log(5)\approx0{,}7$ e $\log(13)\approx1{,}1$ e utilizando as propriedades dos logaritmos determina o valor numérico de: 20.1 $\log(65)$ 20.2 $\log(0{,}2)$ 20.3 $\log\left(\dfrac5{13}\right)$ 20.4 $\log\left(\sqrt{\dfrac{13}{65}}\right)$</p>
+<p class="q"><b>21.</b> Sabe-se que $\log_2(a)=\dfrac15$. Determine o valor de $\log_2\left(\dfrac{a^5}8\right)$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>18.</b> 18.1 $\log_2(64\times16)=6+4=10$. 18.2 $\log_3\dfrac{81}{27}=\log_33=1$. 18.3 $\log_2\left(32^8\right)=8\times5=40$.</p>
+<p><b>19.</b> 19.1 $\ln\dfrac{x^2\cdot x}{\sqrt x}=\ln\left(x^{\frac52}\right)$. 19.2 $\log36-\log27=\log\dfrac43$. 19.3 $\ln\dfrac{x^6\cdot x^2}{x^2}=\ln\left(x^6\right)$.</p>
+<p><b>20.</b> 20.1 $\log65=\log5+\log13\approx1{,}8$. 20.2 $\log0{,}2=-\log5\approx-0{,}7$. 20.3 $\log5-\log13\approx-0{,}4$. 20.4 $\dfrac{13}{65}=\dfrac15$, logo $\log\sqrt{\dfrac15}=-\dfrac12\log5\approx-0{,}35$.</p>
+<p><b>21.</b> $\log_2\dfrac{a^5}8=5\log_2a-\log_28=5\times\dfrac15-3=-2$.</p>
+</div></article><article class="lesson"><h3><a href="08.html">Lição 8 · Equações e inequações envolvendo funções exponenciais e logarítmicas</a></h3><div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>22.</b> Resolva, em $\mathbb R$, cada uma das seguintes condições:</p>
+<p>22.1 $\log_5x=0$ 22.2 $\log_x10=\dfrac14$ 22.3 $\log(x)+\log(40)=2$ 22.4 $\log(x-3)-\log(2x-9)=0$ 22.5 $\ln(\ln(5x))=0$ 22.6 $x=\log_{36}6$ 22.7 $\log_{\sqrt2}(x+1)=8$ 22.8 $2\ln(x)=\ln(75-10x)$ 22.9 $\log_2(x+2)=0$ 22.10* $\log_5\left(25^x+6\right)=x+1$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<ul><li><b>22.1</b> $x=5^0=1$.</li><li><b>22.2</b> $x^{\frac14}=10\iff x=10^4$.</li><li><b>22.3</b> $\log(40x)=2\iff40x=100\iff x=\dfrac52$.</li><li><b>22.4</b> $x-3=2x-9\iff x=6$ (cumpre $x&gt;3$ e $2x-9&gt;0$).</li><li><b>22.5</b> $\ln(5x)=1\iff x=\dfrac e5$.</li><li><b>22.6</b> $36^x=6\iff x=\dfrac12$.</li><li><b>22.7</b> $x+1=\left(\sqrt2\right)^8=16\iff x=15$.</li><li><b>22.8</b> $x^2=75-10x\iff x^2+10x-75=0\iff x=5\ \lor\ x=-15$; só $x=5$ é válido ($x&gt;0$).</li><li><b>22.9</b> $x+2=1\iff x=-1$.</li><li><b>22.10</b> $25^x+6=5\cdot5^x$; com $t=5^x$: $t^2-5t+6=0\iff t=2\ \lor\ t=3$, logo $x=\log_52$ ou $x=\log_53$.</li></ul>
+</div></article><article class="lesson"><h3><a href="08.html">Lição 8 · Equações e inequações envolvendo funções exponenciais e logarítmicas</a></h3><div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>23.</b> Resolva, em $\mathbb R$, cada uma das seguintes equações:</p>
+<p>23.1 $3^{2x-1}=\sqrt3$ 23.2 $3^x=50$ 23.3 $e^{3x}-4=6$</p>
+<p class="q"><b>24.</b> Resolva, em $\mathbb R$, cada uma das seguintes equações:</p>
+<p>24.1 $\log\left(x^2\right)=\log(2x)$ 24.2 $4e^{2x}+3=403$ 24.3 $\log_3(x)=5$ 24.4 $2^x=80$ 24.5 $3^{2x-1}=\sqrt3$ 24.6 $x\log(1{,}25)+3x\log(20)=1$ 24.7 $\ln(1-3x)=-1$ 24.8 $\ln\left(x^2-4\right)=\ln(1-4x)$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>23.</b> 23.1 $2x-1=\dfrac12\iff x=\dfrac34$. 23.2 $x=\log_350=\dfrac{\ln50}{\ln3}\approx3{,}56$. 23.3 $e^{3x}=10\iff x=\dfrac{\ln10}3\approx0{,}77$.</p>
+<p><b>24.</b></p>
+<ul><li><b>24.1</b> $x&gt;0$ e $x^2=2x\iff x=2$.</li><li><b>24.2</b> $e^{2x}=100\iff x=\dfrac{\ln100}2=\ln10\approx2{,}30$.</li><li><b>24.3</b> $x=3^5=243$.</li><li><b>24.4</b> $x=\log_280\approx6{,}32$.</li><li><b>24.5</b> $x=\dfrac34$.</li><li><b>24.6</b> $\log(1{,}25)+3\log20=\log(1{,}25\times8000)=\log10\,000=4$, logo $4x=1\iff x=\dfrac14$.</li><li><b>24.7</b> $1-3x=e^{-1}\iff x=\dfrac{1-e^{-1}}3\approx0{,}21$.</li><li><b>24.8</b> $x^2-4=1-4x\iff x^2+4x-5=0\iff x=1\ \lor\ x=-5$. Para $x=1$, $x^2-4&lt;0$; só $x=-5$ é válido.</li></ul>
+</div></article><article class="lesson"><h3><a href="08.html">Lição 8 · Equações e inequações envolvendo funções exponenciais e logarítmicas</a></h3><div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>25.</b> Resolva, em $\mathbb R$, cada uma das seguintes inequações:</p>
+<p>25.1 $4^{3x+1}&lt;\left(\sqrt2\right)^{2x}$ 25.2 $2e^{x+2}&gt;3$ 25.3 $\log_2(x+2)\le0$ 25.4 $\log_7(1-x)&gt;3$</p>
+<p class="q"><b>26.</b> Considere a função $g(x)=1+\log_3(2-5x)$.</p>
+<p>26.1 Determine o domínio e os zeros de $g$.</p>
+<p>26.2 Resolva as condições: $g(x)\le3$; $g(x)&gt;1$</p>
+<p class="q"><b>27.</b> Seja $f$ a função definida em $\mathbb R^+$ por: $f(x)=\log_2\left(8x^2\right)-\log_2(x)$.</p>
+<p>27.1 Mostre que $f(x)=3+\log_2(x)$, para qualquer $x\in\mathbb R^+$.</p>
+<p>27.2 Determine a abcissa do ponto de gráfico de $f$ com a recta de equação $y=8$.</p>
+<p>27.3 Resolva, em $\mathbb R$, a condição $f(x)&lt;2$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>25.</b></p>
+<ul><li><b>25.1</b> $2^{6x+2}&lt;2^x\iff6x+2&lt;x\iff x&lt;-\dfrac25$.</li><li><b>25.2</b> $e^{x+2}&gt;\dfrac32\iff x&gt;\ln\dfrac32-2\approx-1{,}59$.</li><li><b>25.3</b> $0&lt;x+2\le1\iff x\in]-2,-1]$.</li><li><b>25.4</b> $1-x&gt;7^3=343\iff x&lt;-342$.</li></ul>
+<p><b>26.1</b> $2-5x&gt;0\iff x&lt;\dfrac25$: $D_g=\left]-\infty,\dfrac25\right[$. Zeros: $\log_3(2-5x)=-1\iff2-5x=\dfrac13\iff x=\dfrac13$.</p>
+<p><b>26.2</b> $g(x)\le3\iff\log_3(2-5x)\le2\iff0&lt;2-5x\le9\iff x\in\left[-\dfrac75,\dfrac25\right[$.</p>
+<p>$g(x)&gt;1\iff\log_3(2-5x)&gt;0\iff2-5x&gt;1\iff x&lt;\dfrac15$.</p>
+<p><b>27.1</b> $f(x)=\log_28+2\log_2x-\log_2x=3+\log_2x$.</p>
+<p><b>27.2</b> $3+\log_2x=8\iff\log_2x=5\iff x=32$.</p>
+<p><b>27.3</b> $3+\log_2x&lt;2\iff\log_2x&lt;-1\iff0&lt;x&lt;\dfrac12$.</p>
+</div></article><article class="lesson"><h3><a href="08.html">Lição 8 · Equações e inequações envolvendo funções exponenciais e logarítmicas</a></h3><div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>28.</b> Um paciente sujeito a um certo tratamento médico mantém, $t$ horas após a aplicação, uma quantidade, $M$, em miligramas do medicamento administrado, dada pela relação: $M(t)=250^{1-0{,}1t}$</p>
+<p>28.1 Qual a quantidade de medicamento aplicada ao doente?</p>
+<p>28.2 Sabe-se que a substância foi aplicada às 10 horas.</p>
+<p>28.3 A que horas se reduzirá a metade a quantidade ainda existente no corpo do paciente?</p>
+<p>28.4 Para fazer efeito, a quantidade de medicamento não deverá ser inferior a 50 mg. A que horas deverá ser administrada nova dose? Apresenta o resultado em horas e minutos arredondado às unidades.</p>
+<p class="q"><b>29.</b> Segundo a escala de Richter a magnitude $M$ de um tremor de terra, com epicentro a 100 km do sismógrafo e a amplitude $A$, em milímetros, registada pela máquina estão relacionadas pela equação: $M=3+\log_{10}A$.</p>
+<p>29.1 Qual a magnitude de um tremor de terra com amplitude de 2 milímetros? Apresenta o resultado arredondado às décimas.</p>
+<p>29.2 Uma determinada ponte foi concebida para resistir a um tremor de terra cuja magnitude seja o dobro da magnitude de um tremor de terra de 2 milímetros de amplitude. Qual será a amplitude de tal tremor de terra?</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>28.1</b> $M(0)=250^1=250$ mg.</p>
+<p><b>28.3</b> $250^{1-0{,}1t}=125\iff1-0{,}1t=\dfrac{\ln125}{\ln250}\approx0{,}8745\iff t\approx1{,}26$ h, isto é, $1$ h $15$ min depois. Aplicada às $10$ h, reduz-se a metade às $11$ h $15$ min.</p>
+<p><b>28.4</b> $250^{1-0{,}1t}=50\iff1-0{,}1t=\dfrac{\ln50}{\ln250}\approx0{,}7085\iff t\approx2{,}915$ h $\approx2$ h $55$ min. A nova dose deve ser administrada às $12$ h $55$ min.</p>
+<p><b>29.1</b> $M=3+\log2\approx3{,}3$.</p>
+<p><b>29.2</b> Magnitude: $2(3+\log2)=6+2\log2$. $6+2\log2=3+\log A\iff\log A=3+\log4\iff A=10^3\times4=4000$ mm.</p>
+</div></article><article class="lesson"><h3><a href="09.html">Lição 9 · Complemento sobre modelo logístico: crescimento populacional</a></h3><div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>30.</b> O comprimento médio, em centímetros, de dois pequenos animais $A$ e $B$, $x$ dias após o nascimento, é dado por: $a(x)=\dfrac{20}{1+4e^{-0{,}07x}}$ e $b(x)=\dfrac{30}{1+9e^{-0{,}03x}}$, respectivamente.</p>
+<p>30.1 Qual é o comprimento de cada um dos animais na altura do nascimento?</p>
+<p>30.2 Dois animais um $A$ e outro $B$ nasceram no mesmo dia. Quanto é a diferença de comprimento desses animais 2 meses após o nascimento?</p>
+<p>30.3 O que se pode afirmar do comprimento médio dos animais $A$ e $B$ quando adultos?</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>30.1</b> $a(0)=\dfrac{20}{1+4}=4$ cm e $b(0)=\dfrac{30}{1+9}=3$ cm.</p>
+<p><b>30.2</b> Dois meses $\approx60$ dias: $a(60)\approx18{,}87$ cm e $b(60)\approx12{,}06$ cm. A diferença é de cerca de $6{,}81$ cm.</p>
+<p><b>30.3</b> Quando $x\to+\infty$, $e^{-0{,}07x}\to0$ e $e^{-0{,}03x}\to0$: $a(x)\to20$ cm e $b(x)\to30$ cm. Os animais adultos medem, em média, cerca de $20$ cm ($A$) e $30$ cm ($B$).</p>
+</div></article><article class="lesson"><h3><a href="09.html">Lição 9 · Complemento sobre modelo logístico: crescimento populacional</a></h3><div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>31.</b> A expressão $a^{3-2\log_a3}$ com $a&gt;1$ é equivalente a:</p>
+<p>(A) $-a^2$ (B) $9a^3$ (C) $\dfrac{a^3}9$ (D) $-9a^3$</p>
+<p class="q"><b>32.</b> Sejam $a$, $b$ e $c$ três números reais tais que $\log_a(b)=c$. Qual o valor de $\log_a\left(\dfrac ab\right)$?</p>
+<p>(A) $a-c$ (B) $\dfrac ac$ (C) $a+\dfrac bc$ (D) $1-c$</p>
+<p class="q"><b>33.</b> Considere uma função $f$, de domínio $\mathbb R$, definida por $f(x)=e^{x+a}$, onde $a$ designa um certo número real. O gráfico de $f$ intersecta o eixo $Oy$ no ponto de ordenada 2. Indique o valor de $a$.</p>
+<p>(A) $\ln2$ (B) 2 (C) $e^2$ (D) $e+\ln2$</p>
+<p class="q"><b>34.</b> Na figura está parte da representação gráfica da função $f$, de domínio $\mathbb R^+$, definida por $f(x)=\ln x$ (ln designa logaritmo de base $e$). Os pontos $A$ e $C$, que pertencem ao gráfico da função $f$, são vértices de um rectângulo $[ABCD]$, de lados paralelos aos eixos do referencial. As abcissas de $A$ e de $C$ são 4 e 8, respectivamente. Qual é a área do rectângulo $[ABCD]$?</p>
+<p>(A) $\ln64$ (B) $\ln72$ (C) $\ln81$ (D) $\ln16$</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:418px" src="../../img/12-fun/12-fun-f022.webp" alt="Gráfico de f(x) = ln x e o rectângulo [ABCD]"></div><figcaption>Gráfico de f(x) = ln x e o rectângulo [ABCD]</figcaption></figure>
+<p class="q"><b>35.</b> Mostra que:</p>
+<p>35.1 $2^{5+\log_2(3x)}=96x$, $x&gt;0$</p>
+<p>35.2 $\log_{\frac1a}a+\log_b\left(\dfrac1b\right)=-2$, ($a&gt;0\wedge a\ne1$) e ($b&gt;0\wedge b\ne1$)</p>
+<p>35.3 $\log_{a^2}(x)=\dfrac12\log_a(x)$, com $a&gt;0\wedge a\ne1$</p>
+<p class="q"><b>36.</b> Considere as seguintes funções, reais de variável real: $f(x)=1+\log_3\left(9x^2\right)+\log_3\left(\dfrac1x\right)$ e $h(x)=-2e^{x-3}$.</p>
+<p>36.1 Mostre que $f(x)=3+\log_3x$ para $x\in\mathbb R^+$.</p>
+<p>36.2 Determine o valor exacto da abcissa do ponto de intersecção do gráfico de $f$ com a recta $y=4$.</p>
+<p>36.3 Resolva a inequação: $f(x)\le\log_3(x-4)+3$.</p>
+<p>36.4 Resolva a equação $h(x)=h(4)$.</p>
+<p class="q"><b>37.</b> O nível $N$, em decibéis, de um som audível pode ser dado por $N=170+10\log I$, onde $I$ é o valor da intensidade, em certa unidade, do som emitido.</p>
+<p>37.1 Determina o nível de um som de intensidade 0,001.</p>
+<p>37.2 Sabe-se que um som de nível superior ou igual a 100 decibéis é prejudicial à saúde. Conclui daí, a partir de que intensidade devem ser utilizados meios de protecção auditiva.</p>
+<p class="q"><b>38.</b> Considere que a altura $A$ (em metros) de uma criança do sexo masculino pode ser expressa, aproximadamente, em função do seu peso $p$ (em quilogramas), por $A(p)=-0{,}52+0{,}55\ln(p)$, (ln designa logaritmo de base $e$). Recorrendo a métodos analíticos e utilizando a calculadora para efectuar cálculos numéricos, resolva as duas alíneas seguintes.</p>
+<p>38.1 O Jamilson tem 1,4 m de altura. Admitindo que a altura e o peso do Jamilson estão de acordo com a igualdade referida, qual será o seu peso? Apresenta o resultado em quilogramas, arredondado às unidades.</p>
+<p>38.2 Verifica que, para qualquer valor de $p$, a diferença $A(2p)-A(p)$ é constante. Determina um valor aproximado dessa constante (com duas casas decimais) e interpreta esse valor na situação descrita.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>31.</b> $a^{3-2\log_a3}=\dfrac{a^3}{a^{2\log_a3}}=\dfrac{a^3}{9}$. <b>Resposta: (C).</b></p>
+<p><b>32.</b> $\log_a\dfrac ab=\log_aa-\log_ab=1-c$. <b>Resposta: (D).</b></p>
+<p><b>33.</b> $f(0)=e^a=2\iff a=\ln2$. <b>Resposta: (A).</b></p>
+<p><b>34.</b> $A(4,\ln4)$ e $C(8,\ln8)$: largura $8-4=4$ e altura $\ln8-\ln4=\ln2$. Área $=4\ln2=\ln16$. <b>Resposta: (D).</b></p>
+<p><b>35.1</b> $2^{5+\log_2(3x)}=2^5\times2^{\log_2(3x)}=32\times3x=96x$.</p>
+<p><b>35.2</b> $\log_{\frac1a}a=-1$ (pois $\left(\frac1a\right)^{-1}=a$) e $\log_b\dfrac1b=-1$. Soma: $-2$.</p>
+<p><b>35.3</b> $\log_{a^2}x=\dfrac{\ln x}{\ln a^2}=\dfrac{\ln x}{2\ln a}=\dfrac12\log_ax$.</p>
+<p><b>36.1</b> $f(x)=1+\log_39+2\log_3x-\log_3x=1+2+\log_3x=3+\log_3x$.</p>
+<p><b>36.2</b> $3+\log_3x=4\iff x=3$.</p>
+<p><b>36.3</b> Domínio: $x&gt;4$. $3+\log_3x\le\log_3(x-4)+3\iff x\le x-4$, impossível. Conjunto-solução: $\emptyset$.</p>
+<p><b>36.4</b> $-2e^{x-3}=-2e^{1}\iff x-3=1\iff x=4$.</p>
+<p><b>37.1</b> $N=170+10\log(0{,}001)=170-30=140$ dB.</p>
+<p><b>37.2</b> $170+10\log I\ge100\iff\log I\ge-7\iff I\ge10^{-7}$. Devem usar-se meios de protecção auditiva para $I\ge10^{-7}$.</p>
+<p><b>38.1</b> $-0{,}52+0{,}55\ln p=1{,}4\iff\ln p=\dfrac{1{,}92}{0{,}55}\approx3{,}49\iff p\approx33$ kg.</p>
+<p><b>38.2</b> $A(2p)-A(p)=0{,}55\left(\ln(2p)-\ln p\right)=0{,}55\ln2\approx0{,}38$, constante. Cada vez que o peso duplica, a altura da criança aumenta cerca de $0{,}38$ m.</p>
+</div></article><article class="lesson"><h3><a href="10.html">Lição 10 · Noção intuitiva de limite</a></h3><div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>1.</b> Observe os seguintes gráficos. De acordo com o conceito intuitivo que tem de limite indique, para cada função, se existe ou não, limite quando $x$ tende para 3.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:542px" src="../../img/12-fun/12-fun-f028.webp" alt="Gráficos das funções f₁, f₂, f₃ e f₄"></div><figcaption>Gráficos das funções f₁, f₂, f₃ e f₄</figcaption></figure>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>f₁</b> $(x)=x(x-2)$ é contínua: $\lim_{x\to3}f_1=f_1(3)=3$. Existe.</p>
+<p><b>f₂</b> $(x)=\dfrac{(x-3)^2}{x-3}=x-3$ para $x\ne3$: $\lim_{x\to3}f_2=0$. Existe (apesar de $f_2$ não estar definida em $3$).</p>
+<p><b>f₃</b>: à esquerda de $3$ os valores tendem para $\dfrac32+\dfrac12=2$ e à direita para $3+1=4$. Os limites laterais são diferentes: não existe.</p>
+<p><b>f₄</b> $(x)=\dfrac{x-1}{x-3}$: $x=3$ é assímptota vertical; os valores tendem para $-\infty$ à esquerda e $+\infty$ à direita. Não existe limite.</p>
+</div></article><article class="lesson"><h3><a href="10.html">Lição 10 · Noção intuitiva de limite</a></h3><div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>2.</b> Seja $g$ uma função real de variável real definida por: $g(x)=\dfrac{4x+3}{x+2}$. Considere as sucessões: $v_n=1-\dfrac1n$ e $u_n=-2+\dfrac1n$.</p>
+<p>a. Represente graficamente a função $g$.</p>
+<p>b. Mostre que $v_n\to1$ e $u_n\to-2$.</p>
+<p>c. O que pode concluir, pela definição de limite segundo Heine, quanto ao: $\lim\limits_{n\to+\infty}g(v_n)$?; $\lim\limits_{n\to+\infty}g(u_n)$?</p>
+<p class="q"><b>3.</b> Considere as seguintes funções, reais de variável real: $g(x)=\begin{cases}\dfrac{3-x}{x-1}&amp;\text{se }x&lt;1\\3x&amp;\text{se }x\ge1\end{cases}$ e $h(x)=\begin{cases}2-\sqrt x&amp;\text{se }x&gt;1\\-1+x&amp;\text{se }x\le1\end{cases}$</p>
+<p>a. Tendo em conta a definição de limite de uma função segundo Heine, complete:</p>
+<p>(1) $\lim\limits_{x\to1^+}g(x)=$ ___ ; $\lim\limits_{x\to1^-}g(x)=$ ___ (2) $\lim\limits_{x\to+\infty}g(x)=$ ___ (3) $\lim\limits_{x\to-\infty}g(x)=$ ___ (4) $\lim\limits_{x\to1^+}h(x)=$ ___ ; $\lim\limits_{x\to1^-}h(x)=$ ___ (5) $\lim\limits_{x\to+\infty}h(x)=$ ___ (6) $\lim\limits_{x\to-\infty}h(x)=$ ___</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>2.a</b> $g(x)=\dfrac{4x+3}{x+2}=4-\dfrac5{x+2}$: hipérbole com assímptota vertical $x=-2$ e horizontal $y=4$; corta $Oy$ em $\left(0,\dfrac32\right)$ e $Ox$ em $\left(-\dfrac34,0\right)$.</p>
+<p><b>2.b</b> $v_n=1-\dfrac1n\to1-0=1$ e $u_n=-2+\dfrac1n\to-2$.</p>
+<p><b>2.c</b> $\lim g(v_n)=g(1)=\dfrac73$, logo $\lim_{x\to1}g(x)=\dfrac73$. Como $u_n\to-2^+$ e $g(u_n)=4-5n\to-\infty$, tem-se $\lim_{x\to-2^+}g(x)=-\infty$.</p>
+<p><b>3.a</b></p>
+<ul><li>(1) $\lim_{x\to1^+}g(x)=3\times1=3$ e $\lim_{x\to1^-}g(x)=\lim\dfrac{3-x}{x-1}=\dfrac2{0^-}=-\infty$.</li><li>(2) $\lim_{x\to+\infty}g(x)=\lim3x=+\infty$.</li><li>(3) $\lim_{x\to-\infty}g(x)=\lim\dfrac{3-x}{x-1}=-1$.</li><li>(4) $\lim_{x\to1^+}h(x)=2-1=1$ e $\lim_{x\to1^-}h(x)=-1+1=0$.</li><li>(5) $\lim_{x\to+\infty}h(x)=\lim\left(2-\sqrt x\right)=-\infty$.</li><li>(6) $\lim_{x\to-\infty}h(x)=\lim(-1+x)=-\infty$.</li></ul>
+</div></article><article class="lesson"><h3><a href="10.html">Lição 10 · Noção intuitiva de limite</a></h3><div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>4.</b> Verdadeiro ou Falso? Justifique as verdadeiras e corrija as afirmações falsas.</p>
+<p>a. Pode existir o limite de uma função num ponto que não pertença ao domínio da função.</p>
+<p>b. Se uma função está definida num ponto, podemos afirmar que existe limite da função nesse ponto.</p>
+<p>c. Se existem limites laterais num ponto, podemos afirmar que existe limite nesse ponto.</p>
+<p class="q"><b>5.</b> Observe os gráficos e complete as expressões:</p>
+<p>$\lim\limits_{x\to1}f(x)=\dots$ $\lim\limits_{x\to+\infty}f(x)=\dots$ $\lim\limits_{x\to-\infty}f(x)=\dots$; $\lim\limits_{x\to-\infty}g(x)=\dots$ $\lim\limits_{x\to0}g(x)=\dots$ $\lim\limits_{x\to+\infty}g(x)=\dots$ $\lim\limits_{x\to-1}g(x)=\dots$ $\lim\limits_{x\to1}g(x)=\dots$ $\lim\limits_{x\to2}g(x)=\dots$</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:473px" src="../../img/12-fun/12-fun-f031.webp" alt="Gráficos das funções f e g do exercício 5"></div><figcaption>Gráficos das funções f e g do exercício 5</figcaption></figure>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>4.a</b> Verdadeiro, desde que o ponto seja ponto de acumulação do domínio. Por exemplo, $f(x)=\dfrac{x^2-1}{x-1}$ não está definida em $1$ mas $\lim_{x\to1}f(x)=2$.</p>
+<p><b>4.b</b> Falso. Estar definida num ponto não garante a existência de limite: por exemplo, uma função com um «salto» tem limites laterais diferentes. <i>Correcção:</i> o limite existe se e só se os limites laterais existem e são iguais.</p>
+<p><b>4.c</b> Falso. Os limites laterais podem existir e ser diferentes. <i>Correcção:</i> se existem os limites laterais num ponto e são iguais, então existe limite nesse ponto.</p>
+<p><b>5.</b> Função $f$: $\lim_{x\to1}f(x)=2$ (o ponto $(1,2)$ é um «buraco»); $\lim_{x\to+\infty}f(x)=+\infty$; $\lim_{x\to-\infty}f(x)=-\infty$.</p>
+<p>Função $g$: $\lim_{x\to-\infty}g(x)=+\infty$; $\lim_{x\to-1}g(x)=1$; $\lim_{x\to0}g(x)=0$ (apesar de $g(0)=3$); $\lim_{x\to2}g(x)=2$; $\lim_{x\to+\infty}g(x)=+\infty$.</p>
+</div></article><article class="lesson"><h3><a href="10.html">Lição 10 · Noção intuitiva de limite</a></h3><div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>6.</b> Observe os gráficos e complete as expressões:</p>
+<p>$\lim\limits_{x\to1^-}f(x)=\dots$ $\lim\limits_{x\to1^+}f(x)=\dots$ $\lim\limits_{x\to1}f(x)=\dots$ (e outros limites de $f$ em $-1$ e $0$) e, para $g$: $\lim\limits_{x\to1^-}g(x)$, $\lim\limits_{x\to1^+}g(x)$, $\lim\limits_{x\to1}g(x)$, $\lim\limits_{x\to2^-}g(x)$, $\lim\limits_{x\to2^+}g(x)$, $\lim\limits_{x\to0}g(x)$</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:442px" src="../../img/12-fun/12-fun-f035.webp" alt="Gráficos das funções f e g do exercício 6"></div><figcaption>Gráficos das funções f e g do exercício 6</figcaption></figure>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>6.</b> Função $f$:</p>
+<ul><li>$\lim_{x\to1^-}f(x)=0$, $\lim_{x\to1^+}f(x)=1$ e $\lim_{x\to1}f(x)$ não existe.</li><li>Em $-1$: $f$ só está definida à direita, logo $\lim_{x\to-1}f(x)=\lim_{x\to-1^+}f(x)=-1$ (não faz sentido o limite à esquerda).</li><li>Em $0$: $\lim_{x\to0^-}f(x)=-1$ e $\lim_{x\to0^+}f(x)=0$: $\lim_{x\to0}f(x)$ não existe.</li></ul>
+<p>Função $g$:</p>
+<ul><li>$\lim_{x\to-1^-}g(x)=1$, $\lim_{x\to-1^+}g(x)=2$; $\lim_{x\to-1}g(x)$ não existe.</li><li>$\lim_{x\to1^-}g(x)=2$, $\lim_{x\to1^+}g(x)=1$; $\lim_{x\to1}g(x)$ não existe.</li><li>$\lim_{x\to0}g(x)=3$.</li></ul>
+</div></article><article class="lesson"><h3><a href="10.html">Lição 10 · Noção intuitiva de limite</a></h3><div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>7.</b> Observe os gráficos das funções seguintes e indique o domínio e contradomínio de cada função, bem como os respectivos pontos do domínio onde existe limite.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:640px" src="../../img/12-fun/12-fun-f038.webp" alt="Gráficos das funções do exercício 7"></div><figcaption>Gráficos das funções do exercício 7</figcaption></figure>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>7.</b> Em todos os casos o domínio é $\mathbb R$.</p>
+<ul><li><b>1.º gráfico:</b> contradomínio $]-\infty,0[\,\cup\,]0,1]$. Existe limite em todos os pontos do domínio (em $0$ o limite é $0$ e em $1$ é $1$).</li><li><b>2.º gráfico:</b> contradomínio $]-\infty,-1[\,\cup\,]0,+\infty[$. Existe limite em todos os pontos, excepto em $0$ (limites laterais $-1$ e $0$).</li><li><b>3.º gráfico:</b> contradomínio $]-\infty,-1[\,\cup\,[0,+\infty[$. Existe limite em todos os pontos, excepto em $0$ (laterais $1$ e $0$) e em $1$ (laterais $1{,}5$ e $-1$).</li></ul>
+</div></article><article class="lesson"><h3><a href="11.html">Lição 11 · Limites de funções polinomiais</a></h3><div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>8.</b> Determine, se existirem, os limites das seguintes funções quando $x\to-1$; $x\to+\infty$ e $x\to-\infty$</p>
+<p>8.1 $e(x)=3$ 8.2 $f(x)=0{,}5x^2$ 8.3 $g(x)=2x^2+3x$ 8.4 $h(x)=-5x^2-3x+2$ 8.5 $i(x)=x+1$ 8.6 $j(x)=x^2+1$ 8.7 $l(x)=x^3+x^2+x+1$ 8.8 $n(x)=-x^3+1$ 8.9 $p(x)=2x(3x-1)$ 8.10 $q(x)=(x+2)^{23}$ 8.11 $r(x)=5(x-3)(1-x)$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p>Valores dos limites quando $x\to-1$, $x\to+\infty$ e $x\to-\infty$:</p>
+<ul><li><b>8.1</b> $3$; $3$; $3$.</li><li><b>8.2</b> $f(-1)=0{,}5$; $+\infty$; $+\infty$.</li><li><b>8.3</b> $g(-1)=-1$; $+\infty$; $+\infty$.</li><li><b>8.4</b> $h(-1)=0$; $-\infty$; $-\infty$.</li><li><b>8.5</b> $0$; $+\infty$; $-\infty$.</li><li><b>8.6</b> $2$; $+\infty$; $+\infty$.</li><li><b>8.7</b> $0$; $+\infty$; $-\infty$.</li><li><b>8.8</b> $2$; $-\infty$; $+\infty$.</li><li><b>8.9</b> $p(x)=6x^2-2x$: $8$; $+\infty$; $+\infty$.</li><li><b>8.10</b> $1$; $+\infty$; $-\infty$ (potência ímpar).</li><li><b>8.11</b> $r(x)=-5x^2+20x-15$: $-40$; $-\infty$; $-\infty$.</li></ul>
+</div></article><article class="lesson"><h3><a href="12.html">Lição 12 · Limites de funções racionais</a></h3><div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>9.</b> Simplifique, quando necessário, as fracções algébricas e, em seguida, calcule o limite.</p>
+<p>9.1 $\lim\limits_{x\to-1}\dfrac{x+3}{x+1}$ 9.2 $\lim\limits_{x\to4}\dfrac{x-4}{x^2-16}$ 9.3 $\lim\limits_{x\to1}\dfrac3{(x-1)^2}$ 9.4 $\lim\limits_{b\to0}\dfrac{b^3-b^2}{3b-b^2}$ 9.5 $\lim\limits_{t\to-1}\dfrac{t^2-1}{t+1}$ 9.6 $\lim\limits_{x\to1}\dfrac{x^2-2x+1}{x^2-1}$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>9.1</b> $\lim\limits_{x\to-1^+}\dfrac{x+3}{x+1}=\dfrac2{0^+}=+\infty$ e $\lim\limits_{x\to-1^-}\dfrac{x+3}{x+1}=\dfrac2{0^-}=-\infty$. Os limites laterais são diferentes: o limite não existe.</p>
+<ul><li><b>9.2</b> $\dfrac{x-4}{x^2-16}=\dfrac{x-4}{(x-4)(x+4)}=\dfrac1{x+4}\to\dfrac18$.</li><li><b>9.3</b> $\lim\limits_{x\to1}\dfrac3{(x-1)^2}=\dfrac3{0^+}=+\infty$.</li><li><b>9.4</b> $\dfrac{b^3-b^2}{3b-b^2}=\dfrac{b^2(b-1)}{b(3-b)}=\dfrac{b(b-1)}{3-b}\to\dfrac{0\times(-1)}3=0$.</li><li><b>9.5</b> $\dfrac{t^2-1}{t+1}=t-1\to-2$.</li><li><b>9.6</b> $\dfrac{x^2-2x+1}{x^2-1}=\dfrac{(x-1)^2}{(x-1)(x+1)}=\dfrac{x-1}{x+1}\to0$.</li></ul>
+</div></article><article class="lesson"><h3><a href="12.html">Lição 12 · Limites de funções racionais</a></h3><div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>10.</b> Dê exemplos de funções polinomiais $f$ e $g$ tais que: $\lim\limits_{x\to+\infty}\dfrac{f(x)}{g(x)}=0$; $\lim\limits_{x\to-\infty}\dfrac{f(x)}{g(x)}=\dfrac12$; $\lim\limits_{x\to+\infty}\dfrac{f(x)}{g(x)}=+\infty$</p>
+<p class="q"><b>11.</b> Considere a função $f$ definida por: $\dfrac{x-3}{x+3}$.</p>
+<p>11.1 Indique o domínio de $f$.</p>
+<p>11.2 Calcule, se existirem, os seguintes limites: $\lim\limits_{x\to3}f(x)$; $\lim\limits_{x\to-3}f(x)$; $\lim\limits_{x\to+\infty}f(x)$; $\lim\limits_{x\to-\infty}f(x)$</p>
+<p>11.3 Escreva as equações das assímptotas do gráfico da função $f$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>10.</b> O limite no infinito de um quociente de polinómios depende dos termos de maior grau.</p>
+<ul><li>$\lim\limits_{x\to+\infty}\dfrac{f(x)}{g(x)}=0$: $f(x)=x$ e $g(x)=x^2$ (grau de $f$ menor que o de $g$).</li><li>$\lim\limits_{x\to-\infty}\dfrac{f(x)}{g(x)}=\dfrac12$: $f(x)=x^2$ e $g(x)=2x^2$ (mesmo grau, razão dos coeficientes $\frac12$).</li><li>$\lim\limits_{x\to+\infty}\dfrac{f(x)}{g(x)}=+\infty$: $f(x)=x^3$ e $g(x)=x^2$ (grau de $f$ maior, coeficientes com o mesmo sinal).</li></ul>
+<p><b>11.1</b> $D_f=\mathbb R\setminus\{-3\}$.</p>
+<p><b>11.2</b></p>
+<ul><li>$\lim\limits_{x\to3}f(x)=\dfrac{0}{6}=0$.</li><li>$\lim\limits_{x\to-3^+}f(x)=\dfrac{-6}{0^+}=-\infty$ e $\lim\limits_{x\to-3^-}f(x)=\dfrac{-6}{0^-}=+\infty$, logo $\lim\limits_{x\to-3}f(x)$ não existe.</li><li>$\lim\limits_{x\to\pm\infty}\dfrac{x-3}{x+3}=\lim\dfrac{x}{x}=1$.</li></ul>
+<p><b>11.3</b> Assímptota vertical: $x=-3$. Assímptota horizontal: $y=1$ (em $+\infty$ e em $-\infty$).</p>
+</div></article><article class="lesson"><h3><a href="13.html">Lição 13 · Limites de funções irracionais</a></h3><div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>12.</b> Determine, se existirem os limites das funções quando $x\to+\infty$ e $x\to5$:</p>
+<p>12.1 $f(x)=x-\sqrt x$ 12.2 $g(x)=\sqrt{x^2+1}-x$ 12.3 $h(x)=\sqrt{x+5}+\sqrt{x-5}$</p>
+<p class="q"><b>13.</b> Considere a função $f(x)=\sqrt{2x^2-x}$.</p>
+<p>13.1 Determine o domínio da função $f$.</p>
+<p>13.2 Determine: $\lim\limits_{x\to+\infty}f(x)$; $\lim\limits_{x\to0^-}f(x)$; $\lim\limits_{x\to-\infty}f(x)$; $\lim\limits_{x\to\frac12}f(x)$</p>
+<p class="q"><b>14.</b> Calcule os limites quando $x\to+\infty$ e $x\to5$ das funções:</p>
+<p>14.1 $f(x)=\sqrt{x+5}+\sqrt x$ 14.2 $g(x)=\sqrt{x+5}$ 14.3 $h(x)=\dfrac{\sqrt x}x$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>12.1</b> $f(x)=x-\sqrt x$. Em $+\infty$: $x\left(1-\dfrac1{\sqrt x}\right)\to+\infty\times1=+\infty$. Em $5$: $5-\sqrt5$.</p>
+<p><b>12.2</b> $g(x)=\sqrt{x^2+1}-x=\dfrac{(x^2+1)-x^2}{\sqrt{x^2+1}+x}=\dfrac1{\sqrt{x^2+1}+x}$. Em $+\infty$: $\dfrac1{+\infty}=0$. Em $5$: $\sqrt{26}-5$.</p>
+<p><b>12.3</b> $h(x)=\sqrt{x+5}+\sqrt{x-5}$. Em $+\infty$: $+\infty$. Em $5$: $\sqrt{10}+0=\sqrt{10}$.</p>
+<p><b>13.1</b> $2x^2-x\ge0\iff x(2x-1)\ge0\iff x\le0\ \lor\ x\ge\dfrac12$. $D_f=\left]-\infty,0\right]\cup\left[\dfrac12,+\infty\right[$.</p>
+<p><b>13.2</b></p>
+<ul><li>$\lim\limits_{x\to+\infty}f(x)=+\infty$.</li><li>$\lim\limits_{x\to0^-}f(x)=\sqrt0=0$.</li><li>$\lim\limits_{x\to-\infty}f(x)=+\infty$.</li><li>$\lim\limits_{x\to\frac12}f(x)$: $\frac12$ é extremo do domínio (só se pode aproximar pela direita), logo o limite é $\lim\limits_{x\to\frac12^+}f(x)=\sqrt0=0$.</li></ul>
+<p><b>14.1</b> $f(x)=\sqrt{x+5}+\sqrt x$: em $+\infty$ é $+\infty$; em $5$ é $\sqrt{10}+\sqrt5$.</p>
+<ul><li><b>14.2</b> $g(x)=\sqrt{x+5}$: em $+\infty$ é $+\infty$; em $5$ é $\sqrt{10}$.</li><li><b>14.3</b> $h(x)=\dfrac{\sqrt x}x=\dfrac1{\sqrt x}$: em $+\infty$ é $0$; em $5$ é $\dfrac1{\sqrt5}=\dfrac{\sqrt5}5$.</li></ul>
+</div></article><article class="lesson"><h3><a href="14.html">Lição 14 · Limites de funções exponenciais e logarítmicas</a></h3><div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>15.</b> Determine os seguintes limites: 15.1 $\lim\limits_{x\to+\infty}\dfrac{e^x}{5^x}$ 15.2 $\lim\limits_{x\to0}\dfrac x{\ln(x+1)}$ 15.3 $\lim\limits_{x\to0}\dfrac{\ln(x+1)}{2x}$</p>
+<p class="q"><b>16.</b> Considere as funções $f$ e $g$ definidas por: $f(x)=\dfrac{x^2}{e^x}+2x$ e $g(x)=\log_2x+3x$</p>
+<p>16.1 Comente a afirmação: «O gráfico da função $f$ não admite assímptotas verticais»</p>
+<p>16.2 Mostre que a recta de equação $y=2x$ é uma assímptota do gráfico de $f$.</p>
+<p>16.3 Determine as equações das assímptotas do gráfico de $g$.</p>
+<p>16.4 Mostre que a equação $g(x)=\pi$ é possível no intervalo $\left]1,\dfrac32\right[$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>15.1</b> $\dfrac{e^x}{5^x}=\left(\dfrac e5\right)^x$ com $0&lt;\dfrac e5&lt;1$, logo o limite é $0$.</p>
+<ul><li><b>15.2</b> $\lim\limits_{x\to0}\dfrac x{\ln(x+1)}=\dfrac1{\lim\limits_{x\to0}\frac{\ln(x+1)}x}=\dfrac11=1$.</li><li><b>15.3</b> $\lim\limits_{x\to0}\dfrac{\ln(x+1)}{2x}=\dfrac12\lim\limits_{x\to0}\dfrac{\ln(x+1)}x=\dfrac12$.</li></ul>
+<p><b>16.1</b> A afirmação é verdadeira: $f$ é contínua em $\mathbb R$ (soma e quociente de funções contínuas, com $e^x\neq0$), logo não há valores finitos de $a$ onde $\lim\limits_{x\to a}f(x)=\pm\infty$.</p>
+<p><b>16.2</b> $\lim\limits_{x\to+\infty}\left[f(x)-2x\right]=\lim\limits_{x\to+\infty}\dfrac{x^2}{e^x}=0$ (limite notável). Logo $y=2x$ é assímptota em $+\infty$.</p>
+<p><b>16.3</b> $D_g=]0,+\infty[$. $\lim\limits_{x\to0^+}g(x)=-\infty$, logo $x=0$ é assímptota vertical. Em $+\infty$: $m=\lim\dfrac{g(x)}x=\lim\left(\dfrac{\log_2x}x+3\right)=3$ e $b=\lim\left[g(x)-3x\right]=\lim\log_2x=+\infty$, logo não há assímptota não vertical. A única assímptota é $x=0$.</p>
+<p><b>16.4</b> $g$ é contínua em $\left[1,\frac32\right]$. $g(1)=0+3=3&lt;\pi$ e $g\left(\frac32\right)=\log_2\dfrac32+\dfrac92\approx5{,}08&gt;\pi$. Como $\pi\in\left]g(1),g\left(\frac32\right)\right[$, o teorema de Bolzano garante pelo menos uma solução de $g(x)=\pi$ em $\left]1,\frac32\right[$.</p>
+</div></article><article class="lesson"><h3><a href="14.html">Lição 14 · Limites de funções exponenciais e logarítmicas</a></h3><div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>17.</b> Considere: $f(x)=x+1$ e $g(x)=-2x^2+3$</p>
+<p>Calcule: (1) $\lim\limits_{x\to1}f(x)$ (2) $\dfrac{\lim\limits_{x\to-3}f(x)}{\lim\limits_{x\to-3}g(x)}$ (3) $\lim\limits_{x\to1}g(x)$ (4) $\left(\lim\limits_{x\to1}f(x)\right)^3$ (5) $\lim\limits_{x\to-3}f(x)$ (6) $\lim\limits_{x\to1}f(x)+\lim\limits_{x\to1}g(x)$ (7) $\lim\limits_{x\to-3}g(x)$ (8) $\lim\limits_{x\to1}f(x)\times\lim\limits_{x\to1}g(x)$ (9) $\sqrt[3]{\lim\limits_{x\to-3}g(x)}$</p>
+<p>Indique: (1) $\lim\limits_{x\to1}(f+g)(x)$ (2) $\lim\limits_{x\to-3}(f-g)(x)$ (3) $\lim\limits_{x\to1}(f\times g)(x)$ (4) $\lim\limits_{x\to1}\left(\dfrac fg\right)(x)$ (5) $\lim\limits_{x\to1}f^3(x)$ (6) $\lim\limits_{x\to-3}\sqrt[3]{g(x)}$</p>
+<p class="q"><b>18.</b> Observe os gráficos $f$ e $g$ e indique, se existir: (1) $\lim(f\times g)(x)$ (2) $\lim(f-g)(x)$ (3) $\lim(f\times g)(x)$ (4) $\lim\left(\dfrac gf\right)(x)$ (5) $\lim\left(\dfrac gf\right)(x)$ (6) $\lim\left(\dfrac gf\right)(x)$</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:279px" src="../../img/12-fun/12-fun-f054.webp" alt="Gráficos das funções f e g do exercício 18"></div><figcaption>Gráficos das funções f e g do exercício 18</figcaption></figure>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p>Com $f(1)=2$, $g(1)=1$, $f(-3)=-2$ e $g(-3)=-15$ (ambas contínuas, limite = valor):</p>
+<p><b>Calcule.</b></p>
+<ul><li>(1) $2$.</li><li>(2) $\dfrac{-2}{-15}=\dfrac2{15}$.</li><li>(3) $1$.</li><li>(4) $2^3=8$.</li><li>(5) $-2$.</li><li>(6) $2+1=3$.</li><li>(7) $-15$.</li><li>(8) $2\times1=2$.</li><li>(9) $\sqrt[3]{-15}$.</li></ul>
+<p><b>Indique.</b></p>
+<ul><li>(1) $2+1=3$.</li><li>(2) $-2-(-15)=13$.</li><li>(3) $2\times1=2$.</li><li>(4) $\dfrac21=2$.</li><li>(5) $2^3=8$.</li><li>(6) $\sqrt[3]{-15}$.</li></ul>
+<p><b>18.</b> As regras usadas são: o limite da soma, da diferença e do produto é a soma, a diferença e o produto dos limites; o do quociente é o quociente dos limites (se o do denominador não for $0$). Leia no gráfico $\lim f$ e $\lim g$ em cada ponto ($a$, $b$, $c$, $d$ ou $\pm\infty$) e aplique a regra; se o denominador tender para $0$, estude o sinal de cada lado: o resultado é $+\infty$ ou $-\infty$ (ou o limite não existe, se os laterais diferirem).</p>
+</div></article><article class="lesson"><h3><a href="15.html">Lição 15 · Limite da soma, da diferença, do produto e do quociente de funções</a></h3><div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>19.</b> Identifique, em cada caso, se existe indeterminação e levante-a.</p>
+<p>19.1 $\lim\limits_{x\to0^+}(2x-x\ln x)$ 19.2 $\lim\limits_{x\to+\infty}\dfrac{e^x}{2x}$ 19.3 $\lim\limits_{x\to4}\dfrac{\sqrt x-2}{x-4}$ 19.4 $\lim\limits_{x\to\frac12}\dfrac{x^2-2}{2x+1}$ 19.5 $\lim\limits_{x\to+\infty}\left(\sqrt{x^2+1}-\sqrt{x^2+3}\right)$ 19.6 $\lim\limits_{x\to+\infty}\dfrac x{3\ln x}$</p>
+<p class="q"><b>20.</b> Calcule, se existirem, os seguintes limites:</p>
+<p>20.1 $\lim\limits_{x\to+\infty}\dfrac{x^2-5x}3$ 20.2 $\lim\limits_{x\to-\infty}\dfrac{x^2-x^5}{x^5+x}$ 20.3 $\lim\limits_{x\to3}\dfrac{x^2-5x+6}{x^2-9}$ 20.4 $\lim\limits_{x\to2}\dfrac{x-1}{x-2}$ 20.5 $\lim\limits_{x\to+\infty}\dfrac{4x}{2^x}$ 20.6 $\lim\limits_{x\to4}\dfrac{\sqrt x-2}{x-4}$</p>
+<p class="q"><b>21.</b> Calcule cada um dos seguintes limites, recorrendo, quando necessário, aos limites notáveis.</p>
+<p>21.1 $\lim\limits_{x\to1^+}\dfrac{e^x}{x-1}$ 21.2 $\lim\limits_{x\to1}\dfrac{e^x}{x-1}$ 21.3 $\lim\limits_{x\to+\infty}\dfrac{e^x}{x-1}$ 21.4 $\lim\limits_{x\to+\infty}\dfrac{\ln x}x$ 21.5 $\lim\limits_{x\to0}\dfrac{\ln(3x)}x$ 21.6 $\lim\limits_{x\to0}\dfrac{e^{x+1}-e}x$ 21.7 $\lim\limits_{x\to0^+}x^2e^{\frac1x}$ 21.8 $\lim\limits_{x\to0}\dfrac{e^{x+1}-e}x$ 21.9 $\lim\limits_{x\to0}\dfrac{1-e^x}{3x}$</p>
+<p class="q"><b>22.</b> Para cada uma das seguintes funções determine: $f(x)=\dfrac{3x^2-3}{x-1}$, $g(x)=\dfrac{3x}{x^2-1}$, $h(x)=\dfrac3{1-\ln x}$, $j(x)=2x+\sqrt{x^2-4}$</p>
+<p>22.1 Domínio;</p>
+<p>22.2 As equações das assímptotas verticais dos respectivos gráficos, se as houver;</p>
+<p>22.3 As equações das assímptotas não verticais dos respectivos gráficos, se as houver.</p>
+<p class="q"><b>23.</b> Prove que a recta de equação $y=3x-2$ é assímptota do gráfico da função $f$ definida por $f(x)=3x-2+\dfrac1{x-5}$.</p>
+<p>23.1 O gráfico da função tem alguma assímptota vertical? Justifica.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>19.1</b> $2x-x\ln x$: $x\ln x$ é do tipo $0\times(-\infty)$; pelo limite notável $\lim\limits_{x\to0^+}x\ln x=0$. Logo o limite é $0-0=0$.</p>
+<ul><li><b>19.2</b> $\dfrac\infty\infty$: $\dfrac{e^x}{2x}=\dfrac12\cdot\dfrac{e^x}x\to+\infty$.</li><li><b>19.3</b> $\dfrac00$: $\dfrac{\sqrt x-2}{x-4}=\dfrac{\sqrt x-2}{(\sqrt x-2)(\sqrt x+2)}=\dfrac1{\sqrt x+2}\to\dfrac14$.</li><li><b>19.4</b> Não há indeterminação: $\dfrac{\frac14-2}{1+1}=\dfrac{-\frac74}2=-\dfrac78$.</li><li><b>19.5</b> $\infty-\infty$: multiplicando pelo conjugado, $\dfrac{(x^2+1)-(x^2+3)}{\sqrt{x^2+1}+\sqrt{x^2+3}}=\dfrac{-2}{\sqrt{x^2+1}+\sqrt{x^2+3}}\to0$.</li><li><b>19.6</b> $\dfrac\infty\infty$: $\dfrac x{3\ln x}=\dfrac13\cdot\dfrac x{\ln x}\to+\infty$ (pois $\dfrac{\ln x}x\to0^+$).</li></ul>
+<p><b>20.1</b> $+\infty$.</p>
+<ul><li><b>20.2</b> $\lim\dfrac{-x^5}{x^5}=-1$.</li><li><b>20.3</b> $\dfrac{(x-2)(x-3)}{(x-3)(x+3)}=\dfrac{x-2}{x+3}\to\dfrac16$.</li><li><b>20.4</b> $\dfrac1{0^+}=+\infty$ em $2^+$ e $\dfrac1{0^-}=-\infty$ em $2^-$: o limite não existe.</li><li><b>20.5</b> $\dfrac{4x}{2^x}\to0$ (a exponencial domina).</li><li><b>20.6</b> $\dfrac1{\sqrt x+2}\to\dfrac14$.</li></ul>
+<p><b>21.1</b> $\dfrac{e}{0^+}=+\infty$.</p>
+<ul><li><b>21.2</b> $+\infty$ pela direita e $-\infty$ pela esquerda: não existe.</li><li><b>21.3</b> $\lim\dfrac{e^x}{x-1}=\lim\dfrac{e^x}x\cdot\dfrac x{x-1}=+\infty\times1=+\infty$.</li><li><b>21.4</b> $0$.</li><li><b>21.5</b> $x\to0^+$ (domínio): $\ln(3x)\to-\infty$ e $x\to0^+$, logo $-\infty$.</li><li><b>21.6</b> $\dfrac{e^{x+1}-e}x=e\cdot\dfrac{e^x-1}x\to e\times1=e$.</li><li><b>21.7</b> Com $y=\dfrac1x\to+\infty$: $x^2e^{1/x}=\dfrac{e^y}{y^2}\to+\infty$.</li><li><b>21.8</b> Igual a 21.6: $e$.</li><li><b>21.9</b> $\dfrac{1-e^x}{3x}=-\dfrac13\cdot\dfrac{e^x-1}x\to-\dfrac13$.</li></ul>
+<p><b>22.</b> Para $f$: $D_f=\mathbb R\setminus\{1\}$; como $f(x)=\dfrac{3(x-1)(x+1)}{x-1}=3x+3$ para $x\neq1$ e $\lim\limits_{x\to1}f(x)=6$, não há assímptotas verticais; o gráfico é a recta $y=3x+3$ (com um ponto em falta), que é a assímptota não vertical.</p>
+<ul><li>Para $g$: $D_g=\mathbb R\setminus\{-1,1\}$. Verticais: $x=-1$ e $x=1$ (os limites laterais são infinitos). Não verticais: $\lim\limits_{x\to\pm\infty}g(x)=0$, logo $y=0$.</li><li>Para $h$: $D_h=]0,e[\cup]e,+\infty[$. Vertical: $x=e$, pois $\lim\limits_{x\to e^+}h=-\infty$ e $\lim\limits_{x\to e^-}h=+\infty$. Não vertical: $\lim\limits_{x\to+\infty}h(x)=0$, logo $y=0$ (em $+\infty$).</li><li>Para $j$: $D_j=]-\infty,-2]\cup[2,+\infty[$. Não há assímptotas verticais. Em $+\infty$: $m=2+1=3$ e $b=\lim\left(\sqrt{x^2-4}-x\right)=\lim\dfrac{-4}{\sqrt{x^2-4}+x}=0$, logo $y=3x$. Em $-\infty$: $m=2-1=1$ e $b=\lim\left(x+\sqrt{x^2-4}\right)=\lim\dfrac4{x-\sqrt{x^2-4}}=0$, logo $y=x$.</li></ul>
+<p><b>23.</b> $\lim\limits_{x\to\pm\infty}\left[f(x)-(3x-2)\right]=\lim\dfrac1{x-5}=0$, logo $y=3x-2$ é assímptota em $+\infty$ e em $-\infty$.</p>
+<p><b>23.1</b> Sim: $D_f=\mathbb R\setminus\{5\}$ e $\lim\limits_{x\to5^+}f(x)=+\infty$, logo $x=5$ é assímptota vertical.</p>
+</div></article><article class="lesson"><h3><a href="18.html">Lição 18 · Teorema de Bolzano-Cauchy</a></h3><div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>24.</b> Observe a representação gráfica da função $f$. Indique o domínio, contradomínio e pontos de descontinuidade da função.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:364px" src="../../img/12-fun/12-fun-f060.webp" alt="Gráfico da função f do exercício 24"></div><figcaption>Gráfico da função f do exercício 24</figcaption></figure>
+<p class="q"><b>25.</b> Esboce o gráfico de uma função $f$ que verifique as condições:</p>
+<p>25.1 $D_f=]-\infty;3[\cup]5;+\infty[$; contínua no intervalo $]-\infty;3[$, $\lim\limits_{x\to10}f(x)=3$; $f(10)=-2$;</p>
+<p>25.2 $D_f=\mathbb R\setminus\{4\}$; contínua em $\mathbb R\setminus\{-4;4\}$.</p>
+<p class="q"><b>26.</b> Estude, quanto à continuidade, cada uma das funções nos pontos indicados:</p>
+<p>26.1 $f(x)=2x^3-x+3$; para $x=-2$ e $x=10$</p>
+<p>26.2 $f(x)=\dfrac{x^2-4}{x-4}$, para $x=0$ e $x=2$</p>
+<p>26.3 $f(x)=\begin{cases}x+1&amp;\text{se }x&lt;2\\\dfrac x2&amp;\text{se }x\ge2\end{cases}$, para $x=-2$</p>
+<p>26.4 $f(x)=\begin{cases}3x+1&amp;\text{se }x\le0\\\dfrac{\sqrt x}x&amp;\text{se }x&gt;0\end{cases}$, para $x=0$</p>
+<p>26.5 $f(x)=\begin{cases}\dfrac{x-1}{\sqrt{x-1}}&amp;\text{se }1&lt;x\le2\\0&amp;\text{se }x\le1\\-x+1&amp;\text{se }x&gt;2\end{cases}$, para $x=1$ e $x=2$</p>
+<p>26.6 $f(x)=\begin{cases}\dfrac{x^2-3x+2}{x-1}&amp;\text{se }x\ne1\\-1&amp;\text{se }x=1\end{cases}$, para $x=1$</p>
+<p>26.7 $f(x)=\begin{cases}|x+6|&amp;\text{se }x\ne-6\\-1&amp;\text{se }x=-6\end{cases}$, para $x=-6$ e $x=-4$</p>
+<p>26.8 $f(x)=\begin{cases}x\ln(x)&amp;\text{se }x&gt;0\\xe^x&amp;\text{se }x\le0\end{cases}$, para $x=0$</p>
+<p class="q"><b>27.</b> Determine $k$ de modo que a função $f$ seja contínua em $\mathbb R$: $f(x)=\begin{cases}kx^2+k&amp;\text{se }x\ge2\\\dfrac{x^2+5x-k}{x-3}&amp;\text{se }x&lt;2\end{cases}$</p>
+<p class="q"><b>28.</b> Seja $h$ uma função contínua, de domínio $\mathbb R$. Qual dos seguintes conjuntos não pode ser o contradomínio de $h$? (A) $\mathbb R$ (B) $\mathbb R\setminus\{0\}$ (C) $\mathbb R^-$ (D) $]0,1[$</p>
+<p class="q"><b>29.</b> Na figura está parte da representação gráfica da função $g$, polinomial do terceiro grau. A função $g$ admite máximo relativo igual a 3 para $x=-1$ e admite mínimo relativo igual a $-2$ para $x=1$. Qual é o conjunto dos valores de $b$ para os quais a equação $g(x)=b$ tem três soluções distintas? (A) $]-\infty,3[$ (B) $]-2,+\infty[$ (C) $]-2,3[$ (D) $[-2,3]$</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:205px" src="../../img/12-fun/12-fun-f061.webp" alt="Gráfico da função polinomial g do exercício 29"></div><figcaption>Gráfico da função polinomial g do exercício 29</figcaption></figure>
+<p class="q"><b>30.</b> De uma função $f$, de domínio $[-4,5]$ e contínua em todo o seu domínio, sabe-se que: $f(-4)=6$; $f(2)=-1$; $f(5)=1$; $f$ é estritamente decrescente no intervalo $[-4,2]$; $f$ é estritamente crescente no intervalo $[2,5]$. Quantas soluções tem a equação $f(x)=0$?</p>
+<p class="q"><b>31.</b> Seja $f$ uma função de domínio $\mathbb R$, contradomínio $]1,4[$, contínua e estritamente crescente. Qual das afirmações seguintes é verdadeira relativamente à equação $f(x)=2$? (A) Não tem solução (B) Tem mais de duas soluções (C) Tem 1 única solução (D) Tem exactamente 2 soluções</p>
+<p class="q"><b>32.</b> Mostre, aplicando o teorema de Bolzano, que a equação $x^4-2x-1=0$ tem pelo menos um zero no intervalo $[-1,0]$.</p>
+<p class="q"><b>33.</b> Considere a função real de variável real $f$ definida graficamente (imagem 1). Qual das seguintes afirmações é verdadeira?</p>
+<p>(A) $\lim\limits_{x\to0}f(x)=-\infty$ e $\lim\limits_{x\to-\infty}f(x)=0$ (B) $\lim\limits_{x\to-\infty}f(x)=0$ e $\lim\limits_{x\to+\infty}[f(x)+x]=0$ (C) $\lim\limits_{x\to-\infty}f(x)=0$ e $\lim\limits_{x\to+\infty}[f(x)+x]=+\infty$ (D) $\lim\limits_{x\to-\infty}f(x)=0$ e $\lim\limits_{x\to+\infty}[f(x)-x]=0$</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:251px" src="../../img/12-fun/12-fun-f062.webp" alt="Gráfico da função f do exercício 33"></div><figcaption>Gráfico da função f do exercício 33</figcaption></figure>
+<p class="q"><b>34.</b> Na figura está parte do gráfico de uma função $f$, polinomial do terceiro grau. 2 é um máximo relativo da função $f$. Seja $g$ a função, de domínio $\mathbb R$, definida por $g(x)=f(x)-2$. Quantos são os zeros da função $g$? (A) 1 (B) 2 (C) 3 (D) 4</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:232px" src="../../img/12-fun/12-fun-f063.webp" alt="Gráfico da função f do exercício 34"></div><figcaption>Gráfico da função f do exercício 34</figcaption></figure>
+<p class="q"><b>35.</b> De uma função $f$, contínua em $\mathbb R$, sabe-se que: $\lim\limits_{x\to-4}f(x)=2$; $y=-3$ é a equação da assímptota horizontal (bilateral). Então, (A) $f$ tem um, e um só zero (B) $f$ não tem zeros (C) $f$ tem pelo menos 2 zeros (D) $f$ tem mais de 3 zeros. Sugestão: faz um esboço do gráfico.</p>
+<p class="q"><b>36.</b> De uma função $g$, contínua em $\mathbb R$, sabe-se que: 1 é zero de $g$; $g(3)&gt;0$. Prove que a equação $g(x)=\dfrac{g(3)}2$ tem, pelo menos, uma solução no intervalo $]1,3[$.</p>
+<p class="q"><b>37.</b> De duas funções, $f$ e $g$, sabe-se que: o gráfico de $f$ é uma recta, cuja ordenada na origem é igual a 2; o gráfico de $g$ é uma hipérbole. Nas figuras estão representadas parte dessa recta e parte dessa hipérbole. A equação $x=1$ é assímptota do gráfico de $g$. Indique o valor de $\lim\limits_{x\to1^+}\dfrac{f(x)}{g(x)}$: (A) 0 (B) 2 (C) $-\infty$ (D) $+\infty$</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:465px" src="../../img/12-fun/12-fun-f064.webp" alt="Gráficos da recta f e da hipérbole g"></div><figcaption>Gráficos da recta f e da hipérbole g</figcaption></figure>
+<p class="q"><b>38.</b> Seja $k(x)=\dfrac{x^2+4}{2x}$ uma função.</p>
+<p>a. Indique o domínio de $k$.</p>
+<p>b. A função tem zeros? Se sim, qual(ais)?</p>
+<p>c. Através do cálculo de limites, indique as equações das assímptotas do gráfico da função em causa.</p>
+<p class="q"><b>39.</b> No referencial da figura está representada uma função $f$. As rectas $r$, $s$ e $t$ são assímptotas do gráfico.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:294px" src="../../img/12-fun/12-fun-f065.webp" alt="Gráfico da função f com as assímptotas r, s e t"></div><figcaption>Gráfico da função f com as assímptotas r, s e t</figcaption></figure>
+<p>a. Por observação do gráfico, indique o valor dos seguintes limites: $\lim\limits_{x\to-2^+}f(x)$; $\lim\limits_{x\to-\infty}f(x)$; $\lim\limits_{x\to+\infty}\dfrac{f(x)}x$; $\lim\limits_{x\to+\infty}\left(f(x)-\dfrac32x+6\right)$</p>
+<p>b. Determine as coordenadas do ponto de intersecção das rectas $r$ e $t$.</p>
+<p class="q"><b>40.</b> A função real de variável real definida por $f(x)=\begin{cases}\ln(x+e)&amp;\text{se }x\ge k\\e^{-x}&amp;\text{se }x&lt;k\end{cases}$ é contínua em $x=k$ se: (A) $k=-e$ (B) $k=1$ (C) $k=0$ (D) $k=e$</p>
+<p class="q"><b>41.</b> Seja $f$ a função real de variável real, de domínio $\mathbb R$ definida por: $f(x)=\begin{cases}k+e^{2x}&amp;\text{se }x\le1\\2\ln x+2e^2&amp;\text{se }x&gt;1\end{cases}$. Para que seja possível aplicar o Teorema de Bolzano em $]-1,3[$ o valor de $k$ é: (A) $e^2$ (B) $-e^2$ (C) $2e^2$ (D) $-2e^2$</p>
+<p class="q"><b>42.</b> Admite que a temperatura, em graus celsius, de um café servido num determinado local $t$ minutos após ter sido colocado no chávena, é dado por: $f(t)=20+50e^{-0{,}04t}$, $t\in[0,+\infty[$ ($e$, número de Neper)</p>
+<p>a. Determina a temperatura do café no momento em que foi colocado na chávena.</p>
+<p>b. Com o decorrer do tempo, o café tende a igualar a temperatura ambiente. Indica, justificando, a temperatura ambiente.</p>
+<p>c. Quanto tempo decorre entre o momento em que o café é colocado na chávena e o instante em que atinge os 65 ºC?</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>24.</b> Seja $a&lt;0$ a abcissa da recta tracejada à esquerda (assímptota vertical).</p>
+<ul><li>$D_f=]a,1]\cup[2,4[\cup]4,+\infty[$.</li><li>Valores: em $]a,0[$ a curva toma $]3,+\infty[$; $f(0)=0$; em $]0,1[$ toma $]0,1[$; $f(1)=f(2)=2$; em $]2,4[$ vale $1$; depois de $4$ a recta sobe a partir de $1$. Logo $D'_f=[0,+\infty[$.</li><li>Descontinuidades: em $x=0$ (limite à esquerda $3$ e à direita $0$, valor $0$), em $x=1$ (limite $1$, mas $f(1)=2$) e em $x=2$ (limite à direita $1$, mas $f(2)=2$). Em $x=4$ a função não está definida.</li></ul>
+<p><b>25.1</b> Desenhe o gráfico só para $x&lt;3$ (contínuo) e para $x&gt;5$; em $x=10$ marque um ponto cheio em $(10,-2)$ e um ponto vazio em $(10,3)$, com o gráfico a aproximar-se de $3$ quando $x\to10$.</p>
+<ul><li><b>25.2</b> Gráfico contínuo em todo o $\mathbb R$ excepto em $x=-4$, onde há um salto (ou um ponto isolado), e sem ponto algum com $x=4$ (por exemplo, com uma assímptota vertical $x=4$).</li></ul>
+<p><b>26.1</b> Polinomial, contínua em $\mathbb R$: contínua em $-2$ e em $10$.</p>
+<ul><li><b>26.2</b> Racional, contínua no seu domínio $\mathbb R\setminus\{4\}$: contínua em $0$ e em $2$.</li><li><b>26.3</b> $-2&lt;2$ e $x+1$ é polinomial: contínua em $-2$.</li><li><b>26.4</b> $f(0)=1$; $\lim\limits_{x\to0^-}f=1$; $\lim\limits_{x\to0^+}\dfrac1{\sqrt x}=+\infty$. Não é contínua em $0$.</li><li><b>26.5</b> Em $x=1$: $f(1)=0$, $\lim\limits_{x\to1^-}f=0$ e $\lim\limits_{x\to1^+}\sqrt{x-1}=0$: contínua. Em $x=2$: $f(2)=\sqrt1=1$, $\lim\limits_{x\to2^-}f=1$ e $\lim\limits_{x\to2^+}(-x+1)=-1$: não é contínua.</li><li><b>26.6</b> $\dfrac{x^2-3x+2}{x-1}=x-2\to-1=f(1)$: contínua.</li><li><b>26.7</b> Em $-6$: $\lim|x+6|=0\neq f(-6)=-1$: não é contínua. Em $-4$: $|x+6|$ é contínua: contínua.</li><li><b>26.8</b> $f(0)=0$, $\lim\limits_{x\to0^-}xe^x=0$ e $\lim\limits_{x\to0^+}x\ln x=0$: contínua.</li></ul>
+<p><b>27.</b> Em $x=2$: $f(2)=4k+k=5k$ e $\lim\limits_{x\to2^-}\dfrac{x^2+5x-k}{x-3}=\dfrac{14-k}{-1}=k-14$. Continuidade: $5k=k-14\iff k=-\dfrac72$.</p>
+<p><b>28.</b> Uma função contínua em $\mathbb R$ tem como contradomínio um intervalo. $\mathbb R\setminus\{0\}$ não é um intervalo. Resposta: <b>(B)</b>.</p>
+<p><b>29.</b> Entre o mínimo $-2$ e o máximo $3$ a recta $y=b$ corta o gráfico em três pontos. Resposta: <b>(C)</b> $]-2,3[$.</p>
+<p><b>30.</b> Em $[-4,2]$: $f$ é contínua, estritamente decrescente, $f(-4)=6&gt;0$ e $f(2)=-1&lt;0$: exactamente um zero. Em $[2,5]$: contínua, estritamente crescente, $f(2)=-1&lt;0$ e $f(5)=1&gt;0$: exactamente um zero. Logo a equação tem <b>2 soluções</b>.</p>
+<p><b>31.</b> $2\in]1,4[$ pertence ao contradomínio e $f$ é injectiva (estritamente crescente). Resposta: <b>(C)</b>.</p>
+<p><b>32.</b> $f(x)=x^4-2x-1$ é contínua em $[-1,0]$. $f(-1)=1+2-1=2&gt;0$ e $f(0)=-1&lt;0$. Como $f(-1)\times f(0)&lt;0$, pelo teorema de Bolzano existe $c\in]-1,0[$ com $f(c)=0$.</p>
+<p><b>33.</b> O gráfico tem $\lim\limits_{x\to-\infty}f(x)=0$ e a recta $y=-x$ é assímptota em $+\infty$, isto é, $\lim\limits_{x\to+\infty}[f(x)+x]=0$. Em $0$ só o limite à direita é $-\infty$ (à esquerda tende para $0$), pelo que (A) é falsa; (C) e (D) são falsas. Resposta: <b>(B)</b>.</p>
+<p><b>34.</b> $g(x)=0\iff f(x)=2$. A recta $y=2$ é tangente ao gráfico no máximo $x=4$ (uma solução) e corta o ramo da esquerda uma vez (pois $f\to+\infty$ quando $x\to-\infty$). Há <b>2 zeros</b>: <b>(B)</b>.</p>
+<p><b>35.</b> $f(-4)=2&gt;0$ (contínua) e $\lim\limits_{x\to\pm\infty}f(x)=-3&lt;0$: há valores negativos tanto à esquerda como à direita de $-4$. Por Bolzano há pelo menos um zero em $]-\infty,-4[$ e outro em $]-4,+\infty[$. Resposta: <b>(C)</b>.</p>
+<p><b>36.</b> Seja $h(x)=g(x)-\dfrac{g(3)}2$, contínua em $[1,3]$. $h(1)=0-\dfrac{g(3)}2&lt;0$ e $h(3)=g(3)-\dfrac{g(3)}2=\dfrac{g(3)}2&gt;0$. Por Bolzano, existe $c\in]1,3[$ com $h(c)=0$, isto é, $g(c)=\dfrac{g(3)}2$.</p>
+<p><b>37.</b> Para $x\to1^+$ o ramo da hipérbole tende para $-\infty$: $g(x)\to-\infty$; e $f(x)\to f(1)&gt;0$ (recta crescente com ordenada na origem $2$). Assim $\dfrac{f(x)}{g(x)}\to\dfrac{\text{positivo}}{-\infty}=0$. Resposta: <b>(A)</b>.</p>
+<p><b>38.a</b> $D_k=\mathbb R\setminus\{0\}$.</p>
+<ul><li><b>b</b> $k(x)=0\iff x^2+4=0$: impossível. Não tem zeros.</li><li><b>c</b> $\lim\limits_{x\to0^+}k=+\infty$ e $\lim\limits_{x\to0^-}k=-\infty$: assímptota vertical $x=0$. Em $\pm\infty$: $m=\lim\dfrac{x^2+4}{2x^2}=\dfrac12$ e $b=\lim\left(\dfrac{x^2+4}{2x}-\dfrac x2\right)=\lim\dfrac2x=0$: assímptota $y=\dfrac x2$.</li></ul>
+<p><b>39.a</b> Do gráfico: $\lim\limits_{x\to-2^+}f(x)=-\infty$; $\lim\limits_{x\to-\infty}f(x)=3$; $\lim\limits_{x\to+\infty}\dfrac{f(x)}x=\dfrac32$ (declive de $r$); $\lim\limits_{x\to+\infty}\left(f(x)-\dfrac32x+6\right)=0$.</p>
+<ul><li><b>b</b> $r:\ y=\dfrac32x-6$ e $t:\ x=-2$. Então $y=\dfrac32(-2)-6=-9$. Ponto $(-2,-9)$.</li></ul>
+<p><b>40.</b> Em $x=k$: $f(k)=\ln(k+e)$ e $\lim\limits_{x\to k^-}f=e^{-k}$. Com $k=0$: $\ln e=1=e^0$. Resposta: <b>(C)</b>.</p>
+<p><b>41.</b> A continuidade em $x=1$ é necessária: $k+e^2=2\ln1+2e^2=2e^2\iff k=e^2$. Resposta: <b>(A)</b>. (Com este $k$ tem-se $f(-1)&gt;0$ e $f(3)&gt;0$: o teorema serve para garantir continuidade, mas não garante zero em $]-1,3[$.)</p>
+<p><b>42.a</b> $f(0)=20+50=70$ ºC.</p>
+<ul><li><b>b</b> $\lim\limits_{t\to+\infty}f(t)=20+50\times0=20$: a temperatura ambiente é $20$ ºC.</li><li><b>c</b> $20+50e^{-0{,}04t}=65\iff e^{-0{,}04t}=0{,}9\iff t=\dfrac{\ln0{,}9}{-0{,}04}\approx2{,}63$ min (cerca de 2 min 38 s).</li></ul>
+</div></article><article class="lesson"><h3><a href="20.html">Lição 20 · Taxa de variação instantânea. Derivada de uma função num ponto</a></h3><div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>43.</b> No referencial da figura está representada uma função $g$ de domínio $\mathbb R$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:333px" src="../../img/12-fun/12-fun-f068.webp" alt="Gráfico da função g do exercício 43"></div><figcaption>Gráfico da função g do exercício 43</figcaption></figure>
+<p>43.1 Calcule a variação da função $g$ no intervalo $[1,3]$.</p>
+<p>43.2 Calcule a t.m.v. da função no intervalo: a) $[0,3]$ b) $\left[-\dfrac32,1\right]$ c) $[1,3]$</p>
+<p>43.3 Calcule $g(-10)$, sabendo que a variação da função no intervalo $[-10,0]$ é 6.</p>
+<p class="q"><b>44.</b> Faça uma representação gráfica de uma função $f$ de domínio $[1,4]$, sabendo que:</p>
+<p>44.1 $f$ é monótona e t.m.v.$_{[1,4]}=2$</p>
+<p>44.2 $f$ não é monótona e t.m.v.$_{[1,4]}=2$</p>
+<p>44.3 $f$ não é monótona e t.m.v.$_{[1,4]}=-2$</p>
+<p class="q"><b>45.</b> Seja $f(x)=x^2$.</p>
+<p>45.1 Calcule $f'(-1)$ e interprete geometricamente o valor obtido</p>
+<p>45.2 Escreva a equação reduzida da recta tangente ao gráfico de $f$ no ponto de abcissa $-1$.</p>
+<p class="q"><b>46.</b> Um projéctil é lançado verticalmente de baixo para cima. Admita que a altitude $h$ (em metros), $t$ segundos após o lançamento, é dada pela função: $h(t)=220t-5t^2$. Determine a velocidade (em metros por segundo) do projéctil, 10 segundos após o lançamento.</p>
+<p class="q"><b>47.</b> Em relação a uma função $j$ sabe-se que: é par; $j(1)=0$ e $j'(1)=5$; a recta $y=-x+2$ é tangente ao seu gráfico no ponto de abcissa 3.</p>
+<p>47.1 Determine: a) $j(3)$ b) $j'(3)$ c) $j'(-3)$</p>
+<p>47.2 Escreva uma equação da recta tangente ao gráfico da função $j$ no ponto de abcissa 1.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>43.1</b> Variação em $[1,3]$: $g(3)-g(1)=\dfrac72-5=-\dfrac32$.</p>
+<p><b>43.2</b> Pelo gráfico: $g(-3)=5$, $g(0)=2$, $g(1)=5$, $g(3)=\dfrac72$.</p>
+<ul><li><b>a)</b> $\text{t.m.v.}_{[0,3]}=\dfrac{\frac72-2}3=\dfrac12$.</li><li><b>b)</b> No gráfico só está marcada a imagem em $x=-3$ (não em $-\frac32$), pelo que o intervalo pretendido é, provavelmente, $[-3,1]$: $\dfrac{5-5}{1-(-3)}=0$.</li><li><b>c)</b> $\text{t.m.v.}_{[1,3]}=\dfrac{-\frac32}2=-\dfrac34$.</li></ul>
+<p><b>43.3</b> $g(0)-g(-10)=6\iff2-g(-10)=6\iff g(-10)=-4$.</p>
+<p><b>44.1</b> Por exemplo, o segmento de recta de $(1,0)$ a $(4,6)$: crescente (logo monótona) e $\dfrac{6-0}{3}=2$.</p>
+<ul><li><b>44.2</b> Por exemplo, uma função que sobe de $(1,0)$ até $(2,5)$ e depois desce até $(4,6)$... não é monótona, se a variação total for $f(4)-f(1)=6$: p. ex. $f(1)=0$, $f(2)=8$, $f(4)=6$.</li><li><b>44.3</b> Por exemplo, $f(1)=6$, $f(2)=-2$, $f(3)=1$ e $f(4)=0$: não é monótona e $\dfrac{0-6}3=-2$.</li></ul>
+<p><b>45.1</b> $f'(x)=2x$, logo $f'(-1)=-2$. É o declive da recta tangente ao gráfico de $f$ no ponto $(-1,1)$.</p>
+<ul><li><b>45.2</b> $y-1=-2(x+1)\iff y=-2x-1$.</li></ul>
+<p><b>46.</b> $h'(t)=220-10t$ e $h'(10)=220-100=120$ m/s.</p>
+<p><b>47.1</b> A recta $y=-x+2$ é tangente em $x=3$: $j(3)=-3+2=-1$ e $j'(3)=-1$ (declive). Como $j$ é par, $j'$ é ímpar: $j'(-3)=-j'(3)=1$.</p>
+<ul><li><b>47.2</b> $y-0=5(x-1)\iff y=5x-5$.</li></ul>
+</div></article><article class="lesson"><h3><a href="21.html">Lição 21 · Derivadas laterais. Pontos nos quais a função não é derivável</a></h3><div class="box ex"><b class="t">Exercício</b>
+<p class="q"><b>48.</b> Considere as funções reais de variável real definidas por: $f(x)=|x|$ e $g(x)=\begin{cases}x^2&amp;\text{se }x\le1\\2x-1&amp;\text{se }x&gt;1\end{cases}$</p>
+<p>48.1 Represente graficamente cada função.</p>
+<p>48.2 Determine $f'(3)$ e $g'(0)$ usando a definição de derivada num ponto.</p>
+<p>48.3 Estude a existência de $f'(0)$ e $g'(1)$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>48.1</b> $f(x)=|x|$ é a recta $y=-x$ para $x&lt;0$ e $y=x$ para $x\ge0$ (um «V» com vértice na origem). $g$ é a parábola $y=x^2$ até $x=1$ (ponto $(1,1)$) e continua com a recta $y=2x-1$ para $x&gt;1$.</p>
+<p><b>48.2</b> $f'(3)=\lim\limits_{h\to0}\dfrac{|3+h|-3}h=\lim\dfrac h h=1$.</p>
+<ul><li>$g'(0)=\lim\limits_{h\to0}\dfrac{h^2-0}h=\lim h=0$.</li></ul>
+<p><b>48.3</b> $f'(0^-)=\lim\limits_{h\to0^-}\dfrac{|h|}h=-1$ e $f'(0^+)=1$: <b>não existe</b> $f'(0)$.</p>
+<ul><li>$g(1)=1$. $g'(1^-)=\lim\limits_{h\to0^-}\dfrac{(1+h)^2-1}h=\lim(2+h)=2$ e $g'(1^+)=\lim\limits_{h\to0^+}\dfrac{2(1+h)-1-1}h=2$. Como são iguais, $g'(1)=2$ <b>existe</b>.</li></ul>
+</div></article><article class="lesson"><h3><a href="22.html">Lição 22 · Derivabilidade e continuidade</a></h3><div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>49.</b> Considere as funções contínuas em $\mathbb R$, definidas por: $f(x)=|x-3|$; $g(x)=\sqrt{|x|}$; $h(x)=\sqrt{x^2}$. Serão as funções deriváveis em todos os pontos do seu domínio?</p>
+<p class="q"><b>50.</b> Considere a função real de variável real definida por: $f(x)=|x|+1$. Mostre que $f$ é contínua em $x=0$ e, no entanto, não é derivável neste ponto.</p>
+<p class="q"><b>51.</b> Estude a continuidade e a derivabilidade da função $f$ definida, em $\mathbb R_0^+$, por: $f(x)=\sqrt x+1$ para $x=0$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>49.</b> Não.</p>
+<ul><li>$f(x)=|x-3|$: não é derivável em $x=3$ (derivadas laterais $-1$ e $1$).</li><li>$g(x)=\sqrt{|x|}$: em $x=0$, $\dfrac{g(h)-g(0)}h=\dfrac{\sqrt{|h|}}h$ tende para $+\infty$ à direita e para $-\infty$ à esquerda; não é derivável em $0$ (ponto de inflexão vertical, tangente vertical).</li><li>$h(x)=\sqrt{x^2}=|x|$: não é derivável em $x=0$.</li></ul>
+<p><b>50.</b> $f(0)=1$ e $\lim\limits_{x\to0}(|x|+1)=1$, logo é contínua em $0$. Mas $\dfrac{f(h)-f(0)}h=\dfrac{|h|}h$ tem limites laterais $-1$ e $1$: não é derivável em $0$.</p>
+<p><b>51.</b> Continuidade em $0$ (pela direita, pois $D=\mathbb R_0^+$): $\lim\limits_{x\to0^+}(\sqrt x+1)=1=f(0)$, contínua. Derivabilidade: $\lim\limits_{h\to0^+}\dfrac{\sqrt h}h=\lim\dfrac1{\sqrt h}=+\infty$: não é derivável em $0$ (a tangente é vertical).</p>
+</div></article><article class="lesson"><h3><a href="23.html">Lição 23 · Função derivada</a></h3><div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>52.</b> Dada a função real de variável real: $f(x)=-2x+3$</p>
+<p>52.1 Calcule $f'(x_0)$, sendo $x_0$ um número real qualquer.</p>
+<p>52.2 Caracterize a função $f'$ derivada de $f$.</p>
+<p class="q"><b>53.</b> No referencial da figura está representada uma função $f$ de domínio $[-3,5]$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:294px" src="../../img/12-fun/12-fun-f073.webp" alt="Gráfico da função f do exercício 53"></div><figcaption>Gráfico da função f do exercício 53</figcaption></figure>
+<p>Por observação do gráfico, indique o domínio da função $f'$, função derivada de $f$.</p>
+<p class="q"><b>54.</b> Caracterize a função derivada da função $f$ definida por:</p>
+<p>54.1 $f(x)=\dfrac1{x^2}$ 54.2 $f(x)=|2-x|$ 54.3 $f(x)=\begin{cases}x^2&amp;\text{se }x\le1\\2x-1&amp;\text{se }x&gt;1\end{cases}$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>52.1</b> $f'(x_0)=\lim\limits_{h\to0}\dfrac{-2(x_0+h)+3-(-2x_0+3)}h=\lim\dfrac{-2h}h=-2$.</p>
+<ul><li><b>52.2</b> $f'(x)=-2$: função constante de domínio $\mathbb R$.</li></ul>
+<p><b>53.</b> $f$ não é derivável em $x=-1$ (bico), em $x=3$ (não é contínua) e nos extremos do domínio $x=-3$ e $x=5$. $D_{f'}=]-3,-1[\ \cup\ ]-1,3[\ \cup\ ]3,5[$.</p>
+<p><b>54.1</b> $f(x)=x^{-2}$, $f'(x)=-\dfrac2{x^3}$, $D_{f'}=\mathbb R\setminus\{0\}$.</p>
+<ul><li><b>54.2</b> $|2-x|=\begin{cases}2-x&amp;x\le2\\x-2&amp;x&gt;2\end{cases}$; $f'(x)=-1$ se $x&lt;2$ e $f'(x)=1$ se $x&gt;2$; não existe em $2$. $D_{f'}=\mathbb R\setminus\{2\}$.</li><li><b>54.3</b> $f'(x)=2x$ se $x&lt;1$ e $f'(x)=2$ se $x&gt;1$; em $1$: $f'(1^-)=2=f'(1^+)$ (e $f$ é contínua em $1$), logo $f'(1)=2$. Assim $f'(x)=\begin{cases}2x&amp;x\le1\\2&amp;x&gt;1\end{cases}$, com $D_{f'}=\mathbb R$.</li></ul>
+</div></article><article class="lesson"><h3><a href="24.html">Lição 24 · Derivada de algumas funções</a></h3><div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>55.</b> Para cada uma das funções, reais de variável real, seguintes indique a função derivada.</p>
+<p>55.1 $a(x)=-3$ 55.2 $b(x)=4x-3$ 55.3 $c(x)=2\sqrt2$ 55.4 $d(x)=\dfrac x2+1$ 55.5 $e(x)=1-2x$ 55.6 $f(x)=-x+3$ 55.7 $g(x)=-2x^2-3x+7$ 55.8 $h(x)=8+\dfrac{x^2}2$ 55.9 $i(x)=x-x^2$</p>
+<p class="q"><b>56.</b> Considere a função $f$ representada graficamente por:</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:209px" src="../../img/12-fun/12-fun-f075.webp" alt="Gráfico da função f do exercício 56"></div><figcaption>Gráfico da função f do exercício 56</figcaption></figure>
+<p>Represente graficamente a função derivada de $f$.</p>
+<p class="q"><b>57.</b> Seja $g$ a função definida por: $g(x)=x^2+4x$.</p>
+<p>57.1 Utilizando a definição de derivada num ponto prove que $g'(x)=2x+4$.</p>
+<p>57.2 Determine a equação reduzida da recta tangente ao gráfico de $g$: a) no ponto de abcissa 1. b) paralela ao eixo das abcissas.</p>
+<p class="q"><b>58.</b> No referencial da figura estão representadas duas funções. A função $f$ e a sua derivada, a função $f'$. O ponto A pertence ao gráfico de $f'$, tem ordenada 4 e a abcissa é igual à abcissa do ponto B que pertence ao gráfico de $f$. Determine as coordenadas do ponto B, sabendo que $f(x)=x^2-2x$</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:194px" src="../../img/12-fun/12-fun-f076.webp" alt="Gráficos de f e f′ com os pontos A e B"></div><figcaption>Gráficos de f e f′ com os pontos A e B</figcaption></figure>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>55.</b> $a'(x)=0$.</p>
+<ul><li>$b'(x)=4$.</li><li>$c'(x)=0$.</li><li>$d'(x)=\dfrac12$.</li><li>$e'(x)=-2$.</li><li>$f'(x)=-1$.</li><li>$g'(x)=-4x-3$.</li><li>$h'(x)=x$.</li><li>$i'(x)=1-2x$.</li></ul>
+<p><b>56.</b> O gráfico de $f$ são segmentos de recta: declive $1$ para $x&lt;-1$, horizontal em $]-1,1[$ e declive $1$ para $1&lt;x&lt;3$. Logo $f'(x)=1$ se $x&lt;-1$, $f'(x)=0$ se $-1&lt;x&lt;1$ e $f'(x)=1$ se $x&gt;1$ (sem valor em $x=-1$ e $x=1$). O gráfico de $f'$ é formado por: semirrecta horizontal à altura $1$ (até $-1$), segmento sobre o eixo $Ox$ (entre $-1$ e $1$) e horizontal à altura $1$ (depois de $1$), com «pontos vazios» em $x=\pm1$.</p>
+<p><b>57.1</b> $g'(x)=\lim\limits_{h\to0}\dfrac{(x+h)^2+4(x+h)-x^2-4x}h=\lim\dfrac{2xh+h^2+4h}h=\lim(2x+h+4)=2x+4$.</p>
+<ul><li><b>57.2</b> a) $g(1)=5$ e $g'(1)=6$: $y-5=6(x-1)\iff y=6x-1$.</li><li>b) Tangente paralela ao eixo das abcissas: $g'(x)=0\iff x=-2$; $g(-2)=4-8=-4$. Equação: $y=-4$.</li></ul>
+<p><b>58.</b> $f'(x)=2x-2$. O ponto $A$ tem ordenada $4$: $2x-2=4\iff x=3$. $B$ tem abcissa $3$ e $f(3)=9-6=3$. $B(3,3)$.</p>
+</div></article><article class="lesson"><h3><a href="25.html">Lição 25 · Regras de derivação</a></h3><div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>59.</b> Determine a expressão da função derivada de cada uma das seguintes funções:</p>
+<p>59.1 $a(x)=-2x(3x-1)$ 59.2 $b(x)=4\left(x^3-2x+1\right)$ 59.3 $c(x)=\left(1-x^2\right)\left(x^3-1\right)$ 59.4 $d(x)=\dfrac{x^3}3\left(x^2+2x\right)$ 59.5 $e(x)=x^4$ 59.6 $f(x)=(1-2x)^5$ 59.7 $g(x)=\left(x-2x^2\right)^3$ 59.8 $h(x)=\left(\dfrac x2\right)^3$ 59.9 $i(x)=\sqrt{3x-1}$ 59.10 $j(x)=2x\sqrt{x+1}$ 59.11 $k(x)=\sqrt[3]{x^2+1}$ 59.12 $l(x)=\sqrt[5]{2x-3}$ 59.13 $m(x)=\dfrac3x$ 59.14 $n(x)=-\dfrac x{x-2}$ 59.15 $o(x)=\dfrac{x^2}{x+3}$ 59.16 $p(x)=\dfrac{3x+1}{(x-1)^2}$ 59.17 $q(x)=-\dfrac x{2\sqrt x}$ 59.18 $r(x)=\left(\dfrac{1-x}{2x}\right)^3$</p>
+<p class="q"><b>60.</b> No referencial da figura está parte da representação gráfica de uma função $f$ e a recta $t$ que é tangente ao gráfico de $f$ em dois pontos, um de abcissa 1 e outro de abcissa $a$. Sabe-se que: $y=-\dfrac25x+\dfrac52$ é uma equação da recta $t$. Seja $g$ a função definida por: $g(x)=-2x^2+3x$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:310px" src="../../img/12-fun/12-fun-f077.webp" alt="Gráfico da função f e da recta tangente t"></div><figcaption>Gráfico da função f e da recta tangente t</figcaption></figure>
+<p>60.1 Determine $(g+f)'(1)$.</p>
+<p>60.2 Determine $a$ sabendo que: $(g+f)'(a)=-\dfrac{87}5$.</p>
+<p class="q"><b>61.</b> No referencial da figura está a parte da representação gráfica de uma função $f$ e a recta $t$ que é tangente ao gráfico de $f$ no ponto de abcissa $-1$. Sabe-se que $y=x+3$ é uma equação da recta $t$. Determine $(f\times g)'(-1)$ sabendo que $g(x)=-2x^3$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:264px" src="../../img/12-fun/12-fun-f078.webp" alt="Gráfico da função f e da tangente t em x = −1"></div><figcaption>Gráfico da função f e da tangente t em x = −1</figcaption></figure>
+<p class="q"><b>62.</b> No referencial da figura, as rectas $r$ e $s$ são representadas as gráficas das funções $r$ e $s$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:287px" src="../../img/12-fun/12-fun-f079.webp" alt="Gráficos das rectas r e s"></div><figcaption>Gráficos das rectas r e s</figcaption></figure>
+<p>62.1 Seja $j$ a função definida por $j(x)=2r(x)$. Determine $j'(4)$.</p>
+<p>62.2 Determine $(r\times s)'(0)$.</p>
+<p class="q"><b>63.</b> Na figura está representado um prisma quadrangular regular. Admita que as dimensões estão expressas em centímetros. Atendendo à informação dada na figura, determine a taxa de variação do volume para $x=4$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:163px" src="../../img/12-fun/12-fun-f080.webp" alt="Prisma quadrangular regular de dimensões x, x e 3x"></div><figcaption>Prisma quadrangular regular de dimensões x, x e 3x</figcaption></figure>
+<p class="q"><b>64.</b> Relativamente a uma função $f$, sabe-se que $y=2x+5$ é uma equação da recta tangente ao gráfico de $f$ no ponto de abcissa 3. Seja $g$ definida por $g(x)=(f(x))^4$. Determine $g'(3)$.</p>
+<p class="q"><b>65.</b> Na figura está representada a função $f$. Determine $\left(\dfrac gf\right)'(1)$, sabendo que $g(x)=-3(2-x)^2+3$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:248px" src="../../img/12-fun/12-fun-f081.webp" alt="Gráfico da função f do exercício 65"></div><figcaption>Gráfico da função f do exercício 65</figcaption></figure>
+<p class="q"><b>66.</b> Considere a família de funções reais de variável real de domínio $\mathbb R$, definida por: $f(x)=ax^n$, $a\in\mathbb R$ e $n\in\mathbb N$. Determine $a$ e $n$, sabendo que: $f'(1)=1$ e $f'(3)=9$</p>
+<p class="q"><b>67.</b> Faça um esboço de gráfico de uma função que possa corresponder ao gráfico da função derivada de cada uma das seguintes funções:</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:220px" src="../../img/12-fun/12-fun-f082.webp" alt="67.1"></div><figcaption>67.1</figcaption></figure>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:271px" src="../../img/12-fun/12-fun-f083.webp" alt="67.2"></div><figcaption>67.2</figcaption></figure>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:220px" src="../../img/12-fun/12-fun-f084.webp" alt="67.3"></div><figcaption>67.3</figcaption></figure>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:271px" src="../../img/12-fun/12-fun-f085.webp" alt="67.4"></div><figcaption>67.4</figcaption></figure>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>59.1</b> $a(x)=-6x^2+2x$; $a'(x)=-12x+2$.</p>
+<ul><li><b>59.2</b> $b'(x)=4(3x^2-2)=12x^2-8$.</li><li><b>59.3</b> $c'(x)=-2x(x^3-1)+(1-x^2)\,3x^2=-5x^4+3x^2+2x$.</li><li><b>59.4</b> $d(x)=\dfrac{x^5+2x^4}3$; $d'(x)=\dfrac{5x^4+8x^3}3$.</li><li><b>59.5</b> $e'(x)=4x^3$.</li><li><b>59.6</b> $f'(x)=5(1-2x)^4\times(-2)=-10(1-2x)^4$.</li><li><b>59.7</b> $g'(x)=3\left(x-2x^2\right)^2(1-4x)$.</li><li><b>59.8</b> $h(x)=\dfrac{x^3}8$; $h'(x)=\dfrac{3x^2}8$.</li><li><b>59.9</b> $i'(x)=\dfrac3{2\sqrt{3x-1}}$.</li><li><b>59.10</b> $j'(x)=2\sqrt{x+1}+\dfrac{2x}{2\sqrt{x+1}}=\dfrac{3x+2}{\sqrt{x+1}}$.</li><li><b>59.11</b> $k'(x)=\dfrac{2x}{3\sqrt[3]{(x^2+1)^2}}$.</li><li><b>59.12</b> $l'(x)=\dfrac2{5\sqrt[5]{(2x-3)^4}}$.</li><li><b>59.13</b> $m'(x)=-\dfrac3{x^2}$.</li><li><b>59.14</b> $n'(x)=-\dfrac{(x-2)-x}{(x-2)^2}=\dfrac2{(x-2)^2}$.</li><li><b>59.15</b> $o'(x)=\dfrac{2x(x+3)-x^2}{(x+3)^2}=\dfrac{x^2+6x}{(x+3)^2}$.</li><li><b>59.16</b> $p'(x)=\dfrac{3(x-1)^2-(3x+1)\,2(x-1)}{(x-1)^4}=\dfrac{-3x-5}{(x-1)^3}$.</li><li><b>59.17</b> $q(x)=-\dfrac{\sqrt x}2$; $q'(x)=-\dfrac1{4\sqrt x}$.</li><li><b>59.18</b> $r(x)=u^3$ com $u=\dfrac{1-x}{2x}$ e $u'=-\dfrac1{2x^2}$; $r'(x)=3\left(\dfrac{1-x}{2x}\right)^2\left(-\dfrac1{2x^2}\right)=-\dfrac{3(1-x)^2}{8x^4}$.</li></ul>
+<p><b>60.1</b> A recta $t$ é tangente em $x=1$: $f'(1)=-\dfrac25$. $g'(x)=-4x+3$, $g'(1)=-1$. $(g+f)'(1)=-1-\dfrac25=-\dfrac75$.</p>
+<ul><li><b>60.2</b> $t$ também é tangente em $x=a$: $f'(a)=-\dfrac25$. $(g+f)'(a)=-4a+3-\dfrac25=-\dfrac{87}5\iff-4a=-20\iff a=5$.</li></ul>
+<p><b>61.</b> $t:\ y=x+3$ em $x=-1$: $f(-1)=2$ e $f'(-1)=1$. $g(-1)=2$ e $g'(x)=-6x^2$, $g'(-1)=-6$. $(f\times g)'(-1)=f'(-1)g(-1)+f(-1)g'(-1)=1\times2+2\times(-6)=-10$.</p>
+<p><b>62.</b> $r$ passa por $(0,3)$ e o ângulo de $135^\circ$ dá declive $\tan135^\circ=-1$: $r(x)=-x+3$. $s$ passa por $(-2,0)$ e $(0,1)$: declive $\dfrac12$, $s(x)=\dfrac x2+1$.</p>
+<ul><li><b>62.1</b> $j'(x)=2r'(x)=-2$; $j'(4)=-2$.</li><li><b>62.2</b> $(r\times s)'(0)=r'(0)s(0)+r(0)s'(0)=(-1)(1)+3\times\dfrac12=\dfrac12$.</li></ul>
+<p><b>63.</b> $V(x)=x\cdot x\cdot3x=3x^3$; $V'(x)=9x^2$; $V'(4)=144$ cm³ por cm.</p>
+<p><b>64.</b> $f(3)=2\times3+5=11$ e $f'(3)=2$. $g'(x)=4f^3(x)f'(x)$; $g'(3)=4\times11^3\times2=10\,648$.</p>
+<p><b>65.</b> $g(1)=-3+3=0$; $g'(x)=6(2-x)$, $g'(1)=6$. $f(1)=2$. $\left(\dfrac gf\right)'(1)=\dfrac{g'(1)f(1)-g(1)f'(1)}{f(1)^2}=\dfrac{6\times2-0}4=3$.</p>
+<p><b>66.</b> $f'(x)=anx^{n-1}$. $f'(1)=an=1$ e $f'(3)=an\,3^{n-1}=9$, logo $3^{n-1}=9$, $n=3$ e $a=\dfrac13$.</p>
+<p><b>67.1</b> $f$ é a recta que passa em $(0,0)$ e $(1,2)$: $f'(x)=2$ (recta horizontal à altura $2$).</p>
+<ul><li><b>67.2</b> $g'(x)=0$ para $x&lt;0$, $g'(x)=-\dfrac12$ para $0&lt;x&lt;2$ e $g'(x)=0$ para $x&gt;2$.</li><li><b>67.3</b> Duas semirrectas de declives $1$ (para $x&lt;0$) e $-1$ (para $x&gt;0$): $f'(x)=1$ se $x&lt;0$ e $f'(x)=-1$ se $x&gt;0$.</li><li><b>67.4</b> $f'(x)=0$ para $x&lt;-1$, $f'(x)=1$ para $-1&lt;x&lt;1$, $f'(x)=-1$ para $x&gt;1$.</li></ul>
+</div></article><article class="lesson"><h3><a href="26.html">Lição 26 · Derivada de mais algumas funções</a></h3><div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>68.</b> Considere as funções $h$, $f$ e $g$, tais que: $h(x)=\dfrac1{x-1}$; $f(x)=x^2-9$; $g(x)=\sqrt x$. Caracterize as funções: 68.1 $g\circ f$ 68.2 $h\circ f$ 68.3 $f\circ h$</p>
+<p class="q"><b>69.</b> Indique duas funções, $f$ e $g$, de modo que $h=f\circ g$, sendo: 69.1 $h(x)=(x+1)^2$ 69.2 $h(x)=2+\sqrt{x-1}$</p>
+<p class="q"><b>70.</b> Na figura está parte da representação gráfica da função $f$ de domínio $\mathbb R$. Seja $g$ a função definida por $\log_2x$. Determine: 70.1 $(f\circ f)(4)$ 70.2 $(f\circ g)(0{,}25)$</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:248px" src="../../img/12-fun/12-fun-f087.webp" alt="Gráfico da função f do exercício 70"></div><figcaption>Gráfico da função f do exercício 70</figcaption></figure>
+<p class="q"><b>71.</b> Determine $(h\circ j)'(x)$, sendo:</p>
+<p>71.1 $h(x)=x^5$ e $j(x)=-2x+1$ 71.2 $h(x)=\dfrac{x^2}{x+6}$ e $j(x)=x-3$ 71.3 $h(x)=\sqrt[3]{-x+2}$ e $j(x)=x^3$ 71.4 $h(x)=x^3$ e $j(x)=\dfrac{x-1}{x-2}$ 71.5 $h(x)=\dfrac{x+1}x$ e $j(x)=\sqrt x$</p>
+<p class="q"><b>72.</b> Aplique a regra de derivação composta para determinar $f'(x)$, sendo: 72.1 $f(x)=(3x-1)^2$ 72.2 $f(x)=\dfrac1{\sqrt{3-x}}$</p>
+<p class="q"><b>73.</b> Na figura estão representadas uma função $f$ e uma recta $t$ tangente ao gráfico de $f$ no ponto de abcissa 1. Sabe-se que $y=\dfrac x2+\dfrac12$ é uma equação da recta $t$. Sendo $g$ definida por $g(x)=\sqrt x$, determine $(g\circ f')(1)$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:287px" src="../../img/12-fun/12-fun-f088.webp" alt="Gráfico da função f e da recta tangente t"></div><figcaption>Gráfico da função f e da recta tangente t</figcaption></figure>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>68.1</b> $(g\circ f)(x)=\sqrt{x^2-9}$, com $D=]-\infty,-3]\cup[3,+\infty[$.</p>
+<ul><li><b>68.2</b> $(h\circ f)(x)=\dfrac1{x^2-10}$, com $D=\mathbb R\setminus\{-\sqrt{10},\sqrt{10}\}$.</li><li><b>68.3</b> $(f\circ h)(x)=\dfrac1{(x-1)^2}-9$, com $D=\mathbb R\setminus\{1\}$.</li></ul>
+<p><b>69.1</b> $g(x)=x+1$ e $f(x)=x^2$.</p>
+<ul><li><b>69.2</b> $g(x)=\sqrt{x-1}$ e $f(x)=2+x$.</li></ul>
+<p><b>70.</b> $f(-2)=3$, $f(0)=0$ e $f(4)=-2$.</p>
+<ul><li><b>70.1</b> $(f\circ f)(4)=f(f(4))=f(-2)=3$.</li><li><b>70.2</b> $g(0{,}25)=\log_2\dfrac14=-2$; $(f\circ g)(0{,}25)=f(-2)=3$.</li></ul>
+<p><b>71.1</b> $(h\circ j)'(x)=5(-2x+1)^4\times(-2)=-10(-2x+1)^4$.</p>
+<ul><li><b>71.2</b> $(h\circ j)(x)=\dfrac{(x-3)^2}{x+3}$; $(h\circ j)'(x)=\dfrac{2(x-3)(x+3)-(x-3)^2}{(x+3)^2}=\dfrac{(x-3)(x+9)}{(x+3)^2}$.</li><li><b>71.3</b> $(h\circ j)(x)=\sqrt[3]{2-x^3}$; $(h\circ j)'(x)=\dfrac{-3x^2}{3\sqrt[3]{(2-x^3)^2}}=-\dfrac{x^2}{\sqrt[3]{(2-x^3)^2}}$.</li><li><b>71.4</b> $j'(x)=-\dfrac1{(x-2)^2}$; $(h\circ j)'(x)=3\left(\dfrac{x-1}{x-2}\right)^2\left(-\dfrac1{(x-2)^2}\right)=-\dfrac{3(x-1)^2}{(x-2)^4}$.</li><li><b>71.5</b> $(h\circ j)(x)=1+\dfrac1{\sqrt x}$; $(h\circ j)'(x)=-\dfrac1{2x\sqrt x}$.</li></ul>
+<p><b>72.1</b> $f'(x)=2(3x-1)\times3=18x-6$.</p>
+<ul><li><b>72.2</b> $f(x)=(3-x)^{-\frac12}$; $f'(x)=\dfrac1{2(3-x)\sqrt{3-x}}$.</li></ul>
+<p><b>73.</b> $f'(1)$ é o declive de $t$: $f'(1)=\dfrac12$. $(g\circ f')(1)=g\left(\dfrac12\right)=\sqrt{\dfrac12}=\dfrac{\sqrt2}2$.</p>
+</div></article><article class="lesson"><h3><a href="26.html">Lição 26 · Derivada de mais algumas funções</a></h3><div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>74.</b> Determine a expressão da função derivada de cada uma das seguintes funções:</p>
+<p>74.1 $a(x)=e^{-\frac x3}$ 74.2 $b(x)=e^{-x+\frac13}$ 74.3 $c(x)=3^{-\frac1x}$ 74.4 $d(x)=2^{-x^2}$ 74.5 $f(x)=x^3e^{-x}$ 74.6 $g(x)=\dfrac{x\pi^{-x}-1}\pi$ 74.7 $h(x)=2^{x\ln3}$ 74.8 $i(x)=\ln(3x)$ 74.9 $j(x)=\ln\left(x-x^2\right)$ 74.10 $k(x)=x\ln x$ 74.11 $l(x)=\log_2\left(\sqrt x\right)$ 74.12 $m(x)=\log_3\left(x^2-3\right)$ 74.13 $n(x)=\log_{\frac12}\left(\dfrac{-3}{x^2-1}\right)$ 74.14 $o(x)=e^x\ln^2x$ 74.15 $p(x)=\sqrt{\ln x^2}$</p>
+<p class="q"><b>75.</b> Caracterize a função derivada da função $f$, sendo:</p>
+<p>75.1 $f(x)=\begin{cases}e^x&amp;\text{se }x&lt;0\\-e^x+2&amp;\text{se }x\ge0\end{cases}$ 75.2 $f(x)=\begin{cases}\dfrac{e^x-1}{2x}&amp;\text{se }x&lt;0\\3x^2+\dfrac x2&amp;\text{se }x\ge0\end{cases}$ 75.3 $f(x)=1+|\ln x|$</p>
+<p class="q"><b>76.</b> Considere a função $f$ definida por $f(x)=x\ln(x)-x$.</p>
+<p>76.1 Resolva a equação $f(x)=0$.</p>
+<p>76.2 Mostre que $f'(x)=\ln(x)$, $\forall x\in\mathbb R^+$.</p>
+<p class="q"><b>77.</b> Seja $r$ a recta paralela à recta $y=2x$ e tangente ao gráfico da função $f$ no ponto $P$. Determine as coordenadas de $P$, sabendo que $f(x)=e^x$</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:240px" src="../../img/12-fun/12-fun-f089.webp" alt="Gráfico de f(x) = eˣ, recta r e ponto P"></div><figcaption>Gráfico de f(x) = eˣ, recta r e ponto P</figcaption></figure>
+<p class="q"><b>78.</b> Na figura encontra-se parte de uma representação gráfica da função $h$ e a recta tangente ao gráfico no ponto de abcissa 1. Seja $j$ a função tal que $j(x)=3^{\sqrt{h(x)}}$. Determine $j'(1)$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:248px" src="../../img/12-fun/12-fun-f090.webp" alt="Gráfico da função h e recta tangente em x = 1"></div><figcaption>Gráfico da função h e recta tangente em x = 1</figcaption></figure>
+<p class="q"><b>79.</b> A recta que se encontra representada, no referencial da figura, é uma representação gráfica da função $f$. Seja $g$ a função definida por $g(x)=\log_\pi(f(x))$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:209px" src="../../img/12-fun/12-fun-f091.webp" alt="Gráfico da função f (recta)"></div><figcaption>Gráfico da função f (recta)</figcaption></figure>
+<p>79.1 Qual é o domínio de $g$?</p>
+<p>79.2 Mostre que $g'(1)\in\mathbb R^-$.</p>
+<p class="q"><b>80.</b> No referencial da figura está parte da representação gráfica da função $g$ definida por: $g(x)=\dfrac{2^{\ln x}}x$. A recta tangente ao gráfico de $g$ no ponto de abcissa 1 intersecta o eixo das ordenadas no ponto $A$. Mostre que a ordenada do ponto $A$ é $\ln\left(\dfrac{e^2}2\right)$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:287px" src="../../img/12-fun/12-fun-f092.webp" alt="Gráfico da função g e recta tangente t"></div><figcaption>Gráfico da função g e recta tangente t</figcaption></figure>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>74.1</b> $a'(x)=-\dfrac13e^{-\frac x3}$.</p>
+<ul><li><b>74.2</b> $b'(x)=-e^{-x+\frac13}$.</li><li><b>74.3</b> $c'(x)=\dfrac{\ln3}{x^2}\,3^{-\frac1x}$.</li><li><b>74.4</b> $d'(x)=-2x\ln2\times2^{-x^2}$.</li><li><b>74.5</b> $f'(x)=3x^2e^{-x}-x^3e^{-x}=x^2(3-x)e^{-x}$.</li><li><b>74.6</b> $g'(x)=\dfrac{\pi^{-x}-x\ln\pi\,\pi^{-x}}\pi=\pi^{-x-1}(1-x\ln\pi)$.</li><li><b>74.7</b> $h'(x)=\ln3\times\ln2\times2^{x\ln3}$.</li><li><b>74.8</b> $i'(x)=\dfrac3{3x}=\dfrac1x$.</li><li><b>74.9</b> $j'(x)=\dfrac{1-2x}{x-x^2}$.</li><li><b>74.10</b> $k'(x)=\ln x+1$.</li><li><b>74.11</b> $l(x)=\tfrac12\log_2x$; $l'(x)=\dfrac1{2x\ln2}$.</li><li><b>74.12</b> $m'(x)=\dfrac{2x}{(x^2-3)\ln3}$.</li><li><b>74.13</b> $n(x)=\log_2\left(1-x^2\right)-\log_23$; $n'(x)=\dfrac{-2x}{(1-x^2)\ln2}=\dfrac{2x}{(x^2-1)\ln2}$.</li><li><b>74.14</b> $o'(x)=e^x\ln^2x+e^x\dfrac{2\ln x}x=e^x\ln x\left(\ln x+\dfrac2x\right)$.</li><li><b>74.15</b> $p'(x)=\dfrac{\frac2x}{2\sqrt{\ln x^2}}=\dfrac1{x\sqrt{\ln x^2}}$.</li></ul>
+<p><b>75.1</b> $f$ é contínua em $0$ ($e^0=1=-1+2$). $f'(0^-)=1$ e $f'(0^+)=-1$: não existe $f'(0)$. $f'(x)=\begin{cases}e^x&amp;x&lt;0\\-e^x&amp;x&gt;0\end{cases}$, $D_{f'}=\mathbb R\setminus\{0\}$.</p>
+<ul><li><b>75.2</b> $f(0)=0$ mas $\lim\limits_{x\to0^-}\dfrac{e^x-1}{2x}=\dfrac12$: não é contínua em $0$, logo não é derivável. $f'(x)=\begin{cases}\dfrac{xe^x-e^x+1}{2x^2}&amp;x&lt;0\\6x+\dfrac12&amp;x&gt;0\end{cases}$, $D_{f'}=\mathbb R\setminus\{0\}$.</li><li><b>75.3</b> $f(x)=\begin{cases}1-\ln x&amp;0&lt;x&lt;1\\1+\ln x&amp;x\ge1\end{cases}$. $f'(x)=-\dfrac1x$ em $]0,1[$ e $f'(x)=\dfrac1x$ em $]1,+\infty[$. Em $1$ as derivadas laterais são $-1$ e $1$: não existe. $D_{f'}=]0,1[\cup]1,+\infty[$.</li></ul>
+<p><b>76.1</b> $x\ln x-x=x(\ln x-1)=0$ com $x&gt;0$: $\ln x=1\iff x=e$.</p>
+<ul><li><b>76.2</b> $f'(x)=\ln x+x\cdot\dfrac1x-1=\ln x$.</li></ul>
+<p><b>77.</b> A recta $r$ é paralela a $y=2x$, logo $f'(x_P)=2$: $e^{x}=2\iff x=\ln2$. $P(\ln2,\,2)$.</p>
+<p><b>78.</b> A tangente passa por $(0,-\frac14)$ e $(1,\frac14)$: declive $\dfrac12$, logo $h'(1)=\dfrac12$ e $h(1)=\dfrac14$. $j'(x)=3^{\sqrt{h(x)}}\ln3\cdot\dfrac{h'(x)}{2\sqrt{h(x)}}$. $j'(1)=\sqrt3\,\ln3\cdot\dfrac{\frac12}{2\cdot\frac12}=\dfrac{\sqrt3\ln3}2$.</p>
+<p><b>79.1</b> $g$ está definida quando $f(x)&gt;0$. A recta $f$ é decrescente e tem zero em $x=2$: $D_g=]-\infty,2[$.</p>
+<ul><li><b>79.2</b> $g'(x)=\dfrac{f'(x)}{f(x)\ln\pi}$. Em $x=1$: $f'(1)&lt;0$ (recta decrescente), $f(1)&gt;0$ e $\ln\pi&gt;0$, logo $g'(1)&lt;0$, isto é, $g'(1)\in\mathbb R^-$.</li></ul>
+<p><b>80.</b> $g(x)=\dfrac{2^{\ln x}}x=\dfrac{x^{\ln2}}x=x^{\ln2-1}$. $g(1)=1$ e $g'(x)=(\ln2-1)x^{\ln2-2}$, $g'(1)=\ln2-1$. Tangente: $y-1=(\ln2-1)(x-1)$. Em $x=0$: $y=1-(\ln2-1)=2-\ln2=\ln e^2-\ln2=\ln\left(\dfrac{e^2}2\right)$.</p>
+</div></article><article class="lesson"><h3><a href="27.html">Lição 27 · Monotonia e extremos de uma função. Sinal da sua derivada</a></h3><div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>81.</b> Na figura está representada graficamente uma função $f$ de domínio $\mathbb R$. As rectas $t_1$, $t_2$ e $t_3$ são tangentes ao gráfico e paralelas a $Ox$. Indique o conjunto solução das seguintes condições. 81.1 $f'(x)=0$ 81.2 $f'(x)&lt;0$ 81.3 $f'(x)\times f(2)&gt;0$</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:294px" src="../../img/12-fun/12-fun-f100.webp" alt="Gráfico da função f com as tangentes t₁, t₂ e t₃"></div><figcaption>Gráfico da função f com as tangentes t₁, t₂ e t₃</figcaption></figure>
+<p class="q"><b>82.</b> Nas figuras seguintes, apenas num dos referenciais se encontram representadas duas funções em que uma é a derivada da outra. Indique em qual dos referenciais isso acontece e identifique a função e a derivada.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:488px" src="../../img/12-fun/12-fun-f101.webp" alt="Referenciais I e II do exercício 82"></div><figcaption>Referenciais I e II do exercício 82</figcaption></figure>
+<p class="q"><b>83.</b> Seja $f$ a função definida por: $f(x)=x|x|$.</p>
+<p>83.1 Caracterize a função derivada de $f$.</p>
+<p>83.2 Mostre, por processos analíticos, que a função $f$ é crescente em todo o seu domínio.</p>
+<p class="q"><b>84.</b> Em relação a uma função $f$, indique se são verdadeiras ou falsas as seguintes afirmações.</p>
+<p>I. Se $f'(a)=0$, então $f$ é contínua em $x=a$. II. Se $f'(a)=0$, então existe um extremo em $x=a$. III. Se em $x=a$ existe um extremo, então $f'(a)=0$. IV. Se em $x=a$ existe um extremo e $f'(a)\in\mathbb R$ então $f'(a)=0$</p>
+<p class="q"><b>85.</b> Estude a função $g$ quanto aos intervalos de monotonia e extremos, sendo:</p>
+<p>85.1 $g(x)=-x^2+3x+1$ 85.2 $g(x)=x^2e^{-2x}$ 85.3 $g(x)=-\dfrac{x^3}3+x^2+2$ 85.4 $g(x)=\dfrac{e^x}x$ 85.5 $g(x)=x\ln x$ 85.6 $g(x)=\dfrac{\ln x}x$</p>
+<p class="q"><b>86.</b> Seja $g$ a função de domínio $\mathbb R$, definida por: $g(x)=\dfrac{2x}{e^x-x}$. Estude a função $g$ quanto a intervalos de monotonia e a extremos.</p>
+<p class="q"><b>87.</b> Considere a função $g$ definida por: $g(x)=\begin{cases}\ln\left(x^2\right)&amp;\text{se }x&lt;0\\e^{1-x}+x&amp;\text{se }x\ge0\end{cases}$. Estude a função $g$ quanto aos intervalos de monotonia e extremos.</p>
+<p class="q"><b>88.</b> Considere a função $f$ tal que: $f(x)=e^{2x-x^2}$.</p>
+<p>88.1 Estude os intervalos de monotonia e os extremos de $f$.</p>
+<p>88.2 Mostre, que a recta $x=1$ é um eixo de simetria do gráfico da função $f$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>81.</b> A função é constante para $x&lt;-2$ ($f'=0$), tem um bico em $x=-2$ e em $x=3$, mínimo em $x=-1$, máximo em $x=1$ e uma tangente horizontal em $x=4$ (a função continua crescente).</p>
+<ul><li><b>81.1</b> $f'(x)=0$: $]-\infty,-2[\ \cup\ \{-1,1,4\}$.</li><li><b>81.2</b> $f'(x)&lt;0$: $]-2,-1[\ \cup\ ]1,3[$.</li><li><b>81.3</b> $f(2)&gt;0$, logo a condição é $f'(x)&gt;0$: $]-1,1[\ \cup\ ]3,4[\ \cup\ ]4,+\infty[$.</li></ul>
+<p><b>82.</b> No referencial <b>I</b>: a parábola $r$ anula-se em $x=0$ (passando de positiva a negativa, pelo que a outra função tem um máximo) e noutro ponto positivo (de negativa a positiva: mínimo), enquanto o gráfico cúbico $g$ tem exactamente esses extremos. Logo $g$ é a função e $r$ a derivada. No referencial II isso não acontece: a recta $g$ anula-se em $x=0$, mas a parábola $f$ tem o mínimo noutro ponto (em $x&gt;0$). Resposta: <b>referencial I</b>, $g$ é a função e $r=g'$.</p>
+<p><b>83.1</b> $f(x)=\begin{cases}x^2&amp;x\ge0\\-x^2&amp;x&lt;0\end{cases}$. Para $x\neq0$: $f'(x)=2x$ ($x&gt;0$) e $f'(x)=-2x$ ($x&lt;0$). Em $0$: $f'(0)=\lim\limits_{h\to0}\dfrac{h|h|}h=\lim|h|=0$. Logo $f'(x)=2|x|$, $D_{f'}=\mathbb R$.</p>
+<ul><li><b>83.2</b> $f'(x)=2|x|\ge0$ e só se anula em $x=0$. Logo $f$ é crescente em $\mathbb R$.</li></ul>
+<p><b>84.</b> I. <b>Verdadeira</b>: se existe $f'(a)$, $f$ é contínua em $a$. II. <b>Falsa</b>: $f(x)=x^3$ em $a=0$. III. <b>Falsa</b>: $f(x)=|x|$ tem mínimo em $0$ e não é derivável. IV. <b>Verdadeira</b> (teorema de Fermat).</p>
+<p><b>85.1</b> $g'(x)=-2x+3=0\iff x=\dfrac32$. $g$ é crescente em $\left]-\infty,\frac32\right]$ e decrescente em $\left[\frac32,+\infty\right[$; máximo $g\left(\frac32\right)=\dfrac{13}4$.</p>
+<ul><li><b>85.2</b> $g'(x)=2x(1-x)e^{-2x}$. Decrescente em $]-\infty,0]$, crescente em $[0,1]$, decrescente em $[1,+\infty[$. Mínimo $g(0)=0$; máximo $g(1)=e^{-2}$.</li><li><b>85.3</b> $g'(x)=-x^2+2x=x(2-x)$. Decrescente em $]-\infty,0]$, crescente em $[0,2]$, decrescente em $[2,+\infty[$. Mínimo $g(0)=2$; máximo $g(2)=\dfrac{10}3$.</li><li><b>85.4</b> $D=\mathbb R\setminus\{0\}$; $g'(x)=\dfrac{e^x(x-1)}{x^2}$. Decrescente em $]-\infty,0[$ e em $]0,1]$; crescente em $[1,+\infty[$. Mínimo $g(1)=e$.</li><li><b>85.5</b> $D=]0,+\infty[$; $g'(x)=\ln x+1=0\iff x=\dfrac1e$. Decrescente em $\left]0,\frac1e\right]$, crescente em $\left[\frac1e,+\infty\right[$. Mínimo $g\left(\frac1e\right)=-\dfrac1e$.</li><li><b>85.6</b> $D=]0,+\infty[$; $g'(x)=\dfrac{1-\ln x}{x^2}=0\iff x=e$. Crescente em $]0,e]$, decrescente em $[e,+\infty[$. Máximo $g(e)=\dfrac1e$.</li></ul>
+<p><b>86.</b> $e^x-x&gt;0$ para todo o $x$, logo $D=\mathbb R$. $g'(x)=\dfrac{2(e^x-x)-2x(e^x-1)}{(e^x-x)^2}=\dfrac{2e^x(1-x)}{(e^x-x)^2}$. Zero em $x=1$. $g$ é crescente em $]-\infty,1]$ e decrescente em $[1,+\infty[$; máximo $g(1)=\dfrac2{e-1}$.</p>
+<p><b>87.</b> Para $x&lt;0$: $g'(x)=\dfrac2x&lt;0$: decrescente em $]-\infty,0[$. Para $x&gt;0$: $g'(x)=1-e^{1-x}$, que é negativa em $]0,1[$, nula em $1$ e positiva em $]1,+\infty[$. Assim $g$ é decrescente em $]-\infty,0[$ e em $[0,1]$ e crescente em $[1,+\infty[$. Mínimo $g(1)=e^0+1=2$ (não há mais extremos; em $0$ a função não é contínua: $g(0)=e$ e $g(x)\to-\infty$ quando $x\to0^-$).</p>
+<p><b>88.1</b> $f'(x)=(2-2x)e^{2x-x^2}$. Crescente em $]-\infty,1]$, decrescente em $[1,+\infty[$; máximo $f(1)=e$.</p>
+<ul><li><b>88.2</b> $f(1+h)=e^{2(1+h)-(1+h)^2}=e^{1-h^2}$ e $f(1-h)=e^{1-h^2}$. Como $f(1+h)=f(1-h)$ para todo o $h$, a recta $x=1$ é eixo de simetria.</li></ul>
+</div></article><article class="lesson"><h3><a href="28.html">Lição 28 · Concavidade e segunda derivada de uma função</a></h3><div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>89.</b> Determine $f''(x)$, sendo: 89.1 $f(x)=\ln^2x$ 89.2 $f(x)=\dfrac{x^2}{x-1}$ 89.3 $f(x)=x+2^{-x}$</p>
+<p class="q"><b>90.</b> Um corpo é lançado na vertical, de baixo para cima, sendo a altura $h$, em metros, a que se encontra o corpo decorridos $t$ segundos após o lançamento, dada pela expressão: $h(t)=-t^2+7t+1$</p>
+<p>90.1 Qual a velocidade do corpo no instante $t=2$?</p>
+<p>90.2 Determine a aceleração em: a) $t=2$ b) $t=5$</p>
+<p class="q"><b>91.</b> Na figura está representada uma função $f$. Estão assinalados alguns pontos que pertencem ao gráfico de $f$. Por observação da figura, indique o sinal de: 91.1 $f'(a)\times f''(a)$ 91.2 $f''(b)\times f'(c)$ 91.3 $f'(b)\times f''(c)$ 91.4 $f''(c)+f''(d)$</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:310px" src="../../img/12-fun/12-fun-f106.webp" alt="Gráfico da função f com os pontos a, b, c e d"></div><figcaption>Gráfico da função f com os pontos a, b, c e d</figcaption></figure>
+<p class="q"><b>92.</b> Estude o sentido das concavidades e os pontos de inflexão do gráfico de $f$, sendo:</p>
+<p>92.1 $f(x)=x^4-2x^3-2$ 92.2 $f(x)=(x-1)e^x$ 92.3 $f(x)=\ln\left(x^2+1\right)$ 92.4 $f(x)=e^x\left(x^2-x\right)$</p>
+<p class="q"><b>93.</b> De uma função $f$ de domínio $\mathbb R^+$, sabe-se que a sua derivada $f'$ é definida por: $f'(x)=\dfrac{1+\ln x}{2x}$. Estude $f$ quanto ao sentido das concavidades do seu gráfico e à existência de pontos de inflexão.</p>
+<p class="q"><b>94.</b> Seja $f$ uma função cujo gráfico tem um ponto de inflexão de abcissa $-1$. Qual dos seguintes gráficos pode ser o da segunda derivada de $f$? Justifique a resposta.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:403px" src="../../img/12-fun/12-fun-f107.webp" alt="Gráficos candidatos à segunda derivada de f"></div><figcaption>Gráficos candidatos à segunda derivada de f</figcaption></figure>
+<p class="q"><b>95.</b> Seja $f$ a função de domínio $\mathbb R$, definida por $f(x)=xe^{1-x^2}$.</p>
+<p>95.1 Mostre que $f''(x)=\left(4x^3-6x\right)e^{1-x^2}$.</p>
+<p>95.2 Estude a concavidade e a existência de pontos de inflexão do gráfico de $f$.</p>
+<p class="q"><b>96.</b> Seja $f$ a função de domínio $\mathbb R$ definida por: $f(x)=2x^2-e^{-\frac x2}$. Determine a abcissa do único ponto de inflexão do gráfico de $f$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>89.1</b> $f'(x)=\dfrac{2\ln x}x$; $f''(x)=\dfrac{2-2\ln x}{x^2}$.</p>
+<ul><li><b>89.2</b> $f'(x)=\dfrac{x^2-2x}{(x-1)^2}$; $f''(x)=\dfrac2{(x-1)^3}$.</li><li><b>89.3</b> $f'(x)=1-2^{-x}\ln2$; $f''(x)=2^{-x}\ln^22$.</li></ul>
+<p><b>90.1</b> $v(t)=h'(t)=-2t+7$; $v(2)=3$ m/s.</p>
+<ul><li><b>90.2</b> $a(t)=h''(t)=-2$: a) $-2$ m/s². b) $-2$ m/s².</li></ul>
+<p><b>91.</b> Em $a$ e $b$ a função é decrescente e convexa ($f'&lt;0$, $f''&gt;0$); em $c$ é crescente e côncava ($f'&gt;0$, $f''&lt;0$); em $d$ é decrescente e côncava ($f'&lt;0$, $f''&lt;0$).</p>
+<ul><li><b>91.1</b> $f'(a)\times f''(a)&lt;0$.</li><li><b>91.2</b> $f''(b)\times f'(c)&gt;0$.</li><li><b>91.3</b> $f'(b)\times f''(c)&gt;0$.</li><li><b>91.4</b> $f''(c)+f''(d)&lt;0$.</li></ul>
+<p><b>92.1</b> $f''(x)=12x^2-12x=12x(x-1)$. Concavidade voltada para cima em $]-\infty,0[$ e em $]1,+\infty[$; para baixo em $]0,1[$. Pontos de inflexão: $(0,-2)$ e $(1,-3)$.</p>
+<ul><li><b>92.2</b> $f'(x)=xe^x$; $f''(x)=(x+1)e^x$. Para baixo em $]-\infty,-1[$, para cima em $]-1,+\infty[$. Inflexão em $x=-1$, ponto $\left(-1,-\dfrac2e\right)$.</li><li><b>92.3</b> $f''(x)=\dfrac{2(1-x^2)}{(x^2+1)^2}$. Para cima em $]-1,1[$; para baixo em $]-\infty,-1[$ e $]1,+\infty[$. Inflexões em $x=\pm1$, pontos $(\pm1,\ln2)$.</li><li><b>92.4</b> $f'(x)=e^x(x^2+x-1)$; $f''(x)=e^x(x^2+3x)=e^xx(x+3)$. Para cima em $]-\infty,-3[$ e em $]0,+\infty[$; para baixo em $]-3,0[$. Inflexões em $x=-3$ (ponto $(-3,12e^{-3})$) e em $x=0$ (ponto $(0,0)$).</li></ul>
+<p><b>93.</b> $f''(x)=\dfrac{\frac1x\cdot2x-(1+\ln x)\cdot2}{4x^2}=\dfrac{-2\ln x}{4x^2}=-\dfrac{\ln x}{2x^2}$. Positiva em $]0,1[$ (concavidade para cima), negativa em $]1,+\infty[$ (para baixo). Ponto de inflexão em $x=1$.</p>
+<p><b>94.</b> Se $f$ tem inflexão em $x=-1$, $f''$ anula-se em $-1$ e <b>muda de sinal</b>. O gráfico da recta (decrescente, zero em $-1$) muda de sinal; a parábola toca o eixo em $-1$ sem mudar de sinal (fica sempre $\ge0$). Resposta: o gráfico da <b>recta</b> (o da esquerda).</p>
+<p><b>95.1</b> $f'(x)=e^{1-x^2}+x(-2x)e^{1-x^2}=(1-2x^2)e^{1-x^2}$; $f''(x)=-4xe^{1-x^2}+(1-2x^2)(-2x)e^{1-x^2}=(4x^3-6x)e^{1-x^2}$.</p>
+<ul><li><b>95.2</b> $f''(x)=2x(2x^2-3)e^{1-x^2}$, zeros em $x=-\dfrac{\sqrt6}2$, $0$ e $\dfrac{\sqrt6}2$. Concavidade voltada para cima em $\left]-\dfrac{\sqrt6}2,0\right[$ e $\left]\dfrac{\sqrt6}2,+\infty\right[$; para baixo em $\left]-\infty,-\dfrac{\sqrt6}2\right[$ e $\left]0,\dfrac{\sqrt6}2\right[$. Há três pontos de inflexão, em $x=-\dfrac{\sqrt6}2$, $0$ e $\dfrac{\sqrt6}2$.</li></ul>
+<p><b>96.</b> $f'(x)=4x+\dfrac12e^{-\frac x2}$; $f''(x)=4-\dfrac14e^{-\frac x2}$. $f''(x)=0\iff e^{-\frac x2}=16\iff x=-2\ln16=-8\ln2\approx-5{,}55$. $f''&lt;0$ à esquerda e $f''&gt;0$ à direita: é o ponto de inflexão.</p>
+</div></article><article class="lesson"><h3><a href="29.html">Lição 29 · Estudo analítico de funções</a></h3><div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>97.</b> Estude e represente graficamente a função definida por:</p>
+<p>97.1 $f(x)=\dfrac x{x^2+1}$ 97.2 $f(x)=\dfrac{x^2-x}{2-x}$ 97.3 $f(x)=\dfrac{3x}{(x-1)^2}$ 97.4 $f(x)=\dfrac{x^2+x+1}{2x+1}$ 97.5 $f(x)=x+\ln\dfrac1x$ 97.6 $f(x)=\dfrac{e^x}x$ 97.7 $f(x)=\dfrac{e^x}{e^x+1}$ 97.8 $f(x)=xe^x-e^x$</p>
+<p class="q"><b>98.</b> Relativamente à função $f$ sabe-se que: $\lim\limits_{x\to+\infty}f(x)=2$; $\lim\limits_{x\to-\infty}f(x)=4$; satisfaz a tabela:</p>
+<div class="tw"><table><tr><th>$x$</th><th>$-\infty$</th><th>−1</th><th></th><th>4</th><th>$+\infty$</th></tr><tr><td>$f'$</td><td>$+$</td><td>0</td><td>$-$</td><td>0</td><td>$+$</td></tr><tr><td>$f$</td><td></td><td>3</td><td></td><td>−2</td><td></td></tr></table></div>
+<p>98.1 Complete a tabela.</p>
+<p>98.2 $f$ é contínua? Justifique.</p>
+<p>98.3 Escreva uma equação da recta tangente ao gráfico de $f$ no ponto de abcissa $-1$.</p>
+<p>98.4 Esboce um possível gráfico de $f$.</p>
+<p>98.5 Qual o contradomínio de $f$?</p>
+<p class="q"><b>99.</b> Esboce um possível gráfico da função $f$, sabendo que:</p>
+<p class="q"><b>99.1.</b> tem domínio $\mathbb R\setminus\{0\}$; é ímpar; $x=0$ é uma assímptota; $\lim\limits_{x\to+\infty}[f(x)-x]=0$; $f''(x)&gt;0$, $\forall x\in\mathbb R^+$</p>
+<p class="q"><b>99.2.</b> tem domínio $\mathbb R\setminus\{1\}$; $x=1$ é assímptota; $f'(x)&lt;0$, $\forall x\in\mathbb R\setminus\{1,3\}$; $f'(3)=0$; $\lim\limits_{x\to1^-}f(x)=2$</p>
+<p class="q"><b>99.3.</b> tem domínio $\mathbb R$; $x=2$ é assímptota vertical; $f'(x)&gt;0$, $\forall x\in\mathbb R\setminus\{2\}$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>97.1</b> $f(x)=\dfrac x{x^2+1}$.</p>
+<ul><li>$D=\mathbb R$; função ímpar; único zero $x=0$; assímptota horizontal $y=0$ (em $\pm\infty$); sem assímptotas verticais.</li><li>$f'(x)=\dfrac{1-x^2}{(x^2+1)^2}$: decrescente em $]-\infty,-1]$, crescente em $[-1,1]$, decrescente em $[1,+\infty[$. Mínimo $f(-1)=-\dfrac12$; máximo $f(1)=\dfrac12$.</li><li>$f''(x)=\dfrac{2x(x^2-3)}{(x^2+1)^3}$: inflexões em $x=-\sqrt3$, $0$ e $\sqrt3$.</li></ul>
+<p><b>97.2</b> $f(x)=\dfrac{x^2-x}{2-x}=-x-1+\dfrac2{2-x}$.</p>
+<ul><li>$D=\mathbb R\setminus\{2\}$; zeros $0$ e $1$.</li><li>Assímptota vertical $x=2$ ($+\infty$ à esquerda e $-\infty$ à direita); assímptota oblíqua $y=-x-1$ (em $\pm\infty$).</li><li>$f'(x)=-1+\dfrac2{(2-x)^2}$, zeros em $x=2\pm\sqrt2$: decrescente em $]-\infty,2-\sqrt2]$, crescente em $[2-\sqrt2,2[$ e em $]2,2+\sqrt2]$, decrescente em $[2+\sqrt2,+\infty[$. Mínimo relativo $f(2-\sqrt2)=-3+2\sqrt2$; máximo relativo $f(2+\sqrt2)=-3-2\sqrt2$.</li><li>$f''(x)=\dfrac4{(2-x)^3}$: concavidade para cima em $]-\infty,2[$, para baixo em $]2,+\infty[$; sem inflexões.</li></ul>
+<p><b>97.3</b> $f(x)=\dfrac{3x}{(x-1)^2}$.</p>
+<ul><li>$D=\mathbb R\setminus\{1\}$; zero $x=0$; assímptota vertical $x=1$ (limite $+\infty$ de ambos os lados); assímptota horizontal $y=0$.</li><li>$f'(x)=\dfrac{-3(x+1)}{(x-1)^3}$: decrescente em $]-\infty,-1]$, crescente em $[-1,1[$, decrescente em $]1,+\infty[$. Mínimo $f(-1)=-\dfrac34$.</li><li>$f''(x)=\dfrac{6(x+2)}{(x-1)^4}$: para baixo em $]-\infty,-2[$, para cima em $]-2,1[$ e $]1,+\infty[$. Inflexão em $\left(-2,-\dfrac23\right)$.</li></ul>
+<p><b>97.4</b> $f(x)=\dfrac{x^2+x+1}{2x+1}$.</p>
+<ul><li>$D=\mathbb R\setminus\left\{-\frac12\right\}$; sem zeros ($x^2+x+1&gt;0$).</li><li>Assímptota vertical $x=-\dfrac12$; assímptota oblíqua $y=\dfrac x2+\dfrac14$ (em $\pm\infty$).</li><li>$f'(x)=\dfrac{2x^2+2x-1}{(2x+1)^2}$, zeros em $x=\dfrac{-1\pm\sqrt3}2$: crescente até $\dfrac{-1-\sqrt3}2$, decrescente em $\left[\dfrac{-1-\sqrt3}2,-\dfrac12\right[$ e em $\left]-\dfrac12,\dfrac{-1+\sqrt3}2\right]$, crescente depois. Máximo relativo $-\dfrac{\sqrt3}2$; mínimo relativo $\dfrac{\sqrt3}2$.</li><li>$f''(x)=\dfrac6{(2x+1)^3}$: para baixo em $\left]-\infty,-\frac12\right[$, para cima em $\left]-\frac12,+\infty\right[$; sem inflexões.</li></ul>
+<p><b>97.5</b> $f(x)=x+\ln\dfrac1x=x-\ln x$.</p>
+<ul><li>$D=]0,+\infty[$; $\lim\limits_{x\to0^+}f=+\infty$ (assímptota vertical $x=0$); em $+\infty$: $f\to+\infty$, $m=1$ e $b=\lim(-\ln x)=-\infty$: não há assímptota oblíqua.</li><li>$f'(x)=1-\dfrac1x$: decrescente em $]0,1]$, crescente em $[1,+\infty[$. Mínimo $f(1)=1$; sem zeros.</li><li>$f''(x)=\dfrac1{x^2}&gt;0$: concavidade sempre para cima.</li></ul>
+<p><b>97.6</b> $f(x)=\dfrac{e^x}x$.</p>
+<ul><li>$D=\mathbb R\setminus\{0\}$; sem zeros. Assímptota vertical $x=0$ ($+\infty$ à direita, $-\infty$ à esquerda); assímptota horizontal $y=0$ em $-\infty$; em $+\infty$ não há assímptota ($m=+\infty$).</li><li>$f'(x)=\dfrac{e^x(x-1)}{x^2}$: decrescente em $]-\infty,0[$ e em $]0,1]$, crescente em $[1,+\infty[$. Mínimo relativo $f(1)=e$.</li><li>$f''(x)=\dfrac{e^x(x^2-2x+2)}{x^3}$: para baixo em $]-\infty,0[$, para cima em $]0,+\infty[$; sem inflexões.</li></ul>
+<p><b>97.7</b> $f(x)=\dfrac{e^x}{e^x+1}$.</p>
+<ul><li>$D=\mathbb R$; sem zeros; $f(0)=\dfrac12$. Assímptotas horizontais: $y=0$ (em $-\infty$) e $y=1$ (em $+\infty$).</li><li>$f'(x)=\dfrac{e^x}{(e^x+1)^2}&gt;0$: estritamente crescente. Contradomínio $]0,1[$.</li><li>$f''(x)=\dfrac{e^x(1-e^x)}{(e^x+1)^3}$: para cima em $]-\infty,0[$, para baixo em $]0,+\infty[$. Inflexão em $\left(0,\dfrac12\right)$.</li></ul>
+<p><b>97.8</b> $f(x)=xe^x-e^x=(x-1)e^x$.</p>
+<ul><li>$D=\mathbb R$; zero $x=1$; assímptota horizontal $y=0$ em $-\infty$; $f\to+\infty$ em $+\infty$.</li><li>$f'(x)=xe^x$: decrescente em $]-\infty,0]$, crescente em $[0,+\infty[$. Mínimo $f(0)=-1$. Contradomínio $[-1,+\infty[$.</li><li>$f''(x)=(x+1)e^x$: para baixo em $]-\infty,-1[$, para cima em $]-1,+\infty[$. Inflexão em $\left(-1,-\dfrac2e\right)$.</li></ul>
+<p><b>98.1</b> Tabela: $f$ é crescente em $]-\infty,-1]$, decrescente em $[-1,4]$ e crescente em $[4,+\infty[$; máximo relativo $f(-1)=3$ e mínimo relativo $f(4)=-2$.</p>
+<p>&gt; Nota: com $\lim\limits_{x\to-\infty}f(x)=4$ e $f(-1)=3$, a função não poderia ser crescente em $]-\infty,-1]$. O enunciado tem uma incoerência (o limite em $-\infty$ deveria ser menor que $3$). A resolução segue a tabela.</p>
+<ul><li><b>98.2</b> Sim: a tabela mostra que $f'$ existe em todo o domínio, e uma função derivável é contínua.</li><li><b>98.3</b> $f'(-1)=0$ e $f(-1)=3$: a tangente é a recta horizontal $y=3$.</li><li><b>98.4</b> Curva que sobe até ao máximo $(-1,3)$, desce até ao mínimo $(4,-2)$ e volta a subir, aproximando-se da assímptota $y=2$ quando $x\to+\infty$.</li><li><b>98.5</b> Admitindo que o limite em $-\infty$ é um valor $L\in[-2,3[$: o máximo é $3$ e o mínimo é $-2$, logo $D'_f=[-2,3]$.</li></ul>
+<p><b>99.1</b> Gráfico simétrico em relação à origem; duas «hipérboles» com assímptota vertical $x=0$. Para $x&gt;0$ o ramo desce desde $+\infty$, tem concavidade para cima e aproxima-se da recta $y=x$ por cima (para $x&lt;0$ obtém-se por simetria). Exemplo: $f(x)=x+\dfrac1x$.</p>
+<ul><li><b>99.2</b> Em $]1,+\infty[$ o ramo desce de $+\infty$ (em $x=1^+$), com tangente horizontal em $x=3$ e continua a descer; em $]-\infty,1[$ o ramo é decrescente e aproxima-se do valor $2$ quando $x\to1^-$.</li><li><b>99.3</b> (O domínio deve ser $\mathbb R\setminus\{2\}$, pois $x=2$ é assímptota vertical.) Cada ramo é crescente. Exemplo: $f(x)=-\dfrac1{x-2}$, com $\lim\limits_{x\to2^-}f=+\infty$ e $\lim\limits_{x\to2^+}f=-\infty$.</li></ul>
+</div></article><article class="lesson"><h3><a href="30.html">Lição 30 · Modelação e optimização</a></h3><div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>100.</b> Um terreno tem a forma de um semicírculo de raio 20 m. Pretende-se fazer um jardim com a forma de um rectângulo, em que um dos lados está sobre o diâmetro do semicírculo e os vértices do lado oposto pertencem à circunferência.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:372px" src="../../img/12-fun/12-fun-f111.webp" alt="Semicírculo de raio 20 m com o jardim rectangular"></div><figcaption>Semicírculo de raio 20 m com o jardim rectangular</figcaption></figure>
+<p class="q"><b>100.1.</b> Determine as dimensões do jardim de modo que a sua área seja máxima.</p>
+<p class="q"><b>100.2.</b> Qual é a área máxima do jardim?</p>
+<p class="q"><b>101.</b> O modelo matemático encontrado para descrever o arco de entrada num túnel, representado no referencial o.n. $xOy$, é dado pela função: $f(x)=\ln\left(16-x^2\right)$</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:271px" src="../../img/12-fun/12-fun-f112.webp" alt="Arco de entrada de um túnel"></div><figcaption>Arco de entrada de um túnel</figcaption></figure>
+<p class="q"><b>101.1.</b> Resolva a equação $f'(x)=0$ e interprete o valor encontrado no contexto do problema.</p>
+<p class="q"><b>101.2.</b> Determine a distância do segmento $[A,B]$ (a largura da entrada no túnel)</p>
+<p class="q"><b>102.</b> Numa fábrica, o custo total da produção mensal de $q$ centenas de peças, expresso em milhares de dobras, é dado por $C(q)=q^3-12q^2+21q+1000$.</p>
+<p class="q"><b>102.1.</b> Determine a função $C'(q)$, custo marginal, e calcule o seu valor para 6 centenas de peças.</p>
+<p class="q"><b>102.2.</b> Estude a variação do custo total, no intervalo $]0,8[$. Qual o número de peças que aconselha ao fabricante para que o custo total seja mínimo.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>100.</b> Seja $x$ metade da base do rectângulo (a base é $2x$) e $y=\sqrt{400-x^2}$ a altura. $A(x)=2x\sqrt{400-x^2}$, $0&lt;x&lt;20$.</p>
+<p><b>100.1</b> $A'(x)=2\sqrt{400-x^2}-\dfrac{2x^2}{\sqrt{400-x^2}}=\dfrac{800-4x^2}{\sqrt{400-x^2}}=0\iff x=10\sqrt2$. $A'&gt;0$ antes e $A'&lt;0$ depois: máximo. Dimensões: base $2x=20\sqrt2\approx28{,}3$ m e altura $\sqrt{400-200}=10\sqrt2\approx14{,}1$ m.</p>
+<p><b>100.2</b> $A=20\sqrt2\times10\sqrt2=400$ m².</p>
+<p><b>101.1</b> $D_f=]-4,4[$. $f'(x)=\dfrac{-2x}{16-x^2}=0\iff x=0$. É o ponto mais alto do arco (máximo $f(0)=\ln16\approx2{,}77$), no centro da entrada do túnel.</p>
+<p><b>101.2</b> Os pontos $A$ e $B$ são os zeros de $f$: $\ln(16-x^2)=0\iff16-x^2=1\iff x=\pm\sqrt{15}$. $\overline{AB}=2\sqrt{15}\approx7{,}75$.</p>
+<p><b>102.1</b> $C'(q)=3q^2-24q+21$. $C'(6)=108-144+21=-15$ (milhares de dobras por centena de peças).</p>
+<p><b>102.2</b> $C'(q)=0\iff q^2-8q+7=0\iff q=1\ \lor\ q=7$. Em $]0,8[$: $C$ é crescente em $]0,1]$, decrescente em $[1,7]$ e crescente em $[7,8[$. $C(7)=343-588+147+1000=902&lt;C(0)=1000$ e $C(8)=912$. O custo total mínimo ($902$ milhares de dobras) obtém-se com $q=7$, isto é, com <b>700 peças</b>.</p>
+</div></article><article class="lesson"><h3><a href="30.html">Lição 30 · Modelação e optimização</a></h3><div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>103.</b> Admita que a altura do nível da água, em metros, num reservatório é dada, durante 15 minutos e a partir de um certo instante, pela expressão: $h(t)=\dfrac{4t-60}{t-30}$ com $t$ em minutos.</p>
+<p class="q"><b>103.1.</b> Mostre, por processos analíticos, que durante os 15 minutos o reservatório está a esvaziar.</p>
+<p class="q"><b>103.2.</b> Qual a taxa de variação da altura do nível da água no instante $t=10$?</p>
+<p class="q"><b>104.</b> Admite que um forno eléctrico foi ligado às 11 horas de um determinado dia. Passado algum tempo após ter sido ligado, houve uma falha de energia. A temperatura dentro do forno, $C$, em graus centígrados, é dada por $C(t)=20+150t\times e^{-0{,}3t}$, $t\ge0$, em que $t$ é o tempo, em horas, a partir do instante em que o forno foi ligado.</p>
+<p class="q"><b>104.1.</b> Qual foi a temperatura a que o forno se encontrava no momento de ser ligado.</p>
+<p class="q"><b>104.2.</b> Determina a hora em que ocorreu a falha de energia (nota que a temperatura cresceu até um determinado valor e aquando da falha de energia começou a decrescer). Apresenta o resultado em horas e minutos.</p>
+<p class="q"><b>105.</b> Uma rampa de desportos radicais foi construída entre duas paredes $A$ e $B$, distanciadas de 10 metros, como se mostra na figura. Considera a função $h$ definida por $h(x)=15-4\ln\left(-x^2+10x+11\right)$. Admite que $h(x)$ é a altura, em metros, do ponto da rampa situado $x$ metros à direita da parede $A$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:232px" src="../../img/12-fun/12-fun-f114.webp" alt="Rampa entre as paredes A e B"></div><figcaption>Rampa entre as paredes A e B</figcaption></figure>
+<p class="q"><b>105.1.</b> Determina a altura da parede $A$. Apresenta o resultado em metros, arredondado às décimas.</p>
+<p class="q"><b>105.2.</b> Estuda a função $h$ quanto à monotonia e conclui daí que, tal como a figura sugere, é num ponto equidistante das duas paredes que a altura da rampa é mínima.</p>
+<p class="q"><b>106.</b> Admite que a concentração de um produto químico na água, em gramas por litro, $t$ minutos após a sua colocação na água, é dada, aproximadamente, por: $C(t)=0{,}5t^2\times e^{-0{,}1t}$, com $t\ge0$</p>
+<p class="q"><b>106.1.</b> Mostra que, durante os primeiros 15 minutos após a colocação desse produto químico na água, houve, pelo menos, um instante em que a concentração do produto foi de 13 gramas por litro. (se utilizar a calculadora para eventuais cálculos numéricos, sempre que proceder a arredondamentos use três casas decimais)</p>
+<p class="q"><b>106.2.</b> Determina o valor de $t$ para o qual a concentração desse produto químico na água é máxima.</p>
+<p class="q"><b>107.</b> Os cilindros e o cone têm a base assente no mesmo plano e as respectivas alturas contidas na mesma recta. O cone tem de altura 60 cm e raio da base 10 cm. Determine o volume máximo do cilindro que se pode inscrever o cone.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:170px" src="../../img/12-fun/12-fun-f115.webp" alt="Cilindro inscrito num cone"></div><figcaption>Cilindro inscrito num cone</figcaption></figure>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>103.1</b> $h'(t)=\dfrac{4(t-30)-(4t-60)}{(t-30)^2}=\dfrac{-60}{(t-30)^2}&lt;0$ em $[0,15]$. Logo $h$ é decrescente: o reservatório está a esvaziar.</p>
+<p><b>103.2</b> $h'(10)=\dfrac{-60}{400}=-0{,}15$ m/min.</p>
+<p><b>104.1</b> $C(0)=20+0=20$ ºC.</p>
+<p><b>104.2</b> $C'(t)=150e^{-0{,}3t}(1-0{,}3t)=0\iff t=\dfrac{10}3$ h. $C'&gt;0$ antes e $C'&lt;0$ depois: máximo. $\dfrac{10}3$ h $=3$ h $20$ min. A falha ocorreu às <b>14 h 20 min</b>.</p>
+<p><b>105.1</b> $h(0)=15-4\ln11\approx5{,}4$ m.</p>
+<p><b>105.2</b> $-x^2+10x+11=(11-x)(x+1)&gt;0$ em $[0,10]$. $h'(x)=-4\dfrac{-2x+10}{-x^2+10x+11}=\dfrac{8x-40}{-x^2+10x+11}$. $h'(x)&lt;0$ em $[0,5[$ e $h'(x)&gt;0$ em $]5,10]$: $h$ decresce até $x=5$ e cresce depois. O mínimo é em $x=5$, a meio entre as paredes ($10$ m).</p>
+<p><b>106.1</b> $C$ é contínua em $[0,15]$, $C(0)=0$ e $C(15)=0{,}5\times225\,e^{-1{,}5}\approx25{,}102$. Como $0&lt;13&lt;25{,}102$, pelo teorema de Bolzano existe $c\in]0,15[$ com $C(c)=13$.</p>
+<p><b>106.2</b> $C'(t)=0{,}5e^{-0{,}1t}(2t-0{,}1t^2)=0{,}5te^{-0{,}1t}(2-0{,}1t)=0\iff t=20$ (com $t&gt;0$). $C'&gt;0$ para $t&lt;20$ e $C'&lt;0$ para $t&gt;20$: a concentração é máxima aos $t=20$ minutos ($C(20)=200e^{-2}\approx27{,}1$ g/L).</p>
+<p><b>107.</b> Seja $r$ o raio e $h$ a altura do cilindro inscrito. Por semelhança de triângulos, $\dfrac h{60}=\dfrac{10-r}{10}\iff h=60-6r$. $V(r)=\pi r^2(60-6r)=\pi\left(60r^2-6r^3\right)$, $0&lt;r&lt;10$. $V'(r)=\pi\left(120r-18r^2\right)=0\iff r=\dfrac{20}3$. $V'&gt;0$ antes e $V'&lt;0$ depois: máximo. Então $h=20$ cm e $V_{\max}=\pi\left(\dfrac{20}3\right)^2\times20=\dfrac{8000\pi}9\approx2793$ cm³.</p>
+</div></article></div></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

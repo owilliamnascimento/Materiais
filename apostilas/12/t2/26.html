@@ -1,0 +1,87 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Derivada de mais algumas funções · Tema 2 – Funções</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">12.ª Classe</a> <span>›</span> <a href="index.html">Tema 2 – Funções</a> <span>›</span> <b>Lição 26</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 2 – Funções · lição 26 de 30</small><h1>Derivada de mais algumas funções</h1><p>Cálculo diferencial. Derivadas</p></div><nav class="lnav"><a href="25.html">← Anterior · 25</a><a href="index.html">☰ Índice</a><a href="27.html">Seguinte · 27 →</a></nav><article class="lesson"><h3 id="s1">Derivada de funções compostas</h3>
+<div class="box def"><b class="t">Função composta (revisão)</b>
+<p>Dadas duas funções $f$ e $g$, reais de variável real, em que os domínios são, respectivamente, $D_f$ e $D_g$, chama-se função composta $f$ após $g$ à função $f\circ g$ tal que: $(f\circ g)(x)=f(g(x))$; $(D_{f\circ g})=\{x:x\in D_g\wedge g(x)\in D_f\}$</p>
+</div>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:465px" src="../../img/12-fun/12-fun-f086.webp" alt="Esquema da função composta f∘g"></div><figcaption>Esquema da função composta f∘g</figcaption></figure>
+<div class="box def"><b class="t">Derivada da função composta</b>
+<p>Dadas duas funções $f$ e $g$ tais que $x_0\in D_{g\circ f}$, $f$ é derivável em $x_0$ e $g$ é derivável em $f(x_0)$, então a derivada de $g\circ f$ em $x_0$ é dada por: $(g\circ f)'(x_0)=g'[f(x_0)]\times f'(x_0)$</p>
+</div>
+<div class="box exemplo"><b class="t">Exemplo</b>
+<p>Sejam $f(x)=x^2-2x$ e $g(x)=x^4$. Consideremos agora uma função $h=(g\circ f)$. Qual é o valor de $h'(-1)$?</p>
+<ul><li>Pela regra de derivação anterior: $h'(-1)=g'[f(-1)]\times f'(-1)$. $f'(x)=2x-2$ então $f'(-1)=-2-2=-4$. $g'(x)=4x^3$ então $g'(f(-1))=g'(3)=4\times3^3=108$. Assim: $h'(-1)=g'[f(-1)]\times f'(-1)=108\times(-4)=-432$</li><li>Por outro lado: $h(x)=(g\circ f)(x)=g(f(x))=\left(x^2-2x\right)^4$. Aplicando a regra da derivada de uma potência: $h'(x)=\left[\left(x^2-2x\right)^4\right]'=4\times\left(x^2-2x\right)^3\times\left(x^2-2x\right)'=4\times\left(x^2-2x\right)^3\times(2x-2)$. Logo: $h'(-1)=4\times\left((-1)^2-2\times(-1)\right)^3\times(2\times(-1)-2)=4\times27\times(-4)=-432$</li></ul>
+</div>
+<div class="box nota"><b class="t">Nota</b>
+<p>A regra $(f^n)'=nf^{n-1}f'$ é um caso particular de aplicação da regra da derivada da função composta. (1) De $f'(x)=4x^3$ conclui-se que $f'[g(x)]=4[g(x)]^3$.</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>68.</b> Considere as funções $h$, $f$ e $g$, tais que: $h(x)=\dfrac1{x-1}$; $f(x)=x^2-9$; $g(x)=\sqrt x$. Caracterize as funções: 68.1 $g\circ f$ 68.2 $h\circ f$ 68.3 $f\circ h$</p>
+<p class="q"><b>69.</b> Indique duas funções, $f$ e $g$, de modo que $h=f\circ g$, sendo: 69.1 $h(x)=(x+1)^2$ 69.2 $h(x)=2+\sqrt{x-1}$</p>
+<p class="q"><b>70.</b> Na figura está parte da representação gráfica da função $f$ de domínio $\mathbb R$. Seja $g$ a função definida por $\log_2x$. Determine: 70.1 $(f\circ f)(4)$ 70.2 $(f\circ g)(0{,}25)$</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:248px" src="../../img/12-fun/12-fun-f087.webp" alt="Gráfico da função f do exercício 70"></div><figcaption>Gráfico da função f do exercício 70</figcaption></figure>
+<p class="q"><b>71.</b> Determine $(h\circ j)'(x)$, sendo:</p>
+<p>71.1 $h(x)=x^5$ e $j(x)=-2x+1$ 71.2 $h(x)=\dfrac{x^2}{x+6}$ e $j(x)=x-3$ 71.3 $h(x)=\sqrt[3]{-x+2}$ e $j(x)=x^3$ 71.4 $h(x)=x^3$ e $j(x)=\dfrac{x-1}{x-2}$ 71.5 $h(x)=\dfrac{x+1}x$ e $j(x)=\sqrt x$</p>
+<p class="q"><b>72.</b> Aplique a regra de derivação composta para determinar $f'(x)$, sendo: 72.1 $f(x)=(3x-1)^2$ 72.2 $f(x)=\dfrac1{\sqrt{3-x}}$</p>
+<p class="q"><b>73.</b> Na figura estão representadas uma função $f$ e uma recta $t$ tangente ao gráfico de $f$ no ponto de abcissa 1. Sabe-se que $y=\dfrac x2+\dfrac12$ é uma equação da recta $t$. Sendo $g$ definida por $g(x)=\sqrt x$, determine $(g\circ f')(1)$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:287px" src="../../img/12-fun/12-fun-f088.webp" alt="Gráfico da função f e da recta tangente t"></div><figcaption>Gráfico da função f e da recta tangente t</figcaption></figure>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>68.1</b> $(g\circ f)(x)=\sqrt{x^2-9}$, com $D=]-\infty,-3]\cup[3,+\infty[$.</p>
+<ul><li><b>68.2</b> $(h\circ f)(x)=\dfrac1{x^2-10}$, com $D=\mathbb R\setminus\{-\sqrt{10},\sqrt{10}\}$.</li><li><b>68.3</b> $(f\circ h)(x)=\dfrac1{(x-1)^2}-9$, com $D=\mathbb R\setminus\{1\}$.</li></ul>
+<p><b>69.1</b> $g(x)=x+1$ e $f(x)=x^2$.</p>
+<ul><li><b>69.2</b> $g(x)=\sqrt{x-1}$ e $f(x)=2+x$.</li></ul>
+<p><b>70.</b> $f(-2)=3$, $f(0)=0$ e $f(4)=-2$.</p>
+<ul><li><b>70.1</b> $(f\circ f)(4)=f(f(4))=f(-2)=3$.</li><li><b>70.2</b> $g(0{,}25)=\log_2\dfrac14=-2$; $(f\circ g)(0{,}25)=f(-2)=3$.</li></ul>
+<p><b>71.1</b> $(h\circ j)'(x)=5(-2x+1)^4\times(-2)=-10(-2x+1)^4$.</p>
+<ul><li><b>71.2</b> $(h\circ j)(x)=\dfrac{(x-3)^2}{x+3}$; $(h\circ j)'(x)=\dfrac{2(x-3)(x+3)-(x-3)^2}{(x+3)^2}=\dfrac{(x-3)(x+9)}{(x+3)^2}$.</li><li><b>71.3</b> $(h\circ j)(x)=\sqrt[3]{2-x^3}$; $(h\circ j)'(x)=\dfrac{-3x^2}{3\sqrt[3]{(2-x^3)^2}}=-\dfrac{x^2}{\sqrt[3]{(2-x^3)^2}}$.</li><li><b>71.4</b> $j'(x)=-\dfrac1{(x-2)^2}$; $(h\circ j)'(x)=3\left(\dfrac{x-1}{x-2}\right)^2\left(-\dfrac1{(x-2)^2}\right)=-\dfrac{3(x-1)^2}{(x-2)^4}$.</li><li><b>71.5</b> $(h\circ j)(x)=1+\dfrac1{\sqrt x}$; $(h\circ j)'(x)=-\dfrac1{2x\sqrt x}$.</li></ul>
+<p><b>72.1</b> $f'(x)=2(3x-1)\times3=18x-6$.</p>
+<ul><li><b>72.2</b> $f(x)=(3-x)^{-\frac12}$; $f'(x)=\dfrac1{2(3-x)\sqrt{3-x}}$.</li></ul>
+<p><b>73.</b> $f'(1)$ é o declive de $t$: $f'(1)=\dfrac12$. $(g\circ f')(1)=g\left(\dfrac12\right)=\sqrt{\dfrac12}=\dfrac{\sqrt2}2$.</p>
+</div>
+<h3 id="s2">Derivada de funções exponenciais</h3>
+<p>Consideremos a função real de variável real definida por: $f(x)=e^x$ ($e$ = número de Neper). Aplicando a definição de derivada de uma função num ponto vem: $$f'(x)=\lim_{h\to0}\frac{e^{x+h}-e^x}h=\lim_{h\to0}\frac{e^x\times e^h-e^x}h=e^x\lim_{h\to0}\frac{e^h-1}h=e^x\times1=e^x$$ Então $f'(x)=e^x$, $\forall x\in\mathbb R$ ou seja $(e^x)'=e^x$.</p>
+<div class="box nota"><b class="t">Nota</b>
+<p>O número $e$ (número de Neper) pode ser definido como a base de uma função exponencial cuja derivada é a própria função. $(e^x)'=e^x$. Na 11.ª classe, o número irracional $e$ foi definido como o limite da sucessão $\left(1+\dfrac1n\right)^n$.</p>
+</div>
+<p>Vejamos agora mais duas funções exponenciais:</p>
+<ul><li>Seja $g(x)=e^{2x-3}$, calculemos $g'(x)$. $g'(x)=\left(e^{2x-3}\right)'$. Recorrendo à derivada da função composta: $h(x)=e^x$ e $u=2x-3$. Sabe-se que $h'(x)=e^x$ e $u'=2$. Então: $g'(x)=\left(e^{2x-3}\right)'=(h(u))'=h'(u)\times u'=e^{2x-3}\times2$</li><li>Seja $h(x)=3^x$, calculemos $h'(x)$. Sabemos que $3^x$ pode ser escrito na forma de exponencial de base $e$: $3^x=e^{\ln(3^x)}=e^{x\ln3}$. Assim, $(3^x)'=(e^{x\ln3})'=(x\ln3)'\times e^{x\ln3}=\ln3\times e^{\ln3^x}=\ln3\times3^x$</li></ul>
+<div class="box def"><b class="t">Resumidamente temos</b>
+<p>$(e^x)'=e^x$; $(e^u)'=u'e^u$; $(a^x)'=a^x\times\ln a$; $(a^u)'=u'\times a^u\times\ln a$</p>
+</div>
+<h3 id="s3">Derivada de funções logarítmicas</h3>
+<p>Consideremos a função real de variável real definida por: $f(x)=\ln x$. Aplicando a definição de derivada de uma função num ponto: $$f'(x)=\lim_{h\to0}\frac{\ln(x+h)-\ln(x)}h=\lim_{h\to0}\frac{\ln\frac{x+h}x}h=\lim_{h\to0}\frac{\ln\left(1+\frac hx\right)}h=\frac1x\lim_{h\to0}\frac{\ln\left(\frac hx+1\right)}{\frac hx}$$ Fazendo $y=\dfrac hx$, $h\to0\Rightarrow y\to0$ e $f'(x)=\dfrac1x\lim\limits_{y\to0}\dfrac{\ln(y+1)}y=\dfrac1x\times1=\dfrac1x$. Logo, $(\ln x)'=\dfrac1x$.</p>
+<p>Aplicando a regra da derivada da função composta e as propriedades dos logaritmos conseguimos encontrar as restantes regras.</p>
+<div class="box def"><b class="t">Resumidamente temos</b>
+<p>$(\ln x)'=\dfrac1x$; $(\ln u)'=\dfrac{u'}u$; $(\log_ax)'=\dfrac1{x\times\ln a}$; $(\log_au)'=\dfrac{u'}{u\times\ln a}$</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>74.</b> Determine a expressão da função derivada de cada uma das seguintes funções:</p>
+<p>74.1 $a(x)=e^{-\frac x3}$ 74.2 $b(x)=e^{-x+\frac13}$ 74.3 $c(x)=3^{-\frac1x}$ 74.4 $d(x)=2^{-x^2}$ 74.5 $f(x)=x^3e^{-x}$ 74.6 $g(x)=\dfrac{x\pi^{-x}-1}\pi$ 74.7 $h(x)=2^{x\ln3}$ 74.8 $i(x)=\ln(3x)$ 74.9 $j(x)=\ln\left(x-x^2\right)$ 74.10 $k(x)=x\ln x$ 74.11 $l(x)=\log_2\left(\sqrt x\right)$ 74.12 $m(x)=\log_3\left(x^2-3\right)$ 74.13 $n(x)=\log_{\frac12}\left(\dfrac{-3}{x^2-1}\right)$ 74.14 $o(x)=e^x\ln^2x$ 74.15 $p(x)=\sqrt{\ln x^2}$</p>
+<p class="q"><b>75.</b> Caracterize a função derivada da função $f$, sendo:</p>
+<p>75.1 $f(x)=\begin{cases}e^x&amp;\text{se }x&lt;0\\-e^x+2&amp;\text{se }x\ge0\end{cases}$ 75.2 $f(x)=\begin{cases}\dfrac{e^x-1}{2x}&amp;\text{se }x&lt;0\\3x^2+\dfrac x2&amp;\text{se }x\ge0\end{cases}$ 75.3 $f(x)=1+|\ln x|$</p>
+<p class="q"><b>76.</b> Considere a função $f$ definida por $f(x)=x\ln(x)-x$.</p>
+<p>76.1 Resolva a equação $f(x)=0$.</p>
+<p>76.2 Mostre que $f'(x)=\ln(x)$, $\forall x\in\mathbb R^+$.</p>
+<p class="q"><b>77.</b> Seja $r$ a recta paralela à recta $y=2x$ e tangente ao gráfico da função $f$ no ponto $P$. Determine as coordenadas de $P$, sabendo que $f(x)=e^x$</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:240px" src="../../img/12-fun/12-fun-f089.webp" alt="Gráfico de f(x) = eˣ, recta r e ponto P"></div><figcaption>Gráfico de f(x) = eˣ, recta r e ponto P</figcaption></figure>
+<p class="q"><b>78.</b> Na figura encontra-se parte de uma representação gráfica da função $h$ e a recta tangente ao gráfico no ponto de abcissa 1. Seja $j$ a função tal que $j(x)=3^{\sqrt{h(x)}}$. Determine $j'(1)$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:248px" src="../../img/12-fun/12-fun-f090.webp" alt="Gráfico da função h e recta tangente em x = 1"></div><figcaption>Gráfico da função h e recta tangente em x = 1</figcaption></figure>
+<p class="q"><b>79.</b> A recta que se encontra representada, no referencial da figura, é uma representação gráfica da função $f$. Seja $g$ a função definida por $g(x)=\log_\pi(f(x))$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:209px" src="../../img/12-fun/12-fun-f091.webp" alt="Gráfico da função f (recta)"></div><figcaption>Gráfico da função f (recta)</figcaption></figure>
+<p>79.1 Qual é o domínio de $g$?</p>
+<p>79.2 Mostre que $g'(1)\in\mathbb R^-$.</p>
+<p class="q"><b>80.</b> No referencial da figura está parte da representação gráfica da função $g$ definida por: $g(x)=\dfrac{2^{\ln x}}x$. A recta tangente ao gráfico de $g$ no ponto de abcissa 1 intersecta o eixo das ordenadas no ponto $A$. Mostre que a ordenada do ponto $A$ é $\ln\left(\dfrac{e^2}2\right)$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:287px" src="../../img/12-fun/12-fun-f092.webp" alt="Gráfico da função g e recta tangente t"></div><figcaption>Gráfico da função g e recta tangente t</figcaption></figure>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>74.1</b> $a'(x)=-\dfrac13e^{-\frac x3}$.</p>
+<ul><li><b>74.2</b> $b'(x)=-e^{-x+\frac13}$.</li><li><b>74.3</b> $c'(x)=\dfrac{\ln3}{x^2}\,3^{-\frac1x}$.</li><li><b>74.4</b> $d'(x)=-2x\ln2\times2^{-x^2}$.</li><li><b>74.5</b> $f'(x)=3x^2e^{-x}-x^3e^{-x}=x^2(3-x)e^{-x}$.</li><li><b>74.6</b> $g'(x)=\dfrac{\pi^{-x}-x\ln\pi\,\pi^{-x}}\pi=\pi^{-x-1}(1-x\ln\pi)$.</li><li><b>74.7</b> $h'(x)=\ln3\times\ln2\times2^{x\ln3}$.</li><li><b>74.8</b> $i'(x)=\dfrac3{3x}=\dfrac1x$.</li><li><b>74.9</b> $j'(x)=\dfrac{1-2x}{x-x^2}$.</li><li><b>74.10</b> $k'(x)=\ln x+1$.</li><li><b>74.11</b> $l(x)=\tfrac12\log_2x$; $l'(x)=\dfrac1{2x\ln2}$.</li><li><b>74.12</b> $m'(x)=\dfrac{2x}{(x^2-3)\ln3}$.</li><li><b>74.13</b> $n(x)=\log_2\left(1-x^2\right)-\log_23$; $n'(x)=\dfrac{-2x}{(1-x^2)\ln2}=\dfrac{2x}{(x^2-1)\ln2}$.</li><li><b>74.14</b> $o'(x)=e^x\ln^2x+e^x\dfrac{2\ln x}x=e^x\ln x\left(\ln x+\dfrac2x\right)$.</li><li><b>74.15</b> $p'(x)=\dfrac{\frac2x}{2\sqrt{\ln x^2}}=\dfrac1{x\sqrt{\ln x^2}}$.</li></ul>
+<p><b>75.1</b> $f$ é contínua em $0$ ($e^0=1=-1+2$). $f'(0^-)=1$ e $f'(0^+)=-1$: não existe $f'(0)$. $f'(x)=\begin{cases}e^x&amp;x&lt;0\\-e^x&amp;x&gt;0\end{cases}$, $D_{f'}=\mathbb R\setminus\{0\}$.</p>
+<ul><li><b>75.2</b> $f(0)=0$ mas $\lim\limits_{x\to0^-}\dfrac{e^x-1}{2x}=\dfrac12$: não é contínua em $0$, logo não é derivável. $f'(x)=\begin{cases}\dfrac{xe^x-e^x+1}{2x^2}&amp;x&lt;0\\6x+\dfrac12&amp;x&gt;0\end{cases}$, $D_{f'}=\mathbb R\setminus\{0\}$.</li><li><b>75.3</b> $f(x)=\begin{cases}1-\ln x&amp;0&lt;x&lt;1\\1+\ln x&amp;x\ge1\end{cases}$. $f'(x)=-\dfrac1x$ em $]0,1[$ e $f'(x)=\dfrac1x$ em $]1,+\infty[$. Em $1$ as derivadas laterais são $-1$ e $1$: não existe. $D_{f'}=]0,1[\cup]1,+\infty[$.</li></ul>
+<p><b>76.1</b> $x\ln x-x=x(\ln x-1)=0$ com $x&gt;0$: $\ln x=1\iff x=e$.</p>
+<ul><li><b>76.2</b> $f'(x)=\ln x+x\cdot\dfrac1x-1=\ln x$.</li></ul>
+<p><b>77.</b> A recta $r$ é paralela a $y=2x$, logo $f'(x_P)=2$: $e^{x}=2\iff x=\ln2$. $P(\ln2,\,2)$.</p>
+<p><b>78.</b> A tangente passa por $(0,-\frac14)$ e $(1,\frac14)$: declive $\dfrac12$, logo $h'(1)=\dfrac12$ e $h(1)=\dfrac14$. $j'(x)=3^{\sqrt{h(x)}}\ln3\cdot\dfrac{h'(x)}{2\sqrt{h(x)}}$. $j'(1)=\sqrt3\,\ln3\cdot\dfrac{\frac12}{2\cdot\frac12}=\dfrac{\sqrt3\ln3}2$.</p>
+<p><b>79.1</b> $g$ está definida quando $f(x)&gt;0$. A recta $f$ é decrescente e tem zero em $x=2$: $D_g=]-\infty,2[$.</p>
+<ul><li><b>79.2</b> $g'(x)=\dfrac{f'(x)}{f(x)\ln\pi}$. Em $x=1$: $f'(1)&lt;0$ (recta decrescente), $f(1)&gt;0$ e $\ln\pi&gt;0$, logo $g'(1)&lt;0$, isto é, $g'(1)\in\mathbb R^-$.</li></ul>
+<p><b>80.</b> $g(x)=\dfrac{2^{\ln x}}x=\dfrac{x^{\ln2}}x=x^{\ln2-1}$. $g(1)=1$ e $g'(x)=(\ln2-1)x^{\ln2-2}$, $g'(1)=\ln2-1$. Tangente: $y-1=(\ln2-1)(x-1)$. Em $x=0$: $y=1-(\ln2-1)=2-\ln2=\ln e^2-\ln2=\ln\left(\dfrac{e^2}2\right)$.</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="12-t2-26">Marcar como concluída</button></div></article><nav class="lnav"><a href="25.html">← Anterior · 25</a><a href="index.html">☰ Índice</a><a href="27.html">Seguinte · 27 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

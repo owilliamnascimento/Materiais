@@ -1,0 +1,63 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Limites de funções exponenciais e logarítmicas · Tema 2 – Funções</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">12.ª Classe</a> <span>›</span> <a href="index.html">Tema 2 – Funções</a> <span>›</span> <b>Lição 14</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 2 – Funções · lição 14 de 30</small><h1>Limites de funções exponenciais e logarítmicas</h1><p>Cálculo de limites de funções</p></div><nav class="lnav"><a href="13.html">← Anterior · 13</a><a href="index.html">☰ Índice</a><a href="15.html">Seguinte · 15 →</a></nav><article class="lesson"><p>Classes de funções como a exponencial e a sua inversa, a logarítmica, foram também já estudadas. Agora vamos aprofundar um pouco o estudo destas funções comparando o seu (de)crescimento com o comportamento de outras classes de funções.</p>
+<h3 id="s1">Limites notáveis</h3>
+<p>Existem alguns limites que envolvem funções exponenciais e logarítmicas e que designamos por limites notáveis. São limites que devemos ter como referência. Observemos o seguinte gráfico com representações gráficas da função exponencial, polinomiais e logarítmica.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:640px" src="../../img/12-fun/12-fun-f052.webp" alt="Gráficos de e^x, x³, x², x e ln(x)"></div><figcaption>Gráficos de e^x, x³, x², x e ln(x)</figcaption></figure>
+<p>Facilmente verificamos que:</p>
+<ul><li>"A exponencial, de base superior a 1, cresce mais depressa do que qualquer potência do seu expoente."</li></ul>
+<p>De facto, comparando a função exponencial com qualquer uma das funções do tipo verificamos que a primeira, a partir de determinado valor de $x$, cresce muito mais rapidamente que qualquer das funções polinomiais. O crescimento de $a^x$, com $a&gt;1$, é tão rápido que se tem: $\lim\limits_{x\to+\infty}\dfrac{a^x}{x^p}=+\infty$, $a&gt;1,p&gt;0$, uma vez que o numerador tende para infinito muito mais rapidamente que o denominador. Como consequência, tem-se que o inverso será um infinitésimo, ou seja: $\lim\limits_{x\to+\infty}\dfrac{x^p}{a^x}=0$, $a&gt;1,p&gt;0$</p>
+<ul><li>"Uma variável evolui mais depressa que o seu logaritmo."</li></ul>
+<p>Em relação à função logarítmica, qualquer das funções polinomiais crescem mais rapidamente que a primeira. O crescimento de $\ln(x)$, com $a&gt;1$, é tão lento que se tem: $\lim\limits_{x\to+\infty}\dfrac{\log_ax}{x^p}=0$, $a&gt;1,p&gt;0$, pois a função tende para zero quando $x\to+\infty$, já que o denominador cresce mais rapidamente que o numerador. Como o inverso de um infinitésimo é um infinitamente grande, concluímos: $\lim\limits_{x\to+\infty}\dfrac{x^p}{\log_ax}=+\infty$, $a&gt;1,p&gt;0$.</p>
+<div class="box nota"><b class="t">Nota</b>
+<p>Aqui foram abordados alguns limites notáveis. Existem outros, associados a determinadas funções exponenciais e logarítmicas de base natural que podem ser consultados no final desta secção.</p>
+</div>
+<div class="box exemplo"><b class="t">Tarefa</b>
+<p>Considere a função $f(x)=\dfrac{\ln(x)}{e^x}$. Averigue a existência de assímptotas paralelas aos eixos coordenados no gráfico da função.</p>
+<p><b>Resolução.</b> O domínio da função é $\mathbb R^+$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:326px" src="../../img/12-fun/12-fun-f053.webp" alt="Gráfico de f(x) = ln(x)/e^x"></div><figcaption>Gráfico de f(x) = ln(x)/e^x</figcaption></figure>
+<p>Para averiguar a existência de assímptotas verticais calculamos $\lim\limits_{x\to0^+}f(x)$:</p>
+<p>$$\lim_{x\to0^+}f(x)=\lim_{x\to0^+}\frac{\ln(x)}{e^x}=\lim_{x\to0^+}\frac1{e^x}\times\lim_{x\to0^+}\ln(x)=\frac1{\lim\limits_{x\to0^+}e^x}\times\lim_{x\to0^+}\ln(x)=\frac11\times(-\infty)=-\infty$$</p>
+<p>Como os limites no ponto em causa é infinito, concluímos que existe uma assímptota vertical em $x=0$.</p>
+<p>Para averiguar a existência de assímptotas horizontais calculamos: $\lim\limits_{x\to+\infty}f(x)$. Como o domínio da função é $]0;+\infty[$ não faz sentido determinar $\lim\limits_{x\to-\infty}f(x)$.</p>
+<p>$$\lim_{x\to+\infty}f(x)=\lim_{x\to+\infty}\frac{\ln(x)}{e^x}=\lim_{x\to+\infty}\frac1{e^x}\times\lim_{x\to+\infty}\ln(x)=\frac1{+\infty}\times(+\infty)=0\times(+\infty)=?$$</p>
+<p>Obtivemos uma indeterminação $0\times\infty$! Vejamos uma técnica para <b>levantar a indeterminação</b> e podermos prosseguir no cálculo do limite: primeiro transformar numa indeterminação do tipo $\dfrac\infty\infty$ e depois **dividir ambos os termos da fracção por $x$** (para obtermos expressões de referência para $p=1$!).</p>
+<p>$$\lim_{x\to+\infty}f(x)=\lim_{x\to+\infty}\frac{\ln(x)}{e^x}=\lim_{x\to+\infty}\frac{\frac{\ln(x)}x}{\frac{e^x}x}=\frac{\lim\limits_{x\to+\infty}\frac{\ln(x)}x}{\lim\limits_{x\to+\infty}\frac{e^x}x}=\frac0{+\infty}=0$$</p>
+<p>Esta indeterminação, $0\times\infty$, surge também associada a funções resultantes de operações entre funções polinomiais, racionais e irracionais. A sua particularidade é poder-se reduzir a uma indeterminação do tipo $\dfrac\infty\infty$ ou $\dfrac00$.</p>
+<p>Como o limite no único ramo infinito onde a função está definida é um n.º real, então $y=0$ é uma assímptota horizontal da função.</p>
+</div>
+<div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>15.</b> Determine os seguintes limites: 15.1 $\lim\limits_{x\to+\infty}\dfrac{e^x}{5^x}$ 15.2 $\lim\limits_{x\to0}\dfrac x{\ln(x+1)}$ 15.3 $\lim\limits_{x\to0}\dfrac{\ln(x+1)}{2x}$</p>
+<p class="q"><b>16.</b> Considere as funções $f$ e $g$ definidas por: $f(x)=\dfrac{x^2}{e^x}+2x$ e $g(x)=\log_2x+3x$</p>
+<p>16.1 Comente a afirmação: «O gráfico da função $f$ não admite assímptotas verticais»</p>
+<p>16.2 Mostre que a recta de equação $y=2x$ é uma assímptota do gráfico de $f$.</p>
+<p>16.3 Determine as equações das assímptotas do gráfico de $g$.</p>
+<p>16.4 Mostre que a equação $g(x)=\pi$ é possível no intervalo $\left]1,\dfrac32\right[$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>15.1</b> $\dfrac{e^x}{5^x}=\left(\dfrac e5\right)^x$ com $0&lt;\dfrac e5&lt;1$, logo o limite é $0$.</p>
+<ul><li><b>15.2</b> $\lim\limits_{x\to0}\dfrac x{\ln(x+1)}=\dfrac1{\lim\limits_{x\to0}\frac{\ln(x+1)}x}=\dfrac11=1$.</li><li><b>15.3</b> $\lim\limits_{x\to0}\dfrac{\ln(x+1)}{2x}=\dfrac12\lim\limits_{x\to0}\dfrac{\ln(x+1)}x=\dfrac12$.</li></ul>
+<p><b>16.1</b> A afirmação é verdadeira: $f$ é contínua em $\mathbb R$ (soma e quociente de funções contínuas, com $e^x\neq0$), logo não há valores finitos de $a$ onde $\lim\limits_{x\to a}f(x)=\pm\infty$.</p>
+<p><b>16.2</b> $\lim\limits_{x\to+\infty}\left[f(x)-2x\right]=\lim\limits_{x\to+\infty}\dfrac{x^2}{e^x}=0$ (limite notável). Logo $y=2x$ é assímptota em $+\infty$.</p>
+<p><b>16.3</b> $D_g=]0,+\infty[$. $\lim\limits_{x\to0^+}g(x)=-\infty$, logo $x=0$ é assímptota vertical. Em $+\infty$: $m=\lim\dfrac{g(x)}x=\lim\left(\dfrac{\log_2x}x+3\right)=3$ e $b=\lim\left[g(x)-3x\right]=\lim\log_2x=+\infty$, logo não há assímptota não vertical. A única assímptota é $x=0$.</p>
+<p><b>16.4</b> $g$ é contínua em $\left[1,\frac32\right]$. $g(1)=0+3=3&lt;\pi$ e $g\left(\frac32\right)=\log_2\dfrac32+\dfrac92\approx5{,}08&gt;\pi$. Como $\pi\in\left]g(1),g\left(\frac32\right)\right[$, o teorema de Bolzano garante pelo menos uma solução de $g(x)=\pi$ em $\left]1,\frac32\right[$.</p>
+</div>
+<h3 id="s2">Regras operatórias com limites</h3>
+<p>Ao longo deste tópico, foi necessário introduzir algumas regras operatórias com limites, bem como algumas técnicas para levantar indeterminações, fruto de dificuldades encontradas no cálculo de limites em determinadas funções. Em síntese:</p>
+<div class="box def"><b class="t">Regras operatórias</b>
+<p>Seja $\lim\limits_{x\to a}f(x)=b$ e $\lim\limits_{x\to a}g(x)=c$, então:</p>
+<ul><li>$\lim\limits_{x\to a}[(f+g)(x)]=b+c$;</li><li>$\lim\limits_{x\to a}[(f-g)(x)]=b-c$;</li><li>$\lim\limits_{x\to a}[(f\times g)(x)]=b\times c$;</li><li>$\lim\limits_{x\to a}\left[\left(\dfrac fg\right)(x)\right]=\left(\dfrac bc\right)$, com $c\ne0$;</li><li>$\lim\limits_{x\to a}[f(x)^p]=b^p$, onde $p\in\mathbb N$;</li><li>$\lim\limits_{x\to a}\sqrt[p]{f(x)}=\sqrt[p]{\lim\limits_{x\to a}f(x)}=\sqrt[p]b$, $f(x)\ge0$, $p\in\mathbb N$ e $p$ é par</li></ul>
+</div>
+<div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>17.</b> Considere: $f(x)=x+1$ e $g(x)=-2x^2+3$</p>
+<p>Calcule: (1) $\lim\limits_{x\to1}f(x)$ (2) $\dfrac{\lim\limits_{x\to-3}f(x)}{\lim\limits_{x\to-3}g(x)}$ (3) $\lim\limits_{x\to1}g(x)$ (4) $\left(\lim\limits_{x\to1}f(x)\right)^3$ (5) $\lim\limits_{x\to-3}f(x)$ (6) $\lim\limits_{x\to1}f(x)+\lim\limits_{x\to1}g(x)$ (7) $\lim\limits_{x\to-3}g(x)$ (8) $\lim\limits_{x\to1}f(x)\times\lim\limits_{x\to1}g(x)$ (9) $\sqrt[3]{\lim\limits_{x\to-3}g(x)}$</p>
+<p>Indique: (1) $\lim\limits_{x\to1}(f+g)(x)$ (2) $\lim\limits_{x\to-3}(f-g)(x)$ (3) $\lim\limits_{x\to1}(f\times g)(x)$ (4) $\lim\limits_{x\to1}\left(\dfrac fg\right)(x)$ (5) $\lim\limits_{x\to1}f^3(x)$ (6) $\lim\limits_{x\to-3}\sqrt[3]{g(x)}$</p>
+<p class="q"><b>18.</b> Observe os gráficos $f$ e $g$ e indique, se existir: (1) $\lim(f\times g)(x)$ (2) $\lim(f-g)(x)$ (3) $\lim(f\times g)(x)$ (4) $\lim\left(\dfrac gf\right)(x)$ (5) $\lim\left(\dfrac gf\right)(x)$ (6) $\lim\left(\dfrac gf\right)(x)$</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:279px" src="../../img/12-fun/12-fun-f054.webp" alt="Gráficos das funções f e g do exercício 18"></div><figcaption>Gráficos das funções f e g do exercício 18</figcaption></figure>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p>Com $f(1)=2$, $g(1)=1$, $f(-3)=-2$ e $g(-3)=-15$ (ambas contínuas, limite = valor):</p>
+<p><b>Calcule.</b></p>
+<ul><li>(1) $2$.</li><li>(2) $\dfrac{-2}{-15}=\dfrac2{15}$.</li><li>(3) $1$.</li><li>(4) $2^3=8$.</li><li>(5) $-2$.</li><li>(6) $2+1=3$.</li><li>(7) $-15$.</li><li>(8) $2\times1=2$.</li><li>(9) $\sqrt[3]{-15}$.</li></ul>
+<p><b>Indique.</b></p>
+<ul><li>(1) $2+1=3$.</li><li>(2) $-2-(-15)=13$.</li><li>(3) $2\times1=2$.</li><li>(4) $\dfrac21=2$.</li><li>(5) $2^3=8$.</li><li>(6) $\sqrt[3]{-15}$.</li></ul>
+<p><b>18.</b> As regras usadas são: o limite da soma, da diferença e do produto é a soma, a diferença e o produto dos limites; o do quociente é o quociente dos limites (se o do denominador não for $0$). Leia no gráfico $\lim f$ e $\lim g$ em cada ponto ($a$, $b$, $c$, $d$ ou $\pm\infty$) e aplique a regra; se o denominador tender para $0$, estude o sinal de cada lado: o resultado é $+\infty$ ou $-\infty$ (ou o limite não existe, se os laterais diferirem).</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="12-t2-14">Marcar como concluída</button></div></article><nav class="lnav"><a href="13.html">← Anterior · 13</a><a href="index.html">☰ Índice</a><a href="15.html">Seguinte · 15 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

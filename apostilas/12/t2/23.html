@@ -1,0 +1,29 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Função derivada · Tema 2 – Funções</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">12.ª Classe</a> <span>›</span> <a href="index.html">Tema 2 – Funções</a> <span>›</span> <b>Lição 23</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 2 – Funções · lição 23 de 30</small><h1>Função derivada</h1><p>Cálculo diferencial. Derivadas</p></div><nav class="lnav"><a href="22.html">← Anterior · 22</a><a href="index.html">☰ Índice</a><a href="24.html">Seguinte · 24 →</a></nav><article class="lesson"><p>Aplicando a definição de derivada, pode determinar-se a derivada de uma função num ponto $x=a$.</p>
+<div class="box exemplo"><b class="t">Exemplo</b>
+<p>Seja $f$ uma função real de variável real definida por: $f(x)=3x^2-x$. Calcule $f'(0)$, $f'(1)$, $f'(a)$.</p>
+<p><b>Resolução.</b></p>
+<p>$f'(0)=\lim\limits_{h\to0}\dfrac{f(0+h)-f(0)}h=\lim\limits_{h\to0}\dfrac{3h^2-h-0}h=\lim\limits_{h\to0}\dfrac{3h^2-h}h=\lim\limits_{h\to0}(3h-1)=-1$</p>
+<p>$f'(1)=\lim\limits_{h\to0}\dfrac{f(1+h)-f(1)}h=\lim\limits_{h\to0}\dfrac{3(1+h)^2-(1+h)-2}h=\lim\limits_{h\to0}\dfrac{5h+3h^2}h=\lim\limits_{h\to0}(5+3h)=5$</p>
+<p>$f'(a)=\lim\limits_{h\to0}\dfrac{f(a+h)-f(a)}h=\lim\limits_{h\to0}\dfrac{3(a+h)^2-(a+h)-\left(3a^2-a\right)}h=\lim\limits_{h\to0}\dfrac{3a^2+6ah+3h^2-a-h-3a^2+a}h=\lim\limits_{h\to0}\dfrac{6ah+3h^2-h}h=\lim\limits_{h\to0}(6a+3h-1)=6a-1$</p>
+<p>Pode concluir-se que: $f'(x)=6x-1$</p>
+</div>
+<div class="box def"><b class="t">Função derivada</b>
+<p>Seja $f$ uma função real de variável real e $D$ o conjunto de todos os pontos do domínio de $f$ que admitem derivada (finita). Chama-se **função derivada de $f$** a função de domínio $D$ que a cada valor de $x$ faz corresponder o número real $f'(x)$.</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>52.</b> Dada a função real de variável real: $f(x)=-2x+3$</p>
+<p>52.1 Calcule $f'(x_0)$, sendo $x_0$ um número real qualquer.</p>
+<p>52.2 Caracterize a função $f'$ derivada de $f$.</p>
+<p class="q"><b>53.</b> No referencial da figura está representada uma função $f$ de domínio $[-3,5]$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:294px" src="../../img/12-fun/12-fun-f073.webp" alt="Gráfico da função f do exercício 53"></div><figcaption>Gráfico da função f do exercício 53</figcaption></figure>
+<p>Por observação do gráfico, indique o domínio da função $f'$, função derivada de $f$.</p>
+<p class="q"><b>54.</b> Caracterize a função derivada da função $f$ definida por:</p>
+<p>54.1 $f(x)=\dfrac1{x^2}$ 54.2 $f(x)=|2-x|$ 54.3 $f(x)=\begin{cases}x^2&amp;\text{se }x\le1\\2x-1&amp;\text{se }x&gt;1\end{cases}$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>52.1</b> $f'(x_0)=\lim\limits_{h\to0}\dfrac{-2(x_0+h)+3-(-2x_0+3)}h=\lim\dfrac{-2h}h=-2$.</p>
+<ul><li><b>52.2</b> $f'(x)=-2$: função constante de domínio $\mathbb R$.</li></ul>
+<p><b>53.</b> $f$ não é derivável em $x=-1$ (bico), em $x=3$ (não é contínua) e nos extremos do domínio $x=-3$ e $x=5$. $D_{f'}=]-3,-1[\ \cup\ ]-1,3[\ \cup\ ]3,5[$.</p>
+<p><b>54.1</b> $f(x)=x^{-2}$, $f'(x)=-\dfrac2{x^3}$, $D_{f'}=\mathbb R\setminus\{0\}$.</p>
+<ul><li><b>54.2</b> $|2-x|=\begin{cases}2-x&amp;x\le2\\x-2&amp;x&gt;2\end{cases}$; $f'(x)=-1$ se $x&lt;2$ e $f'(x)=1$ se $x&gt;2$; não existe em $2$. $D_{f'}=\mathbb R\setminus\{2\}$.</li><li><b>54.3</b> $f'(x)=2x$ se $x&lt;1$ e $f'(x)=2$ se $x&gt;1$; em $1$: $f'(1^-)=2=f'(1^+)$ (e $f$ é contínua em $1$), logo $f'(1)=2$. Assim $f'(x)=\begin{cases}2x&amp;x\le1\\2&amp;x&gt;1\end{cases}$, com $D_{f'}=\mathbb R$.</li></ul>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="12-t2-23">Marcar como concluída</button></div></article><nav class="lnav"><a href="22.html">← Anterior · 22</a><a href="index.html">☰ Índice</a><a href="24.html">Seguinte · 24 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

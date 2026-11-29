@@ -1,0 +1,47 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Taxa de variação instantânea. Derivada de uma função num ponto · Tema 2 – Funções</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">12.ª Classe</a> <span>›</span> <a href="index.html">Tema 2 – Funções</a> <span>›</span> <b>Lição 20</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 2 – Funções · lição 20 de 30</small><h1>Taxa de variação instantânea. Derivada de uma função num ponto</h1><p>Cálculo diferencial. Derivadas</p></div><nav class="lnav"><a href="19.html">← Anterior · 19</a><a href="index.html">☰ Índice</a><a href="21.html">Seguinte · 21 →</a></nav><article class="lesson"><p>Retomemos ao <b>exemplo 1</b>, que relaciona a altura, em metros, da bola em função do tempo segundo $f(x)=-2x^2+20x$. Vimos anteriormente como calcular a velocidade média (taxa média de variação) da função num dado intervalo, imaginemos, agora, que pretendemos determinar a velocidade da bola num dado instante, por exemplo quando $x=3$ segundos. Para responder à questão vamos procurar determinar a velocidade média quando $x$ varia 3 segundos para $3+h$ segundos: $$\frac{f(3+h)-f(3)}{(3+h)-3}=\frac{f(3+h)-f(3)}h\qquad\text{Consideremos }h=\pm0{,}1;\ \pm0{,}01;\ \pm0{,}001$$</p>
+<div class="tw"><table><tr><th>$h$</th><th>−0,1</th><th>−0,01</th><th>−0,001</th><th>→ 0 ←</th><th>0,001</th><th>0,01</th><th>0,1</th></tr><tr><td>$\dfrac{f(3+h)-f(3)}h$</td><td>8,2</td><td>8,02</td><td>8,002</td><td>→ 8 ←</td><td>7,998</td><td>7,98</td><td>7,8</td></tr></table></div>
+<p>Observando os valores da tabela parece razoável concluir que a velocidade para $x=3$ é 8 m/s uma vez que: $\dfrac{f(3+h)-f(3)}h\to8$ quando $h\to0$ ou $\lim\limits_{h\to0}\dfrac{f(3+h)-f(3)}h=8$</p>
+<p>A este limite chamamos taxa de variação instantânea, taxa de variação ou derivada de $f$ no ponto 3. A derivada da função no ponto 3 pode ser representada por $f'(3)$ ou $\left(\dfrac{df}{dx}\right)_{x=3}$. Então temos: $f'(3)=\lim\limits_{h\to0}\dfrac{f(3+h)-f(3)}h$. A derivada da função $f$ para $x=3$ representa geometricamente o valor do declive da recta tangente ao gráfico de $f$ nesse ponto.</p>
+<p>Determinemos a equação da recta tangente ao gráfico de $f$ no ponto $x=3$: A equação da recta é do tipo $y=mx+b$. Como foi referido anteriormente $m=f'(3)=8$. Precisamos agora de um ponto da recta para determinar $b$. Podemos utilizar o ponto $(3,f(3))=(3,42)$, porque é comum à função e à recta. Vem: $42=8\times3+b\iff b=18$. Temos a recta: $y=8x+18$</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:535px" src="../../img/12-fun/12-fun-f067.webp" alt="Gráfico de f com a recta tangente no ponto x = 3"></div><figcaption>Gráfico de f com a recta tangente no ponto x = 3</figcaption></figure>
+<div class="box def"><b class="t">Derivada de uma função num ponto</b>
+<p>Seja $y=f(x)$, definida no intervalo $]a,b[$, e seja $x_0$ um ponto desse intervalo. Chama-se <b>derivada</b> ou <b>taxa de variação</b> da função no ponto $x_0$ e representa-se por $f'(x_0)$, ao limite, quando existe: $$\lim_{h\to0}\frac{f(x_0+h)-f(x_0)}h\quad\text{ou}\quad\lim_{x\to x_0}\frac{f(x)-f(x_0)}{x-x_0}$$</p>
+</div>
+<div class="box def"><b class="t">Interpretação geométrica</b>
+<p>A derivada de $f$ em $x_0$, ou seja $f'(x_0)$, representa geometricamente o declive da recta tangente ao gráfico de $f$ no ponto de abcissa $x_0$.</p>
+</div>
+<div class="box exemplo"><b class="t">Exemplo 2</b>
+<p>Seja $f$ a função definida por $f(x)=2x^2-3$. Determine a derivada da função $f$ no ponto de abcissa 2.</p>
+<p><b>Resolução.</b> $f'(2)=\lim\limits_{h\to0}\dfrac{f(2+h)-f(2)}h=\lim\limits_{h\to0}\dfrac{2(2+h)^2-3-\left(2\times2^2-3\right)}h=\lim\limits_{h\to0}\dfrac{8+8h+2h^2-3-5}h=\lim\limits_{h\to0}\dfrac{8h+2h^2}h=\lim\limits_{h\to0}\dfrac{h(8+2h)}h=\lim\limits_{h\to0}(8+2h)=8+2\times0=8$</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>43.</b> No referencial da figura está representada uma função $g$ de domínio $\mathbb R$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:333px" src="../../img/12-fun/12-fun-f068.webp" alt="Gráfico da função g do exercício 43"></div><figcaption>Gráfico da função g do exercício 43</figcaption></figure>
+<p>43.1 Calcule a variação da função $g$ no intervalo $[1,3]$.</p>
+<p>43.2 Calcule a t.m.v. da função no intervalo: a) $[0,3]$ b) $\left[-\dfrac32,1\right]$ c) $[1,3]$</p>
+<p>43.3 Calcule $g(-10)$, sabendo que a variação da função no intervalo $[-10,0]$ é 6.</p>
+<p class="q"><b>44.</b> Faça uma representação gráfica de uma função $f$ de domínio $[1,4]$, sabendo que:</p>
+<p>44.1 $f$ é monótona e t.m.v.$_{[1,4]}=2$</p>
+<p>44.2 $f$ não é monótona e t.m.v.$_{[1,4]}=2$</p>
+<p>44.3 $f$ não é monótona e t.m.v.$_{[1,4]}=-2$</p>
+<p class="q"><b>45.</b> Seja $f(x)=x^2$.</p>
+<p>45.1 Calcule $f'(-1)$ e interprete geometricamente o valor obtido</p>
+<p>45.2 Escreva a equação reduzida da recta tangente ao gráfico de $f$ no ponto de abcissa $-1$.</p>
+<p class="q"><b>46.</b> Um projéctil é lançado verticalmente de baixo para cima. Admita que a altitude $h$ (em metros), $t$ segundos após o lançamento, é dada pela função: $h(t)=220t-5t^2$. Determine a velocidade (em metros por segundo) do projéctil, 10 segundos após o lançamento.</p>
+<p class="q"><b>47.</b> Em relação a uma função $j$ sabe-se que: é par; $j(1)=0$ e $j'(1)=5$; a recta $y=-x+2$ é tangente ao seu gráfico no ponto de abcissa 3.</p>
+<p>47.1 Determine: a) $j(3)$ b) $j'(3)$ c) $j'(-3)$</p>
+<p>47.2 Escreva uma equação da recta tangente ao gráfico da função $j$ no ponto de abcissa 1.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>43.1</b> Variação em $[1,3]$: $g(3)-g(1)=\dfrac72-5=-\dfrac32$.</p>
+<p><b>43.2</b> Pelo gráfico: $g(-3)=5$, $g(0)=2$, $g(1)=5$, $g(3)=\dfrac72$.</p>
+<ul><li><b>a)</b> $\text{t.m.v.}_{[0,3]}=\dfrac{\frac72-2}3=\dfrac12$.</li><li><b>b)</b> No gráfico só está marcada a imagem em $x=-3$ (não em $-\frac32$), pelo que o intervalo pretendido é, provavelmente, $[-3,1]$: $\dfrac{5-5}{1-(-3)}=0$.</li><li><b>c)</b> $\text{t.m.v.}_{[1,3]}=\dfrac{-\frac32}2=-\dfrac34$.</li></ul>
+<p><b>43.3</b> $g(0)-g(-10)=6\iff2-g(-10)=6\iff g(-10)=-4$.</p>
+<p><b>44.1</b> Por exemplo, o segmento de recta de $(1,0)$ a $(4,6)$: crescente (logo monótona) e $\dfrac{6-0}{3}=2$.</p>
+<ul><li><b>44.2</b> Por exemplo, uma função que sobe de $(1,0)$ até $(2,5)$ e depois desce até $(4,6)$... não é monótona, se a variação total for $f(4)-f(1)=6$: p. ex. $f(1)=0$, $f(2)=8$, $f(4)=6$.</li><li><b>44.3</b> Por exemplo, $f(1)=6$, $f(2)=-2$, $f(3)=1$ e $f(4)=0$: não é monótona e $\dfrac{0-6}3=-2$.</li></ul>
+<p><b>45.1</b> $f'(x)=2x$, logo $f'(-1)=-2$. É o declive da recta tangente ao gráfico de $f$ no ponto $(-1,1)$.</p>
+<ul><li><b>45.2</b> $y-1=-2(x+1)\iff y=-2x-1$.</li></ul>
+<p><b>46.</b> $h'(t)=220-10t$ e $h'(10)=220-100=120$ m/s.</p>
+<p><b>47.1</b> A recta $y=-x+2$ é tangente em $x=3$: $j(3)=-3+2=-1$ e $j'(3)=-1$ (declive). Como $j$ é par, $j'$ é ímpar: $j'(-3)=-j'(3)=1$.</p>
+<ul><li><b>47.2</b> $y-0=5(x-1)\iff y=5x-5$.</li></ul>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="12-t2-20">Marcar como concluída</button></div></article><nav class="lnav"><a href="19.html">← Anterior · 19</a><a href="index.html">☰ Índice</a><a href="21.html">Seguinte · 21 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

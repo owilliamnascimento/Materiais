@@ -1,0 +1,64 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Grupo II – resposta aberta · Exame Nacional</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">12.ª Classe</a> <span>›</span> <a href="index.html">Exame Nacional</a> <span>›</span> <b>Lição 4</b></div></div></header><main class="wrap"><div class="hero"><small>Exame Nacional · lição 4 de 8</small><h1>Grupo II – resposta aberta</h1><p>2018 - 1.ª fase</p></div><nav class="lnav"><a href="03.html">← Anterior · 3</a><a href="index.html">☰ Índice</a><a href="05.html">Seguinte · 5 →</a></nav><article class="lesson"><div class="box ex"><b class="t">Questão 1 (15 pontos)</b>
+<p>Um saco contém dez bolas. Quatro bolas estão numeradas com o número 1, cinco com o número 2 e uma com o número 3. Do saco tiram-se simultaneamente, ao acaso, duas bolas. Determine a probabilidade de essas duas bolas terem o mesmo número. Apresente o resultado na forma de fracção irredutível.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p>Casos possíveis: $^{10}C_2=45$. Casos favoráveis: duas bolas com o número 1 ($^{4}C_2=6$) ou duas com o número 2 ($^{5}C_2=10$); com o número 3 é impossível (só há uma bola).</p>
+<p>$$P=\dfrac{{}^4C_2+{}^5C_2}{{}^{10}C_2}=\dfrac{6+10}{45}=\dfrac{16}{45}$$</p>
+</div>
+<div class="box ex"><b class="t">Questão 2 (15 pontos)</b>
+<p>Sejam $A$ e $B$ dois acontecimentos de um espaço de resultados $\Omega$, com $P(A)=30\%$ e $P(A\cup B)=70\%$, sendo $A$ e $B$ incompatíveis. Qual é o valor de $P(B)$?</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p>$A$ e $B$ incompatíveis ⇒ $P(A\cap B)=0$, logo $P(A\cup B)=P(A)+P(B)$.</p>
+<p>$70\%=30\%+P(B)\iff P(B)=40\%$.</p>
+</div>
+<div class="box ex"><b class="t">Questão 3 (20 + 12 pontos)</b>
+<p>Calcule os seguintes limites.</p>
+<p class="q"><b>3.1.</b> $\displaystyle\lim_{x\to4}\dfrac{\sqrt{x}-2}{x-4}$</p>
+<p class="q"><b>3.2.</b> $\displaystyle\lim_{x\to0}\dfrac{\operatorname{sen}(x)\,\ln(x+1)}{2x^2}$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>3.1.</b> Indeterminação $\dfrac00$. Multiplicando pelo conjugado:</p>
+<p>$$\lim_{x\to4}\dfrac{(\sqrt{x}-2)(\sqrt{x}+2)}{(x-4)(\sqrt{x}+2)}=\lim_{x\to4}\dfrac{x-4}{(x-4)(\sqrt{x}+2)}=\lim_{x\to4}\dfrac{1}{\sqrt{x}+2}=\dfrac14$$</p>
+<p><b>3.2.</b> Indeterminação $\dfrac00$. Pelos limites notáveis:</p>
+<p>$$\lim_{x\to0}\dfrac{\operatorname{sen}(x)\ln(x+1)}{2x^2}=\dfrac12\lim_{x\to0}\dfrac{\operatorname{sen}x}{x}\times\lim_{x\to0}\dfrac{\ln(x+1)}{x}=\dfrac12\times1\times1=\dfrac12$$</p>
+</div>
+<div class="box ex"><b class="t">Questão 4 (19 pontos)</b>
+<p>Seja $f$ a função de domínio $\mathbb{R}^+$ definida por $f(x)=e^{\sqrt{x}}$. Determine $\displaystyle\lim_{x\to0^+}\left[f'(x)-\dfrac{1}{2\sqrt{x}}\right]$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p>$f'(x)=\left(e^{\sqrt x}\right)'=\dfrac{e^{\sqrt x}}{2\sqrt x}$. Então</p>
+<p>$$\lim_{x\to0^+}\left[\dfrac{e^{\sqrt x}}{2\sqrt x}-\dfrac{1}{2\sqrt x}\right]=\lim_{x\to0^+}\dfrac{e^{\sqrt x}-1}{2\sqrt x}=\dfrac12\lim_{y\to0^+}\dfrac{e^{y}-1}{y}=\dfrac12$$</p>
+<p>(com $y=\sqrt x\to0^+$).</p>
+</div>
+<div class="box ex"><b class="t">Questão 5 (21 pontos)</b>
+<p>Seja $f$ a função real de variável real definida por</p>
+<p>$$f(x)=\begin{cases}\dfrac{3x+a}{x-2}, &amp; x&lt;1\\[2mm] -5, &amp; x=1\\ 2ax-9, &amp; x&gt;1\end{cases}$$</p>
+<p>Determine o valor real de $a$ de modo que $f$ seja contínua em $\mathbb{R}$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p>Em $]-\infty,1[$ (quociente de funções contínuas, com $x-2\ne0$) e em $]1,+\infty[$ (polinómio) $f$ é contínua. Só é preciso garantir a continuidade em $x=1$:</p>
+<ul><li>$\displaystyle\lim_{x\to1^-}f(x)=\dfrac{3+a}{1-2}=-a-3$</li><li>$f(1)=-5$</li><li>$\displaystyle\lim_{x\to1^+}f(x)=2a-9$</li></ul>
+<p>Condição: $-a-3=-5=2a-9$. De $-a-3=-5$ vem $a=2$; de $2a-9=-5$ vem também $a=2$. $\boldsymbol{a=2}$.</p>
+</div>
+<div class="box ex"><b class="t">Questão 6 (21 + 14 pontos)</b>
+<p>Foi administrado um medicamento a um doente às 9 horas da manhã. A concentração desse medicamento, em miligrama por mililitro de sangue, $t$ horas após ter sido administrado, é dada por $C(t)=2t\,e^{-0{,}3t}$.</p>
+<p class="q"><b>6.1.</b> Determine o instante em que a concentração foi máxima. Apresente o resultado em horas e minutos.</p>
+<p class="q"><b>6.2.</b> Qual foi a quantidade máxima de medicamento no sangue?</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>6.1.</b> $C'(t)=2e^{-0{,}3t}+2t\times(-0{,}3)e^{-0{,}3t}=e^{-0{,}3t}(2-0{,}6t)$.</p>
+<p>$C'(t)=0\iff 2-0{,}6t=0\iff t=\dfrac{10}{3}\approx3{,}33$ h. Como $C'&gt;0$ para $t&lt;\frac{10}3$ e $C'&lt;0$ para $t&gt;\frac{10}3$, é um máximo.</p>
+<p>$\dfrac{10}{3}$ h = 3 h 20 min. Às 9 h + 3 h 20 min = <b>12 h 20 min</b>.</p>
+<p><b>6.2.</b> $C\!\left(\dfrac{10}{3}\right)=2\times\dfrac{10}{3}\,e^{-0{,}3\times\frac{10}{3}}=\dfrac{20}{3}e^{-1}=\dfrac{20}{3e}\approx2{,}45$ mg/ml.</p>
+</div>
+<div class="box ex"><b class="t">Questão 7 (13 pontos)</b>
+<p>A equação $z^2+4z+5=0$ tem como raízes, em $\mathbb{C}$, os números complexos $a$ e $b$. Determine $a$ e $b$ e represente-os no plano complexo.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p>$z=\dfrac{-4\pm\sqrt{16-20}}{2}=\dfrac{-4\pm2i}{2}=-2\pm i$.</p>
+<p>$a=-2+i$ e $b=-2-i$. No plano complexo, são os pontos $(-2,1)$ e $(-2,-1)$, simétricos em relação ao eixo real.</p>
+</div>
+<div class="box nota"><b class="t">Cotações</b>
+<p>Grupo I: 5 × 10 = 50 pontos. Grupo II: 15 + 15 + 20 + 12 + 19 + 21 + 21 + 14 + 13 = 150 pontos. Total: 200 pontos. As resoluções acima são propostas de resolução; o critério oficial de classificação atribui pontos às etapas (por exemplo, na Questão 5, 2 pontos a justificar cada continuidade lateral e 8 pontos a obter $a=2$).</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="12-t4-04">Marcar como concluída</button></div></article><nav class="lnav"><a href="03.html">← Anterior · 3</a><a href="index.html">☰ Índice</a><a href="05.html">Seguinte · 5 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

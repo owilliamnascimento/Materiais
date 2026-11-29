@@ -1,0 +1,69 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Limites de funções polinomiais · Tema 2 – Funções</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">12.ª Classe</a> <span>›</span> <a href="index.html">Tema 2 – Funções</a> <span>›</span> <b>Lição 11</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 2 – Funções · lição 11 de 30</small><h1>Limites de funções polinomiais</h1><p>Cálculo de limites de funções</p></div><nav class="lnav"><a href="10.html">← Anterior · 10</a><a href="index.html">☰ Índice</a><a href="12.html">Seguinte · 12 →</a></nav><article class="lesson"><p>Os limites, como já vimos estão associados ao conceito de função. Ao longo do seu percurso escolar já estudou diferentes famílias de funções, entre elas funções polinomiais, racionais, irracionais. Vamos agora calcular limites para exemplos concretos de funções. À medida que os exemplos forem apresentados, definiremos mais alguns conceitos e propriedades da teoria dos limites que nos permitirão avançar no estudo das funções e obter conclusões a partir das suas expressões analíticas.</p>
+<div class="box exemplo"><b class="t">Tarefa</b>
+<p>Considere a função $f(x)=2x+1$. Qual o comportamento da função na vizinhança, que é como quem diz, na proximidade, do ponto de abcissa 1? Obtenha a resposta por processos tabulares, gráficos e analíticos.</p>
+<p><b>Resolução.</b> A representação gráfica desta função sabemos ser uma recta com um declive positivo, ou seja, tem monotonia crescente e intersecta o eixo das ordenadas no ponto $(0,1)$. Podemos aproximarmo-nos por valores à esquerda ou à direita de um. Registamos esses valores numa tabela:</p>
+<div class="tw"><table><tr><th>Aproximação por valores à direita de 1</th><th></th><th>Aproximação por valores à esquerda de 1</th><th></th></tr><tr><td>$x$</td><td>$y$</td><td>$x$</td><td>$y$</td></tr><tr><td>1,5</td><td>4</td><td>0,5</td><td>2</td></tr><tr><td>1,3</td><td>3,6</td><td>0,7</td><td>2,4</td></tr><tr><td>1,1</td><td>3,2</td><td>0,9</td><td>2,8</td></tr><tr><td>1,05</td><td>3,1</td><td>0,95</td><td>2,9</td></tr><tr><td>1,02</td><td>3,04</td><td>0,98</td><td>2,96</td></tr><tr><td>1,01</td><td>3,02</td><td>0,99</td><td>2,98</td></tr><tr><td>O valor de $y$ decresce aproximando-se de 3</td><td></td><td>O valor de $y$ é crescente com tendência a atingir o valor 3.</td><td></td></tr></table></div>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:628px" src="../../img/12-fun/12-fun-f039.webp" alt="Gráfico de f(x) = 2x + 1 com a aproximação a x = 1"></div><figcaption>Gráfico de f(x) = 2x + 1 com a aproximação a x = 1</figcaption></figure>
+<p>Nota-se que quando $x$ aproxima-se de (tende para) 1, pelos dois lados, ao mesmo tempo, $y$ tende para 3, ou seja, $x\to1$ implica que $y\to3$. Escrevemos: $\lim\limits_{x\to1}f(x)=\lim\limits_{x\to1}(2x+1)=3$. Neste caso o limite é igual ao valor da função no ponto de abcissa 1, isto é, $\lim\limits_{x\to1}f(x)=f(1)=3$.</p>
+<p>Intuitivamente e por análise tabular e gráfica o comportamento de $f(x)$ na vizinhança de 1 é tender para valores de ordenada 3.</p>
+<p>Vamos agora recorrer a processos analíticos. Esta função polinomial é constituída pela soma de outras duas funções: a função linear $g(x)=2x$ e a função constante $h(x)=1$. Qual o limite de cada uma destas funções quando $x\to1$? Comecemos pela função constante. A representação gráfica é uma recta horizontal, pelo que, ao aproximarmo-nos de qualquer valor, o resultado obtido é sempre o mesmo, neste caso o 1! $\lim\limits_{x\to1}h(x)=\lim\limits_{x\to1}1=1$</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:333px" src="../../img/12-fun/12-fun-f040.webp" alt="Gráfico da função constante h(x) = 1"></div><figcaption>Gráfico da função constante h(x) = 1</figcaption></figure>
+<p>O limite de uma função constante em qualquer ponto do seu domínio é sempre a própria constante.</p>
+<div class="box def"><b class="t">Limite da função constante</b>
+<p>Se $g(x)=k$, então $\lim\limits_{x\to a}g(x)=k$ para qualquer $a\in D_g$.</p>
+</div>
+<p>Vejamos agora a função $g(x)$. Esta função ainda pode ser considerada como o produto de duas funções: $j(x)=2$, uma função constante e a função identidade $i(x)=x$. Ora, já vimos que o limite de uma função constante é sempre a própria constante, pelo que: $\lim\limits_{x\to1}2=2$. A representação gráfica da função identidade é uma recta que a cada abcissa faz corresponder a mesma ordenada. Observemos o gráfico. $\lim\limits_{x\to1}x=1$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:349px" src="../../img/12-fun/12-fun-f041.webp" alt="Gráfico da função identidade"></div><figcaption>Gráfico da função identidade</figcaption></figure>
+<div class="box def"><b class="t">Limite da função identidade, i(x)</b>
+<p>$\lim\limits_{x\to a}i(x)=i(a)=a$, para qualquer $a\in D_f$.</p>
+</div>
+<p>O limite da função identidade em qualquer ponto do seu domínio coincide com a sua imagem. O limite no ponto 1 de $g(x)$ é o produto do limite das funções $j(x)$ e $i(x)$:</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:326px" src="../../img/12-fun/12-fun-f042.webp" alt="Gráfico de g(x) = 2x"></div><figcaption>Gráfico de g(x) = 2x</figcaption></figure>
+<p>$\lim\limits_{x\to1}g(x)=\lim\limits_{x\to1}2x=\lim\limits_{x\to1}2\times\lim\limits_{x\to1}x=2\times1=2$</p>
+<div class="box def"><b class="t">Limite do produto</b>
+<p>Seja $\lim\limits_{x\to a}f(x)=b$ e $\lim\limits_{x\to a}g(x)=c$, então: $\lim\limits_{x\to a}[(f\times g)(x)]=b\times c$</p>
+</div>
+<p>Assim sendo, o limite do produto é igual ao produto dos limites.</p>
+<p>Voltando à função inicial $f(x)=2x+1$, será que o limite da função no ponto de abcissa 1, é também a soma dos limites das funções $g(x)$ e $h(x)$? A resposta é afirmativa! Ora, $\lim\limits_{x\to1}g(x)=2$ e $\lim\limits_{x\to1}h(x)=1$, logo $\lim\limits_{x\to1}f(x)=\lim\limits_{x\to1}(2x+1)=\lim\limits_{x\to1}2x+\lim\limits_{x\to1}1=2+1=3$.</p>
+<div class="box def"><b class="t">Limite da soma</b>
+<p>Seja $\lim\limits_{x\to a}f(x)=b$ e $\lim\limits_{x\to a}g(x)=c$, então: $\lim\limits_{x\to a}[(f+g)(x)]=b+c$</p>
+</div>
+<p>Analiticamente obter o comportamento de uma função num ponto é calcular o limite da função nesse ponto. Em termos práticos tal corresponde a substituir $x$ na expressão pelo valor para o qual a variável converge, obtendo, neste caso, a imagem da função no ponto: $\lim\limits_{x\to1}(2x+1)=2\times1+1=3$</p>
+<div class="box def"><b class="t">Limite da potência</b>
+<p>Seja $\lim\limits_{x\to a}f(x)=b$, então: $\lim\limits_{x\to a}[f(x)^p]=b^p$ onde $p\in\mathbb N$</p>
+</div>
+<div class="box exemplo"><b class="t">Tarefa</b>
+<p>Considere a função $f(x)=x^2-3x+1$. Qual o $\lim\limits_{x\to7}\left(x^2-3x+1\right)$? Qual o $\lim\limits_{x\to+\infty}\left(x^2-3x+1\right)$?</p>
+</div>
+<div class="box exemplo"><b class="t">Resolução (continuação)</b>
+<p>O polinómio $x^2-3x+1$ pode ser associado a uma função de 2.º grau. Graficamente é representado por uma parábola que, pelo coeficiente de $x^2$ ser positivo, tem a concavidade voltada para cima.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:124px" src="../../img/12-fun/12-fun-f043.webp" alt="Parábola de y = x² − 3x + 1"></div><figcaption>Parábola de y = x² − 3x + 1</figcaption></figure>
+<p>Ora uma função polinomial é a soma de vários monómios do tipo $kx^p$ onde $p\in\mathbb N_0$, $k\in\mathbb R$. Portanto, para calcularmos o limite da função em qualquer ponto, basta aplicar a propriedade da soma de limites. Ficamos com:</p>
+<p>$$\lim_{x\to7}\left(x^2-3x+1\right)=\lim_{x\to7}\left(x^2\right)+\lim_{x\to7}(-3x)+\lim_{x\to7}(1)=7^2-3\times7+1=29$$</p>
+<p>Como o limite da função do tipo $f(x)=kx^p$ é igual à imagem da função no ponto em causa, podemos calcular o limite directamente, sem aplicar a propriedade da soma de limites, fazendo: $\lim\limits_{x\to7}\left(x^2-3x+1\right)=7^2-3\times7+1=29$</p>
+</div>
+<div class="box def"><b class="t">Limite da função polinomial, P(x)</b>
+<p>$\lim\limits_{x\to a}P(x)=P(a)$, para qualquer $a\in D_f$.</p>
+</div>
+<p>Concluímos que o limite é o valor do polinómio no ponto de abcissa 7.</p>
+<p>Determinemos agora o limite da função quando $x\to+\infty$.</p>
+<p>$$\lim_{x\to+\infty}\left(x^2-3x+1\right)=+\infty-3\times\infty+1=+\infty-\infty=?$$</p>
+<p>$+\infty-\infty$ é uma <b>indeterminação</b>, isto é, é uma situação que não conseguimos identificar qual o limite da função. Nestes casos aplicamos algumas técnicas para conseguirmos prosseguir, ou seja, <b>levantamos a indeterminação</b>.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:178px" src="../../img/12-fun/12-fun-f044.webp" alt="Gráfico de y = x² − 3x + 1 para x grande"></div><figcaption>Gráfico de y = x² − 3x + 1 para x grande</figcaption></figure>
+<p>Por observação gráfica facilmente verificamos que, quando $x\to+\infty$, a função tende para $+\infty$. Assim: $\lim\limits_{x\to+\infty}\left(x^2-3x+1\right)=+\infty$</p>
+<p>Já levantámos a indeterminação por processo gráfico, mas também existem processos analíticos para os fazer.</p>
+<div class="tw"><table><tr><th>1.º processo</th><th>2.º processo</th></tr><tr><td>Se colocarmos $x^2$ (porque é o <b>termo de maior grau do polinómio</b>) em evidência, tem-se: $\lim\limits_{x\to+\infty}\left(x^2-3x+1\right)=\lim\limits_{x\to+\infty}x^2\left(1-\dfrac3x+\dfrac1{x^2}\right)=+\infty\times(1-0+0)=+\infty$. Isto é: $\lim\limits_{x\to+\infty}\left(x^2-3x+1\right)=+\infty$. Atenção: Esta técnica pode ser usada quando $x$ tende para um n.º real ou para infinito!</td><td>Numa função polinomial, quando $x\to+\infty$ ou $x\to-\infty$, **o limite do polinómio $P(x)$ é igual ao limite do monómio de maior grau de $P(x)$.** Isto é: $\lim\limits_{x\to+\infty}\left(x^2-3x+1\right)=\lim\limits_{x\to+\infty}\left(x^2\right)=+\infty$. Atenção: só se pode aplicar quando $x$ tende para infinito!</td></tr></table></div>
+<div class="box def"><b class="t">Limite da função polinomial</b>
+<p>O limite de uma função polinomial, $P(x)$ quando $x\to+\infty$ ou $x\to-\infty$ é igual ao monómio (ou termo) de maior grau quando $x$ tende para esse mesmo valor. Se $P(x)=a_0x^n+a_1x^{n-1}+\dots+a_n$, $\lim\limits_{x\to\pm\infty}P(x)=\lim\limits_{x\to\pm\infty}a_0x^n$</p>
+</div>
+<div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>8.</b> Determine, se existirem, os limites das seguintes funções quando $x\to-1$; $x\to+\infty$ e $x\to-\infty$</p>
+<p>8.1 $e(x)=3$ 8.2 $f(x)=0{,}5x^2$ 8.3 $g(x)=2x^2+3x$ 8.4 $h(x)=-5x^2-3x+2$ 8.5 $i(x)=x+1$ 8.6 $j(x)=x^2+1$ 8.7 $l(x)=x^3+x^2+x+1$ 8.8 $n(x)=-x^3+1$ 8.9 $p(x)=2x(3x-1)$ 8.10 $q(x)=(x+2)^{23}$ 8.11 $r(x)=5(x-3)(1-x)$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p>Valores dos limites quando $x\to-1$, $x\to+\infty$ e $x\to-\infty$:</p>
+<ul><li><b>8.1</b> $3$; $3$; $3$.</li><li><b>8.2</b> $f(-1)=0{,}5$; $+\infty$; $+\infty$.</li><li><b>8.3</b> $g(-1)=-1$; $+\infty$; $+\infty$.</li><li><b>8.4</b> $h(-1)=0$; $-\infty$; $-\infty$.</li><li><b>8.5</b> $0$; $+\infty$; $-\infty$.</li><li><b>8.6</b> $2$; $+\infty$; $+\infty$.</li><li><b>8.7</b> $0$; $+\infty$; $-\infty$.</li><li><b>8.8</b> $2$; $-\infty$; $+\infty$.</li><li><b>8.9</b> $p(x)=6x^2-2x$: $8$; $+\infty$; $+\infty$.</li><li><b>8.10</b> $1$; $+\infty$; $-\infty$ (potência ímpar).</li><li><b>8.11</b> $r(x)=-5x^2+20x-15$: $-40$; $-\infty$; $-\infty$.</li></ul>
+</div>
+<div class="box nota"><b class="t">Note bem</b>
+<p>$\pm\infty\times(\pm)\infty$ não é uma indeterminação. $\pm\infty\times(\pm)\infty=+\infty$ e $\pm\infty\times(\mp)\infty=-\infty$, aplicando as regras da multiplicação de sinais iguais ou sinais diferentes.</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="12-t2-11">Marcar como concluída</button></div></article><nav class="lnav"><a href="10.html">← Anterior · 10</a><a href="index.html">☰ Índice</a><a href="12.html">Seguinte · 12 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

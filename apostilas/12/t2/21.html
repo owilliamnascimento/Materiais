@@ -1,0 +1,33 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Derivadas laterais. Pontos nos quais a função não é derivável · Tema 2 – Funções</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">12.ª Classe</a> <span>›</span> <a href="index.html">Tema 2 – Funções</a> <span>›</span> <b>Lição 21</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 2 – Funções · lição 21 de 30</small><h1>Derivadas laterais. Pontos nos quais a função não é derivável</h1><p>Cálculo diferencial. Derivadas</p></div><nav class="lnav"><a href="20.html">← Anterior · 20</a><a href="index.html">☰ Índice</a><a href="22.html">Seguinte · 22 →</a></nav><article class="lesson"><div class="box def"><b class="t">Função derivável</b>
+<p>Uma função diz-se derivável num ponto $x_0$ se tem nesse ponto derivada finita.</p>
+</div>
+<p>Nos referenciais apresentados a seguir estão representadas duas funções $f$ e $g$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:589px" src="../../img/12-fun/12-fun-f069.webp" alt="Gráficos das funções f e g"></div><figcaption>Gráficos das funções f e g</figcaption></figure>
+<p>A seguir, analisa-se, a possibilidade, ou não, de se traçar a recta tangente ao gráfico no ponto de abcissa designada por $x_0$. No ponto do gráfico da abcissa $x_0$, é possível traçar a recta tangente ao gráfico da função nesse ponto?</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:620px" src="../../img/12-fun/12-fun-f070.webp" alt="Aproximação de secantes à tangente no ponto x₀, para f e para g"></div><figcaption>Aproximação de secantes à tangente no ponto x₀, para f e para g</figcaption></figure>
+<p>Esta análise está relacionada com o facto de existir, ou não, derivada em $x_0$.</p>
+<ul><li>No caso da função $f$, existe derivada em $x_0$, que coincide com o declive da recta tangente ao gráfico no ponto de abcissa $x_0$ (derivada positiva, atendendo à inclinação da recta tangente). Assim, conclui-se que existe $f'(x_0)$ e é igual a $\lim\limits_{h\to0}\dfrac{f(x_0+h)-f(x_0)}h$</li><li>No caso da função $g$, não existe derivada em $x_0$. Como as semitangentes, à esquerda e à direita no ponto de abcissa $x_0$, têm declives distintos, conclui-se que não há recta tangente no ponto de abcissa $x_0$. As <b>derivadas laterais</b> são diferentes.</li></ul>
+<p>Atendendo às inclinações das semitangentes, conclui-se que: $\lim\limits_{h\to0^-}\dfrac{g(x_0+h)-g(x_0)}h=g'(x_0^-)&lt;0$ e $\lim\limits_{h\to0^+}\dfrac{g(x_0+h)-g(x_0)}h=g'(x_0^+)&gt;0$. Como $g'(x_0^-)\ne g'(x_0^+)$, conclui-se que não existe $g'(x_0)$.</p>
+<div class="box exemplo"><b class="t">Exemplo</b>
+<p>Seja $f$ a função definida por: $f(x)=\begin{cases}x^2&amp;\text{se }x\le1\\-x+2&amp;\text{se }x&gt;1\end{cases}$. Cujo gráfico é:</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:333px" src="../../img/12-fun/12-fun-f071.webp" alt="Gráfico da função f definida por ramos"></div><figcaption>Gráfico da função f definida por ramos</figcaption></figure>
+<p>1. Determine $f'(-2)$ usando a definição de derivada num ponto.</p>
+<p>2. Verifique se existe $f'(1)$.</p>
+<p><b>Resolução.</b> <b>1.</b> $f'(-2)=\lim\limits_{h\to0}\dfrac{f(-2+h)-f(-2)}h=\lim\limits_{h\to0}\dfrac{(-2+h)^2-4}h=\lim\limits_{h\to0}\dfrac{-4h+h^2}h=\lim\limits_{h\to0}(-4+h)=-4$. Assim conclui-se que $f'(-2)=-4$.</p>
+<p><b>2.</b> $f'(1^-)=\lim\limits_{h\to0^-}\dfrac{f(1+h)-f(1)}h=\lim\limits_{h\to0^-}\dfrac{(1+h)^2-1}h=\lim\limits_{h\to0^-}\dfrac{2h-h^2}h=\lim\limits_{h\to0^-}(2-h)=2$</p>
+<p>$f'(1^+)=\lim\limits_{h\to0^+}\dfrac{f(1+h)-f(1)}h=\lim\limits_{h\to0^+}\dfrac{-(1+h)+2-1}h=\lim\limits_{h\to0^+}\dfrac{-h}h=-1$</p>
+<p>Como $f'(1^-)\ne f'(1^+)$ conclui-se que não existe $f'(1)$.</p>
+</div>
+<div class="box ex"><b class="t">Exercício</b>
+<p class="q"><b>48.</b> Considere as funções reais de variável real definidas por: $f(x)=|x|$ e $g(x)=\begin{cases}x^2&amp;\text{se }x\le1\\2x-1&amp;\text{se }x&gt;1\end{cases}$</p>
+<p>48.1 Represente graficamente cada função.</p>
+<p>48.2 Determine $f'(3)$ e $g'(0)$ usando a definição de derivada num ponto.</p>
+<p>48.3 Estude a existência de $f'(0)$ e $g'(1)$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>48.1</b> $f(x)=|x|$ é a recta $y=-x$ para $x&lt;0$ e $y=x$ para $x\ge0$ (um «V» com vértice na origem). $g$ é a parábola $y=x^2$ até $x=1$ (ponto $(1,1)$) e continua com a recta $y=2x-1$ para $x&gt;1$.</p>
+<p><b>48.2</b> $f'(3)=\lim\limits_{h\to0}\dfrac{|3+h|-3}h=\lim\dfrac h h=1$.</p>
+<ul><li>$g'(0)=\lim\limits_{h\to0}\dfrac{h^2-0}h=\lim h=0$.</li></ul>
+<p><b>48.3</b> $f'(0^-)=\lim\limits_{h\to0^-}\dfrac{|h|}h=-1$ e $f'(0^+)=1$: <b>não existe</b> $f'(0)$.</p>
+<ul><li>$g(1)=1$. $g'(1^-)=\lim\limits_{h\to0^-}\dfrac{(1+h)^2-1}h=\lim(2+h)=2$ e $g'(1^+)=\lim\limits_{h\to0^+}\dfrac{2(1+h)-1-1}h=2$. Como são iguais, $g'(1)=2$ <b>existe</b>.</li></ul>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="12-t2-21">Marcar como concluída</button></div></article><nav class="lnav"><a href="20.html">← Anterior · 20</a><a href="index.html">☰ Índice</a><a href="22.html">Seguinte · 22 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

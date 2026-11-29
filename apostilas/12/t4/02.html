@@ -1,0 +1,63 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Grupo II – resposta aberta · Exame Nacional</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">12.ª Classe</a> <span>›</span> <a href="index.html">Exame Nacional</a> <span>›</span> <b>Lição 2</b></div></div></header><main class="wrap"><div class="hero"><small>Exame Nacional · lição 2 de 8</small><h1>Grupo II – resposta aberta</h1><p>2017 - 2.ª fase</p></div><nav class="lnav"><a href="01.html">← Anterior · 1</a><a href="index.html">☰ Índice</a><a href="03.html">Seguinte · 3 →</a></nav><article class="lesson"><div class="box ex"><b class="t">Questão 1 (12 + 18 + 10 pontos)</b>
+<p>Seja $B$ o conjunto dos números de quatro algarismos diferentes, menores que 3000, que se podem formar com os algarismos 1, 2, 3, 4, 5, 6, 7.</p>
+<p class="q"><b>1.1.</b> Verifique que o conjunto $B$ tem 240 elementos.</p>
+<p class="q"><b>1.2.</b> Escolhe-se, ao acaso, um elemento de $B$. Qual a probabilidade de esse elemento ser um número par? (Apresente o resultado na forma de fracção irredutível.)</p>
+<p class="q"><b>1.3.</b> Escolhem-se ao acaso 3 elementos de $B$. Qual a probabilidade de todos eles serem maiores do que 2000? (Apresente o resultado na forma de dízima com duas casas decimais.)</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>1.1.</b> Menor que 3000 ⇒ o algarismo dos milhares é 1 ou 2 (2 hipóteses). Os outros três algarismos escolhem-se, por ordem e sem repetição, entre os 6 restantes: $A_3^6=6\times5\times4=120$. Total: $2\times120=240$.</p>
+<p><b>1.2.</b> Número par ⇒ o último algarismo é 2, 4 ou 6.</p>
+<ul><li>Milhares = 1: último algarismo ∈ {2, 4, 6} (3 hipóteses); os dois do meio: $A_2^5=20$. Total $3\times20=60$.</li><li>Milhares = 2: último algarismo ∈ {4, 6} (2 hipóteses); os dois do meio: $A_2^5=20$. Total $2\times20=40$.</li></ul>
+<p>Casos favoráveis: $100$. $P=\dfrac{100}{240}=\dfrac{5}{12}$.</p>
+<p><b>1.3.</b> Maiores que 2000 (e menores que 3000) ⇒ começam por 2: são $120$ elementos. Probabilidade de os 3 escolhidos serem desses:</p>
+<p>$$\dfrac{{}^{120}C_3}{{}^{240}C_3}\approx0{,}12$$</p>
+</div>
+<div class="box ex"><b class="t">Questão 2 (13 + 12 pontos)</b>
+<p>Seja $f$ a função definida em $\mathbb{R}^+$ por $f(x)=\log_2(8x^2)-\log_2(x)$.</p>
+<p class="q"><b>2.1.</b> Mostre que $f(x)=3+\log_2(x)$ para qualquer $x\in\mathbb{R}^+$.</p>
+<p class="q"><b>2.2.</b> Resolva em $\mathbb{R}$ a condição $f(x)&lt;2$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>2.1.</b> $f(x)=\log_2(8x^2)-\log_2x=\log_2\dfrac{8x^2}{x}=\log_2(8x)=\log_28+\log_2x=3+\log_2x$.</p>
+<p><b>2.2.</b> $f(x)&lt;2\iff3+\log_2x&lt;2\iff\log_2x&lt;-1\iff x&lt;2^{-1}$. Com $x&gt;0$: $x\in\left]0,\dfrac12\right[$.</p>
+</div>
+<div class="box ex"><b class="t">Questão 3 (14 + 11 + 10 pontos)</b>
+<p>Considere a função $h$, de domínio $\mathbb{R}$, definida por</p>
+<p>$$h(x)=\begin{cases}\dfrac{\ln\sqrt{x}}{x-1}, &amp; x&gt;1\\[2mm] 1, &amp; x=1\\ 2x-e^{x-1}, &amp; x&lt;1\end{cases}$$</p>
+<p class="q"><b>3.1.</b> Estude a função $h$ quanto à continuidade no ponto 1. (No caso de não ser contínua, indique, justificando, se é contínua à esquerda ou à direita.)</p>
+<p class="q"><b>3.2.</b> Recorra ao teorema de Bolzano para provar que $h$ admite um zero no intervalo $[0,1]$.</p>
+<p class="q"><b>3.3.</b> Determine $\displaystyle\lim_{x\to-\infty}\dfrac{h(x)}{x}$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>3.1.</b></p>
+<ul><li>$\displaystyle\lim_{x\to1^+}h(x)=\lim_{x\to1^+}\dfrac{\tfrac12\ln x}{x-1}=\dfrac12\lim_{x\to1^+}\dfrac{\ln x}{x-1}=\dfrac12\times1=\dfrac12$</li><li>$h(1)=1$</li><li>$\displaystyle\lim_{x\to1^-}h(x)=2-e^{0}=1$</li></ul>
+<p>Como $\dfrac12\ne1$, não existe limite em $x=1$ e $h$ <b>não é contínua</b> em 1. Mas $\lim_{x\to1^-}h(x)=h(1)$, logo $h$ é <b>contínua à esquerda</b> (e não é contínua à direita).</p>
+<p><b>3.2.</b> $h$ é contínua em $[0,1]$ (em $[0,1[$ é uma diferença de funções contínuas e em $x=1$ é contínua à esquerda). $h(0)=0-e^{-1}=-\dfrac1e&lt;0$ e $h(1)=1&gt;0$. Pelo teorema de Bolzano, existe $c\in]0,1[$ com $h(c)=0$.</p>
+<p><b>3.3.</b> $\displaystyle\lim_{x\to-\infty}\dfrac{2x-e^{x-1}}{x}=\lim_{x\to-\infty}\left(2-\dfrac{e^{x-1}}{x}\right)=2-\dfrac{0}{-\infty}=2$.</p>
+</div>
+<div class="box ex"><b class="t">Questão 4 (12 + 12 pontos)</b>
+<p>Considere a função $f$, de domínio $\mathbb{R}\setminus\{0\}$, definida por $f(x)=\dfrac{e^x-1}{x}$.</p>
+<p class="q"><b>4.1.</b> Determine a equação reduzida da recta tangente ao gráfico de $f$ no ponto de abcissa 1.</p>
+<p class="q"><b>4.2.</b> Estude $f$ quanto à existência de assíntotas do seu gráfico, paralelas aos eixos coordenados.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>4.1.</b> $f'(x)=\dfrac{e^x\cdot x-(e^x-1)}{x^2}=\dfrac{xe^x-e^x+1}{x^2}$.</p>
+<p>$f'(1)=\dfrac{e-e+1}{1}=1$ e $f(1)=e-1$. Recta: $y-(e-1)=1\,(x-1)\iff \boldsymbol{y=x+e-2}$.</p>
+<p><b>4.2.</b> <i>Assíntotas verticais:</i> a única possível é $x=0$: $\lim_{x\to0}\dfrac{e^x-1}{x}=1$ (finito), logo não há.</p>
+<p><i>Assíntotas horizontais:</i> em $+\infty$, $\dfrac{e^x-1}{x}\to+\infty$ (a exponencial domina) — não há. Em $-\infty$, $\dfrac{e^x-1}{x}=\dfrac{-1+e^x}{x}\to\dfrac{-1}{-\infty}=0$. Logo $y=0$ é assíntota horizontal quando $x\to-\infty$.</p>
+</div>
+<div class="box ex"><b class="t">Questão 5 (12 + 14 pontos)</b>
+<p>A população de um certo país, em milhões de habitantes, é dada, aproximadamente, por</p>
+<p>$$s(t)=3{,}5+\dfrac{6{,}8}{1+12{,}8\,e^{-0{,}036t}}$$</p>
+<p>em que $t$ é medido em anos e $t=0$ corresponde ao início do ano 1864.</p>
+<p class="q"><b>5.1.</b> De acordo com este modelo, qual será a população no final do ano de 2017? (Em milhões de habitantes, arredondando às décimas.)</p>
+<p class="q"><b>5.2.</b> De acordo com este modelo, em que ano a população foi de 3,7 milhões de habitantes?</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>5.1.</b> Final de 2017 ⇒ $t=2018-1864=154$. $s(154)\approx3{,}5+\dfrac{6{,}8}{1+12{,}8e^{-5{,}544}}\approx9{,}98\approx\mathbf{10{,}0}$ milhões.</p>
+<p><b>5.2.</b> $s(t)=3{,}7\iff\dfrac{6{,}8}{1+12{,}8e^{-0{,}036t}}=0{,}2\iff1+12{,}8e^{-0{,}036t}=34\iff e^{-0{,}036t}=\dfrac{33}{12{,}8}$.</p>
+<p>$t=-\dfrac{\ln(33/12{,}8)}{0{,}036}\approx-26{,}3$. Ou seja, cerca de 26,3 anos <b>antes</b> do início de 1864: no ano de <b>1837</b>.</p>
+</div>
+<div class="box nota"><b class="t">Cotações</b>
+<p>Grupo I: 5 × 10 = 50. Grupo II: 1.1 (12), 1.2 (18), 1.3 (10), 2.1 (13), 2.2 (12), 3.1 (14), 3.2 (11), 3.3 (10), 4.1 (12), 4.2 (12), 5.1 (12), 5.2 (14). Total: 200 pontos. Prova transcrita de fotografia; confirme sempre com o original.</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="12-t4-02">Marcar como concluída</button></div></article><nav class="lnav"><a href="01.html">← Anterior · 1</a><a href="index.html">☰ Índice</a><a href="03.html">Seguinte · 3 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>
