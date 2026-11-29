@@ -1,0 +1,48 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Acontecimentos independentes · Tema 1 – Probabilidades</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">12.ª Classe</a> <span>›</span> <a href="index.html">Tema 1 – Probabilidades</a> <span>›</span> <b>Lição 8</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 1 – Probabilidades · lição 8 de 17</small><h1>Acontecimentos independentes</h1><p>Introdução ao cálculo de probabilidades</p></div><nav class="lnav"><a href="07.html">← Anterior · 7</a><a href="index.html">☰ Índice</a><a href="09.html">Seguinte · 9 →</a></nav><article class="lesson"><p>O conceito de independência é um dos mais importantes em probabilidades. Dois acontecimentos são independentes quando a realização de um deles não interfere na probabilidade do outro.</p>
+<div class="box def"><b class="t">Acontecimentos independentes</b>
+<p>Dois acontecimentos $A$ e $B$ são independentes se e só se $P(A|B)=P(A)$, $P(B)&gt;0$.</p>
+</div>
+<p>Utilizando a definição de probabilidade condicionada podemos ainda concluir: $$P(A|B)=P(A)\iff\frac{P(A\cap B)}{P(B)}=P(A)\iff P(A\cap B)=P(A)\times P(B)$$</p>
+<div class="box def"><b class="t">Independência e intersecção</b>
+<p>Dois acontecimentos $A$ e $B$ são independentes se e só se $P(A\cap B)=P(A)\times P(B)$.</p>
+</div>
+<p>De um modo geral, se $A_1,A_2,\dots,A_n$ são $n$ acontecimentos independentes, então: $P(A_1\cap A_2\cap\dots\cap A_n)=P(A_1)\times P(A_2)\times\dots\times P(A_n)$</p>
+<div class="box exemplo"><b class="t">Exemplo</b>
+<p>Consideremos o duplo lançamento de um dado cúbico numerado de 1 a 6 e os seguintes acontecimentos: $A$: sair o número 4 no primeiro lançamento. $B$: a soma dos números que ocorrem nos dois lançamentos é 9. $C$: sair número par no segundo lançamento.</p>
+<div class="tw"><table><tr><th>+</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr><tr><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td></tr><tr><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td></tr><tr><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td></tr><tr><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr><tr><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td></tr><tr><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td></tr></table></div>
+<p>**$A$ e $B$ são dependentes:** $P(B)=\dfrac4{36}=\dfrac19$; $P(B|A)=\dfrac16$. Temos que $P(B)\ne P(B|A)$.</p>
+<p>**$A$ e $C$ são independentes:** $P(C)=\dfrac{18}{36}=\dfrac12$; $P(C|A)=\dfrac36=\dfrac12=P(C)$. Temos que $P(C)=P(C|A)$.</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>36.</b> De um baralho com 40 cartas, 10 de cada naipe, foram retiradas três cartas, sucessivamente e com reposição. Determine a probabilidade de:</p>
+<p class="q"><b>36.1.</b> saírem três reis; 36.2. saírem exactamente dois ases; 36.3. saírem espadas; 36.4. não sair qualquer carta de copas.</p>
+<p class="q"><b>37.</b> Joga-se um dado duas vezes. Determine a probabilidade de se obter um número par na 1.ª jogada e um "5" na 2.ª jogada.</p>
+<p class="q"><b>38.</b> Em relação a uma experiência aleatória, sejam $A$ e $B$ dois acontecimentos independentes. Sabe-se que $P(A)=0{,}2$ e $P(\overline B)=0{,}7$. Determine $P(A\cap B)$.</p>
+<p class="q"><b>39.</b> Em relação a uma experiência aleatória, sejam $A$ e $B$ dois acontecimentos possíveis e independentes. Mostre que: $P(A\cap B)=P(A|B)\times P(B|A)$</p>
+<p class="q"><b>40.</b> Em relação a uma experiência aleatória, os acontecimentos $A$ e $B$ são tais que: $P(A)=0{,}8$; $P(B)=0{,}5$ e $P(\overline A\cup\overline B)=0{,}6$.</p>
+<p class="q"><b>40.1.</b> Verifique se os acontecimentos $A$ e $B$ são independentes.</p>
+<p class="q"><b>40.2.</b> Determine a probabilidade de não se verificar $A$ nem $B$.</p>
+<p class="q"><b>41.</b> A Adjamila e o Edson não sabem que foram convidados para a mesma festa. As probabilidades de a Adjamila e o Edson irem à festa são, respectivamente, 0,5 e 0,7. Qual a probabilidade de ambos irem à festa?</p>
+<p class="q"><b>42.</b> Mostre que o acontecimento impossível é independente de qualquer outro acontecimento.</p>
+<p class="q"><b>43.</b> Em relação a uma experiência aleatória, sejam $A$ e $B$ dois acontecimentos tais que: $P(A)=\dfrac12$; $P(B)=\dfrac25$ e $P(A|\overline B)=\dfrac7{12}$.</p>
+<p class="q"><b>43.1.</b> Determine $P(A\cap B)$. 43.2. Os acontecimentos $A$ e $B$ são independentes?</p>
+<p class="q"><b>44.</b> Dejam $A$ e $B$ dois acontecimentos associados a uma experiência aleatória, tais que: $P(A)=\dfrac35$; $P(B)=\dfrac12$ e $P(A\cup B)=\dfrac35$. Mostre que $A$ e $B$ não são independentes.</p>
+<p class="q"><b>45.</b> Os alunos de duas turmas A e B encontram-se num autocarro para iniciarem, em conjunto, uma viagem de fim de curso. A turma A é constituída por 15 rapazes e 10 raparigas e a turma B por 8 rapazes e 12 raparigas. Escolhe-se, ao acaso, um aluno. Calcule a probabilidade de:</p>
+<p class="q"><b>45.1.</b> Ser um rapaz da turma A. 45.2. Ser da turma B, sabendo que é rapariga.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>36.</b> Com reposição, as extracções são independentes. Num baralho de $40$ cartas há $4$ reis, $4$ ases e $10$ cartas por naipe.</p>
+<ul><li><b>36.1</b> $\left(\dfrac4{40}\right)^3=\dfrac1{1000}$.</li><li><b>36.2</b> $3\times\left(\dfrac1{10}\right)^2\times\dfrac9{10}=\dfrac{27}{1000}$.</li><li><b>36.3</b> Três cartas de espadas: $\left(\dfrac14\right)^3=\dfrac1{64}$.</li><li><b>36.4</b> Nenhuma de copas: $\left(\dfrac34\right)^3=\dfrac{27}{64}$.</li></ul>
+<p><b>37.</b> $\dfrac36\times\dfrac16=\dfrac1{12}$.</p>
+<p><b>38.</b> $P(B)=1-0{,}7=0{,}3$ e, por independência, $P(A\cap B)=0{,}2\times0{,}3=0{,}06$.</p>
+<p><b>39.</b> Se $A$ e $B$ são possíveis e independentes, $P(A|B)=P(A)$ e $P(B|A)=P(B)$. Então $P(A|B)\times P(B|A)=P(A)\times P(B)=P(A\cap B)$.</p>
+<p><b>40.1</b> $P(\overline A\cup\overline B)=P(\overline{A\cap B})=0{,}6$, logo $P(A\cap B)=0{,}4=0{,}8\times0{,}5=P(A)\times P(B)$. São independentes.</p>
+<p><b>40.2</b> $P(A\cup B)=0{,}8+0{,}5-0{,}4=0{,}9$ e $P(\overline A\cap\overline B)=1-0{,}9=0{,}1$.</p>
+<p><b>41.</b> Supondo os acontecimentos independentes: $0{,}5\times0{,}7=0{,}35$.</p>
+<p><b>42.</b> O acontecimento impossível $\emptyset$ satisfaz $P(\emptyset\cap A)=P(\emptyset)=0=P(\emptyset)\times P(A)$ para qualquer $A$. Logo é independente de qualquer acontecimento.</p>
+<p><b>43.1</b> $P(A\cap\overline B)=P(A|\overline B)\times P(\overline B)=\dfrac7{12}\times\dfrac35=\dfrac7{20}$ e $P(A\cap B)=P(A)-P(A\cap\overline B)=\dfrac12-\dfrac7{20}=\dfrac3{20}$.</p>
+<p><b>43.2</b> $P(A)\times P(B)=\dfrac12\times\dfrac25=\dfrac15=\dfrac4{20}\ne\dfrac3{20}$. Não são independentes.</p>
+<p><b>44.</b> $P(A\cap B)=P(A)+P(B)-P(A\cup B)=\dfrac35+\dfrac12-\dfrac35=\dfrac12$, e $P(A)\times P(B)=\dfrac3{10}\ne\dfrac12$. Logo $A$ e $B$ não são independentes.</p>
+<p><b>45.</b> Há $25+20=45$ alunos.</p>
+<ul><li><b>45.1</b> $\dfrac{15}{45}=\dfrac13$.</li><li><b>45.2</b> Há $10+12=22$ raparigas, $12$ da turma $B$: $\dfrac{12}{22}=\dfrac6{11}$.</li></ul>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="12-t1-08">Marcar como concluída</button></div></article><nav class="lnav"><a href="07.html">← Anterior · 7</a><a href="index.html">☰ Índice</a><a href="09.html">Seguinte · 9 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

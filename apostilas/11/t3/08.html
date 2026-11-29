@@ -1,0 +1,89 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Soma de n termos consecutivos de uma progressão aritmética · Tema 3 – Sucessões</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">11.ª Classe</a> <span>›</span> <a href="index.html">Tema 3 – Sucessões</a> <span>›</span> <b>Lição 8</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 3 – Sucessões · lição 8 de 20</small><h1>Soma de n termos consecutivos de uma progressão aritmética</h1><p>Progressões Aritméticas</p></div><nav class="lnav"><a href="07.html">← Anterior · 7</a><a href="index.html">☰ Índice</a><a href="09.html">Seguinte · 9 →</a></nav><article class="lesson"><p>Consideremos a sucessão dos números ímpares $u_n=2n-1$ que é uma progressão aritmética de razão 2. Seja $S_6$ a soma dos 6 primeiros termos de $(u_n)$.</p>
+<p>$S_6=u_1+u_2+u_3+u_4+u_5+u_6$, ou seja, $S_6=1+3+5+7+9+11$</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:403px" src="../../img/11-suc/11-suc-f016.webp" alt="Soma dos termos equidistantes dos extremos: 12 + 12 + 12"></div><figcaption>Soma dos termos equidistantes dos extremos: 12 + 12 + 12</figcaption></figure>
+<p>Mas observando a figura podemos concluir que a soma dos 6 primeiros termos da p. a. $(u_n)$ corresponde a adicionar 3 parcelas iguais a 12, pelo que: $S_6=(1+11)\times\dfrac62$ ou seja $S_6=\dfrac{u_1+u_n}2\times n$.</p>
+<div class="box def"><b class="t">Soma dos n primeiros termos</b>
+<p>A soma dos $n$ primeiros termos de uma progressão aritmética $(u_n)$ é dada por: $$S_n=\frac{u_1+u_n}2\times n,\ \forall n\in\mathbb N$$</p>
+</div>
+<div class="box nota"><b class="t">Nota</b>
+<p>$u_1$ não representa necessariamente o primeiro termo da sucessão, mas o primeiro termo que queremos somar, $n$ também não é sempre a ordem do último termo que queremos somar, mas o número total de termos.</p>
+</div>
+<div class="box exemplo"><b class="t">Exemplo 1</b>
+<p>Considerando a progressão aritmética: $-1,-\dfrac23,-\dfrac13,0,\dots$ Calcule: <b>1.1.</b> $a_1+\dots+a_{20}$; <b>1.2.</b> $a_{10}+a_{11}+\dots+a_{20}$.</p>
+<p><b>Resolução.</b></p>
+<p><b>1.1.</b> Temos uma p. a. com $a_1=-1$ e $r=-\dfrac23-(-1)=\dfrac13$.</p>
+<p>$a_{20}=a_1+19r=-1+19\times\dfrac13=-1+\dfrac{19}3=\dfrac{16}3$</p>
+<p>$S_{20}=\dfrac{a_1+a_{20}}2\times20=\dfrac{-1+\frac{16}3}2\times20=\dfrac{130}3$</p>
+</div>
+<div class="box exemplo"><b class="t">Exemplo (continuação)</b>
+<p><b>1.2.</b> Nesta alínea pretendemos somar 11 termos da p. a., sendo $a_{10}$ o primeiro termo que queremos somar e $a_{20}$ o último.</p>
+<p>$a_{10}=a_1+9r=-1+9\times\dfrac13=-1+\dfrac93=2$</p>
+<p>$S_{11}=\dfrac{a_{10}+a_{20}}2\times11=\dfrac{2+\frac{16}3}2\times11=\dfrac{121}3$</p>
+</div>
+<div class="box exemplo"><b class="t">Exemplo 2</b>
+<p>Seja a sucessão $(u_n)$ definida por: $\begin{cases}u_1=2\\u_{n+1}=u_n-7\end{cases}$</p>
+<p><b>2.1.</b> A sucessão $(u_n)$ é uma progressão aritmética? <b>2.2.</b> Escreva $u_n$ em função de $n$. <b>2.3.</b> Se a soma dos $n$ primeiros termos de $(u_n)$ é $-93$, quantos termos se somaram?</p>
+<p><b>Resolução.</b></p>
+<p><b>2.1.</b> A sucessão $(u_n)$ é uma p. a. de razão $-7$ porque $u_{n+1}-u_n=-7$, $\forall n\in\mathbb N$.</p>
+<p><b>2.2.</b> $u_n=u_1+(n-1)r\iff u_n=2+(n-1)\times(-7)\iff u_n=9-7n$</p>
+<p><b>2.3.</b> $S_n=\dfrac{u_1+u_n}2\times n$; $u_1=2$; $u_n=9-7n$</p>
+<p>$-93=\dfrac{2+9-7n}2\times n\iff-186=(11-7n)n\iff7n^2-11n-186=0\iff n=6\vee n=\dfrac{31}7$</p>
+<p>Somaram-se os 6 primeiros termos da p. a., ou seja, $S_6=-93$.</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>37.</b> Um atleta resolveu aumentar em cada dia 3 km nos treinos. Se no 1.º dia correu 20 km, quantos quilómetros correu no total ao fim de 20 dias?</p>
+<p class="q"><b>38.</b> Uma sucessão é definida do seguinte modo: $a_1=-5$ e $a_{n+1}=a_n+3$.</p>
+<p class="q"><b>38.1.</b> Mostre que $(a_n)$ é uma progressão aritmética e indique a razão da progressão.</p>
+<p class="q"><b>38.2.</b> Escreva $a_n$ em função de $n$.</p>
+<p class="q"><b>38.3.</b> Calcule a soma dos 13 termos consecutivos a partir do 6.º inclusive.</p>
+<p class="q"><b>38.4.</b> Determine $n$ sabendo que $a_6+a_7+\dots+a_n=913$.</p>
+<p class="q"><b>39.</b> Considere $(u_n)$ uma progressão aritmética de razão $r$, sendo $u_1$ o primeiro termo e $S_n$ a soma dos $n$ primeiros termos da sucessão.</p>
+<p class="q"><b>39.1.</b> Se $u_1=3$ e $r=4$, calcule $u_7$; $u_{15}$ e $S_{10}$.</p>
+<p class="q"><b>39.2.</b> Se $u_5=6$ e $r=-2$, calcule $u_{10}$ e $S_5$.</p>
+<p class="q"><b>39.3.</b> Se $u_4=16$ e $u_9=34$, calcule $u_{10}$ e $r$.</p>
+<p class="q"><b>39.4.</b> Se $r=3$, $u_5=17$ e $S_n=549$, calcule $u_1$ e $n$.</p>
+<p class="q"><b>39.5.</b> Se $u_4+u_5+u_6=63$ e $u_{10}+u_{12}=102$, calcule $r$ e $u_1$.</p>
+<p class="q"><b>40.</b> Utilizando os conhecimentos sobre progressões aritméticas, calcule: 40.1. $7+14+21+\dots+77$ 40.2. $14+10{,}5+7+3{,}5+\dots+(-17{,}5)$</p>
+<p class="q"><b>41.</b> Estude a monotonia das progressões aritméticas definidas por: 41.1. $u_n=1+7n$ 41.2. $u_n=\dfrac14-13n$ 41.3. $u_n=-3$</p>
+<p class="q"><b>42.</b> Numa progressão aritmética o primeiro e o sétimo termos são, respectivamente, 7 e 49. Calcule a soma dos 30 primeiros termos.</p>
+<p class="q"><b>43.</b> Determine a soma de todos os múltiplos de 4 com três algarismos.</p>
+<p class="q"><b>44.</b> Admita que três números reais representados por $x$, $x^2$ e $2x$ são termos consecutivos de uma progressão aritmética (não constante). Determine esses três números.</p>
+<p class="q"><b>45.</b> Um auditório tem 30 filas de lugares sentados. Na primeira fila tem 15 lugares, na segunda fila 17, na terceira 19 e assim sucessivamente.</p>
+<p class="q"><b>45.1.</b> Escreva o termo geral da sucessão $(v_n)$ cujos termos representam o número de lugares em cada fila.</p>
+<p class="q"><b>45.2.</b> Quantos lugares tem a fila número 8?</p>
+<p class="q"><b>45.3.</b> Quantos lugares tem o auditório?</p>
+<p class="q"><b>46.</b> Das seguintes sucessões, qual delas é uma p. a.?</p>
+<p>(A) $2,4,8,16,\dots$ (B) $2,3,5,7,11,\dots$ (C) $\dfrac12,\dfrac23,\dfrac34,\dfrac45,\dots$ (D) $1+\sqrt3,2+\sqrt3,3+\sqrt3,\dots$</p>
+<p class="q"><b>47.</b> Se a razão de uma progressão aritmética é 5, qual das seguintes afirmações é falsa?</p>
+<p>(A) $u_{n+1}=u_n+5$, $\forall n\in\mathbb N$ (B) $u_{n+1}&gt;u_n$, $\forall n\in\mathbb N$ (C) $u_n-u_{n+1}=-5$, $\forall n\in\mathbb N$ (D) $u_n=u_1+5n$, $\forall n\in\mathbb N$</p>
+<p class="q"><b>48.</b> Em relação a uma p. a. $(t_n)$, sabe-se que: $t_{16}=43$ e $t_{18}=48$. Calcule: 48.1. $t_{500}-t_{480}$ 48.2. $t_{n+2}-t_{n-1}$</p>
+<p class="q"><b>49.</b> Após uma lesão, uma atleta iniciou um programa de recuperação física que consistia no seguinte:</p>
+<ul><li>no 1.º dia, um certo exercício é executado durante 10 minutos;</li><li>nos dias seguintes, há um acréscimo de 4 minutos ao tempo dedicado ao mesmo exercício no dia anterior.</li></ul>
+<p class="q"><b>49.1.</b> Quanto tempo dedicou ao exercício no 15.º dia de recuperação?</p>
+<p class="q"><b>49.2.</b> O plano é alterado quando o atleta totalizar 16h dedicadas ao exercício. Para quantos dias foi proposto o plano inicial?</p>
+<p class="q"><b>49.3.</b> Nos últimos dez dias de aplicação do plano inicial, quantas horas foram dedicadas ao exercício?</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>37.</b> P. a. com $u_1=20$ e $r=3$: $u_{20}=20+19\times3=77$. $S_{20}=\dfrac{20+77}2\times20=970$ km.</p>
+<p><b>38.1</b> $a_{n+1}-a_n=3$ constante: é p. a. de razão $3$. <b>38.2</b> $a_n=-5+3(n-1)=3n-8$.</p>
+<p><b>38.3</b> Do 6.º ao 18.º termo: $a_6=10$, $a_{18}=46$, $S=\dfrac{10+46}2\times13=364$.</p>
+<p><b>38.4</b> São $n-5$ termos: $\dfrac{a_6+a_n}2(n-5)=\dfrac{3n+2}2(n-5)=913\iff3n^2-13n-1836=0\iff n=27$ (a outra raiz é negativa).</p>
+<p><b>39.1</b> $u_7=3+6\times4=27$; $u_{15}=3+14\times4=59$; $u_{10}=39$ e $S_{10}=\dfrac{3+39}2\times10=210$.</p>
+<p><b>39.2</b> $u_{10}=u_5+5r=-4$; $u_1=6+8=14$ e $S_5=\dfrac{14+6}2\times5=50$.</p>
+<p><b>39.3</b> De $u_9-u_4=5r=18$ vem $r=\dfrac{18}5=3{,}6$ e $u_{10}=34+3{,}6=37{,}6$.</p>
+<p><b>39.4</b> $u_1=17-4\times3=5$. $S_n=\dfrac{2\times5+3(n-1)}2n=\dfrac{n(3n+7)}2=549\iff3n^2+7n-1098=0\iff n=18$.</p>
+<p><b>39.5</b> $u_4+u_5+u_6=3u_5=63\Rightarrow u_5=21$; $u_{10}+u_{12}=2u_{11}=102\Rightarrow u_{11}=51$. Então $6r=30$, $r=5$ e $u_1=21-20=1$.</p>
+<p><b>40.1</b> $7,14,\dots,77$: 11 termos, $S=\dfrac{7+77}2\times11=462$.</p>
+<p><b>40.2</b> $r=-3{,}5$ e $-17{,}5=14-3{,}5(n-1)\Rightarrow n=10$; $S=\dfrac{14-17{,}5}2\times10=-17{,}5$.</p>
+<p><b>41.1</b> $r=7&gt;0$: crescente. <b>41.2</b> $r=-13&lt;0$: decrescente. <b>41.3</b> $r=0$: constante.</p>
+<p><b>42.</b> $7+6r=49\Rightarrow r=7$; $u_{30}=7+29\times7=210$; $S_{30}=\dfrac{7+210}2\times30=3255$.</p>
+<p><b>43.</b> Múltiplos de 4 com três algarismos: $100,104,\dots,996$. Número de termos: $\dfrac{996-100}4+1=225$. Soma: $\dfrac{100+996}2\times225=123\,300$.</p>
+<p><b>44.</b> $x^2-x=2x-x^2\iff2x^2-3x=0\iff x=0$ ou $x=\dfrac32$. Com $x=0$ a progressão seria constante $0,0,0$, excluída. Logo $x=\dfrac32$ e os números são $\dfrac32,\ \dfrac94,\ 3$ (razão $\dfrac34$).</p>
+<p><b>45.1</b> $v_n=15+2(n-1)=2n+13$. <b>45.2</b> $v_8=29$ lugares. <b>45.3</b> $v_{30}=73$; $S_{30}=\dfrac{15+73}2\times30=1320$ lugares.</p>
+<p><b>46.</b> (D): diferença constante $1$. (A) é geométrica, (B) são os primos, (C) tem diferenças diferentes.</p>
+<p><b>47.</b> (D) é falsa: o correto é $u_n=u_1+5(n-1)$.</p>
+<p><b>48.</b> $2r=48-43=5\Rightarrow r=2{,}5$. <b>48.1</b> $t_{500}-t_{480}=20r=50$. <b>48.2</b> $t_{n+2}-t_{n-1}=3r=7{,}5$.</p>
+<p><b>49.1</b> $u_n=10+4(n-1)=4n+6$: $u_{15}=66$ minutos.</p>
+<p><b>49.2</b> $16\text{ h}=960$ min. $S_n=\dfrac{10+4n+6}2n=n(2n+8)=960\iff n^2+4n-480=0\iff n=20$. O plano era para 20 dias.</p>
+<p><b>49.3</b> Dias 11 a 20: $u_{11}=50$, $u_{20}=86$: $S=\dfrac{50+86}2\times10=680$ min $=\dfrac{34}3\text{ h}\approx11{,}3$ h (11 h 20 min).</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="11-t3-08">Marcar como concluída</button></div></article><nav class="lnav"><a href="07.html">← Anterior · 7</a><a href="index.html">☰ Índice</a><a href="09.html">Seguinte · 9 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

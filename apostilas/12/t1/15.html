@@ -1,0 +1,101 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Variável aleatória: função massa de probabilidade · Tema 1 – Probabilidades</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">12.ª Classe</a> <span>›</span> <a href="index.html">Tema 1 – Probabilidades</a> <span>›</span> <b>Lição 15</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 1 – Probabilidades · lição 15 de 17</small><h1>Variável aleatória: função massa de probabilidade</h1><p>Distribuição de frequências relativas e distribuição de probabilidades</p></div><nav class="lnav"><a href="14.html">← Anterior · 14</a><a href="index.html">☰ Índice</a><a href="16.html">Seguinte · 16 →</a></nav><article class="lesson"><div class="box exemplo"><b class="t">Exemplo 1</b>
+<p>Considerando a experiência aleatória que consiste em lançar uma moeda de 1000 dobras duas vezes. Em diagrama de árvore mostra-se o que pode acontecer:</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:388px" src="../../img/12-prob/12-prob-f048.webp" alt="Lançamento de uma moeda duas vezes"></div><figcaption>Lançamento de uma moeda duas vezes</figcaption></figure>
+<p>O conjunto de resultados tem 4 elementos $2^2$ e é: $S=\{(Ca,Ca),(Ca,Co),(Co,Ca),(Co,Co)\}$.</p>
+<p>Consideremos agora a função que tem como domínio $S$ e a cada elemento do domínio faz corresponder, por exemplo, o número de vezes que aparece Ca.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:256px" src="../../img/12-prob/12-prob-f049.webp" alt="Função X: número de vezes que aparece Ca"></div><figcaption>Função X: número de vezes que aparece Ca</figcaption></figure>
+<p>A esta função, que representamos por $X$ chama-se <b>variável aleatória</b>. O contradomínio é: $\{0,1,2\}$. A variável aleatória $X$ pode tomar três valores e escreve-se: $X=0$, $X=1$, $X=2$.</p>
+</div>
+<div class="box def"><b class="t">Variável aleatória</b>
+<p>Dada uma experiência aleatória à qual corresponde o espaço de resultados $S$, chama-se **variável aleatória $X$** a uma função que a cada elemento do espaço de resultados associa um número real. $X:S\to\mathbb R$</p>
+<p>Uma variável aleatória $X$ diz-se <b>aleatória discreta</b> se tomar um número finito ou infinito numerável de valores distintos. Se assumir uma infinidade não numerável de valores distintos diz-se variável <b>aleatória contínua</b>.</p>
+</div>
+<h3 id="s1">Função probabilidade de X</h3>
+<p>À distribuição de probabilidades também se chama <b>função massa de probabilidade</b>, ou <b>modelo de probabilidade</b>.</p>
+<p>Relativamente ao Exemplo 1, consideremos agora a função que a cada valor de $X$ faz corresponder a probabilidade dos acontecimentos associados a esse valor. A função referida pode representar-se por uma tabela ou um gráfico:</p>
+<div class="tw"><table><tr><th>$x_i$</th><th>0</th><th>1</th><th>2</th></tr><tr><td>$P(X=x_i)$</td><td>$\frac14$</td><td>$\frac12$</td><td>$\frac14$</td></tr></table></div>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:232px" src="../../img/12-prob/12-prob-f050.webp" alt="Gráfico da função massa de probabilidade"></div><figcaption>Gráfico da função massa de probabilidade</figcaption></figure>
+<p>Esta função chama-se distribuição de probabilidade da variável aleatória $X$ ou função massa de probabilidade da variável $X$. Verifica-se que $p(X=0)+p(X=1)+p(X=2)=\dfrac14+\dfrac12+\dfrac14=1$</p>
+<div class="box def"><b class="t">Função probabilidade</b>
+<p>Dada uma variável aleatória discreta $X$, que toma os valores $x_1,x_2,\dots x_k$, as probabilidades $p_i=p(X=x_i)$ satisfazem as seguintes condições: $0\le p_i\le1$, $i=1,2,\dots,k$; $p_1+p_2+\dots+p_k=1$ (isto é, $\sum_{i=1}^kp_i=1$).</p>
+<p>Chama-se **função probabilidade de $X$** (ou função massa de probabilidade) à função que a cada valor $x_i$ faz corresponder a respectiva probabilidade $p_i$. Os pares $(x_i,p_i)$; $i=1,2,\dots,k$ constituem a <b>distribuição de probabilidade</b> da variável aleatória discreta $X$.</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>98.</b> Uma certa variável aleatória discreta admite o seguinte modelo de probabilidade:</p>
+<div class="tw"><table><tr><th>$x_i$</th><th>1</th><th>2</th><th>3</th><th>4</th></tr><tr><td>$P(X=x_i)$</td><td>0,1</td><td>0,3</td><td>0,2</td><td>$m$</td></tr></table></div>
+<p class="q"><b>98.1.</b> Determine $m$. 98.2. Indique o valor de: a) $p(X\le2)$ b) $p(X&gt;2)$ c) $p(X\le4)$</p>
+<p class="q"><b>99.</b> Seja $Z$ a variável aleatória que representa a soma de dois dados com as faces numeradas de 1 a 6. Represente por uma tabela e por um gráfico a distribuição de probabilidade para a variável $Z$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>98.1</b> $0{,}1+0{,}3+0{,}2+m=1\iff m=0{,}4$.</p>
+<p><b>98.2</b> a) $P(X\le2)=0{,}1+0{,}3=0{,}4$. b) $P(X&gt;2)=0{,}2+0{,}4=0{,}6$. c) $P(X\le4)=1$.</p>
+<p><b>99.</b> Das $36$ somas possíveis:</p>
+<div class="tw"><table><tr><th>$z_i$</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>$P(Z=z_i)$</td><td>$\frac1{36}$</td><td>$\frac2{36}$</td><td>$\frac3{36}$</td><td>$\frac4{36}$</td><td>$\frac5{36}$</td><td>$\frac6{36}$</td><td>$\frac5{36}$</td><td>$\frac4{36}$</td><td>$\frac3{36}$</td><td>$\frac2{36}$</td><td>$\frac1{36}$</td></tr></table></div>
+<p>O gráfico (diagrama de barras) tem barras de alturas crescentes de $\dfrac1{36}$ até $\dfrac6{36}$ (em $z=7$) e simetricamente decrescentes até $z=12$.</p>
+</div>
+<h3 id="s2">Média e valor médio; desvio-padrão amostral e desvio-padrão populacional</h3>
+<p>Tal como foi visto no estudo da estatística, no que se refere a medidas de localização e de dispersão, em particular <b>média</b> e <b>desvio-padrão</b> (em relação à amostra), há interesse em conhecer parâmetros correspondentes, ou seja, <b>valor médio</b> e <b>desvio-padrão populacional</b>, para o caso da distribuição de probabilidades de uma variável aleatória $X$.</p>
+<div class="box exemplo"><b class="t">Exemplo 2</b>
+<p>Consideremos um dado tetraédrico regular com as faces numeradas de 1 a 4.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:140px" src="../../img/12-prob/12-prob-f051.webp" alt="Dado tetraédrico"></div><figcaption>Dado tetraédrico</figcaption></figure>
+<p><b>2.1.</b> Durante um certo período de tempo foram realizados 1500 lançamentos (registando-se o número que fica para baixo) e obteve-se a seguinte distribuição de frequências:</p>
+<div class="tw"><table><tr><th>$x_i$</th><th>1</th><th>2</th><th>3</th><th>4</th><th>Total</th></tr><tr><td>$n_i$</td><td>359</td><td>388</td><td>382</td><td>371</td><td>1500</td></tr><tr><td>$f_i$</td><td>0,239</td><td>0,259</td><td>0,255</td><td>0,247</td><td>1</td></tr></table></div>
+<p><b>Média aritmética:</b> $\bar x=1\times0{,}239+2\times0{,}259+3\times0{,}255+4\times0{,}247=2{,}51$</p>
+<p><b>Variância amostral:</b> $s^2=(1-2{,}51)^2\times0{,}239+(2-2{,}51)^2\times0{,}259+(3-2{,}51)^2\times0{,}255+(4-2{,}51)^2\times0{,}247=1{,}2219$</p>
+<p><b>Desvio-padrão amostral:</b> $s=\sqrt{1{,}2219}=1{,}1054$</p>
+<p><b>2.2.</b> Consideremos a variável aleatória $X$: "valor numérico num lançamento". A variável aleatória assume os seguintes valores: 1, 2, 3 e 4. $p(X=1)=p(X=2)=p(X=3)=p(X=4)=\dfrac14$. A tabela de distribuição da probabilidades da variável aleatória $X$ é:</p>
+<div class="tw"><table><tr><th>$x_i$</th><th>1</th><th>2</th><th>3</th><th>4</th></tr><tr><td>$p_i$</td><td>0,25</td><td>0,25</td><td>0,25</td><td>0,25</td></tr></table></div>
+<p><b>Valor médio ou esperança:</b> $\mu=1\times0{,}25+2\times0{,}25+3\times0{,}25+4\times0{,}25=2{,}5$</p>
+<p><b>Variância populacional:</b> $\sigma^2=(1-2{,}5)^2\times0{,}25+(2-2{,}5)^2\times0{,}25+(3-2{,}5)^2\times0{,}25+(4-2{,}5)^2\times0{,}25=1{,}25$</p>
+<p><b>Desvio-padrão populacional:</b> $\sigma=\sqrt{1{,}25}=1{,}118$</p>
+</div>
+<p>Reparemos que a distribuição de frequências obtém-se a partir de uma amostra (alguns elementos da população), enquanto a distribuição de probabilidades se obtém a partir de toda a população.</p>
+<div class="box nota"><b class="t">Nota</b>
+<p>Atendendo à Lei dos Grandes Números, à medida que o número de experiências aumenta, a frequência relativa tende para a probabilidade.</p>
+</div>
+<h3 id="s3">Em síntese</h3>
+<div class="tw"><table><tr><th></th><th>Amostra</th><th>População</th></tr><tr><td>Variável</td><td>Variável estatística $X$ que toma valores $x_1,x_2,\dots,x_i,\dots,x_n$</td><td>Variável aleatória $X$ que toma valores $x_1,x_2,\dots,x_i,\dots,x_n$</td></tr><tr><td>Média aritmética / Valor médio</td><td>$\bar x=\dfrac{\sum_{i=1}^nx_i\times n_i}N=\sum_{i=1}^nx_i\times fr_i$</td><td>$\mu=\sum_{i=1}^nx_i\times p_i$</td></tr><tr><td>Variância</td><td>$s^2=\sum_{i=1}^n(x_i-\bar x)^2\times fr_i=\dfrac{\sum x_i^2\times n_i}N-\bar x^2=\sum x_i^2\times fr_i-\bar x^2$</td><td>$\sigma^2=\sum_{i=1}^n(x_i-\mu)^2\times p_i$ ou $\sigma^2=\sum_{i=1}^nx_i^2\times p_i-\mu^2$</td></tr><tr><td>Desvio-padrão</td><td>$s=\sqrt{s^2}$</td><td>$\sigma=\sqrt{\sigma^2}$</td></tr></table></div>
+<div class="box ex"><b class="t">Exercício</b>
+<p class="q"><b>100.</b> A distribuição de probabilidade de uma certa variável aleatória $Y$ é a seguinte:</p>
+<div class="tw"><table><tr><th>$y_i$</th><th>0</th><th>1</th><th>2</th><th>3</th></tr><tr><td>$p_i$</td><td>$\frac18$</td><td>$\frac14$</td><td>$\frac18$</td><td>$\frac12$</td></tr></table></div>
+<p>Calcula o valor médio e o desvio-padrão da variável $Y$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>100.</b> $\mu=0\times\dfrac18+1\times\dfrac14+2\times\dfrac18+3\times\dfrac12=2$.</p>
+<p>$\sigma^2=\dfrac18(0-2)^2+\dfrac14(1-2)^2+\dfrac18(2-2)^2+\dfrac12(3-2)^2=\dfrac12+\dfrac14+0+\dfrac12=\dfrac54$, logo $\sigma=\dfrac{\sqrt5}2\approx1{,}12$.</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>101.</b> Num saco há sete bolas, quatro pretas e três vermelhas. Retiram-se, ao acaso, cinco bolas do saco. Seja $X$ a variável aleatória "Número de bolas vermelhas retiradas".</p>
+<p class="q"><b>101.1.</b> Quais os valores que a variável aleatória $X$ toma?</p>
+<p class="q"><b>101.2.</b> Determine a probabilidade de a variável aleatória $X$ ser igual a 2, isto é, $P(X=2)$.</p>
+<p class="q"><b>102.</b> Na figura está uma roleta dividida em seis sectores geométricamente iguais.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:209px" src="../../img/12-prob/12-prob-f052.webp" alt="Roleta dividida em seis sectores"></div><figcaption>Roleta dividida em seis sectores</figcaption></figure>
+<p>Cada jogada custa 25 euros e consiste em rodar a roleta dando no mínimo três voltas, sendo atribuído, em euros o prémio marcado no sector indicado pela seta quando a roleta pára. Seja $X$ a variável aleatória: "Saldo após uma jogada". Construa a tabela de distribuição da variável aleatória $X$.</p>
+<p class="q"><b>103.</b> A variável aleatória $X$: "Número do vértice de um dado tetraédrico equilibrado que ocorre quando se lança o dado" tem a seguinte distribuição:</p>
+<div class="tw"><table><tr><th>$x_i$</th><th>1</th><th>3</th><th>$x$</th></tr><tr><td>$P(X=x_i)$</td><td>$a$</td><td>0,25</td><td>0,25</td></tr></table></div>
+<p>Com $x\in\mathbb N$ e $a\in[0,1]$. Sabe-se que o valor médio de $X$ é 2,5. Como se encontram numerados os vértices do dado?</p>
+<p class="q"><b>104.</b> Uma caixa tem quatro bolas numeradas de 0 a 3. Retiram-se sucessivamente e sem reposição, duas bolas e registam-se os números das bolas retiradas. Seja $X$ a variável aleatória: "Produto dos números das bolas retiradas".</p>
+<p class="q"><b>104.1.</b> Indique os valores que a variável $X$ pode tomar, organizando a experiência num diagrama de árvore.</p>
+<p class="q"><b>104.2.</b> A experiência foi repetida 200 vezes e os resultados foram os seguintes:</p>
+<div class="tw"><table><tr><th>$x_i$</th><th>0</th><th>2</th><th>3</th><th>6</th></tr><tr><td>$n_i$</td><td>105</td><td>35</td><td>31</td><td>29</td></tr></table></div>
+<p>Complete: a) a tabela de frequências relativas:</p>
+<div class="tw"><table><tr><th>$x_i$</th><th>0</th><th>2</th><th>3</th><th>6</th></tr><tr><td>$f_i$</td><td>…</td><td>…</td><td>…</td><td>…</td></tr></table></div>
+<p class="q"><b>b)</b> a tabela de distribuição de probabilidades:</p>
+<div class="tw"><table><tr><th>$x_i$</th><th>0</th><th>2</th><th>3</th><th>6</th></tr><tr><td>$P(X=x_i)$</td><td>…</td><td>…</td><td>…</td><td>…</td></tr></table></div>
+<p class="q"><b>105.</b> A distribuição de probabilidade de uma certa variável aleatória $X$ é a seguinte:</p>
+<div class="tw"><table><tr><th>$x_i$</th><th>1</th><th>2</th><th>3</th></tr><tr><td>$P(X=x_i)$</td><td>0,3</td><td>0,1</td><td>0,6</td></tr></table></div>
+<p>Calcule o desvio-padrão da variável $X$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>101.1</b> Há $4$ pretas, por isso em $5$ bolas há pelo menos $1$ vermelha: $X\in\{1,2,3\}$.</p>
+<p><b>101.2</b> $P(X=2)=\dfrac{\binom32\binom43}{\binom75}=\dfrac{3\times4}{21}=\dfrac47$.</p>
+<p><b>102.</b> Os prémios nos seis sectores são $50,\ 25,\ 100,\ 25,\ 7$ e $10$ euros, e cada jogada custa $25$ euros. $X=\text{prémio}-25$:</p>
+<div class="tw"><table><tr><th>$x_i$</th><th>$-18$</th><th>$-15$</th><th>$0$</th><th>$25$</th><th>$75$</th></tr><tr><td>$P(X=x_i)$</td><td>$\frac16$</td><td>$\frac16$</td><td>$\frac26$</td><td>$\frac16$</td><td>$\frac16$</td></tr></table></div>
+<p><b>103.</b> $a+0{,}25+0{,}25=1\iff a=0{,}5$. Valor médio: $1\times0{,}5+3\times0{,}25+x\times0{,}25=2{,}5\iff0{,}25x=1{,}25\iff x=5$. Os vértices estão numerados com $1,\ 1,\ 3$ e $5$.</p>
+<p><b>104.1</b> Os produtos de duas bolas distintas são $0$ (com a bola $0$), $2$ ($1\times2$), $3$ ($1\times3$) e $6$ ($2\times3$): $X\in\{0,2,3,6\}$. A árvore tem $4\times3=12$ ramos, dos quais $6$ dão produto $0$, $2$ dão $2$, $2$ dão $3$ e $2$ dão $6$.</p>
+<p><b>104.2</b> a) Frequências relativas ($n=200$):</p>
+<div class="tw"><table><tr><th>$x_i$</th><th>0</th><th>2</th><th>3</th><th>6</th></tr><tr><td>$f_i$</td><td>$0{,}525$</td><td>$0{,}175$</td><td>$0{,}155$</td><td>$0{,}145$</td></tr></table></div>
+<p class="q"><b>b)</b> Distribuição de probabilidades (valores teóricos):</p>
+<div class="tw"><table><tr><th>$x_i$</th><th>0</th><th>2</th><th>3</th><th>6</th></tr><tr><td>$P(X=x_i)$</td><td>$\frac12$</td><td>$\frac16$</td><td>$\frac16$</td><td>$\frac16$</td></tr></table></div>
+<p><b>105.</b> $\mu=0{,}3+0{,}2+1{,}8=2{,}3$. $\sigma^2=0{,}3(1{,}3)^2+0{,}1(0{,}3)^2+0{,}6(0{,}7)^2=0{,}81$, logo $\sigma=0{,}9$.</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="12-t1-15">Marcar como concluída</button></div></article><nav class="lnav"><a href="14.html">← Anterior · 14</a><a href="index.html">☰ Índice</a><a href="16.html">Seguinte · 16 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

@@ -1,0 +1,64 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Definição axiomática de probabilidades · Tema 1 – Probabilidades</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">12.ª Classe</a> <span>›</span> <a href="index.html">Tema 1 – Probabilidades</a> <span>›</span> <b>Lição 6</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 1 – Probabilidades · lição 6 de 17</small><h1>Definição axiomática de probabilidades</h1><p>Introdução ao cálculo de probabilidades</p></div><nav class="lnav"><a href="05.html">← Anterior · 5</a><a href="index.html">☰ Índice</a><a href="07.html">Seguinte · 7 →</a></nav><article class="lesson"><p>A abordagem intuitiva das probabilidades tornou-se uma preocupação crescente da comunidade matemática, até que nas primeiras décadas do século XX houve uma formalização da teoria das probabilidades, de modo a torná-la logicamente coerente, suportada por um conjunto de afirmações verdadeiras e independentes – os chamados <b>axiomas</b> – a partir dos quais todos os resultados – os <b>teoremas</b> – pudessem ser deduzidos.</p>
+<p>Chama-se <b>probabilidade</b> a toda a aplicação $P$ de domínio $S$ e conjunto de chegada $\mathbb R$ tal que, a todo o acontecimento $A$ é associado um número real $P(A)$, que se designa por probabilidade do acontecimento $A$. Esta aplicação verifica os seguintes axiomas:</p>
+<div class="box def"><b class="t">Axiomas das probabilidades</b>
+<p><b>Axioma 1:</b> $P(A)\ge0$. A probabilidade de um acontecimento é um número não negativo.</p>
+<p><b>Axioma 2:</b> $P(S)=1$. A probabilidade do acontecimento certo é 1.</p>
+<p><b>Axioma 3:</b> Se $A\cap B=\emptyset$, então $P(A\cup B)=P(A)+P(B)$. A probabilidade da reunião de dois acontecimentos disjuntos é igual à soma das probabilidades desses acontecimentos.</p>
+</div>
+<p>Com base nestes três axiomas demonstraremos alguns teoremas.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:282px" src="../../img/12-prob/12-prob-f027.webp" alt="Acontecimentos disjuntos A e B"></div><figcaption>Acontecimentos disjuntos A e B</figcaption></figure>
+<div class="box def"><b class="t">Teorema 1: $P(\emptyset)=0$</b>
+<p>A probabilidade do acontecimento impossível é zero.</p>
+<p><b>Demonstração:</b> tem-se: $S\cup\emptyset=S$ e $S\cap\emptyset=\emptyset$. Pelo axioma 3 temos: $P(S\cup\emptyset)=P(S)+P(\emptyset)$ que é equivalente a $P(S)=P(S)+P(\emptyset)$ tendo em conta ($S\cup\emptyset=S$). Logo, $P(\emptyset)=0$.</p>
+</div>
+<div class="box def"><b class="t">Teorema 2: $P(\overline A)=1-P(A)$</b>
+<p>A probabilidade do acontecimento contrário $\overline A$ é igual à diferença entre 1 e a probabilidade de $A$.</p>
+<p><b>Demonstração:</b> tem-se: $A\cup\overline A=S$ e $A\cap\overline A=\emptyset$. $P(A\cup\overline A)=P(S)$. Então: $P(A)+P(\overline A)=1$ (axiomas 2 e 3). Logo: $P(\overline A)=1-P(A)$.</p>
+</div>
+<div class="box def"><b class="t">Teorema 3</b>
+<p>Se $A$ e $B$ são acontecimentos tais que $B\subset A$, então $P(B)\le P(A)$.</p>
+<p><b>Demonstração:</b> se $B\subset A$, então existe $C$ tal que $B\cap C=\emptyset$ e $B\cup C=A$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:240px" src="../../img/12-prob/12-prob-f028.webp" alt="Acontecimentos A, C e B, com B contido em A"></div><figcaption>Acontecimentos A, C e B, com B contido em A</figcaption></figure>
+<p>Por aplicação do axioma 3, tem-se: $P(B\cup C)=P(B)+P(C)=P(A)$. Pelo axioma 2, sabe-se que $P(C)\ge0$, então pode-se concluir que $P(B)\le P(A)$.</p>
+</div>
+<div class="box def"><b class="t">Teorema 4: $0\le P(A)\le1$</b>
+<p>A probabilidade de qualquer acontecimento $A$ é um número do intervalo $[0,1]$.</p>
+<p><b>Demonstração:</b> pelo axioma 1, sabe-se que $P(A)\ge0$. <b>(1)</b> Como $A\subset S$, por aplicação do teorema 3, conclui-se que $P(A)\le P(S)$. Pelo axioma 2, tem-se $P(S)=1$. Então $P(A)\le1$. <b>(2)</b> De (1) e (2), conclui-se que $0\le P(A)\le1$.</p>
+</div>
+<div class="box def"><b class="t">Teorema 5</b>
+<p>Se $A$ e $B$ são acontecimentos compatíveis, então: $P(A\cup B)=P(A)+P(B)-P(A\cap B)$.</p>
+<p><b>Demonstração:</b> os acontecimentos $A\setminus B$ e $A\cap B$ são incompatíveis e $A=(A\setminus B)\cup(A\cap B)$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:225px" src="../../img/12-prob/12-prob-f029.webp" alt="Diagrama de Venn: A∖B, A∩B e B"></div><figcaption>Diagrama de Venn: A∖B, A∩B e B</figcaption></figure>
+<p>Pelo axioma 3, tem-se: $P(A)=P(A\setminus B)+P(A\cap B)$. Daqui resulta que $P(A\setminus B)=P(A)-P(A\cap B)$. <b>(3)</b></p>
+<p>Os acontecimentos $A\setminus B$ e $B$ são incompatíveis e $A\cup B=(A\setminus B)\cup B$. Pelo axioma 3, tem-se: $P(A\cup B)=P(A\setminus B)+P(B)$. Daqui resulta que $P(A\setminus B)=P(A\cup B)-P(B)$. <b>(4)</b></p>
+<p>Comparando (3) e (4): $P(A\cup B)-P(B)=P(A)-P(A\cap B)$. Ou seja, $P(A\cup B)=P(A)+P(B)-P(A\cap B)$.</p>
+</div>
+<div class="box nota"><b class="t">Recorde: Leis de Morgan</b>
+<p>Vimos na 10.ª classe que as leis de Morgan que estudámos para condições também se aplicam a conjuntos. Uma vez que um acontecimento também se pode definir por um conjunto podemos utilizar as seguintes igualdades entre acontecimentos: $\overline{A\cap B}=\overline A\cup\overline B$ e $\overline{A\cup B}=\overline A\cap\overline B$</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>24.</b> Sejam $A$ e $B$ dois acontecimentos da mesma experiência aleatória. Sabe-se que $P(A)=0{,}5$ e $P(B)=0{,}3$. Explique porque não é possível que:</p>
+<p class="q"><b>24.1.</b> $A$ e $B$ sejam acontecimentos contrários. 24.2. $P(A\cap B)=0{,}4$ 24.3. $P(A\cup B)=0{,}9$.</p>
+<p class="q"><b>25.</b> Seja $S$ o conjunto de resultados associado a uma experiência aleatória. Sejam $A$ e $B$ dois acontecimentos ($A\subset S$ e $B\subset S$). Sabe-se que $P(A)=0{,}2$ e $P(B)=0{,}5$. Indique, justificando, o intervalo a que pertence $P(A\cup B)$.</p>
+<p class="q"><b>26.</b> Sejam $A$ e $B$ dois acontecimentos da mesma experiência aleatória. Indique se são verdadeiras ou falsas as seguintes afirmações:</p>
+<p class="q"><b>26.1.</b> Se $A\cap B=\emptyset$, então $P(A)=1-P(B)$.</p>
+<p class="q"><b>26.2.</b> Se $A$ e $B$ são acontecimentos contrários, então: $P(A)+P(B)=1$.</p>
+<p class="q"><b>26.3.</b> Se $P(A)+P(B)=1$, então $A$ e $B$ são acontecimentos contrários.</p>
+<p class="q"><b>27.</b> Seja $S$ o conjunto de resultados associado a uma experiência aleatória. Sejam $A$ e $B$ dois acontecimentos ($A\subset S$ e $B\subset S$). Sabe-se que: $A$ e $B$ são acontecimentos contrários; $P(A)\times P(B)=\dfrac29$; $P(A)&lt;P(B)$. Determine as probabilidades de $A$ e de $B$.</p>
+<p class="q"><b>28.</b> Seja $S$ o conjunto de resultados associado a uma experiência aleatória. Sejam $A$ e $B$ dois acontecimentos. Mostre que:</p>
+<p class="q"><b>28.1.</b> $P(A\setminus B)=P(A)-P(A\cap B)$ 28.2. Se $A$ e $B$ são incompatíveis então $P(\overline{A\cup B})=P(\overline A)-P(B)$</p>
+<p class="q"><b>29.</b> $A$, $B$ e $C$ são os acontecimentos elementares de uma experiência aleatória. Sabe-se que: $P(C)=0{,}2$. Determine: $P(\overline A\cap\overline B)$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>24.1</b> Se fossem contrários, $P(A)+P(B)=1$, mas $0{,}5+0{,}3=0{,}8$.</p>
+<p><b>24.2</b> $P(A\cap B)\le P(B)=0{,}3&lt;0{,}4$.</p>
+<p><b>24.3</b> $P(A\cup B)\le P(A)+P(B)=0{,}8&lt;0{,}9$.</p>
+<p><b>25.</b> $P(A\cup B)\ge\max\{P(A),P(B)\}=0{,}5$ e $P(A\cup B)\le P(A)+P(B)=0{,}7$. Logo $P(A\cup B)\in[0{,}5;\,0{,}7]$.</p>
+<p><b>26.1</b> Falsa. Se $A\cap B=\emptyset$, só se sabe que $P(A)+P(B)\le1$. (Por exemplo, $A$ e $B$ disjuntos com $P(A)=P(B)=0{,}2$.)</p>
+<p><b>26.2</b> Verdadeira: $A\cup B=S$ e $A\cap B=\emptyset$, logo $P(A)+P(B)=1$.</p>
+<p><b>26.3</b> Falsa. Num dado, $A=\{1,2,3\}$ e $B=\{3,4,5\}$ têm $P(A)+P(B)=1$ e não são contrários.</p>
+<p><b>27.</b> $P(A)+P(B)=1$ e $P(A)P(B)=\dfrac29$: $P(A)$ e $P(B)$ são as raízes de $t^2-t+\dfrac29=0$, isto é, $t=\dfrac{1\pm\frac13}2$, ou seja, $\dfrac13$ e $\dfrac23$. Como $P(A)&lt;P(B)$: $P(A)=\dfrac13$ e $P(B)=\dfrac23$.</p>
+<p><b>28.1</b> $A=(A\setminus B)\cup(A\cap B)$, união de acontecimentos incompatíveis. Então $P(A)=P(A\setminus B)+P(A\cap B)$, ou seja, $P(A\setminus B)=P(A)-P(A\cap B)$.</p>
+<p><b>28.2</b> Se $A$ e $B$ são incompatíveis, $P(A\cup B)=P(A)+P(B)$. Então $P(\overline{A\cup B})=1-P(A)-P(B)=P(\overline A)-P(B)$.</p>
+<p><b>29.</b> Como $A$, $B$ e $C$ são os acontecimentos elementares, $\overline A\cap\overline B=C$ e $P(\overline A\cap\overline B)=P(C)=0{,}2$.</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="12-t1-06">Marcar como concluída</button></div></article><nav class="lnav"><a href="05.html">← Anterior · 5</a><a href="index.html">☰ Índice</a><a href="07.html">Seguinte · 7 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

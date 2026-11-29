@@ -1,0 +1,81 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Conjuntos de pontos definidos por condições no plano e no espaço · Tema 1 – Geometria</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">11.ª Classe</a> <span>›</span> <a href="index.html">Tema 1 – Geometria</a> <span>›</span> <b>Lição 20</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 1 – Geometria · lição 20 de 25</small><h1>Conjuntos de pontos definidos por condições no plano e no espaço</h1><p>Complementos de geometria analítica no plano e no espaço</p></div><nav class="lnav"><a href="19.html">← Anterior · 19</a><a href="index.html">☰ Índice</a><a href="21.html">Seguinte · 21 →</a></nav><article class="lesson"><p>O produto escalar tem aplicação prática na resolução de problemas que envolvem perpendicularidade, como se mostra nos exemplos seguintes.</p>
+<div class="box exemplo"><b class="t">Exemplo 1: mediatriz de um segmento de recta</b>
+<p>Sendo $A(3,-2)$ e $B(-5,4)$, escreva uma equação da mediatriz do segmento de recta $[AB]$.</p>
+<p><b>Resolução.</b> Pretende-se determinar uma equação da recta $PM$ sendo $P$ um ponto qualquer da mediatriz e $M$ o ponto médio de $[AB]$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:248px" src="../../img/11-geo/11-geo-f076.webp" alt="A mediatriz de [AB]"></div><figcaption>A mediatriz de [AB]</figcaption></figure>
+<p>Sabe-se que $\overrightarrow{MP}\cdot\overrightarrow{AB}=0$. Seja $P(x,y)$; $M=\left(\dfrac{3-5}2,\dfrac{-2+4}2\right)=(-1,1)$.</p>
+<p>$$\overrightarrow{MP}=P-M=(x,y)-(-1,1)=(x+1,y-1)\qquad\overrightarrow{AB}=B-A=(-8,6)$$</p>
+<p>$$\overrightarrow{MP}\cdot\overrightarrow{AB}=0\iff(x+1,y-1)\cdot(-8,6)=0\iff-8x-8+6y-6=0\iff4x-3y+7=0$$</p>
+<p>Logo, uma equação da mediatriz de $[AB]$ é $4x-3y+7=0$.</p>
+</div>
+<div class="box exemplo"><b class="t">Exemplo 2: equação de uma circunferência</b>
+<p>Sendo $A(1,2)$ e $B(5,4)$, escreva uma equação da circunferência de diâmetro $[AB]$.</p>
+<p><b>Resolução.</b> Seja $M$ um ponto qualquer da circunferência.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:281px" src="../../img/11-geo/11-geo-f077.webp" alt="Circunferência de diâmetro [AB]"></div><figcaption>Circunferência de diâmetro [AB]</figcaption></figure>
+<p>Sabe-se que todo o ângulo $AMB$ inscrito na circunferência é um ângulo recto e que, portanto, $\overrightarrow{MB}\perp\overrightarrow{MA}$, logo $\overrightarrow{MB}\cdot\overrightarrow{MA}=0$.</p>
+<p>$$\overrightarrow{MB}=B-M=(5-x,4-y)\qquad\overrightarrow{MA}=A-M=(1-x,2-y)$$</p>
+<p>$$\overrightarrow{MB}\cdot\overrightarrow{MA}=(5-x,4-y)\cdot(1-x,2-y)=5-5x-x+x^2+8-4y-2y+y^2=x^2+y^2-6x-6y+13$$</p>
+<p>Logo, uma equação da circunferência é $x^2+y^2-6x-6y+13=0$.</p>
+</div>
+<div class="box exemplo"><b class="t">Exemplo 3: recta tangente a uma circunferência</b>
+<p>Escreva uma equação da recta tangente à circunferência de centro $O=(1,2)$ no ponto $A(5,3)$.</p>
+<p><b>Resolução.</b> Sabe-se que toda a recta tangente a uma circunferência é perpendicular à recta que passa no centro e no ponto de tangência.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:212px" src="../../img/11-geo/11-geo-f078.webp" alt="Recta tangente à circunferência"></div><figcaption>Recta tangente à circunferência</figcaption></figure>
+<p>Seja $P(x,y)$ um ponto qualquer da recta tangente, então $\overrightarrow{OA}\cdot\overrightarrow{PA}=0$.</p>
+<p>$$\overrightarrow{OA}=A-O=(5,3)-(1,2)=(4,1)\qquad\overrightarrow{PA}=A-P=(5,3)-(x,y)=(5-x,3-y)$$</p>
+<p>$$\overrightarrow{OA}\cdot\overrightarrow{PA}=0\iff(4,1)\cdot(5-x,3-y)=0\iff20-4x+3-y=0\iff4x+y-23=0$$</p>
+<p>Logo, uma equação da recta tangente é $4x+y-23=0$.</p>
+</div>
+<h3 id="s1">No espaço</h3>
+<p>No espaço mantêm-se as mesmas propriedades:</p>
+<ul><li>dados dois pontos $A$ e $B$, o <b>plano mediador</b> de $[AB]$ é o conjunto de pontos $P(x,y,z)$ do espaço que satisfazem a condição $\overrightarrow{MP}\cdot\overrightarrow{AB}=0$, sendo $M$ o ponto médio de $[AB]$;</li><li>a <b>superfície esférica</b> de diâmetro $[AB]$ é o conjunto dos pontos $P(x,y,z)$ do espaço que satisfazem a condição $\overrightarrow{AP}\cdot\overrightarrow{BP}=0$;</li><li>o <b>plano tangente a uma superfície esférica</b> de centro $O$ no ponto $A$ é o lugar geométrico dos pontos $P(x,y,z)$ do espaço que satisfazem a condição $\overrightarrow{OA}\cdot\overrightarrow{PA}=0$.</li></ul>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>88.</b> Considere os pontos $A(4,3)$, $B(-2,-1)$, $C(1,0)$ e $D(-1,4)$.</p>
+<p class="q"><b>88.1.</b> Escreva as coordenadas do vector $\overrightarrow{AB}$.</p>
+<p class="q"><b>88.2.</b> Usando a definição de produto escalar, escreva uma equação:</p>
+<p class="q"><b>a)</b> da mediatriz de $[AB]$.</p>
+<p class="q"><b>b)</b> da circunferência de diâmetro $[AB]$.</p>
+<p class="q"><b>c)</b> da tangente à circunferência de diâmetro $[AB]$, no ponto $B$.</p>
+<p class="q"><b>d)</b> da recta perpendicular a $CD$ e que contém a origem das coordenadas.</p>
+<p class="q"><b>e)</b> da circunferência de centro $C$ e que contém $D$.</p>
+<p class="q"><b>89.</b> No referencial estão representadas duas rectas. Sabe-se que: a recta $MQ$ é a mediatriz de $[AB]$; $M$ pertence à recta $AB$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:341px" src="../../img/11-geo/11-geo-f079.webp" alt="Rectas MQ e AB"></div><figcaption>Rectas MQ e AB</figcaption></figure>
+<p>Determine: 89.1. uma equação da recta $MQ$. 89.2. uma equação da tangente à circunferência de diâmetro $[AB]$, no ponto $B$. 89.3. a área do triângulo $[MPQ]$.</p>
+<p class="q"><b>90.</b> No referencial está representada uma circunferência de centro $C$ e raio 4 inscrita no quadrado $[MNOP]$. O ponto $T$ pertence ao eixo das ordenadas e é o ponto de tangência entre a recta $NO$ e a circunferência.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:279px" src="../../img/11-geo/11-geo-f080.webp" alt="Circunferência inscrita no quadrado [MNOP]"></div><figcaption>Circunferência inscrita no quadrado [MNOP]</figcaption></figure>
+<p class="q"><b>90.1.</b> Escreva uma equação da circunferência.</p>
+<p class="q"><b>90.2.</b> Determine as coordenadas do ponto $T$.</p>
+<p class="q"><b>90.3.</b> Determine a equação reduzida da recta $NO$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>88.1</b> $\overrightarrow{AB}=(-6,-4)$.</p>
+<p><b>88.2 a)</b> O ponto médio de $[AB]$ é $M(1,1)$: $\overrightarrow{AB}\cdot\overrightarrow{MP}=0\iff-6(x-1)-4(y-1)=0\iff3x+2y=5$.</p>
+<p><b>b)</b> $\overrightarrow{AP}\cdot\overrightarrow{BP}=0\iff(x-4)(x+2)+(y-3)(y+1)=0\iff(x-1)^2+(y-1)^2=13$.</p>
+<p><b>c)</b> $\overrightarrow{AB}\cdot\overrightarrow{BP}=0\iff-6(x+2)-4(y+1)=0\iff3x+2y+8=0$.</p>
+<p><b>d)</b> $\overrightarrow{CD}=(-2,4)$; $\overrightarrow{CD}\cdot\overrightarrow{OP}=0\iff-2x+4y=0\iff x=2y$.</p>
+<p><b>e)</b> $\overrightarrow{CD}$ tem norma $\sqrt{20}$: $(x-1)^2+y^2=20$.</p>
+<p><b>89.</b> Do gráfico: $A(-1,2)$, $B(2,5)$, $P(-3,0)$; $M$ é o ponto médio de $[AB]$: $M\left(\dfrac12,\dfrac72\right)$; $Q$ está no eixo $Ox$.</p>
+<ul><li><b>89.1</b> $AB$ tem declive $1$; a mediatriz tem declive $-1$ e passa em $M$: $y=-x+4$ (logo $Q(4,0)$).</li><li><b>89.2</b> A tangente em $B$ é perpendicular a $AB$: $y=-x+7$.</li><li><b>89.3</b> $[MPQ]$ tem base $\overline{PQ}=7$ e altura $\dfrac72$: $A=\dfrac{7\times3{,}5}2=12{,}25$.</li></ul>
+<p><b>90.1</b> $C(-3,2)$ e $r=4$: $(x+3)^2+(y-2)^2=16$.</p>
+<p><b>90.2</b> $T$ está no eixo $Oy$ ($x=0$) e na circunferência: $9+(y-2)^2=16\iff y=2\pm\sqrt7$. Pela figura, $T$ está acima do centro: $T(0,2+\sqrt7)$.</p>
+<p><b>90.3</b> $NO$ é tangente em $T$, perpendicular a $\overrightarrow{CT}=(3,\sqrt7)$: declive $-\dfrac3{\sqrt7}$. $y=-\dfrac3{\sqrt7}x+2+\sqrt7$.</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>91.</b> Na figura está representado um cubo. Em relação a um referencial o. n. as coordenadas dos vértices $A$, $B$ e $C$ são: $A(5,1,0)$, $B(1,5,4)$ e $C(1,1,4)$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:124px" src="../../img/11-geo/11-geo-f081.webp" alt="Cubo [ABC…]"></div><figcaption>Cubo [ABC…]</figcaption></figure>
+<p class="q"><b>91.1.</b> Determine uma equação do plano mediador de $[AB]$.</p>
+<p class="q"><b>91.2.</b> Verifique se o vértice $C$ pertence ao plano mediador de $[AB]$.</p>
+<p class="q"><b>92.</b> Determine uma equação do plano tangente à superfície esférica de equação $x^2+y^2+(z-1)^2=1$ na origem do referencial.</p>
+<p class="q"><b>93.</b> Em relação a um referencial o. n. considere os pontos: $A(3,0,2)$, $B(-1,2,-2)$ e $C(2,-1,1)$.</p>
+<p class="q"><b>93.1.</b> Determine uma equação da superfície esférica em que $[BC]$ é um diâmetro.</p>
+<p class="q"><b>93.2.</b> Identifique o conjunto de pontos do espaço $P(x,y,z)$ que satisfaçam a condição $\overrightarrow{AP}\cdot\overrightarrow{CP}=0$.</p>
+<p class="q"><b>93.3.</b> Mostre que a superfície esférica de diâmetro $[AB]$ pode ser definida por: $x^2+y^2+z^2-2x-2y=7$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>91.1</b> O ponto médio de $[AB]$ é $M(3,3,2)$ e $\overrightarrow{AB}=(-4,4,4)$. Plano mediador: $-4(x-3)+4(y-3)+4(z-2)=0\iff x-y-z+2=0$.</p>
+<p><b>91.2</b> Para $C(1,1,4)$: $1-1-4+2=-2\ne0$. $C$ não pertence ao plano.</p>
+<p><b>92.</b> A superfície esférica tem centro $(0,0,1)$ e raio $1$. O plano tangente na origem tem como vector normal $(0,0,1)$ e passa em $O$: $z=0$.</p>
+<p><b>93.1</b> O centro é o ponto médio $\left(\dfrac12,\dfrac12,-\dfrac12\right)$ e $\overline{BC}=\sqrt{9+9+9}=3\sqrt3$, $r^2=\dfrac{27}4$: $\left(x-\dfrac12\right)^2+\left(y-\dfrac12\right)^2+\left(z+\dfrac12\right)^2=\dfrac{27}4$.</p>
+<p><b>93.2</b> $\overrightarrow{AP}\cdot\overrightarrow{CP}=0$ define a superfície esférica de diâmetro $[AC]$: $\left(x-\dfrac52\right)^2+\left(y+\dfrac12\right)^2+\left(z-\dfrac32\right)^2=\dfrac34$.</p>
+<p><b>93.3</b> O centro de $[AB]$ é $(1,1,0)$ e $\overline{AB}=\sqrt{16+4+16}=6$, $r=3$: $(x-1)^2+(y-1)^2+z^2=9\iff x^2+y^2+z^2-2x-2y=7$.</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="11-t1-20">Marcar como concluída</button></div></article><nav class="lnav"><a href="19.html">← Anterior · 19</a><a href="index.html">☰ Índice</a><a href="21.html">Seguinte · 21 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

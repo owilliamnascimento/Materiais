@@ -1,0 +1,51 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Permutações e arranjos simples (sem repetição) · Tema 1 – Probabilidades</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">12.ª Classe</a> <span>›</span> <a href="index.html">Tema 1 – Probabilidades</a> <span>›</span> <b>Lição 10</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 1 – Probabilidades · lição 10 de 17</small><h1>Permutações e arranjos simples (sem repetição)</h1><p>Análise combinatória</p></div><nav class="lnav"><a href="09.html">← Anterior · 9</a><a href="index.html">☰ Índice</a><a href="11.html">Seguinte · 11 →</a></nav><article class="lesson"><p>No estudo que se segue, vamos recorrer frequentemente ao produto dos primeiros $n$ números naturais. Tal produto tem, em Matemática uma notação designada por factorial.</p>
+<div class="box def"><b class="t">Factorial</b>
+<p>Dado um número natural $n$, chama-se **factorial de $n$** (ou $n$ factorial) ao produto dos $n$ primeiros números naturais e representa-se por $n!$: $$n!=n\times(n-1)\times(n-2)\times(n-3)\times\dots\times2\times1$$ Nota: por convenção $0!=1$.</p>
+</div>
+<div class="box ex"><b class="t">Exercício</b>
+<p class="q"><b>50.</b> Calcule: 50.1. $6!$ 50.2. $7!-5!$ 50.3. $\dfrac{12!}{10!}$ 50.4. $\dfrac{8\times10!-9!}9$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<ul><li><b>50.1</b> $6!=720$.</li><li><b>50.2</b> $7!-5!=5040-120=4920$.</li><li><b>50.3</b> $\dfrac{12!}{10!}=12\times11=132$.</li><li><b>50.4</b> $\dfrac{8\times10!-9!}9=\dfrac{9!(80-1)}9=79\times8!=79\times40\,320=3\,185\,280$.</li></ul>
+</div>
+<div class="box exemplo"><b class="t">Exemplo 2</b>
+<p>Cinco amigos vão de férias, fazendo a viagem até à cidade de destino de autocarro. Para irem todos juntos ocupam os 5 lugares que existem no fundo do autocarro.</p>
+<p><b>2.1.</b> De quantas formas diferentes os cinco amigos podem ocupar os cinco lugares?</p>
+<p><b>Resolução.</b> Reparemos que: o número de pessoas é igual ao número de lugares disponíveis; a ordem interessa, isto é, se se trocar a ordem dos amigos temos uma combinação final diferente.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:279px" src="../../img/12-prob/12-prob-f034.webp" alt="Exemplos de ordenações dos cinco amigos"></div><figcaption>Exemplos de ordenações dos cinco amigos</figcaption></figure>
+<p>Para o primeiro lugar temos 5 possibilidades (5 amigos), para o segundo lugar já só temos 4 possibilidades, uma vez que um deles já se sentou, para o terceiro lugar temos 3 possibilidades, para o quarto lugar temos 2 possibilidades e para o quinto lugar (último) resta um dos amigos. Assim o número total de combinações é: $5\times4\times3\times2\times1=5!=120$</p>
+<p>Como o número de pessoas é igual ao número de lugares, bastou permutar entre si. Fez-se a permutação de 5 elementos que se pode representar por $P_5=5\times4\times3\times2\times1=5!$</p>
+</div>
+<div class="box def"><b class="t">Permutações</b>
+<p>Dado um conjunto com $n$ elementos, dá-se o nome de **permutações de $n$** aos grupos que se podem formar tais que: todos os grupos têm $n$ elementos; dois ou mais grupos diferem entre si pela ordem de colocação dos elementos. O número de permutações de $n$ é representado por $P_n$ e o valor é dado por: $P_n=n\times(n-1)\times(n-2)\times(n-3)\times\dots\times2\times1$, ou seja, $P_n=n!$</p>
+</div>
+<div class="box exemplo"><b class="t">Exemplo 2 (continuação)</b>
+<p><b>2.2.</b> Num dos dias os amigos decidiram percorrer a cidade de carruagem, mas cada carruagem só levava três. Tiveram que ocupar, por isso, duas carruagens, a primeira com três amigos e a segunda com dois. De quantas formas podem ocupar os três lugares da primeira carruagem?</p>
+<p><b>Resolução.</b> Reparemos que: o número de pessoas é superior ao número de lugares disponíveis; a ordem continua a interessar, isto é, se se trocar a ordem dos amigos temos uma combinação final diferente.</p>
+<p>Para o primeiro lugar temos 5 possibilidades (5 amigos), para o segundo lugar já só temos 4 possibilidades e para o terceiro lugar (último) temos 3 possibilidades. Assim o número total de combinações é: $5\times4\times3=60$</p>
+<p>Cada uma das combinações corresponde a uma sequência de três amigos escolhidos de um conjunto de cinco. Ao número obtido desta forma dá-se o nome de arranjos simples de 5 tomados 3 a 3 e representa-se por ${}^5A_3$.</p>
+<p>Observemos que: ${}^5A_3=5\times4\times3=\dfrac{5\times4\times3\times2\times1}{2\times1}=\dfrac{5!}{(5-3)!}$</p>
+</div>
+<div class="box def"><b class="t">Arranjos simples</b>
+<p>Dado um conjunto com $n$ elementos, chama-se <b>arranjos simples</b> ou **arranjos sem repetição de $n$ elementos tomados $p$ a $p$** ($p\le n$) aos diferentes grupos que se poder formar com $p$ elementos tais que: em cada grupo há $p$ elementos não repetidos; dois se diferem em algum elemento ou na ordem de colocação dos mesmos. O número de arranjos sem repetição de $n$ elementos tomados $p$ a $p$ representa-se por ${}^nA_p$ e o seu valor é dado por: $${}^nA_p=n\times(n-1)\times(n-2)\times(n-3)\times\dots\times(n-p+1),\ \text{ou seja,}\ {}^nA_p=\frac{n!}{(n-p)!}$$</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>51.</b> A Elsa comprou 4 CDs e vai escolher 4 para oferecer um a cada um dos seus sobrinhos. De quantas maneiras diferentes pode presentear os sobrinhos?</p>
+<p class="q"><b>52.</b> Numa turma de 25 alunos vão ser escolhidos 3 alunos. Cada um deverá participar numa reunião. De quantas maneiras se podem escolher os três alunos, sabendo que as reuniões se realizam à mesma hora?</p>
+<p class="q"><b>53.</b> Durante o período de férias, às refeições, o Nuno e os seus dois irmãos partilham tarefas. Um põe a mesa, outro levanta-a e o terceiro lava a loiça. De quantas maneiras se pode fazer a distribuição das tarefas?</p>
+<p class="q"><b>54.</b> Utilizando todas as letras da palavra "BONITA" quantas palavras diferentes, com ou sem significado, se podem formar?</p>
+<p class="q"><b>55.</b> Antes do início de um jogo de futebol 11 jogadores de uma equipa colocaram-se em fila, para tiraram uma fotografia. De quantas formas diferentes se podem dispor os 11 elementos sabendo que: a) o guarda-redes fica no meio. b) o guarda-redes fica num dos cantos.</p>
+<p class="q"><b>56.</b> Calcule: a) ${}^6A_2$ b) ${}^5A_3$ c) ${}^{10}A_4$</p>
+<p class="q"><b>57.</b> Quantos números de quatro algarismos diferentes existem, no sistema de numeração decimal, que não tenham zero?</p>
+<p class="q"><b>58.</b> Com as cores vermelha, verde, azul e amarela pretendem-se fazer bandeiras tricolores. Variando as cores ou a ordem. Quantas bandeiras diferentes é possível fazer?</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>51.</b> $4!=24$ maneiras.</p>
+<p><b>52.</b> Como a ordem não interessa: $\binom{25}3=2300$.</p>
+<p><b>53.</b> $3!=6$.</p>
+<p><b>54.</b> $6!=720$ palavras.</p>
+<p><b>55.</b> a) $10!=3\,628\,800$. b) $2\times10!=7\,257\,600$.</p>
+<p><b>56.</b> a) ${}^6A_2=6\times5=30$. b) ${}^5A_3=5\times4\times3=60$. c) ${}^{10}A_4=10\times9\times8\times7=5040$.</p>
+<p><b>57.</b> ${}^9A_4=9\times8\times7\times6=3024$.</p>
+<p><b>58.</b> ${}^4A_3=4\times3\times2=24$ bandeiras.</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="12-t1-10">Marcar como concluída</button></div></article><nav class="lnav"><a href="09.html">← Anterior · 9</a><a href="index.html">☰ Índice</a><a href="11.html">Seguinte · 11 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

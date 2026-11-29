@@ -1,0 +1,53 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Definição e monotonia de uma progressão aritmética · Tema 3 – Sucessões</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">11.ª Classe</a> <span>›</span> <a href="index.html">Tema 3 – Sucessões</a> <span>›</span> <b>Lição 6</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 3 – Sucessões · lição 6 de 20</small><h1>Definição e monotonia de uma progressão aritmética</h1><p>Progressões Aritméticas</p></div><nav class="lnav"><a href="05.html">← Anterior · 5</a><a href="index.html">☰ Índice</a><a href="07.html">Seguinte · 7 →</a></nav><article class="lesson"><p>Observemos a sequência de figuras. A primeira figura é formada por quatro traços. A partir da primeira, cada figura tem sempre mais dois traços do que a anterior. Seja $a_n$ o número de traços de uma figura; então, $a_{n+1}=a_n+2$, ou seja, $a_{n+1}-a_n=2$. A diferença de cada termo, a partir do segundo, e o termo anterior é constante e igual a 2. A uma sucessão deste tipo chama-se <b>progressão aritmética</b>.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:496px" src="../../img/11-suc/11-suc-f015.webp" alt="Sequência de figuras: 4, 6, 8, 10 traços"></div><figcaption>Sequência de figuras: 4, 6, 8, 10 traços</figcaption></figure>
+<div class="box def"><b class="t">Progressão aritmética</b>
+<p>Uma sucessão $(u_n)$ é <b>progressão aritmética</b> se e só se existe um número real $r$ (<b>razão</b>) tal que: $u_{n+1}-u_n=r$, $\forall n\in\mathbb N$.</p>
+<p>Cada termo da sucessão é obtido a partir do anterior adicionando-lhe $r$, a chamada <b>razão da progressão aritmética</b>: $u_{n+1}=u_n+r$, $\forall n\in\mathbb N$.</p>
+</div>
+<p>A <b>monotonia</b> de uma sucessão que seja uma progressão aritmética decorre, de forma quase imediata, da própria definição de progressão aritmética. Atendendo a que $u_{n+1}-u_n=r$, $\forall n\in\mathbb N$, resulta que:</p>
+<ul><li>Se $r&gt;0$, a sucessão é crescente (estritamente).</li><li>Se $r&lt;0$, a sucessão é decrescente (estritamente).</li><li>Se $r=0$, a sucessão é constante.</li></ul>
+<div class="box exemplo"><b class="t">Exemplo 1</b>
+<p>As sucessões: $u_n=-\dfrac12n+1$ e $v_n=n-n^2$ são progressões aritméticas?</p>
+<p><b>Resolução.</b> Calculemos $u_{n+1}-u_n$.</p>
+<p>$u_n=-\dfrac12n+1$; $u_{n+1}=-\dfrac12(n+1)+1=-\dfrac12n+\dfrac12$</p>
+<p>$u_{n+1}-u_n=-\dfrac12n+\dfrac12+\dfrac12n-1=-\dfrac12$</p>
+<p>A sucessão $(u_n)$ é uma progressão aritmética de razão $-\dfrac12$. Podemos ainda dizer que é uma p. a. estritamente decrescente.</p>
+<p>Calculemos $v_{n+1}-v_n$: $v_n=n-n^2$; $v_{n+1}=(n+1)-(n+1)^2=-n^2-n$.</p>
+<p>$v_{n+1}-v_n=-n^2-n-n+n^2=-2n$</p>
+<p>Como a expressão $-2n$ depende de $n$, não é constante. Logo, a sucessão $(v_n)$ não é uma progressão aritmética.</p>
+</div>
+<div class="box exemplo"><b class="t">Exemplo 2</b>
+<p>Determinemos a razão de uma p. a. sabendo que: $u_5=10$ e $u_8=16$.</p>
+<p>Podemos escrever: $u_8=u_5+r+r+r\iff u_8=u_5+3r$. Substituindo vem: $16=10+3r\iff r=2$. A razão da progressão é 2.</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>25.</b> Escreva os 5 primeiros termos de uma p. a. em que o 1.º termo é 3 e a razão é: 25.1. 5 25.2. $-5$ 25.3. 0</p>
+<p class="q"><b>26.</b> Averigúe se são ou não p. a. as sucessões seguintes e, em caso afirmativo, indique a razão da progressão e a sua monotonia.</p>
+<p class="q"><b>26.1.</b> $a_n=\dfrac12-2n$ 26.2. $b_n=(n-1)(n+1)$ 26.3. $\begin{cases}u_1=2\\u_{n+1}=u_n+3\end{cases}$ 26.4. $v_n=\dfrac{1-5n}3$</p>
+<p class="q"><b>27.</b> Sabe-se que $(w_n)$ é uma p. a. de razão 4.</p>
+<p class="q"><b>27.1.</b> Determine $w_{23}$ se $w_{20}=73$.</p>
+<p class="q"><b>27.2.</b> Determine $w_6$ se $w_8=25$.</p>
+<p class="q"><b>28.</b> Determine a razão de cada uma das seguintes p. a. sabendo que:</p>
+<p class="q"><b>28.1.</b> $u_{10}=-3$ e $u_5=-12$ 28.2. $u_6=-27$ e $u_{13}=-62$</p>
+<p class="q"><b>29.</b> Determine o termo 101 da sucessão de números pares.</p>
+<p class="q"><b>30.</b> Escreva o termo geral de uma p. a. em que:</p>
+<p class="q"><b>30.1.</b> $u_1=3$ e $r=10$ 30.2. $u_2=10$ e $u_4=20$ 30.3. $u_3=-1$ e $r=5$ 30.4. $u_{10}=8$ e $u_{15}=23$</p>
+<p class="q"><b>31.</b> Determine o termo de ordem 600 na p. a. em que os cinco primeiros termos são: $-\dfrac12,0,\dfrac12,1,\dfrac32$.</p>
+<p class="q"><b>32.</b> Escreva uma expressão geral do termo geral de uma progressão aritmética $(u_n)$ sabendo que $u_1+u_6=26\wedge u_4+u_8=46$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>25.1</b> $3,8,13,18,23$. <b>25.2</b> $3,-2,-7,-12,-17$. <b>25.3</b> $3,3,3,3,3$.</p>
+<p><b>26.1</b> $a_{n+1}-a_n=-2$ constante: p. a. de razão $-2$, decrescente.</p>
+<p><b>26.2</b> $b_n=n^2-1$: $0,3,8,\dots$ (diferenças $3$ e $5$): não é p. a.</p>
+<p><b>26.3</b> $u_{n+1}-u_n=3$: p. a. de razão $3$, crescente.</p>
+<p><b>26.4</b> $v_{n+1}-v_n=\dfrac{-5(n+1)+5n}3=-\dfrac53$: p. a. de razão $-\dfrac53$, decrescente.</p>
+<p><b>27.1</b> $w_{23}=w_{20}+3\times4=85$. <b>27.2</b> $w_6=w_8-2\times4=17$.</p>
+<p><b>28.1</b> $5r=-3-(-12)=9\Rightarrow r=\dfrac95$. <b>28.2</b> $7r=-62-(-27)=-35\Rightarrow r=-5$.</p>
+<p><b>29.</b> Os pares são $2,4,6,\dots$: $u_n=2n$, logo $u_{101}=202$.</p>
+<p><b>30.1</b> $u_n=3+10(n-1)=10n-7$.</p>
+<p><b>30.2</b> $2r=10\Rightarrow r=5$, $u_1=5$: $u_n=5n$.</p>
+<p><b>30.3</b> $u_1=-1-2\times5=-11$: $u_n=-11+5(n-1)=5n-16$.</p>
+<p><b>30.4</b> $5r=15\Rightarrow r=3$, $u_1=8-27=-19$: $u_n=3n-22$.</p>
+<p><b>31.</b> $u_1=-\dfrac12$, $r=\dfrac12$: $u_n=\dfrac{n-2}2$, logo $u_{600}=299$.</p>
+<p><b>32.</b> $u_1+u_6=2u_1+5r=26$ e $u_4+u_8=2u_1+10r=46$. Subtraindo: $5r=20$, $r=4$ e $u_1=3$. Logo $u_n=3+4(n-1)=4n-1$.</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="11-t3-06">Marcar como concluída</button></div></article><nav class="lnav"><a href="05.html">← Anterior · 5</a><a href="index.html">☰ Índice</a><a href="07.html">Seguinte · 7 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

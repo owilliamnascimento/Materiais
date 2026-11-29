@@ -1,0 +1,138 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Noção intuitiva de limite · Tema 2 – Funções</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">12.ª Classe</a> <span>›</span> <a href="index.html">Tema 2 – Funções</a> <span>›</span> <b>Lição 10</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 2 – Funções · lição 10 de 30</small><h1>Noção intuitiva de limite</h1><p>Teoria dos limites</p></div><nav class="lnav"><a href="09.html">← Anterior · 9</a><a href="index.html">☰ Índice</a><a href="11.html">Seguinte · 11 →</a></nav><article class="lesson"><p>Imagine que está a fazer um percurso por um trilho na floresta. Ao longe consegue vislumbrar um obstáculo sobre o qual nada conhece. À medida que se aproxima desse obstáculo consegue ver melhor os seus contornos. Aproxima-se cada vez mais e mais, e consegue avaliar se pode continuar a avançar na sua direcção, quanto mais se aproxima mais pormenores consegue observar, dá mais um passo e outro a seguir, cada vez passos mais pequenos para continuar em segurança. Prossegue e aproxima-se do obstáculo tanto quanto queira, mas existe sempre uma infinidade de possibilidades para o atingir, continua até chegar ao seu limite!</p>
+<p>A utilização da palavra limite tem, na vida corrente, o significado de algo de que nos aproximamos mas que nunca alcançamos. Em Matemática o conceito de limite tornou possível conhecer melhor o comportamento de uma função mesmo nos seus pontos mais inacessíveis. Com o conceito de limite damos um passo em frente, saímos da zona de conforto dos números reais e entramos no chamado Cálculo Infinitesimal, que é a base do estudo da continuidade e da derivada (cálculo diferencial) que serão abordados ao longo deste tema.</p>
+<p>Na 11.ª classe já foi abordado o conceito de limite de uma sucessão. Vejamos alguns exemplos:</p>
+<div class="tw"><table><tr><th>Sucessões numéricas</th><th>Os termos…</th><th>Dizemos que:</th></tr><tr><td>$1,2,3,4,5,\dots,n$</td><td>tornam-se cada vez maiores, sem atingir um limite</td><td>$n\to+\infty$</td></tr><tr><td>$\dfrac12,\dfrac23,\dfrac34,\dfrac45,\dfrac56,\dots,\dfrac n{n+1}$</td><td>aproximam-se cada vez mais de 1, sem nunca atingir esse valor</td><td>$n\to1$</td></tr><tr><td>$1,0,-1,-2,-3,\dots,-n+2$</td><td>tornam-se cada vez menores, sem atingir um limite</td><td>$n\to-\infty$</td></tr><tr><td>$1,\dfrac32,3,\dfrac54,5,\dfrac76,7,\dots$ (isto é, $n$ se $n$ ímpar; $\dfrac{n+1}n$ se $n$ par)</td><td>oscilam sem tender para um limite</td><td></td></tr></table></div>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:356px" src="../../img/12-fun/12-fun-f023.webp" alt="Representação gráfica da sucessão 1, 2, 3, 4, 5, …"></div><figcaption>Representação gráfica da sucessão 1, 2, 3, 4, 5, …</figcaption></figure>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:356px" src="../../img/12-fun/12-fun-f024.webp" alt="Representação gráfica da sucessão n/(n+1)"></div><figcaption>Representação gráfica da sucessão n/(n+1)</figcaption></figure>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:356px" src="../../img/12-fun/12-fun-f025.webp" alt="Representação gráfica da sucessão 1, 0, −1, −2, …"></div><figcaption>Representação gráfica da sucessão 1, 0, −1, −2, …</figcaption></figure>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:356px" src="../../img/12-fun/12-fun-f026.webp" alt="Representação gráfica de uma sucessão oscilante"></div><figcaption>Representação gráfica de uma sucessão oscilante</figcaption></figure>
+<p>Agora vamos estender a noção de limite a funções de variável real (f.r.v.r.), ou seja, a funções que não assumem apenas valores discretos no seu domínio.</p>
+<div class="box exemplo"><b class="t">Tarefa</b>
+<p>Consideremos a função de expressão algébrica $f(x)=x^2$. De que valores de $y$ se aproxima a função, quando os valores da abcissa se aproximam de 2?</p>
+<p><b>Resolução.</b> Façamos uma tabela com sequências que se aproximem de 2. Uma sequência por valores superiores a 2 e outra por valores inferiores a 2. A cada um deles associamos o respectivo valor da função para a sequência de pontos.</p>
+<div class="tw"><table><tr><th></th><th>$x$</th><th>$f(x)$</th></tr><tr><td>Aproximação por valores inferiores a 2</td><td>1,900</td><td>3,610</td></tr><tr><td></td><td>1,990</td><td>3,960</td></tr><tr><td></td><td>1,999</td><td>3,996</td></tr><tr><td></td><td>2,000</td><td>4,000</td></tr><tr><td>Aproximação por valores superiores a 2</td><td>2,001</td><td>4,004</td></tr><tr><td></td><td>2,010</td><td>4,040</td></tr><tr><td></td><td>2,100</td><td>4,410</td></tr></table></div>
+<p>Por observação da tabela concluímos que as imagens da sequência por $f$ tendem para 4. Para outros valores que escolhessemos, as imagens continuariam a tender para 4.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:279px" src="../../img/12-fun/12-fun-f027.webp" alt="Gráfico de f(x) = x² com a aproximação a x = 2"></div><figcaption>Gráfico de f(x) = x² com a aproximação a x = 2</figcaption></figure>
+<p>Assim, dizemos que o limite da função $f(x)$ no ponto de abcissa 2 é 4 e representa-se por: $\lim\limits_{x\to2}f(x)=4$. A observação do gráfico confirma-nos exactamente que o limite da função no ponto 2 que coincide com o valor da função nesse ponto, ou seja, $\lim\limits_{x\to2}f(x)=\lim\limits_{x\to2}f(2)=2^2=4$.</p>
+</div>
+<div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>1.</b> Observe os seguintes gráficos. De acordo com o conceito intuitivo que tem de limite indique, para cada função, se existe ou não, limite quando $x$ tende para 3.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:542px" src="../../img/12-fun/12-fun-f028.webp" alt="Gráficos das funções f₁, f₂, f₃ e f₄"></div><figcaption>Gráficos das funções f₁, f₂, f₃ e f₄</figcaption></figure>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>f₁</b> $(x)=x(x-2)$ é contínua: $\lim_{x\to3}f_1=f_1(3)=3$. Existe.</p>
+<p><b>f₂</b> $(x)=\dfrac{(x-3)^2}{x-3}=x-3$ para $x\ne3$: $\lim_{x\to3}f_2=0$. Existe (apesar de $f_2$ não estar definida em $3$).</p>
+<p><b>f₃</b>: à esquerda de $3$ os valores tendem para $\dfrac32+\dfrac12=2$ e à direita para $3+1=4$. Os limites laterais são diferentes: não existe.</p>
+<p><b>f₄</b> $(x)=\dfrac{x-1}{x-3}$: $x=3$ é assímptota vertical; os valores tendem para $-\infty$ à esquerda e $+\infty$ à direita. Não existe limite.</p>
+</div>
+<h3 id="s1">Definição de limite de função segundo Heine</h3>
+<div class="box nota"><b class="t">Nota</b>
+<p>Antes de prosseguires, recomendamos a exploração do MA4.</p>
+</div>
+<p>Existem diferentes definições de limite. Para as compreendermos melhor é necessário ter conhecimento de algumas noções topológicas, nomeadamente de ponto de acumulação e ponto isolado. Por <b>ponto isolado</b> entenda-se um valor discreto, que numa proximidade é o único valor que a função assume. Como um termo de uma sucessão. Por sua vez, um <b>ponto de acumulação</b> de uma função é um ponto que, qualquer que seja o intervalo que eu escolha na sua proximidade, por mais pequeno que ele seja, conseguimos sempre identificar outros pontos do domínio da função.</p>
+<p>Neste caso estudaremos apenas uma das definições de limite, segundo Heine.</p>
+<div class="box def"><b class="t">Definição de Limite (segundo Heine)</b>
+<p>Diz-se que $f$ tende para $b$, quando $x$ tende para $a$ se, para qualquer sucessão de valores do domínio de $f$ convergente para $a$, por valores diferentes de $a$, a correspondente sucessão de imagens $f(x_n)$ convergente para $b$. Escreve-se: $\lim\limits_{x\to a}f(x)=b$</p>
+</div>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:411px" src="../../img/12-fun/12-fun-f029.webp" alt="Ilustração da definição de limite segundo Heine"></div><figcaption>Ilustração da definição de limite segundo Heine</figcaption></figure>
+<p>Segundo esta definição de limite, não existe limite para pontos isolados de uma função. Contudo, é possível que o limite de um ponto seja um valor que não coincida com a imagem da função nessa abcissa.</p>
+<h3 id="s2">Limite de uma função num ponto</h3>
+<div class="box exemplo"><b class="t">Tarefa</b>
+<p>Consideremos a função definida por $f(x)=\dfrac{1000}x$, de domínio $\mathbb R\setminus\{0\}$. Qual o $\lim\limits_{x\to-20}f(x)$? E o $\lim\limits_{x\to0}f(x)$?</p>
+<p><b>Resolução.</b> Sobre a função $f(x)=\dfrac{1000}x$, sabemos ser uma função racional, cuja representação gráfica é uma hipérbole com duas assímptotas. Uma assímptota vertical em $x=0$ e uma assímptota horizontal em $y=0$. Assim sendo, a função não tem zeros nem intersecta o eixo das ordenadas em qualquer ponto do seu domínio. Tal como o domínio, o contradomínio da função é $\mathbb R\setminus\{0\}$. Depois de termos uma visão global da função, que nos permite fazer um esboço da mesma, iremos proceder então à determinação do limite da função nos pontos solicitados para conhecermos mais características.</p>
+<p>Para calcularmos o limite de $f$ no ponto de abcissa $-20$ considera-se uma sucessão $x_n$ de valores do domínio da função, convergente para $-20$ por valores diferentes de $-20$. Seja $x_n=-20+\dfrac1n$. Associemos a cada termo da sucessão a imagem por $f$. Graficamente podemos observar a representação da função $f(x)$ e da sucessão $x_n$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:640px" src="../../img/12-fun/12-fun-f030.webp" alt="Gráfico de f(x) = 1000/x e imagens da sucessão x_n"></div><figcaption>Gráfico de f(x) = 1000/x e imagens da sucessão x_n</figcaption></figure>
+<p>Ora, $f(x_n)=\dfrac{1000}{x_n}=\dfrac{1000}{-20+\frac1n}$, portanto,</p>
+<p>$$\lim_{n\to+\infty}f(x_n)=\lim_{n\to+\infty}\frac{1000}{x_n}=\lim_{n\to+\infty}\frac{1000}{-20+\frac1n}=\frac{1000}{-20+0}=\frac{1000}{-20}=-50,$$</p>
+<p>ou seja, $\lim\limits_{x\to-20}f(x)=\lim\limits_{n\to+\infty}f(x_n)=-50$.</p>
+<p>Prova-se que, quando existe limite de uma função num ponto ele é único.</p>
+<div class="box nota"><b class="t">Nota</b>
+<p>O limite de uma função no ponto, quando existe, é único.</p>
+</div>
+<p>Continuemos agora o exemplo determinando o limite da função em causa no ponto de abcissa 0. Como sabemos, 0 não é um elemento do domínio da função, pelo que começamos por estudar o comportamento da função na proximidade do ponto de abcissa 0. Iremos adoptar o mesmo procedimento já utilizado num exemplo anterior: considerar sequências de valores convergentes para 0, uma por valores superiores a zero e outra por valores inferiores a zero.</p>
+<p>Seja $x_n=\left(\dfrac1{10}\right)^n$ que sabemos ser um infinitésimo que se aproxima de zero por valores positivos, superiores a 0 ($x_n\to0^+$), e $y_n=-\left(\dfrac1{10}\right)^n$ que é, igualmente, um infinitésimo mas que tende para zero por valores negativos, inferiores a 0 ($y_n\to0^-$). Vejamos o comportamento das imagens, por $f$, destas sucessões numa tabela.</p>
+<div class="tw"><table><tr><th>$x_n$</th><th>$f(x_n)$</th><th>$y_n$</th><th>$f(y_n)$</th></tr><tr><td>$\left(\frac1{10}\right)^1=0{,}1$</td><td>10000</td><td>$-\left(\frac1{10}\right)^1=-0{,}1$</td><td>$-10000$</td></tr><tr><td>$\left(\frac1{10}\right)^2=0{,}01$</td><td>100000</td><td>$-\left(\frac1{10}\right)^2=-0{,}01$</td><td>$-100000$</td></tr><tr><td>$\left(\frac1{10}\right)^3=0{,}001$</td><td>1000000</td><td>$-\left(\frac1{10}\right)^3=-0{,}001$</td><td>$-1000000$</td></tr><tr><td>$\left(\frac1{10}\right)^4=0{,}0001$</td><td>10000000</td><td>$-\left(\frac1{10}\right)^4=-0{,}0001$</td><td>$-10000000$</td></tr><tr><td>…</td><td>…</td><td>…</td><td>…</td></tr></table></div>
+<p>Neste caso a função não tem limite em 0, pois as imagens das sucessões por $f$ têm limites distintos, pois $f(x_n)\to+\infty$ e $f(y_n)\to-\infty$.</p>
+</div>
+<div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>2.</b> Seja $g$ uma função real de variável real definida por: $g(x)=\dfrac{4x+3}{x+2}$. Considere as sucessões: $v_n=1-\dfrac1n$ e $u_n=-2+\dfrac1n$.</p>
+<p>a. Represente graficamente a função $g$.</p>
+<p>b. Mostre que $v_n\to1$ e $u_n\to-2$.</p>
+<p>c. O que pode concluir, pela definição de limite segundo Heine, quanto ao: $\lim\limits_{n\to+\infty}g(v_n)$?; $\lim\limits_{n\to+\infty}g(u_n)$?</p>
+<p class="q"><b>3.</b> Considere as seguintes funções, reais de variável real: $g(x)=\begin{cases}\dfrac{3-x}{x-1}&amp;\text{se }x&lt;1\\3x&amp;\text{se }x\ge1\end{cases}$ e $h(x)=\begin{cases}2-\sqrt x&amp;\text{se }x&gt;1\\-1+x&amp;\text{se }x\le1\end{cases}$</p>
+<p>a. Tendo em conta a definição de limite de uma função segundo Heine, complete:</p>
+<p>(1) $\lim\limits_{x\to1^+}g(x)=$ ___ ; $\lim\limits_{x\to1^-}g(x)=$ ___ (2) $\lim\limits_{x\to+\infty}g(x)=$ ___ (3) $\lim\limits_{x\to-\infty}g(x)=$ ___ (4) $\lim\limits_{x\to1^+}h(x)=$ ___ ; $\lim\limits_{x\to1^-}h(x)=$ ___ (5) $\lim\limits_{x\to+\infty}h(x)=$ ___ (6) $\lim\limits_{x\to-\infty}h(x)=$ ___</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>2.a</b> $g(x)=\dfrac{4x+3}{x+2}=4-\dfrac5{x+2}$: hipérbole com assímptota vertical $x=-2$ e horizontal $y=4$; corta $Oy$ em $\left(0,\dfrac32\right)$ e $Ox$ em $\left(-\dfrac34,0\right)$.</p>
+<p><b>2.b</b> $v_n=1-\dfrac1n\to1-0=1$ e $u_n=-2+\dfrac1n\to-2$.</p>
+<p><b>2.c</b> $\lim g(v_n)=g(1)=\dfrac73$, logo $\lim_{x\to1}g(x)=\dfrac73$. Como $u_n\to-2^+$ e $g(u_n)=4-5n\to-\infty$, tem-se $\lim_{x\to-2^+}g(x)=-\infty$.</p>
+<p><b>3.a</b></p>
+<ul><li>(1) $\lim_{x\to1^+}g(x)=3\times1=3$ e $\lim_{x\to1^-}g(x)=\lim\dfrac{3-x}{x-1}=\dfrac2{0^-}=-\infty$.</li><li>(2) $\lim_{x\to+\infty}g(x)=\lim3x=+\infty$.</li><li>(3) $\lim_{x\to-\infty}g(x)=\lim\dfrac{3-x}{x-1}=-1$.</li><li>(4) $\lim_{x\to1^+}h(x)=2-1=1$ e $\lim_{x\to1^-}h(x)=-1+1=0$.</li><li>(5) $\lim_{x\to+\infty}h(x)=\lim\left(2-\sqrt x\right)=-\infty$.</li><li>(6) $\lim_{x\to-\infty}h(x)=\lim(-1+x)=-\infty$.</li></ul>
+</div>
+<h3 id="s3">Limites laterais</h3>
+<p>A partir do exemplo anterior, consideremos, separadamente, o limite no ponto de abcissa zero, primeiro por valores superiores a 0, ou seja, à direita de 0: $$\lim_{x\to0^+}f(x)=\lim_{n\to+\infty}f(x_n)=\lim_{n\to+\infty}\frac{1000}{x_n}=\lim_{n\to+\infty}\frac{1000}{\left(\frac1{10}\right)^n}=\frac{1000}{0^+}=+\infty$$</p>
+<p>Isto é, o limite à direita de $f$ em 0 é $+\infty$, pois as imagens dos termos das sucessões aproximam-se de zero, pela direita, por valores maiores que zero. Analogamente, como $y_n\to0^-$ vem: $$\lim_{x\to0^-}f(y)=\lim_{n\to+\infty}f(y_n)=\lim_{n\to+\infty}\frac{1000}{y_n}=\lim_{n\to+\infty}\frac{1000}{-\left(\frac1{10}\right)^n}=\frac{1000}{0^-}=-\infty$$</p>
+<p>Ou seja, o limite à esquerda de $f$ em 0 é $-\infty$, visto que as imagens das sucessões, à esquerda de zero, se aproximam por valores menores que zero.</p>
+<p>Os limites laterais são diferentes, logo a função não tem limite em zero. Como já foi referido a recta de equação $x=0$ constitui uma assímptota vertical do gráfico da função $f$. Assim sendo, o cálculo dos limites laterais em pontos que não pertencem ao domínio da função que sejam infinitos permitem-nos identificar se o gráfico tem assímptotas verticais, independentemente de existir ou não limite nesse ponto.</p>
+<div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>4.</b> Verdadeiro ou Falso? Justifique as verdadeiras e corrija as afirmações falsas.</p>
+<p>a. Pode existir o limite de uma função num ponto que não pertença ao domínio da função.</p>
+<p>b. Se uma função está definida num ponto, podemos afirmar que existe limite da função nesse ponto.</p>
+<p>c. Se existem limites laterais num ponto, podemos afirmar que existe limite nesse ponto.</p>
+<p class="q"><b>5.</b> Observe os gráficos e complete as expressões:</p>
+<p>$\lim\limits_{x\to1}f(x)=\dots$ $\lim\limits_{x\to+\infty}f(x)=\dots$ $\lim\limits_{x\to-\infty}f(x)=\dots$; $\lim\limits_{x\to-\infty}g(x)=\dots$ $\lim\limits_{x\to0}g(x)=\dots$ $\lim\limits_{x\to+\infty}g(x)=\dots$ $\lim\limits_{x\to-1}g(x)=\dots$ $\lim\limits_{x\to1}g(x)=\dots$ $\lim\limits_{x\to2}g(x)=\dots$</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:473px" src="../../img/12-fun/12-fun-f031.webp" alt="Gráficos das funções f e g do exercício 5"></div><figcaption>Gráficos das funções f e g do exercício 5</figcaption></figure>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>4.a</b> Verdadeiro, desde que o ponto seja ponto de acumulação do domínio. Por exemplo, $f(x)=\dfrac{x^2-1}{x-1}$ não está definida em $1$ mas $\lim_{x\to1}f(x)=2$.</p>
+<p><b>4.b</b> Falso. Estar definida num ponto não garante a existência de limite: por exemplo, uma função com um «salto» tem limites laterais diferentes. <i>Correcção:</i> o limite existe se e só se os limites laterais existem e são iguais.</p>
+<p><b>4.c</b> Falso. Os limites laterais podem existir e ser diferentes. <i>Correcção:</i> se existem os limites laterais num ponto e são iguais, então existe limite nesse ponto.</p>
+<p><b>5.</b> Função $f$: $\lim_{x\to1}f(x)=2$ (o ponto $(1,2)$ é um «buraco»); $\lim_{x\to+\infty}f(x)=+\infty$; $\lim_{x\to-\infty}f(x)=-\infty$.</p>
+<p>Função $g$: $\lim_{x\to-\infty}g(x)=+\infty$; $\lim_{x\to-1}g(x)=1$; $\lim_{x\to0}g(x)=0$ (apesar de $g(0)=3$); $\lim_{x\to2}g(x)=2$; $\lim_{x\to+\infty}g(x)=+\infty$.</p>
+</div>
+<div class="box def"><b class="t">Assímptotas paralelas ao eixo das ordenadas (verticais)</b>
+<p>A recta $r$ de equação $x=a$, $a\in\mathbb R$ é uma assímptota vertical do gráfico da função $f$ se e só se: $\lim\limits_{x\to a^+}f(x)=\pm\infty$ ou $\lim\limits_{x\to a^-}f(x)=\pm\infty$</p>
+<p>Nota – Em geral, a existência de assímptotas verticais está relacionada com os pontos que não pertencem ao domínio.</p>
+</div>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:597px" src="../../img/12-fun/12-fun-f032.webp" alt="Exemplos de gráficos com assímptotas verticais"></div><figcaption>Exemplos de gráficos com assímptotas verticais</figcaption></figure>
+<p>Diz-se que o limite lateral à <b>esquerda</b> de $a$ é $b$ e escreve-se: $\lim\limits_{x\to a^-}f(x)=b$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:294px" src="../../img/12-fun/12-fun-f033.webp" alt="Limite lateral à esquerda de a"></div><figcaption>Limite lateral à esquerda de a</figcaption></figure>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:279px" src="../../img/12-fun/12-fun-f034.webp" alt="Limite lateral à direita de a"></div><figcaption>Limite lateral à direita de a</figcaption></figure>
+<p>Diz-se que o limite lateral à <b>direita</b> de $a$ é $b$ e escreve-se: $\lim\limits_{x\to a^+}f(x)=b$.</p>
+<div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>6.</b> Observe os gráficos e complete as expressões:</p>
+<p>$\lim\limits_{x\to1^-}f(x)=\dots$ $\lim\limits_{x\to1^+}f(x)=\dots$ $\lim\limits_{x\to1}f(x)=\dots$ (e outros limites de $f$ em $-1$ e $0$) e, para $g$: $\lim\limits_{x\to1^-}g(x)$, $\lim\limits_{x\to1^+}g(x)$, $\lim\limits_{x\to1}g(x)$, $\lim\limits_{x\to2^-}g(x)$, $\lim\limits_{x\to2^+}g(x)$, $\lim\limits_{x\to0}g(x)$</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:442px" src="../../img/12-fun/12-fun-f035.webp" alt="Gráficos das funções f e g do exercício 6"></div><figcaption>Gráficos das funções f e g do exercício 6</figcaption></figure>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>6.</b> Função $f$:</p>
+<ul><li>$\lim_{x\to1^-}f(x)=0$, $\lim_{x\to1^+}f(x)=1$ e $\lim_{x\to1}f(x)$ não existe.</li><li>Em $-1$: $f$ só está definida à direita, logo $\lim_{x\to-1}f(x)=\lim_{x\to-1^+}f(x)=-1$ (não faz sentido o limite à esquerda).</li><li>Em $0$: $\lim_{x\to0^-}f(x)=-1$ e $\lim_{x\to0^+}f(x)=0$: $\lim_{x\to0}f(x)$ não existe.</li></ul>
+<p>Função $g$:</p>
+<ul><li>$\lim_{x\to-1^-}g(x)=1$, $\lim_{x\to-1^+}g(x)=2$; $\lim_{x\to-1}g(x)$ não existe.</li><li>$\lim_{x\to1^-}g(x)=2$, $\lim_{x\to1^+}g(x)=1$; $\lim_{x\to1}g(x)$ não existe.</li><li>$\lim_{x\to0}g(x)=3$.</li></ul>
+</div>
+<div class="box def"><b class="t">Propriedades</b>
+<ul><li>O limite da função num ponto existe se e só se os limites laterais são iguais, ou seja, $\lim\limits_{x\to a}f(x)=b\iff\lim\limits_{x\to a^-}f(x)=b\wedge\lim\limits_{x\to a^+}f(x)=b$</li><li>Se $f$ só está definida à esquerda de $a$, então $\lim\limits_{x\to a}f(x)=\lim\limits_{x\to a^-}f(x)$</li><li>Se $f$ só está definida à direita de $a$, então $\lim\limits_{x\to a}f(x)=\lim\limits_{x\to a^+}f(x)$</li></ul>
+</div>
+<h3 id="s4">Limites no infinito</h3>
+<p>Estudar o comportamento da função pode fazer-se para um determinado número real ou nos ramos infinitos, ou seja, averiguar o comportamento da função quando $x$ converge (ou tende) para $+\infty$ ou $-\infty$.</p>
+<div class="box exemplo"><b class="t">Tarefa</b>
+<p>Continuamos a considerar $f(x)=\dfrac{1000}x$. Determina $\lim\limits_{x\to+\infty}f(x)$ e $\lim\limits_{x\to-\infty}f(x)$.</p>
+<p><b>Resolução.</b> Consideremos agora uma sucessão de valores do domínio da função que seja um infinitamente grande positivo, por exemplo $x_n=n^3$ (poderia ser outra qualquer). Ora, $\lim\limits_{n\to+\infty}f(x_n)=\lim\limits_{n\to+\infty}\dfrac{1000}{x_n}=\dfrac{1000}{+\infty}=0$, isto é, $\lim\limits_{x\to+\infty}f(x)=0$.</p>
+<p>Consideremos agora uma sucessão, $y_n$ que seja um infinitamente grande negativo. $\lim\limits_{n\to+\infty}f(y_n)=\lim\limits_{n\to+\infty}\dfrac{1000}{y_n}=\dfrac{1000}{-\infty}=0$, isto é, $\lim\limits_{x\to-\infty}f(x)=0$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:140px" src="../../img/12-fun/12-fun-f036.webp" alt="Gráfico de f(x) = 1000/x"></div><figcaption>Gráfico de f(x) = 1000/x</figcaption></figure>
+<p>Por observação do gráfico, facilmente observamos que para grandes valores de $x$, quer no sentido positivo, quer no sentido negativo a função aproxima-se, por valores maiores e menores que zero, respectivamente, da recta de equação $y=0$, que já vimos ser uma assímptota horizontal. Assim, o cálculo de limites no infinito permite verificar se o gráfico tem ou não assímptotas horizontais.</p>
+</div>
+<div class="box def"><b class="t">Assímptotas paralelas ao eixo das abcissas (horizontais)</b>
+<p>A recta de equação $y=b$, com $b\in\mathbb R$, é uma assímptota horizontal do gráfico da função $f$ se e só se: $\lim\limits_{x\to+\infty}f(x)=b$ ou $\lim\limits_{x\to-\infty}f(x)=b$</p>
+<p>Nota – Uma assímptota não vertical pode ser intersectada pelo gráfico da função.</p>
+</div>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:604px" src="../../img/12-fun/12-fun-f037.webp" alt="Exemplos de gráficos com assímptotas horizontais"></div><figcaption>Exemplos de gráficos com assímptotas horizontais</figcaption></figure>
+<div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>7.</b> Observe os gráficos das funções seguintes e indique o domínio e contradomínio de cada função, bem como os respectivos pontos do domínio onde existe limite.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:640px" src="../../img/12-fun/12-fun-f038.webp" alt="Gráficos das funções do exercício 7"></div><figcaption>Gráficos das funções do exercício 7</figcaption></figure>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>7.</b> Em todos os casos o domínio é $\mathbb R$.</p>
+<ul><li><b>1.º gráfico:</b> contradomínio $]-\infty,0[\,\cup\,]0,1]$. Existe limite em todos os pontos do domínio (em $0$ o limite é $0$ e em $1$ é $1$).</li><li><b>2.º gráfico:</b> contradomínio $]-\infty,-1[\,\cup\,]0,+\infty[$. Existe limite em todos os pontos, excepto em $0$ (limites laterais $-1$ e $0$).</li><li><b>3.º gráfico:</b> contradomínio $]-\infty,-1[\,\cup\,[0,+\infty[$. Existe limite em todos os pontos, excepto em $0$ (laterais $1$ e $0$) e em $1$ (laterais $1{,}5$ e $-1$).</li></ul>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="12-t2-10">Marcar como concluída</button></div></article><nav class="lnav"><a href="09.html">← Anterior · 9</a><a href="index.html">☰ Índice</a><a href="11.html">Seguinte · 11 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

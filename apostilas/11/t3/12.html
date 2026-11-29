@@ -1,0 +1,50 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Soma de n termos consecutivos de uma progressão geométrica · Tema 3 – Sucessões</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">11.ª Classe</a> <span>›</span> <a href="index.html">Tema 3 – Sucessões</a> <span>›</span> <b>Lição 12</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 3 – Sucessões · lição 12 de 20</small><h1>Soma de n termos consecutivos de uma progressão geométrica</h1><p>Progressões Geométricas</p></div><nav class="lnav"><a href="11.html">← Anterior · 11</a><a href="index.html">☰ Índice</a><a href="13.html">Seguinte · 13 →</a></nav><article class="lesson"><p>Consideremos $u_1,u_2,u_3,\dots,u_n$ os $n$ primeiros termos de uma progressão geométrica $(u_n)$ de $r\ne1$. Seja $S_n$ a soma desses $n$ termos de $(u_n)$.</p>
+<p>$S_n=u_1+u_2+u_3+\dots+u_n$ (1)</p>
+<p>Multiplicando esta igualdade por $r$ obtemos: $S_nr=u_1r+u_2r+u_3r+\dots+u_nr$ que se pode escrever: $S_nr=u_2+u_3+u_4+\dots+u_{n+1}$ (2)</p>
+<p>Subtraindo, membro a membro, as igualdades (1) e (2), resulta: $$S_n-S_nr=u_1+u_2+\dots+u_n-(u_2+u_3+\dots+u_n+u_{n+1})\iff S_n(1-r)=u_1-u_1r^n\iff S_n=\frac{u_1(1-r^n)}{1-r}$$</p>
+<div class="box def"><b class="t">Soma dos n primeiros termos</b>
+<p>A soma dos $n$ primeiros termos de uma progressão geométrica $(u_n)$ é dada por: $$S_n=u_1\times\frac{1-r^n}{1-r},\ \forall n\in\mathbb N,\ r\ne1$$ Nota: se $r=1$, tem-se $S_n=nu_1$.</p>
+</div>
+<div class="box nota"><b class="t">Nota</b>
+<p>Como acontece nas progressões aritméticas também aqui, $u_1$ não representa necessariamente, o primeiro termo da sucessão, mas o primeiro termo que queremos somar, $n$ corresponde ao número total de termos que queremos somar.</p>
+</div>
+<div class="box exemplo"><b class="t">Exemplo 1</b>
+<p>Determine a soma dos 10 primeiros termos de uma progressão geométrica em que o termo geral é $u_n=3^n$.</p>
+<p><b>Resolução.</b> 3, 9, 27 são alguns termos da sucessão. O 1.º termo é 3 e a razão é 3.</p>
+<p>$$S_{10}=3\times\frac{1-3^{10}}{1-3}\iff S_{10}=\frac32(1-59049)\iff S_{10}=88572$$</p>
+</div>
+<div class="box exemplo"><b class="t">Exemplo 2</b>
+<p>Numa p. g. $S_5=1{,}21$ e a razão é $-2$. Calculemos $u_6$.</p>
+<p>$S_5=u_1\times\dfrac{1-(-2)^5}{1-(-2)}\iff1{,}21=u_1\times\dfrac{1+32}3\iff1{,}21=u_1\times11\iff u_1=0{,}11$</p>
+<p>$u_6=0{,}11\times(-2)^5\iff u_6=-3{,}52$</p>
+</div>
+<div class="box exemplo"><b class="t">Exemplo 3</b>
+<p>Numa progressão geométrica de termos positivos: $u_3=208$ e $u_5=3328$. Calcule a soma dos 5 termos consecutivos a partir do 8.º, inclusive.</p>
+<p><b>Resolução.</b> Calculemos a razão e o 8.º termo:</p>
+<p>$u_5=u_3\times r^2\iff3328=208\times r^2\iff r^2=16\iff r=4$</p>
+<p>$u_8=u_5\times r^3\iff u_8=3328\times64\iff u_8=212992$</p>
+<p>$S_5=u_8\times\dfrac{1-r^5}{1-r}\iff S_5=212992\times\dfrac{1-4^5}{1-4}\iff S_5=726302272$</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>57.</b> Calcule a soma dos 10 primeiros termos de uma progressão geométrica de termo geral $a_n=\left(\dfrac12\right)^{n-2}$</p>
+<p class="q"><b>58.</b> Calcule: 58.1. $\dfrac14+\dfrac18+\dfrac1{16}+\dots+\dfrac1{2^{21}}$ 58.2. $\dfrac13+\dfrac16+\dfrac1{12}+\dots+\dfrac1{1536}$</p>
+<p class="q"><b>59.</b> A sucessão $(u_n)$ é uma progressão geométrica de razão 0,3 e $u_2=0{,}9$.</p>
+<p class="q"><b>59.1.</b> Escreva o termo geral da progressão.</p>
+<p class="q"><b>59.2.</b> Determine o termo de ordem 20.</p>
+<p class="q"><b>59.3.</b> Calcule a soma dos 20 primeiros termos.</p>
+<p class="q"><b>60.</b> A soma dos $n$ primeiros termos de uma progressão geométrica é 2186. Determine $n$, sabendo que a razão da progressão é 3 e o primeiro termo é 2.</p>
+<p class="q"><b>61.</b> A soma dos seis primeiros termos de uma p. g. $(u_n)$ de razão 1/2 é 63/8.</p>
+<p class="q"><b>61.1.</b> Determine $u_1$ e $u_{20}$.</p>
+<p class="q"><b>61.2.</b> Escreva a expressão do termo geral.</p>
+<p class="q"><b>61.3.</b> Calcule a soma dos 10 termos consecutivos a partir do 20.º termo, inclusive.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>57.</b> $a_1=2$, $r=\dfrac12$: $S_{10}=2\times\dfrac{1-\left(\frac12\right)^{10}}{1-\frac12}=4\left(1-\dfrac1{1024}\right)=\dfrac{1023}{256}\approx3{,}996$.</p>
+<p><b>58.1</b> Os termos são $\dfrac1{2^2},\dots,\dfrac1{2^{21}}$: 20 termos, $a_1=\dfrac14$, $r=\dfrac12$: $S=\dfrac14\times\dfrac{1-2^{-20}}{1/2}=\dfrac12-2^{-21}=\dfrac{2^{20}-1}{2^{21}}=\dfrac{1\,048\,575}{2\,097\,152}$.</p>
+<p><b>58.2</b> $\dfrac1{1536}=\dfrac13\left(\dfrac12\right)^{9}$: são 10 termos. $S=\dfrac13\times\dfrac{1-2^{-10}}{1/2}=\dfrac23\times\dfrac{1023}{1024}=\dfrac{341}{512}$.</p>
+<p><b>59.1</b> $u_1=\dfrac{0{,}9}{0{,}3}=3$: $u_n=3\times0{,}3^{n-1}$. <b>59.2</b> $u_{20}=3\times0{,}3^{19}\approx3{,}5\times10^{-10}$. <b>59.3</b> $S_{20}=3\times\dfrac{1-0{,}3^{20}}{0{,}7}\approx4{,}286$.</p>
+<p><b>60.</b> $S_n=2\times\dfrac{3^n-1}{3-1}=3^n-1=2186\iff3^n=2187=3^7\iff n=7$.</p>
+<p><b>61.1</b> $S_6=u_1\times\dfrac{1-\frac1{64}}{\frac12}=\dfrac{63}{32}u_1=\dfrac{63}8\Rightarrow u_1=4$. $u_{20}=4\times2^{-19}=2^{-17}=\dfrac1{131\,072}$.</p>
+<p><b>61.2</b> $u_n=4\times\left(\dfrac12\right)^{n-1}=2^{3-n}$.</p>
+<p><b>61.3</b> Primeiro termo $u_{20}=2^{-17}$, 10 termos: $S=2^{-17}\times\dfrac{1-2^{-10}}{1/2}=2^{-16}\left(1-2^{-10}\right)=\dfrac{1023}{2^{26}}\approx1{,}5\times10^{-5}$.</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="11-t3-12">Marcar como concluída</button></div></article><nav class="lnav"><a href="11.html">← Anterior · 11</a><a href="index.html">☰ Índice</a><a href="13.html">Seguinte · 13 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

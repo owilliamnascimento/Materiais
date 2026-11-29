@@ -1,0 +1,51 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Problemas de limites com progressões · Tema 3 – Sucessões</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">11.ª Classe</a> <span>›</span> <a href="index.html">Tema 3 – Sucessões</a> <span>›</span> <b>Lição 19</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 3 – Sucessões · lição 19 de 20</small><h1>Problemas de limites com progressões</h1><p>Limites de Sucessões</p></div><nav class="lnav"><a href="18.html">← Anterior · 18</a><a href="index.html">☰ Índice</a><a href="20.html">Seguinte · 20 →</a></nav><article class="lesson"><p>Dada a sucessão $(a_n)$ cujos primeiros termos são: 8, 11, 14, 17, … e admitindo que o padrão se continua a verificar, qual será o seu limite?</p>
+<p>Ao observar a sucessão dada constatamos que $(a_n)$ é uma progressão aritmética de razão 3 e 1.º termo 8. Então tem termo geral: $a_n=8+(n-1)\times3\iff a_n=3n+5$</p>
+<p>Assim: $n\to+\infty$, é um infinitamente grande de referência. $3n+5\to+\infty$, uma vez que $3n+5&gt;n$, $\forall n\in\mathbb N$. Logo: $\lim a_n=+\infty$.</p>
+<div class="box def"><b class="t">Limite de uma progressão aritmética</b>
+<p>Qualquer progressão aritmética $(u_n)$ de razão positiva é um infinitamente grande positivo, se a razão é negativa é um infinitamente grande negativo.</p>
+</div>
+<p>Designemos por $S_n$ a sucessão cujo termo de ordem $n$ é a soma dos $n$ primeiros termos de $(a_n)$ e calculemos o seu limite.</p>
+<p>$S_n=\dfrac{a_1+a_n}2\times n$</p>
+<p>$\lim S_n=\lim\left[\dfrac{8+(3n+5)}2\times n\right]=\lim\left(\dfrac{3n^2+13n}2\right)=\lim\left(\dfrac{3n^2}2+\dfrac{13n}2\right)$</p>
+<p>Assim: $n^2\to+\infty$, é um infinitamente grande de referência. $\dfrac{3n^2}2\to+\infty$, uma vez que $\dfrac{3n^2}2&gt;n^2$, $\forall n\in\mathbb N$. $\dfrac{3n^2}2+\dfrac{13n}2\to+\infty$, uma vez que $\dfrac{13n}2&gt;0$, $\forall n\in\mathbb N$ e por isso $\dfrac{3n^2}2+\dfrac{13n}2&gt;\dfrac{3n^2}2$, $\forall n\in\mathbb N$. Logo: $\lim S_n=+\infty$</p>
+<div class="box def"><b class="t">Soma de uma progressão aritmética</b>
+<p>O limite da soma de todos os termos de uma progressão aritmética $(u_n)$ é um infinitamente grande positivo se a razão é positiva e um infinitamente grande negativo se a razão é negativa.</p>
+</div>
+<p>Consideremos a sucessão $(b_n)$ da qual se apresentam os seguintes termos: $1,\dfrac12,\dfrac14,\dfrac18,\dfrac1{16},\dots$ Qual será o seu limite?</p>
+<p>Estamos perante uma progressão geométrica de razão $\dfrac12$, cujo termo geral será: $b_n=\left(\dfrac12\right)^{n-1}$. Como: $\left(\dfrac12\right)^n\to0$, é um infinitésimo de referência. Temos que: $\lim b_n=0$</p>
+<p>Seja $S_n$ a sucessão cujo termo de ordem $n$ é a soma dos $n$ primeiros termos de $(b_n)$ e calculemos o seu limite.</p>
+<p>$S_n=b_1\times\dfrac{1-r^n}{1-r}$</p>
+<p>$\lim S_n=\lim\left[1\times\dfrac{1-\left(\frac12\right)^n}{1-\frac12}\right]=\dfrac1{\frac12}=2$. Visto que: $\left(\dfrac12\right)^n\to0$</p>
+<p>Então de uma forma geral, considerando $(u_n)$ uma progressão geométrica de razão $r$, com $r\ne1$, e designando-se por $S$ a soma de todos os termos, ou seja o limite de $S_n$, vem: $$S=\lim S_n=\lim\left(u_1\times\frac{1-r^n}{1-r}\right)$$</p>
+<ul><li>Se $|r|&lt;1$ então $r^n\to0$: $S=\lim\left(u_1\times\dfrac{1-r^n}{1-r}\right)=u_1\times\dfrac1{1-r}=\dfrac{u_1}{1-r}$</li></ul>
+<div class="box def"><b class="t">Soma de todos os termos de uma p. g. ($|r|&lt;1$)</b>
+<p>$$S=\frac{u_1}{1-r}$$</p>
+</div>
+<ul><li>Se $|r|&gt;1$, o limite de $S_n$ depende do sinal do primeiro termo, bem como da razão da progressão geométrica ser inferior a $-1$ ou superior a 1.</li></ul>
+<div class="tw"><table><tr><th></th><th>$u_1&gt;0$</th><th>$u_1&lt;0$</th></tr><tr><td>$r&gt;1$</td><td>$S_n\to+\infty$</td><td>$S_n\to-\infty$</td></tr><tr><td>$r&lt;-1$</td><td>$S_n\to\infty$</td><td>$S_n\to\infty$</td></tr></table></div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>100.</b> Calcule a soma de todos os termos das seguintes progressões aritméticas:</p>
+<p class="q"><b>100.1.</b> $\dfrac32,\dfrac72,\dfrac{11}2,\dfrac{15}2,\dfrac{19}2,\dots$ 100.2. $-10,-6,-2,2,6,\dots$</p>
+<p class="q"><b>101.</b> Numa progressão geométrica o primeiro termo é 64 e o quarto termo é 1.</p>
+<p class="q"><b>101.1.</b> Escreva uma expressão para o termo geral da progressão.</p>
+<p class="q"><b>101.2.</b> Calcule a soma de todos os seus termos.</p>
+<p class="q"><b>102.</b> Considere a progressão: $p_n=\dfrac{2^n}{5^{n-1}}$</p>
+<p class="q"><b>102.1.</b> Prove que $(p_n)$ é uma p. g.</p>
+<p class="q"><b>102.2.</b> Determine a soma dos 10 primeiros termos.</p>
+<p class="q"><b>102.3.</b> Determine a soma de todos os termos da progressão $(p_n)$.</p>
+<p class="q"><b>103.</b> Uma bola é largada de uma altura de 6 metros. Sabendo que cada vez que a bola bate no solo e volta a saltar, atinge $\dfrac34$ da altura anterior, determine a soma das alturas que a bola atingiu.</p>
+<p class="q"><b>104.</b> Conta-se que um príncipe do oriente quis recompensar o seu súbdito Sessa pela invenção do Xadrez. O inventor ao ser questionado respondeu: <i>"O tabuleiro de Xadrez está dividido em 64 quadrados: quero apenas um grão de trigo no primeiro quadrado, 2 no segundo, quatro no terceiro, oito no quarto e assim sucessivamente, até ao último."</i></p>
+<p class="q"><b>104.1.</b> Determine o número de grãos de trigo que Sessa pediu.</p>
+<p class="q"><b>104.2.</b> E se o tabuleiro tivesse um número infinito de casas?</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>100.1</b> $u_n=\dfrac32+2(n-1)$, $r=2&gt;0$: $S_n=\dfrac n2(2n+1)\to+\infty$. A soma de todos os termos é $+\infty$ (não é finita).</p>
+<p><b>100.2</b> $r=4&gt;0$: $S_n=\dfrac{-20+4(n-1)}2n=2n^2-12n\to+\infty$. A soma é $+\infty$.</p>
+<p><b>101.1</b> $r^3=\dfrac1{64}\Rightarrow r=\dfrac14$: $u_n=64\times\left(\dfrac14\right)^{n-1}$. <b>101.2</b> $S=\dfrac{64}{1-\frac14}=\dfrac{256}3$.</p>
+<p><b>102.1</b> $p_n=5\left(\dfrac25\right)^n$ e $\dfrac{p_{n+1}}{p_n}=\dfrac25$ constante: p. g. de razão $\dfrac25$, $p_1=2$.</p>
+<p><b>102.2</b> $S_{10}=2\times\dfrac{1-\left(\frac25\right)^{10}}{\frac35}=\dfrac{10}3\left(1-\left(\dfrac25\right)^{10}\right)\approx3{,}333$.</p>
+<p><b>102.3</b> $S=\dfrac2{1-\frac25}=\dfrac{10}3$.</p>
+<p><b>103.</b> Alturas atingidas após cada ressalto: $\dfrac34\times6=4{,}5,\ 3{,}375,\dots$, p. g. de razão $\dfrac34$: $S=\dfrac{4{,}5}{1-\frac34}=18$ m. (Se se incluir também a altura inicial de $6$ m, de onde a bola foi largada, o total é $24$ m.)</p>
+<p><b>104.1</b> $1+2+4+\dots+2^{63}=2^{64}-1=18\,446\,744\,073\,709\,551\,615\approx1{,}8\times10^{19}$ grãos.</p>
+<p><b>104.2</b> A p. g. tem razão $2&gt;1$: a soma $1+2+4+\dots\to+\infty$. O príncipe não conseguiria pagar.</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="11-t3-19">Marcar como concluída</button></div></article><nav class="lnav"><a href="18.html">← Anterior · 18</a><a href="index.html">☰ Índice</a><a href="20.html">Seguinte · 20 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

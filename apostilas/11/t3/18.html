@@ -1,0 +1,130 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Limites de sucessões e convergência · Tema 3 – Sucessões</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">11.ª Classe</a> <span>›</span> <a href="index.html">Tema 3 – Sucessões</a> <span>›</span> <b>Lição 18</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 3 – Sucessões · lição 18 de 20</small><h1>Limites de sucessões e convergência</h1><p>Limites de Sucessões</p></div><nav class="lnav"><a href="17.html">← Anterior · 17</a><a href="index.html">☰ Índice</a><a href="19.html">Seguinte · 19 →</a></nav><article class="lesson"><h3 id="s1">Noção de limite real</h3>
+<p>Seja a sucessão $(u_n)$ definida por $u_n=2+\dfrac1n$.</p>
+<div class="tw"><table><tr><th>$n$</th><th>1</th><th>2</th><th>10</th><th>15</th><th>50</th><th>100</th><th>1000</th></tr><tr><td>$u_n$</td><td>3</td><td>2,5</td><td>2,1</td><td>2,067</td><td>2,02</td><td>2,01</td><td>2,001</td></tr></table></div>
+<p>Como $\left(\dfrac1n\right)\to0$ podemos concluir que: $\left(2+\dfrac1n\right)\to2$. Conclusão essa que é confirmada pela tabela de cima.</p>
+<p>Então $\lim u_n=2\iff\lim(u_n-2)=0$</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:264px" src="../../img/11-suc/11-suc-f026.webp" alt="Gráfico de u_n = 2 + 1/n"></div><figcaption>Gráfico de u_n = 2 + 1/n</figcaption></figure>
+<p>A leitura da tabela também nos sugere que, por exemplo, depois do 10.º termo, todos os termos pertencem à vizinhança de centro 2 e raio 0,1, ou seja: se $n&gt;10$ então $|u_n-2|&lt;0{,}1$. Mas note-se que, por exemplo, a partir da ordem 1000, todos os termos pertencem à vizinhança de centro 2 e raio 0,001, ou seja: se $n&gt;1000$ então $|u_n-2|&lt;0{,}001$.</p>
+<p>Dizemos que $(u_n)$ <b>tende</b> ou <b>converge para 2</b>, ou ainda que este valor é o <b>limite</b> da sucessão.</p>
+<div class="box def"><b class="t">Sucessão convergente</b>
+<p>Uma sucessão $(v_n)$ diz-se um **convergente para o número real $a$** se, qualquer que seja o número real positivo $\delta$, existe uma ordem $p$ a partir da qual se tem: $|v_n-a|&lt;\delta$. $$\forall\delta&gt;0\ \exists p\in\mathbb N:n&gt;p\Rightarrow|v_n-a|&lt;\delta$$ Representa-se por: $\lim(v_n)=a$ ou $v_n\to a$</p>
+<p>Uma sucessão $(v_n)$ diz-se um convergente para o número real $a$ se a sucessão $(v_n-a)$ é um infinitésimo: $\lim(v_n)=a$ se e só se $\lim(v_n-a)=0$</p>
+</div>
+<p>Quando uma sucessão converge para um número real, diz-se que a sucessão é <b>convergente</b>. Se a sucessão tender para $+\infty$ ou $-\infty$, diz-se que a sucessão é <b>propriamente divergente</b>. A uma sucessão que não tenha qualquer limite (finito ou infinito), ou que tenda para infinito sem sinal, chama-se <b>oscilante</b>.</p>
+<div class="tw"><table><tr><th>Sucessões</th><th>Tipo</th></tr><tr><td>Convergentes</td><td>tendem para um número real</td></tr><tr><td>Divergentes — propriamente divergentes</td><td>tendem para $+\infty$ ou $-\infty$</td></tr><tr><td>Divergentes — oscilantes</td><td>não têm limite</td></tr></table></div>
+<div class="box exemplo"><b class="t">Exemplo</b>
+<p>Seja a sucessão $(u_n)$ definida por $u_n=\dfrac{2n+1}n$.</p>
+<p><b>1.</b> Determine a ordem a partir da qual todos os termos da sucessão distam de 2 menos de 0,01.</p>
+<p><b>2.</b> Mostre que $(u_n)$ converge para 2.</p>
+<p><b>Resolução.</b></p>
+<p><b>1.</b> $|u_n-2|&lt;0{,}01\iff\left|\dfrac{2n-1}n-2\right|&lt;0{,}01\iff\left|\dfrac{2n-1-2n}n\right|&lt;0{,}01\iff\left|-\dfrac1n\right|&lt;0{,}01\iff\dfrac1n&lt;0{,}01\iff n&gt;100$. Conclui-se que a partir da ordem 100, todos os termos da sucessão distam de 2 menos de 0,01.</p>
+<p><b>2.</b> Mostrar que $(u_n)\to2$ equivale a mostrar que $(u_n-2)\to0$.</p>
+<p><i>1.º processo:</i> $(u_n-2)\to0\iff(\forall\delta&gt;0\ \exists p\in\mathbb N:n&gt;p\Rightarrow|v_n-2|&lt;\delta)$</p>
+<p>$|u_n-2|&lt;\delta\iff\left|\dfrac{2n-1}n-2\right|&lt;\delta\iff\left|-\dfrac1n\right|&lt;\delta\iff\dfrac1n&lt;\delta\iff n&gt;\dfrac1\delta$. Para qualquer $\delta&gt;0$ existe uma ordem $p$ que é igual ou superior ao maior número natural que não satisfaz a condição $n&gt;\dfrac1\delta$.</p>
+<p><i>2.º processo:</i> $u_n-2=\dfrac{2n-1}n-2=-\dfrac1n$. A sucessão $\left(\dfrac1n\right)$ é um infinitésimo de referência, logo por comparação $\left(-\dfrac1n\right)$ também é um infinitésimo então conclui-se que $(u_n)\to2$.</p>
+</div>
+<div class="box nota"><b class="t">Notação</b>
+<p>$V_\delta(a)$ lê-se vizinhança de centro $a$ e raio $\delta$. $V_\delta(a)=]a-\delta,a+\delta[$</p>
+</div>
+<div class="box def"><b class="t">Teorema</b>
+<p>Se uma sucessão $(v_n)$ é convergente, então o limite para o qual converge é único.</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>86.</b> Considere as sucessões $(u_n)$ e $(v_n)$ definidas por: $u_n=\dfrac{n+1}{2n}$ e $v_n=\dfrac{3n+1}n$.</p>
+<p class="q"><b>86.1.</b> Determine a partir de que ordem se tem: $\left|u_n-\dfrac12\right|&lt;0{,}01$</p>
+<p class="q"><b>86.2.</b> Determine a ordem a partir da qual $v_n\in]3-\delta,3+\delta[$ se: a) $\delta=0{,}01$ b) $\delta=0{,}002$ c) $\delta=10^{-4}$</p>
+<p class="q"><b>87.</b> Considere a sucessão $(v_n)$ definida por: $v_n=\dfrac{2n}{n+1}$.</p>
+<p class="q"><b>87.1.</b> Determine a menor ordem a partir da qual todos os termos pertencem: a) ao intervalo $]2-0{,}1;2+0{,}1[$ b) $V_{0{,}03}(2)$</p>
+<p class="q"><b>87.2.</b> Mostre que $(u_n)$ é convergente para 2.</p>
+<p class="q"><b>88.</b> Considere a sucessão $(v_n)$ de termo geral: $v_n=\begin{cases}\dfrac1{10}&amp;\text{se }n\text{ ímpar}\\\dfrac1n&amp;\text{se }n\text{ par}\end{cases}$</p>
+<p class="q"><b>88.1.</b> Calcule os três primeiros termos da sucessão.</p>
+<p class="q"><b>88.2.</b> A sucessão $(v_n)$ é monótona?</p>
+<p class="q"><b>88.3.</b> Determine o número de termos que não pertencem à vizinhança $V_{0{,}15}(0)$.</p>
+<p class="q"><b>88.4.</b> Existe uma ordem a partir da qual todos os termos da sucessão pertencem a $V_{0{,}01}(0)$? Justifique.</p>
+<p class="q"><b>88.5.</b> A sucessão $(v_n)$ converge para zero? Justifique.</p>
+<p class="q"><b>89.</b> Considere as sucessões $(a_n)$ e $(b_n)$ definidas por: $a_n=\dfrac{n-2}{n+1}$ e $b_n=\dfrac3{2n-1}$.</p>
+<p class="q"><b>89.1.</b> Mostre que $(a_n)\to1$. 89.2. Mostre que $(b_n)$ é um infinitésimo.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>86.1</b> $\left|\dfrac{n+1}{2n}-\dfrac12\right|=\dfrac1{2n}&lt;0{,}01\iff n&gt;50$: a partir da ordem $51$.</p>
+<p><b>86.2</b> $v_n=3+\dfrac1n$, $|v_n-3|=\dfrac1n&lt;\delta$: a) $\delta=0{,}01$: $n&gt;100$, ordem $101$. b) $\delta=0{,}002$: $n&gt;500$, ordem $501$. c) $\delta=10^{-4}$: $n&gt;10^4$, ordem $10\,001$.</p>
+<p><b>87.1</b> $|v_n-2|=\left|\dfrac{2n}{n+1}-2\right|=\dfrac2{n+1}$. a) $\dfrac2{n+1}&lt;0{,}1\iff n&gt;19$: a menor ordem é $20$. b) $\dfrac2{n+1}&lt;0{,}03\iff n&gt;65{,}\overline6$: a menor ordem é $66$.</p>
+<p><b>87.2</b> (A sucessão em causa é $(v_n)$.) $\dfrac2{n+1}&lt;\delta\iff n&gt;\dfrac2\delta-1$: para todo o $\delta&gt;0$ há ordem a partir da qual $v_n\in\,]2-\delta,2+\delta[$, logo $v_n\to2$.</p>
+<p><b>88.1</b> $v_1=\dfrac1{10}$, $v_2=\dfrac12$, $v_3=\dfrac1{10}$.</p>
+<p><b>88.2</b> Não: $v_1&lt;v_2&gt;v_3$.</p>
+<p><b>88.3</b> $V_{0{,}15}(0)=]-0{,}15;0{,}15[$. Os termos ímpares ($0{,}1$) pertencem; os pares $\dfrac1n\ge0{,}15\iff n\le6{,}\overline6$: $n=2,4,6$. São $3$ termos fora da vizinhança.</p>
+<p><b>88.4</b> Não: todos os termos de ordem ímpar valem $0{,}1&gt;0{,}01$, logo há infinitos termos fora de $V_{0{,}01}(0)$.</p>
+<p><b>88.5</b> Não converge para zero: pela alínea anterior, para $\delta=0{,}01$ não existe ordem a partir da qual todos os termos estão em $V_\delta(0)$.</p>
+<p><b>89.1</b> $|a_n-1|=\left|\dfrac{n-2-n-1}{n+1}\right|=\dfrac3{n+1}&lt;\delta\iff n&gt;\dfrac3\delta-1$. Logo $a_n\to1$.</p>
+<p><b>89.2</b> $0&lt;\dfrac3{2n-1}&lt;\delta\iff n&gt;\dfrac12\left(\dfrac3\delta+1\right)$. Logo $b_n\to0$.</p>
+</div>
+<h3 id="s2">Convergência de sucessões monótonas e limitadas</h3>
+<p>Consideremos a sucessão $(u_n)$ definida por $u_n=\dfrac{3n-1}n$, ou seja, $u_n=3-\dfrac1n$. Verifiquemos que a sucessão é monótona, limitada e convergente.</p>
+<p><b>Monotonia:</b> $u_{n+1}-u_n=3-\dfrac1{n+1}-\left(3-\dfrac1n\right)=-\dfrac1{n+1}+\dfrac1n=\dfrac{-n+n+1}{n(n+1)}=\dfrac1{n(n+1)}&gt;0$. Como concluímos $u_{n+1}-u_n&gt;0$ que a sucessão é estritamente crescente.</p>
+<p><b>Limitada:</b> $u_n=3-\dfrac1n$</p>
+<p>$0&lt;\dfrac1n\le1$, $\forall n\in\mathbb N$ (enquadramento de referência) → $-1\le-\dfrac1n&lt;0$ → somando 3: $2\le3-\dfrac1n&lt;3$ → então: $2\le u_n&lt;3$, $\forall n\in\mathbb N$. A sucessão é limitada.</p>
+<p><b>Convergente:</b> sendo a sucessão estritamente crescente e 3 o menor dos majorantes, concluímos que $(u_n)$ é convergente para 3. Verifiquemos: $(u_n)\to3\iff(u_n-3)\to0$; $(u_n-3)=3-\dfrac1n-3=-\dfrac1n$. Como $\left(-\dfrac1n\right)\to0$ fica provado que $(u_n)\to3$.</p>
+<div class="box def"><b class="t">Teorema</b>
+<p>Se uma sucessão $(v_n)$ é monótona e limitada, então é convergente.</p>
+</div>
+<p><b>Toda a sucessão limitada é convergente?</b> Nem todas. Há sucessões limitadas não convergentes. Por exemplo, a sucessão $(a_n)$ definida por $a_n=(-1)^n$. É limitada, uma vez que: $-1\le a_n\le1$, $\forall n\in\mathbb N$. No entanto, a sucessão não é convergente, uma vez que: se $n$ é ímpar $\lim a_n=-1$ e se $n$ é par $\lim a_n=1$.</p>
+<p><b>Toda a sucessão monótona é convergente?</b> Nem todas. Basta pensar na sucessão mais simples das já referidas, a sucessão dos números naturais, $(u_n):n\mapsto n$, para se concluir que há sucessões monótonas não convergentes.</p>
+<p><b>Uma sucessão pode ser convergente e não ser monótona?</b> Sim. Por exemplo: $(c_n):n\mapsto\dfrac{(-1)^n}n$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:271px" src="../../img/11-suc/11-suc-f027.webp" alt="A sucessão caminha para 0 e não é monótona"></div><figcaption>A sucessão caminha para 0 e não é monótona</figcaption></figure>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>90.</b> Seja a sucessão $(u_n)$ definida por: $u_n=\dfrac{4n+7}{2n+1}$.</p>
+<p class="q"><b>90.1.</b> Mostre que $u_n=2+\dfrac5{2n+1}$, $\forall n\in\mathbb N$.</p>
+<p class="q"><b>90.2.</b> Estude $(u_n)$ quanto à monotonia.</p>
+<p class="q"><b>90.3.</b> Indique um majorante e um minorante do conjunto dos termos da sucessão.</p>
+<p class="q"><b>90.4.</b> Mostre que $(u_n)\to2$.</p>
+<p class="q"><b>91.</b> Dê exemplo de uma sucessão $(v_n)$ que satisfaça as condições:</p>
+<p class="q"><b>91.1.</b> monótona não convergente. 91.2. monótona e limitada. 91.3. limitada e não convergente. 91.4. crescente e convergente para 4. 91.5. decrescente e convergente para 1. 91.6. não monótona e convergente para 3.</p>
+<p class="q"><b>92.</b> Considere a sucessão de termo geral: $u_n=\dfrac{3n-1}{n+2}$.</p>
+<p class="q"><b>92.1.</b> Estude $(u_n)$ quanto à monotonia. 92.2. Prove que $(u_n)$ é limitada. 92.3. Mostre que $(u_n)\to3$.</p>
+<p class="q"><b>93.</b> Considere a sucessão de termo geral: $v_n=\dfrac{7n}{n+4}$.</p>
+<p class="q"><b>93.1.</b> Estude $(v_n)$ quanto à monotonia. 93.2. Justifique que a sucessão é limitada. 93.3. Mostre que $(v_n)\to7$.</p>
+<p class="q"><b>94.</b> Dê exemplo de uma sucessão que verifique as condições:</p>
+<p class="q"><b>94.1.</b> é crescente e não é infinitamente grande positivo.</p>
+<p class="q"><b>94.2.</b> é não limitada e não é um infinitamente grande.</p>
+<p class="q"><b>94.3.</b> é infinitamente grande negativo e não é decrescente.</p>
+<p class="q"><b>95.</b> Seja $(v_n)$ a sucessão de termo geral: $v_n=\begin{cases}1+\dfrac1n&amp;\text{se }n\text{ ímpar}\\1-\dfrac1n&amp;\text{se }n\text{ par}\end{cases}$ Justifique que $(v_n)$ é convergente e não é monótona.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>90.1</b> $2+\dfrac5{2n+1}=\dfrac{4n+2+5}{2n+1}=\dfrac{4n+7}{2n+1}$.</p>
+<p><b>90.2</b> $\dfrac5{2n+1}$ decresce com $n$: $(u_n)$ é estritamente decrescente.</p>
+<p><b>90.3</b> $2&lt;u_n\le u_1=\dfrac{11}3$. Majorante: $\dfrac{11}3$ (ou $4$); minorante: $2$.</p>
+<p><b>90.4</b> $|u_n-2|=\dfrac5{2n+1}&lt;\delta\iff n&gt;\dfrac12\left(\dfrac5\delta-1\right)$. Logo $u_n\to2$.</p>
+<p><b>91.</b> Exemplos: <b>91.1</b> $v_n=n$. <b>91.2</b> $v_n=\dfrac1n$. <b>91.3</b> $v_n=(-1)^n$. <b>91.4</b> $v_n=4-\dfrac1n$. <b>91.5</b> $v_n=1+\dfrac1n$. <b>91.6</b> $v_n=3+\dfrac{(-1)^n}n$.</p>
+<p><b>92.1</b> $u_n=3-\dfrac7{n+2}$ e $u_{n+1}-u_n=\dfrac7{n+2}-\dfrac7{n+3}&gt;0$: crescente.</p>
+<p><b>92.2</b> $u_1=\dfrac23\le u_n&lt;3$: limitada.</p>
+<p><b>92.3</b> $|u_n-3|=\dfrac7{n+2}&lt;\delta\iff n&gt;\dfrac7\delta-2$. Logo $u_n\to3$.</p>
+<p><b>93.1</b> $v_n=7-\dfrac{28}{n+4}$: crescente. <b>93.2</b> $\dfrac75\le v_n&lt;7$: limitada. <b>93.3</b> $|v_n-7|=\dfrac{28}{n+4}&lt;\delta\iff n&gt;\dfrac{28}\delta-4$. Logo $v_n\to7$.</p>
+<p><b>94.1</b> $u_n=-\dfrac1n$. <b>94.2</b> $u_n=\begin{cases}n&amp;\text{se }n\text{ par}\\0&amp;\text{se }n\text{ ímpar}\end{cases}$ (não é majorada mas tem termos nulos arbitrariamente longe). <b>94.3</b> $u_n=-n+(-1)^n$: $u_1=-2$, $u_2=-1$, $u_3=-4$; $\to-\infty$ e não é decrescente.</p>
+<p><b>95.</b> $|v_n-1|=\dfrac1n\to0$, logo $v_n\to1$ (é convergente). Mas $v_1=2$, $v_2=\dfrac12$, $v_3=\dfrac43$: $v_1&gt;v_2&lt;v_3$, não é monótona.</p>
+</div>
+<h3 id="s3">Teorema das sucessões enquadradas</h3>
+<p>A propriedade que vamos estabelecer permitir-nos-á calcular limites de sucessões, por enquadramento.</p>
+<p>Seja a sucessão $(u_n)$ definida por $u_n=\left(\dfrac{2n+3}{3n}\right)^n=\left(\dfrac23+\dfrac1n\right)^n$. Determinemos o seu limite.</p>
+<p>Visto que $\dfrac{2n+3}{3n}=\dfrac23+\dfrac1n&gt;\dfrac23$ porque $\dfrac1n&gt;0$, $\forall n\in\mathbb N$, e para $n\ge4$, $\dfrac23+\dfrac1n\le\dfrac{11}{12}$, então, $\dfrac23&lt;\dfrac23+\dfrac1n\le\dfrac{11}{12}$, $\forall n\in\mathbb N\setminus\{1,2,3\}$.</p>
+<p>Como $\dfrac23&lt;1$, $\left(\dfrac23\right)^n\to0$ e como $\dfrac{11}{12}&lt;1$, $\left(\dfrac{11}{12}\right)^n\to0$.</p>
+<p>Observando o gráfico seguinte, constatamos que para $n\ge4$, os termos da sucessão $\left(\dfrac{2n+3}{3n}\right)^n$ estão compreendidos entre os termos das sucessões $\left(\dfrac23\right)^n$ e $\left(\dfrac{11}{12}\right)^n$ logo $\left(\dfrac{2n+3}{3n}\right)^n\to0$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:502px" src="../../img/11-suc/11-suc-f028.webp" alt="Termos das sucessões (2/3)^n, ((2n+3)/(3n))^n e (11/12)^n"></div><figcaption>Termos das sucessões (2/3)^n, ((2n+3)/(3n))^n e (11/12)^n</figcaption></figure>
+<p>O cálculo de limites efectuado deste modo é garantido pelo teorema seguinte.</p>
+<div class="box def"><b class="t">Teorema das sucessões enquadradas</b>
+<p>Se $(u_n)$ e $(v_n)$ são sucessões convergentes para o mesmo limite $a$ e se a partir de certa ordem $(w_n)$ é tal que $u_n\le w_n\le v_n$ então $\lim(w_n)=a$.</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>96.</b> Considera as sucessões $(u_n)$ e $(v_n)$ tais que: $u_n=2+\dfrac5n$ e $v_n=2+\dfrac4n$. Dê exemplo de uma sucessão $(w_n)$ que satisfaça a condição $v_n\le w_n\le u_n$ para todos os valores de $n$ a partir de uma certa ordem.</p>
+<p class="q"><b>97.</b> Recorrendo ao teorema das sucessões enquadradas, mostre que a sucessão de termo geral: $u_n=\dfrac n{n^2+1}$ é um infinitésimo.</p>
+<p class="q"><b>98.</b> Dada a sucessão de termo geral $u_n=\left(1+\dfrac1n\right)^n$, sabe-se que $2&lt;u_n&lt;3$, $\forall n&gt;1$. Mostre que $\lim\left(\dfrac{u_n}n\right)=0$.</p>
+<p class="q"><b>99.</b> Dada a sucessão te termo geral: $u_n=\dfrac n{4n+1}$</p>
+<p class="q"><b>99.1.</b> Prove que: $\dfrac15\le u_n&lt;\dfrac14$, $\forall n\in\mathbb N$.</p>
+<p class="q"><b>99.2.</b> Calcule $\lim u_n$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>96.</b> Por exemplo $w_n=2+\dfrac{4{,}5}n$: $\dfrac4n&lt;\dfrac{4{,}5}n&lt;\dfrac5n$ para todo o $n$.</p>
+<p><b>97.</b> $0&lt;\dfrac n{n^2+1}&lt;\dfrac n{n^2}=\dfrac1n$ e $\dfrac1n\to0$. Pelo teorema das sucessões enquadradas, $u_n\to0$: é um infinitésimo.</p>
+<p><b>98.</b> Como $2&lt;u_n&lt;3$, $\dfrac2n&lt;\dfrac{u_n}n&lt;\dfrac3n$ e $\dfrac2n\to0$, $\dfrac3n\to0$. Logo $\lim\dfrac{u_n}n=0$.</p>
+<p><b>99.1</b> $u_n&lt;\dfrac14\iff4n&lt;4n+1$, verdade. $u_n\ge\dfrac15\iff5n\ge4n+1\iff n\ge1$, verdade.</p>
+<p><b>99.2</b> $\dfrac14-u_n=\dfrac1{4(4n+1)}\to0$, logo $\lim u_n=\dfrac14$.</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="11-t3-18">Marcar como concluída</button></div></article><nav class="lnav"><a href="17.html">← Anterior · 17</a><a href="index.html">☰ Índice</a><a href="19.html">Seguinte · 19 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

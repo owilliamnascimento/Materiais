@@ -1,0 +1,82 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Combinações sem repetição · Tema 1 – Probabilidades</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">12.ª Classe</a> <span>›</span> <a href="index.html">Tema 1 – Probabilidades</a> <span>›</span> <b>Lição 12</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 1 – Probabilidades · lição 12 de 17</small><h1>Combinações sem repetição</h1><p>Análise combinatória</p></div><nav class="lnav"><a href="11.html">← Anterior · 11</a><a href="index.html">☰ Índice</a><a href="13.html">Seguinte · 13 →</a></nav><article class="lesson"><p>Há problemas de contagem que envolvem a escolha de grupos onde interessam os elementos que constituem o grupo, independentemente da sua ordem.</p>
+<div class="box exemplo"><b class="t">Exemplo 4</b>
+<p>Numa turma de 20 alunos são escolhidos três para representar a turma numa reunião com a Direcção.</p>
+<p><b>4.1.</b> Quantos grupos diferentes podem ser formados?</p>
+<p><b>4.2.</b> Quantos grupos diferentes podem ser formados sabendo que o delegado de turma terá que fazer parte do grupo?</p>
+<p><b>Resolução. 4.1.</b> Na resolução deste problema a ordem não interessa. O grupo ser formado, por exemplo, pelo o António, pela a Eunice e pelo Emanuel corresponde à mesma situação que ter o grupo constituído pela Eunice, pelo Emanuel e pelo António. Assim o número de grupos que é possível formar corresponde ao número de subconjuntos de 3 elementos que é possível definir num conjunto de 20 elementos.</p>
+<p>Número de subconjuntos: $\dfrac{{}^{20}A_3}{3!}=\dfrac{20\times19\times18}{3\times2\times1}=1140$. A este número chama-se combinações sem repetição de 20, 3 a 3 e representa-se por: ${}^{20}C_3$</p>
+<p><b>4.2.</b> Uma vez que já sabemos que o delegado terá que fazer parte do grupo, trata-se de escolher dois alunos entre os restantes 19, não interessando novamente a ordem. Temos então: ${}^{19}C_2=\dfrac{{}^{19}A_2}{2!}=\dfrac{19\times18}2=171$</p>
+</div>
+<div class="box def"><b class="t">Combinações sem repetição</b>
+<p>**Combinações sem repetição de $n$ elementos tomados $p$ a $p$** ($p\le n$) representa-se por ${}^nC_p$ e é o número de subconjuntos com $p$ elementos que se podem obter a partir de um conjunto de $n$ elementos, tais que: em cada subconjunto tem $p$ elementos; dois grupos são diferentes se diferem em algum elemento não interessando a ordem da sua distribuição. $${}^nC_p=\frac{{}^nA_p}{p!}\quad\text{ou}\quad{}^nC_p=\frac{n!}{p!(n-p)!}$$</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>65.</b> Considere um baralho de 40 cartas, 10 de cada naipe. De quantas maneiras se pode formar um grupo de seis cartas, sendo duas e só duas de copas?</p>
+<p class="q"><b>66.</b> A Marta foi à Feira do Livro e verificou que as suas economias só lhe permitem comprar cinco dos sete livros que lhe interessam. De quantas maneiras pode escolher os cinco livros?</p>
+<p class="q"><b>67.</b> Com os vértices de um octógono regular, quantos triângulos se podem definir?</p>
+<p class="q"><b>68.</b> Uma empresa vai admitir 6 pessoas. Apresentaram-se 45 candidatos: 20 homens e 25 mulheres. De quantas maneiras podem ser preenchidas as vagas se forem escolhidos:</p>
+<p class="q"><b>68.1.</b> candidatos do mesmo sexo? 68.2. dois homens e quatro mulheres? 68.3. no máximo dois homens? 68.4. pelo menos uma mulher?</p>
+<p class="q"><b>69.</b> Sem recorrer à calculadora, calcule: a) ${}^5C_2$ b) ${}^8C_3$ c) ${}^{10}C_9$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>65.</b> $\binom{10}2\times\binom{30}4=45\times27\,405=1\,233\,225$.</p>
+<p><b>66.</b> $\binom75=21$.</p>
+<p><b>67.</b> $\binom83=56$.</p>
+<p><b>68.</b> Há $20$ homens e $25$ mulheres.</p>
+<ul><li><b>68.1</b> $\binom{20}6+\binom{25}6=38\,760+177\,100=215\,860$.</li><li><b>68.2</b> $\binom{20}2\times\binom{25}4=190\times12\,650=2\,403\,500$.</li><li><b>68.3</b> $\binom{25}6+20\times\binom{25}5+\binom{20}2\binom{25}4=177\,100+1\,062\,600+2\,403\,500=3\,643\,200$.</li><li><b>68.4</b> $\binom{45}6-\binom{20}6=8\,145\,060-38\,760=8\,106\,300$.</li></ul>
+<p><b>69.</b> a) $\dfrac{5\times4}2=10$. b) $\dfrac{8\times7\times6}6=56$. c) ${}^{10}C_9={}^{10}C_1=10$.</p>
+</div>
+<h3 id="s1">Quadro resumo</h3>
+<div class="tw"><table><tr><th></th><th>Arranjos completos</th><th>Arranjos simples</th><th>Permutações</th><th>Combinações</th></tr><tr><td>A ordem influencia?</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Não</td></tr><tr><td>Pode haver repetição de elementos?</td><td>Sim</td><td>Não</td><td>Não</td><td>Não</td></tr><tr><td>Cálculo</td><td>${}^nA'_p=n^p$</td><td>${}^nA_p=n\times(n-1)\times\dots\times(n-p+1)=\dfrac{n!}{(n-p)!}$</td><td>$P_n=n!$</td><td>${}^nC_p=\dfrac{{}^nA_p}{p!}=\dfrac{n!}{p!(n-p)!}$</td></tr></table></div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>70.</b> Oito jovens vão dar um passeio em dois automóveis de cinco lugares cada um. Qualquer um dos jovens pode conduzir. De quantas maneiras os oito jovens se podem repartir pelos dois automóveis?</p>
+<p class="q"><b>71.</b> O Olívio comprou um telemóvel e vai introduzir um PIN constituído por uma sequência de quatro dígitos.</p>
+<p class="q"><b>71.1.</b> Qual é o número total de possibilidades distintas que o Olívio dispõe para a escolha do PIN?</p>
+<p class="q"><b>71.2.</b> O Olívio não gosta do 0 nem do 9. Quantas são as possibilidades, rejeitando estes dois algarismos?</p>
+<p class="q"><b>71.3.</b> Admita que o Olívio quer escolher um PIN envolvendo apenas dígitos que representam números primos. Quantas são as possibilidades?</p>
+<p class="q"><b>72.</b> De um saco com seis fichas com os números de 1 a 6, extraem-se sucessivamente e sem reposição três fichas, anotando-se o número da ficha em cada extracção.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:248px" src="../../img/12-prob/12-prob-f037.webp" alt="Saco com seis fichas numeradas"></div><figcaption>Saco com seis fichas numeradas</figcaption></figure>
+<p>Quantos números diferentes é possível obter?</p>
+<p class="q"><b>73.</b> De quantas formas diferentes é possível colocar sete bolas todas diferentes em, duas caixas também diferentes se, em cada caixa, tiver que ficar pelo menos uma bola?</p>
+<p class="q"><b>74.</b> O Marco está de férias na sua terra natal e tenciona visitar 6 amigos de infância. De quantas maneiras pode organizar as visitas?</p>
+<p class="q"><b>75.</b> Os primeiros-ministros de 7 países, incluindo, São Tomé e Príncipe, Portugal, Angola e Moçambique, encontraram-se para uma reunião.</p>
+<p class="q"><b>75.1.</b> Todos se cumprimentaram entre si no início da reunião. Quantos cumprimentos foram trocados?</p>
+<p class="q"><b>75.2.</b> Sabendo que se sentaram numa mesa em fila: a) de quantas formas se podem sentar? b) de quantas formas diferentes se podem sentar se o português e o moçambicano querem ficar juntos e o santomense e o angolano querem ficar nos extremos?</p>
+<p class="q"><b>75.3.</b> De quantas formas diferentes se podem sentar os sete à volta de uma mesa redonda?</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:186px" src="../../img/12-prob/12-prob-f038.webp" alt="Mesa redonda com sete lugares"></div><figcaption>Mesa redonda com sete lugares</figcaption></figure>
+<p class="q"><b>76.</b> Numa caixa há oito bolas numeradas de 1 a 8. Retiramos uma bola da caixa, registamos o número e colocamos de novo a bola na caixa. Repetimos o procedimento quatro vezes. Quantos resultados diferentes é possível obter?</p>
+<p class="q"><b>77.</b> Numa sala há um sofá e cinco almofadas de cores diferentes, sendo uma delas vermelha.</p>
+<p class="q"><b>77.1.</b> De quantas formas diferentes, tendo em atenção a cor, as almofadas podem ser colocadas no sofá, lado a lado?</p>
+<p class="q"><b>77.2.</b> Admita que as almofadas foram colocadas ao acaso. Determine a probabilidade de a almofada vermelha ficar no meio. Apresente o resultado na forma de fracção irredutível.</p>
+<p class="q"><b>78.</b> Numa prateleira estão oito livros distintos, lado a lado, sendo três de Matemática, dois de Física e três de Biologia. Determine quantas formas diferentes é possível colocar os oito livros na prateleira lado a lado, de modo que:</p>
+<p class="q"><b>78.1.</b> os livros de Física fiquem em um dos extremo; 78.2. os livros de Matemática fiquem juntos; 78.3. os livros de Biologia fiquem juntos num dos extremos; 78.4. os livros fiquem agrupados por disciplina.</p>
+<p class="q"><b>79.</b> Numa caixa há dez calculadoras, das quais quatro não têm pilhas. Considere a experiência que consiste em retirar aleatoriamente três máquinas da caixa e verificar se têm pilhas ou não.</p>
+<p class="q"><b>79.1.</b> Determine a probabilidade de: a) nenhuma ter pilhas. b) apenas uma não ter pilhas.</p>
+<p class="q"><b>79.2.</b> Retiram-se da caixa três máquinas, uma a uma. Sabendo que as duas primeiras têm pilhas, qual a probabilidade de a terceira: a) não ter pilhas b) ter pilhas.</p>
+<p class="q"><b>80.</b> Um grupo de 10 amigos, sete rapazes e três raparigas, decidem ir ao cinema, ocupando uma fila de dez lugares. Admitindo que todos os elementos do grupo se sentam de forma aleatória, calcula a probabilidade de:</p>
+<p class="q"><b>80.1.</b> as raparigas ficarem juntas; 80.2. as raparigas ficarem juntas e os rapazes também; 80.3. pelo menos um dos extremos ser ocupado por uma rapariga.</p>
+<p class="q"><b>81.</b> Numa empresa são atribuídos códigos de acesso a determinadas áreas mais restritas. Sabe-se que os códigos são construídos por uma sequência de quatro algarismos, seguidos de duas letras das 26 do alfabeto. A sequência 0016-NN é exemplo de desses códigos.</p>
+<p class="q"><b>81.1.</b> Quantos códigos é possível formar com este sistema?</p>
+<p class="q"><b>81.2.</b> Escolhido um código ao acaso, determine a probabilidade de: a) ter os algarismos diferentes e as letras iguais; b) ter exactamente dois algarismos iguais a 5 e as letras diferentes; c) ter, pelo menos, dois algarismos iguais a 8; d) as letras não serem ambas vogais.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>70.</b> Se um carro leva $k$ jovens, o outro leva $8-k$, com $k\le5$ e $8-k\le5$, ou seja, $k\in\{3,4,5\}$: $\binom83+\binom84+\binom85=56+70+56=182$.</p>
+<p><b>71.</b> 71.1 $10^4=10\,000$. 71.2 $8^4=4096$. 71.3 Dígitos primos: $2,3,5,7$: $4^4=256$.</p>
+<p><b>72.</b> ${}^6A_3=6\times5\times4=120$.</p>
+<p><b>73.</b> Cada bola tem $2$ caixas possíveis: $2^7=128$; retiram-se os $2$ casos em que todas ficam na mesma caixa: $128-2=126$.</p>
+<p><b>74.</b> $6!=720$.</p>
+<p><b>75.</b> 75.1 $\binom72=21$ cumprimentos.</p>
+<p>75.2 a) $7!=5040$. b) O santomense e o angolano nos extremos: $2$ maneiras. O português e o moçambicano juntos, nas $5$ posições do meio, com os outros $3$: $4!\times2=48$. Total: $2\times48=96$.</p>
+<p>75.3 $(7-1)!=720$.</p>
+<p><b>76.</b> $8^4=4096$.</p>
+<p><b>77.</b> 77.1 $5!=120$. 77.2 A vermelha no meio: $4!=24$ casos favoráveis em $120$: $P=\dfrac{24}{120}=\dfrac15$.</p>
+<p><b>78.</b></p>
+<ul><li><b>78.1</b> Os dois de Física juntos num extremo: $2$ (extremo) $\times\,2!\times6!=2880$. (Se «num dos extremos» significar um em cada extremo: $2!\times6!=1440$.)</li><li><b>78.2</b> $6!\times3!=4320$.</li><li><b>78.3</b> Os de Biologia juntos num extremo: $2\times3!\times5!=1440$.</li><li><b>78.4</b> Agrupados por disciplina: $3!\times(3!\times2!\times3!)=6\times72=432$.</li></ul>
+<p><b>79.</b> Há $6$ com pilhas e $4$ sem pilhas; $\binom{10}3=120$ casos.</p>
+<ul><li><b>79.1</b> a) Nenhuma ter pilhas: $\dfrac{\binom43}{120}=\dfrac1{30}$. b) Apenas uma não ter pilhas: $\dfrac{4\times\binom62}{120}=\dfrac{60}{120}=\dfrac12$.</li><li><b>79.2</b> Restam $8$ máquinas: $4$ com pilhas e $4$ sem. a) $\dfrac48=\dfrac12$. b) $\dfrac48=\dfrac12$.</li></ul>
+<p><b>80.</b> Casos possíveis: $10!$.</p>
+<ul><li><b>80.1</b> $\dfrac{8!\times3!}{10!}=\dfrac1{15}$.</li><li><b>80.2</b> $\dfrac{2!\times3!\times7!}{10!}=\dfrac1{60}$.</li><li><b>80.3</b> Complementar: nenhum extremo com rapariga: $\dfrac7{10}\times\dfrac69=\dfrac7{15}$. Logo $P=1-\dfrac7{15}=\dfrac8{15}$.</li></ul>
+<p><b>81.1</b> $10^4\times26^2=6\,760\,000$.</p>
+<p><b>81.2</b></p>
+<ul><li><b>a)</b> $\dfrac{{}^{10}A_4\times26}{10^4\times26^2}=\dfrac{5040}{10\,000\times26}=\dfrac{63}{3250}\approx0{,}0194$.</li><li><b>b)</b> $\dfrac{\binom42\times9^2\times26\times25}{10^4\times26^2}=\dfrac{243}{5200}\approx0{,}0467$.</li><li><b>c)</b> $1-\dfrac{9^4+4\times9^3}{10^4}=1-0{,}9477=0{,}0523$.</li><li><b>d)</b> Ambas vogais: $\dfrac{5^2}{26^2}$; logo $P=1-\dfrac{25}{676}=\dfrac{651}{676}$.</li></ul>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="12-t1-12">Marcar como concluída</button></div></article><nav class="lnav"><a href="11.html">← Anterior · 11</a><a href="index.html">☰ Índice</a><a href="13.html">Seguinte · 13 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

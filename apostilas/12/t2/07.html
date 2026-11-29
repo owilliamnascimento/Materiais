@@ -1,0 +1,141 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Logaritmos e função logarítmica (de base superior a 1) · Tema 2 – Funções</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">12.ª Classe</a> <span>›</span> <a href="index.html">Tema 2 – Funções</a> <span>›</span> <b>Lição 7</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 2 – Funções · lição 7 de 30</small><h1>Logaritmos e função logarítmica (de base superior a 1)</h1><p>Funções exponenciais e logarítmicas</p></div><nav class="lnav"><a href="06.html">← Anterior · 6</a><a href="index.html">☰ Índice</a><a href="08.html">Seguinte · 8 →</a></nav><article class="lesson"><h3 id="s1">Logaritmo de um número</h3>
+<p>Uma forma diferente de multiplicar! John Napier, matemático escocês, conseguiu no final do séc XVI, uma forma engenhosa de efectuar multiplicações utilizando a adição, a partir de potências com a mesma base.</p>
+<div class="box nota"><b class="t">Curiosidade</b>
+<p>O desenvolvimento da astronomia e da navegação, pela grandeza dos números que envolvem, trouxe a necessidade de simplificar a multiplicação de números. Devido à escassez de ferramentas de cálculo, muitos matemáticos dedicaram-se a escrever de forma exaustiva listagens com o cálculo de logaritmos nas diferentes bases (2, $e$, 10,…), as chamadas tábuas de logaritmos.</p>
+</div>
+<p>Vejamos um caso simples: 16 multiplicado por 32, são potências de base 2, $2^4$ e $2^5$, respectivamente, ou seja, adicionamos os expoentes ($4+5=9$) e o resultado da multiplicação é dado por $2^9=512$. Simbolicamente, vem: $16\times32=2^4\times2^5=2^{4+5}=2^9=512$</p>
+<p>Em que momento surgem os logaritmos? Quando os números que queremos multiplicar não são traduzíveis por potências de expoente inteiro. Nestes casos precisamos de descobrir o expoente da potência de um determinado número conhecido. Por exemplo: $250=10^k$, neste caso não existe um valor de $k$, inteiro, que verifique a igualdade, visto que, 250 não é uma potência de base 10. Então designamos $k$ por logaritmo de 250 na base 10 ($\log(250)$). Simbolicamente: $k=\log(250)$</p>
+<p>Voltando ao primeiro exemplo $\log_2(16)=4$ porque $2^4=16$ e $\log_2(32)=5$ porque $2^5=32$. Nota: $\log_3(27)$ lê-se: logaritmo de 27 na base 3.</p>
+<div class="box def"><b class="t">Logaritmo de um número positivo</b>
+<p>Da uma maneira geral, chama-se **logaritmo de um número positivo $x$ na base $a$**, com $a\in\mathbb R^+\setminus\{1\}$, ao número $y$, tal que $a^y=x$ e representa-se por $\log_ax$, ou seja, $$\log_ax=y\iff a^y=x$$</p>
+</div>
+<div class="box nota"><b class="t">Nota</b>
+<p>Como $a^1=a$ e $a^0=1$, temos: $\log_aa=1$; $\log_a1=0$; $\log_aa^x=x$</p>
+</div>
+<div class="box exemplo"><b class="t">Tarefa</b>
+<p>1. Calcula: 1.1. $\log_3(27)$; 1.2. $\log_{\frac12}(8)$; 1.3. $\log_2\left(\dfrac1{16}\right)$.</p>
+<p><b>Resolução.</b> <b>1.1.</b> $\log_3(27)=y\iff3^y=27\iff3^y=3^3\iff y=3$. Logo, $\log_3(27)=3$.</p>
+<p><b>1.2.</b> $\log_{\frac12}(8)=y\iff\left(\dfrac12\right)^y=2^3\iff\left(\dfrac12\right)^y=\left(\dfrac12\right)^{-3}\iff y=-3$. Logo, $\log_{\frac12}(8)=-3$.</p>
+<p><b>1.3.</b> $\log_2\left(\dfrac1{16}\right)=y\iff2^y=2^{-4}\iff y=-4$. Logo, $\log_2\left(\dfrac1{16}\right)=-4$</p>
+</div>
+<div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>11.</b> Calcule o valor de: 11.1 $\log_2(64)$ 11.2 $\log_5(5)$ 11.3 $\log_4(1)$ 11.4 $\log_2\left(\dfrac1{32}\right)+\log_{\frac1{32}}(2)$ 11.5 $\log_{\frac14}(2)$ 11.6 $\log_3\left(\dfrac18\right)$</p>
+<p class="q"><b>12.</b> Calcule o valor dos números reais: 12.1 $x=\log_327$ 12.2 $y=\log_5\dfrac1{125}$ 12.3 $z=\log_2\sqrt8$ 12.4 $t=\log_{\sqrt2}4$ 12.5 $u=\log_31$ 12.6 $v=\log_55$ 12.7 $w=\log_7(7^3)$ 12.8 $r=5^{\log_5125}$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>11.</b></p>
+<ul><li><b>11.1</b> $\log_264=6$.</li><li><b>11.2</b> $\log_55=1$.</li><li><b>11.3</b> $\log_41=0$.</li><li><b>11.4</b> $\log_2\dfrac1{32}=-5$ e $\log_{\frac1{32}}2=-\dfrac15$; soma: $-\dfrac{26}5$.</li><li><b>11.5</b> $\left(\dfrac14\right)^y=2\iff2^{-2y}=2\iff y=-\dfrac12$.</li><li><b>11.6</b> $\log_3\dfrac18=-\log_38=-3\log_32\approx-1{,}89$.</li></ul>
+<p><b>12.</b></p>
+<ul><li><b>12.1</b> $x=3$. <b>12.2</b> $y=-3$. <b>12.3</b> $z=\log_22^{\frac32}=\dfrac32$. <b>12.4</b> $t=4$ (pois $(\sqrt2)^4=4$).</li><li><b>12.5</b> $u=0$. <b>12.6</b> $v=1$. <b>12.7</b> $w=3$. <b>12.8</b> $r=125$.</li></ul>
+</div>
+<h3 id="s2">Logaritmos de base natural e base decimal</h3>
+<p>O símbolo <b>log</b> (sem referência a base) designa logaritmos de base 10, diz-se <b>logaritmo decimal</b>. Assim, em vez de $\log_{10}x$ pode-se escrever $\log x$. O <b>logaritmo neperiano ou logaritmo natural</b>, é o logaritmo de base $e$, e em vez de $\log_ex$ pode-se escrever $\ln x$.</p>
+<p>$$\log x=\log_{10}x\qquad\ln x=\log_ex$$</p>
+<p>Na calculadora existem as teclas <b>log</b> e <b>ln</b>. A tecla log permite calcular logaritmos de base 10 e a tecla ln permite calcular logaritmos de base $e$.</p>
+<p><b>Exemplo:</b> $\log1000=3$; $\log26\approx1{,}415$; $\ln e=0{,}5$ (na calculadora, $\ln\sqrt{e^1}=0{,}5$); $\ln26\approx3{,}258$</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:640px" src="../../img/12-fun/12-fun-f012.webp" alt="Exemplos na calculadora: log 1000, log 26, ln e e ln 26"></div><figcaption>Exemplos na calculadora: log 1000, log 26, ln e e ln 26</figcaption></figure>
+<div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>13.</b> Calcule o valor de:</p>
+<p>13.1 $\log(10000)$ 13.2 $\ln\left(e^5\right)$ 13.3 $\log(0{,}001)+\ln\left(\sqrt[3]{e^2}\right)$ 13.4 $\ln\left(e^{-7}\right)$ 13.5 $\ln\left(e^{-1}\right)-\ln\left(e^{\frac13}\right)+\log\left(\sqrt{10}\right)$ 13.6 $\ln e+\ln e^2+\ln e^3$ 13.7 $\ln e-\ln\left(\dfrac1e\right)$ 13.8 $\ln\left(e\sqrt2\right)$ 13.9 $\ln e^2-2\ln e$ 13.10 $\ln3+\ln(27e)-\ln\left(9e^3\right)$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<ul><li><b>13.1</b> $\log10^4=4$.</li><li><b>13.2</b> $5$.</li><li><b>13.3</b> $-3+\dfrac23=-\dfrac73$.</li><li><b>13.4</b> $-7$.</li><li><b>13.5</b> $-1-\dfrac13+\dfrac12=-\dfrac56$.</li><li><b>13.6</b> $1+2+3=6$.</li><li><b>13.7</b> $1-(-1)=2$.</li><li><b>13.8</b> $\ln e+\ln\sqrt2=1+\dfrac12\ln2$.</li><li><b>13.9</b> $2-2=0$.</li><li><b>13.10</b> $\ln3+\ln27+1-\ln9-3=(1+3-2)\ln3-2=2\ln3-2$.</li></ul>
+</div>
+<h3 id="s3">Função logarítmica</h3>
+<p>A função exponencial de base superior a 1 é injectiva e todas as funções injectivas têm inversa. Em particular, a função inversa da exponencial será uma função que nos permite responder a uma questão do género: "Qual o expoente da potência de base dois, cujo resultado é …?", ou simbolicamente: "Qual o valor de A tal que $2^A=\dots$?" Quais serão as propriedades dessa função inversa? Como é que o crescimento exponencial se traduzirá na função inversa?</p>
+<div class="box ex"><b class="t">Tarefa</b>
+<p class="q"><b>1.</b> Represente na forma tabular as funções de expressão: $f(x)=2^x$ e $g(x)=\log_2x$.</p>
+<div class="tw"><table><tr><th>$x$</th><th></th><th></th><th></th><th></th><th></th></tr><tr><td>$f(x)$</td><td></td><td></td><td></td><td></td><td></td></tr></table></div>
+<div class="tw"><table><tr><th>$x$</th><th></th><th></th><th></th><th></th><th></th></tr><tr><td>$g(x)$</td><td></td><td></td><td></td><td></td><td></td></tr></table></div>
+<p class="q"><b>1.1.</b> Compara os valores das tabelas.</p>
+<p class="q"><b>2.</b> Represente graficamente as duas funções graficamente:</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:640px" src="../../img/12-fun/12-fun-f013.webp" alt="Dois referenciais quadriculados para as funções f e g"></div><figcaption>Dois referenciais quadriculados para as funções f e g</figcaption></figure>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>1.</b></p>
+<div class="tw"><table><tr><th>$x$</th><th>$-2$</th><th>$-1$</th><th>$0$</th><th>$1$</th><th>$2$</th></tr><tr><td>$f(x)=2^x$</td><td>$\frac14$</td><td>$\frac12$</td><td>1</td><td>2</td><td>4</td></tr></table></div>
+<div class="tw"><table><tr><th>$x$</th><th>$\frac14$</th><th>$\frac12$</th><th>1</th><th>2</th><th>4</th></tr><tr><td>$g(x)=\log_2x$</td><td>$-2$</td><td>$-1$</td><td>0</td><td>1</td><td>2</td></tr></table></div>
+<p><b>1.1</b> Os pares $(x,y)$ de $f$ e de $g$ estão trocados: se $(a,b)$ pertence a $f$, então $(b,a)$ pertence a $g$. As funções são inversas uma da outra.</p>
+<p><b>2.</b> Os gráficos são simétricos em relação à recta $y=x$: $f$ passa em $(0,1)$ e tem o eixo $Ox$ como assímptota; $g$ passa em $(1,0)$ e tem o eixo $Oy$ como assímptota.</p>
+</div>
+<p>3. Por observação gráfica complete os quadros seguintes:</p>
+<div class="tw"><table><tr><th>Função exponencial de base $a&gt;1$</th><th>Função logarítmica de base $a&gt;1$</th></tr><tr><td>Domínio:</td><td>Domínio:</td></tr><tr><td>Contradomínio:</td><td>Contradomínio:</td></tr><tr><td>Monotonia:</td><td>Monotonia:</td></tr><tr><td>Assímptotas ao gráfico da função:</td><td>Assímptotas ao gráfico da função:</td></tr><tr><td>Intersecção com os eixos coordenados:</td><td>Intersecção com os eixos coordenados:</td></tr><tr><td>Injectividade:</td><td>Injectividade:</td></tr><tr><td>$\lim_{x\to-\infty}f(x)=$</td><td>$\lim_{x\to0^+}g(x)=$</td></tr><tr><td>$\lim_{x\to+\infty}f(x)=$</td><td>$\lim_{x\to+\infty}g(x)=$</td></tr></table></div>
+<p>4. Assinale as diferenças e semelhanças das funções estudadas.</p>
+<div class="box def"><b class="t">Função logarítmica de base a &gt; 1</b>
+<p>Chama-se <b>função logarítmica</b> de base $a&gt;1$ à função: $f:\mathbb R^+\to\mathbb R$, $y=\log_ax$</p>
+</div>
+<p>As funções exponencial ($y=a^x$) e logarítmica ($y=\log_ax$) são funções inversas. Os seus gráficos são simétricos relativamente à recta de equação $y=x$. Para $a&gt;1$ as suas representações gráficas estão na figura ao lado.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:465px" src="../../img/12-fun/12-fun-f014.webp" alt="Gráficos de y = a^x e y = log_a(x), simétricos em relação à recta y = x"></div><figcaption>Gráficos de y = a^x e y = log_a(x), simétricos em relação à recta y = x</figcaption></figure>
+<h3 id="s4">Propriedades da função logarítmica</h3>
+<div class="box ex"><b class="t">Tarefa</b>
+<p class="q"><b>1.</b> Na figura abaixo estão representadas as funções definidas pelas expressões: $f(x)=\log(x)$; $g(x)=\ln(x)$. Compare o valor das bases dos logaritmos das funções representadas.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:488px" src="../../img/12-fun/12-fun-f015.webp" alt="Gráficos de f(x) = log(x) e g(x) = ln(x)"></div><figcaption>Gráficos de f(x) = log(x) e g(x) = ln(x)</figcaption></figure>
+<p class="q"><b>2.</b> Aplicando a mesma lógica da alínea anterior, ordene os valores de $a$, $b$ e $c$ por ordem crescente.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:341px" src="../../img/12-fun/12-fun-f016.webp" alt="Gráficos de y = log_a x, y = log_b x e y = log_c x"></div><figcaption>Gráficos de y = log_a x, y = log_b x e y = log_c x</figcaption></figure>
+<p class="q"><b>3.</b> Qual a influência do valor da base do logaritmo no crescimento da função?</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>1.</b> Para $x&gt;1$, o gráfico de $g(x)=\ln x$ está acima do de $f(x)=\log x$, e quanto maior é a base, mais lento é o crescimento. Logo a base de $\ln$ ($e\approx2{,}718$) é menor do que a de $\log$ ($10$).</p>
+<p><b>2.</b> Para $x&gt;1$, a curva de $\log_bx$ está acima da de $\log_ax$, que está acima da de $\log_cx$; como uma base menor dá valores maiores, $b&lt;a&lt;c$.</p>
+<p><b>3.</b> Para bases maiores do que $1$, quanto maior é a base, mais lento é o crescimento da função logarítmica.</p>
+</div>
+<p>A <b>função logarítmica</b> $f(x)=\log(x)$, $a&gt;1$, tem as seguintes propriedades:</p>
+<ul><li>O domínio de $f$ é $\mathbb R^+$ e o contradomínio é $\mathbb R$.</li><li>A função $f$ é estritamente crescente.</li><li>O gráfico da função não intersecta o eixo $0y$ (eixo dos $yy$).</li><li>A função $f$ não 1 zero no ponto de coordenadas $(1,0)$, ou seja, $\log(1)=0$.</li><li>A função $f$ é injectiva.</li><li>Assímptotas: tem uma vertical $x=0$.</li><li>Comportamento: $\lim_{x\to0^+}f(x)=-\infty$ e $\lim_{x\to+\infty}f(x)=+\infty$</li></ul>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:488px" src="../../img/12-fun/12-fun-f017.webp" alt="Representação gráfica de f(x) = log(x)"></div><figcaption>Representação gráfica de f(x) = log(x)</figcaption></figure>
+<p>Representação gráfica de $f(x)=\log(x)$. No no 4.º Q, a função descreve uma curva próxima ao eixo dos $yy$, contudo nunca o intersecta.</p>
+<p>Apesar de não ser alvo de análise exaustiva, repare-se que se $0&lt;a&lt;1$ nem todas estas propriedades se verificam. Por exemplo, $y=\log_{\frac12}(x)$. Graficamente, vem:</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:271px" src="../../img/12-fun/12-fun-f018.webp" alt="Gráfico de y = log_{1/2}(x)"></div><figcaption>Gráfico de y = log_{1/2}(x)</figcaption></figure>
+<p>Veja-se que: a função é estritamente decrescente; $\lim_{x\to0^+}=+\infty$; $\lim_{x\to+\infty}=-\infty$</p>
+<div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>14.</b> \*Na figura encontra-se representada graficamente uma função $j$ tal que $j(x)=3^x$ e a sua função inversa, $j^{-1}$. Os pontos $A$ e $B$ pertencem ao gráfico de $j$ e os pontos $D$ e $C$ são as imagens de $A$ e de $B$, respectivamente, pela reflexão do eixo $y=x$. Determine as coordenadas dos pontos $A$, $B$, $C$ e $D$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:388px" src="../../img/12-fun/12-fun-f019.webp" alt="Funções j e j⁻¹ e a recta y = x"></div><figcaption>Funções j e j⁻¹ e a recta y = x</figcaption></figure>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p>$A$ está no eixo $Oy$: $j(0)=3^0=1$, logo $A(0,1)$. $B$ tem ordenada $5$: $3^x=5\iff x=\log_35$, logo $B(\log_35,\,5)$. $D$ e $C$ são as reflexões de $A$ e $B$ na recta $y=x$ (trocam-se as coordenadas): $D(1,0)$ e $C(5,\,\log_35)$.</p>
+</div>
+<h3 id="s5">Determinação de domínio da função logarítmica</h3>
+<p>Como os logaritmos estão definidos apenas para quantidades positivas, nunca nos podemos esquecer das restrições das propriedades da função logarítmica, ou seja, **o argumento do logaritmo tem de ser positivo ($&gt;0$)**.</p>
+<div class="box exemplo"><b class="t">Tarefa</b>
+<p>Determina o domínio de cada uma das seguintes funções:</p>
+<p>1. $y=\left(\dfrac12\right)^x$ 2. $y=\log\left(2-x^2\right)$ 3. $y=\dfrac1{\ln(x^2-4)}$ 4. $y=\log_3\left(\sqrt{2-x}\right)$</p>
+<p><b>Resolução.</b> Na resolução deste tipo de exercícios temos de estar atentos que para as funções estarem bem definidas: o denominador não pode ser nulo, o radicando não pode ser negativo e o logaritmo tem de ser positivo. Por vezes isso leva-nos à conjugação de várias condições.</p>
+<p><b>1.</b> $y=\left(\dfrac12\right)^x$ é uma função exponencial e o seu domínio é $\mathbb R$.</p>
+<p><b>2.</b> $D=\{x\in\mathbb R:2-x^2&gt;0\}$; $2-x^2&gt;0\iff]-\sqrt2,\sqrt2[$. Logo, $D=]-\sqrt2,\sqrt2[$. ($2-x^2=0\iff x^2=2\iff x=-\sqrt2\vee x=\sqrt2$; a parábola tem sinal $-$, $+$, $-$.)</p>
+<p><b>3.</b> $D=\{x\in\mathbb R:x^2-4&gt;0\wedge\ln(x^2-4)\ne0\}$; $x^2-4&gt;0\iff]-\infty,-2[\cup]2,+\infty[\wedge\ln(x^2-4)\ne\ln1\iff x^2-4\ne1\iff x^2\ne5\iff x\ne-\sqrt5\wedge x\ne\sqrt5$. Logo, $D=]-\infty,-\sqrt5[\cup]-\sqrt5;-2[\cup]2;\sqrt5[\cup]\sqrt5,+\infty[$</p>
+<p><b>4.</b> $D=\{x\in\mathbb R:\sqrt{2-x}&gt;0\wedge2-x&gt;0\}$; $\sqrt{2-x}&gt;0\iff2-x&gt;0\iff x&lt;2$. Logo, $D=]-\infty;2[$</p>
+</div>
+<div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>15.</b> Determina domínio das seguintes funções definidas pelas seguintes expressões.</p>
+<p>15.1 $f(x)=\left(\dfrac12\right)^x$ 15.2 $g(x)=\ln(x+3)$ 15.3 $h(x)=\log\left(x^2-4\right)$ 15.4 $i(x)=\log_3\left(9-x^2\right)$ 15.5 $j(x)=\ln\left(x^2+x-6\right)$ 15.6 $l(x)=\log_2\left(\dfrac{x-3}x\right)$ 15.7 $m(x)=\sqrt{\ln(x-1)}$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<ul><li><b>15.1</b> $D=\mathbb R$.</li><li><b>15.2</b> $x+3&gt;0\iff x&gt;-3$: $D=]-3,+\infty[$.</li><li><b>15.3</b> $x^2-4&gt;0$: $D=]-\infty,-2[\,\cup\,]2,+\infty[$.</li><li><b>15.4</b> $9-x^2&gt;0$: $D=]-3,3[$.</li><li><b>15.5</b> $x^2+x-6=(x+3)(x-2)&gt;0$: $D=]-\infty,-3[\,\cup\,]2,+\infty[$.</li><li><b>15.6</b> $\dfrac{x-3}x&gt;0$: $D=]-\infty,0[\,\cup\,]3,+\infty[$.</li><li><b>15.7</b> $x-1&gt;0$ e $\ln(x-1)\ge0\iff x-1\ge1$: $D=[2,+\infty[$.</li></ul>
+</div>
+<div class="box exemplo"><b class="t">Tarefa</b>
+<p>Seja $f$ uma função injectiva definida ela expressão $f(x)=2\times3^{x-2}-1$.</p>
+<p>1. Determine, sem recorrer à função inversa, $f^{-1}(5)$.</p>
+<p>2. Caracterize a função inversa de $f$.</p>
+<p><b>Resolução.</b> <b>1.</b> $f^{-1}(5)$ representa um elemento do domínio de $f$, cuja imagem por $f$ é 5. Queremos determinar $x$, tal que $f(x)=5$. Assim $2\times3^{x-2}-1=5\iff3^{x-2}=3\iff x-2=1\iff x=3$. $f(3)=5$, então $f^{-1}(5)=3$. (Verifica-se que $f(5)=3$, então $f^{-1}(3)=5$ — conforme o original.)</p>
+<p><b>2.</b> $D_{f^{-1}}=\mathbb R$. $f(x)=y\iff2\times3^{x-2}-1=y\iff3^{x-2}=\dfrac{y+1}2\iff x-2=\log_3\left(\dfrac{y+1}2\right)\iff x=\log_3\left(\dfrac{y+1}2\right)+2$.</p>
+<p>$D_{f^{-1}}=\left\{y\in\mathbb R:\dfrac{y+1}2&gt;0\right\}=]-1;+\infty[$. $\dfrac{y+1}2&gt;0\iff y+1&gt;0\iff y&gt;-1$.</p>
+<p>A caracterização da função inversa é: $f^{-1}:]-1;+\infty[\to\mathbb R$, $x=\log_3\left(\dfrac{x+1}2\right)+2$</p>
+</div>
+<div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>16.</b> Considere a função $f$ definida por: $f(x)=\log_4(x)$. Sabendo que $4^a=256$, determine o valor de $f(a)$.</p>
+<p>16.1 Calcule o valor exacto de: a) $f(16)$ b) $f(2)$ c) $f\left(\dfrac12\right)$</p>
+<p>16.2 Determine as coordenadas do ponto de intersecção do gráfico da função $f$ com a recta de equação $y=2$.</p>
+<p class="q"><b>17.</b> Na figura está parte da representação gráfica da função $g$, de domínio $\mathbb R^+$, definida por $g(x)=\log_8(x)$. $P$ é um ponto do gráfico de $g$ que tem ordenada $\dfrac13$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:364px" src="../../img/12-fun/12-fun-f020.webp" alt="Gráfico de g(x) = log_8(x) com o ponto P"></div><figcaption>Gráfico de g(x) = log_8(x) com o ponto P</figcaption></figure>
+<p>17.1 Determine a abcissa do ponto $P$.</p>
+<p>17.2 Caracterize a função inversa de cada uma das funções injectivas, definidas por: a) $f(x)=2-e^{x-5}$ b) $g(x)=\dfrac{1-\log_3(1+2x)}4$ c) $h(x)=\dfrac53-\ln(2-3x)$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>16.</b> $4^a=256\iff a=4$, logo $f(a)=\log_44=1$.</p>
+<ul><li><b>16.1</b> a) $f(16)=\log_416=2$. b) $f(2)=\log_42=\dfrac12$. c) $f\left(\dfrac12\right)=-\dfrac12$.</li><li><b>16.2</b> $f(x)=2\iff x=4^2=16$. O ponto é $(16,\,2)$.</li></ul>
+<p><b>17.1</b> $\log_8x=\dfrac13\iff x=8^{\frac13}=2$. A abcissa de $P$ é $2$.</p>
+<p><b>17.2</b></p>
+<ul><li><b>a)</b> $y=2-e^{x-5}\iff e^{x-5}=2-y\iff x=5+\ln(2-y)$. $f^{-1}(x)=5+\ln(2-x)$, com $D_{f^{-1}}=]-\infty,2[$.</li><li><b>b)</b> $4y=1-\log_3(1+2x)\iff1+2x=3^{1-4y}$. $g^{-1}(x)=\dfrac{3^{1-4x}-1}2$, com $D_{g^{-1}}=\mathbb R$.</li><li><b>c)</b> $\ln(2-3x)=\dfrac53-y\iff x=\dfrac{2-e^{\frac53-y}}3$. $h^{-1}(x)=\dfrac{2-e^{\frac53-x}}3$, com $D_{h^{-1}}=\mathbb R$.</li></ul>
+</div>
+<div class="box nota"><b class="t">Notas</b>
+<ul><li>Todas as funções logarítmicas de base maior que 1 e domínio $\mathbb R^+$, crescem para $+\infty$, no entanto, o seu crescimento é tão lento, quanto o da função exponencial correspondente é vertiginoso.</li><li>As bases mais utilizadas em cálculo de logaritmos são base 2, 10 e $e$.</li><li>Os logaritmos de base 10 chamam-se decimais e designam-se por $\log(x)$, omitindo-se a base.</li><li>Os logaritmos de base $e$ chamam-se Naturais, Neper ou Napier e designam-se por $\ln(x)$.</li></ul>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="12-t2-07">Marcar como concluída</button></div></article><nav class="lnav"><a href="06.html">← Anterior · 6</a><a href="index.html">☰ Índice</a><a href="08.html">Seguinte · 8 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

@@ -1,0 +1,38 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Equação de um plano · Tema 1 – Geometria</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">11.ª Classe</a> <span>›</span> <a href="index.html">Tema 1 – Geometria</a> <span>›</span> <b>Lição 21</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 1 – Geometria · lição 21 de 25</small><h1>Equação de um plano</h1><p>Complementos de geometria analítica no plano e no espaço</p></div><nav class="lnav"><a href="20.html">← Anterior · 20</a><a href="index.html">☰ Índice</a><a href="22.html">Seguinte · 22 →</a></nav><article class="lesson"><h3 id="s1">Equação de um plano definido por um ponto e um vector normal</h3>
+<p>Na figura está representado um plano $\alpha$, um ponto $A$ que lhe pertence e um vector $\vec n$ que é normal ao plano $\alpha$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:318px" src="../../img/11-geo/11-geo-f082.webp" alt="Plano α e vector normal n"></div><figcaption>Plano α e vector normal n</figcaption></figure>
+<p>Se o vector $\vec n$ é perpendicular ao plano então é perpendicular a todas as rectas e vectores contidos no plano. Consideremos um ponto genérico do plano, $P(x,y,z)$. Então (com $A(2,-3,1)$ e $\vec n=(4,-3,-2)$): $$\overrightarrow{AP}\cdot\vec n=0\iff(x-2,y+3,z-1)\cdot(4,-3,-2)=0\iff4x-8-3y-9-2z+2=0\iff4x-3y-2z=15$$ Reparemos que $\vec n=(4,-3,-2)$ — os coeficientes da equação são as coordenadas do vector normal.</p>
+<div class="box def"><b class="t">Equação geral do plano</b>
+<p>De uma forma geral a equação que define um plano é da forma: $$ax+by+cz+d=0,\ \text{com }a,b,c,d\in\mathbb R\ \text{ em que }\ \vec n=(a,b,c)$$</p>
+</div>
+<h3 id="s2">Equação de um plano definido por três pontos não colineares</h3>
+<p>Na figura está representado um plano $\beta$, e os pontos $A(-1,3,1)$, $B(1,1,0)$ e $C(0,2,-2)$ que lhe pertencem.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:388px" src="../../img/11-geo/11-geo-f083.webp" alt="Plano β e os pontos A, B e C"></div><figcaption>Plano β e os pontos A, B e C</figcaption></figure>
+<p>Para definirmos o plano precisamos de um vector normal ao plano. Consideremos o vector $\vec u=(a,b,c)$ um vector normal ao plano. Então: $$\vec u\cdot\overrightarrow{AB}=0\wedge\vec u\cdot\overrightarrow{AC}=0\iff\begin{cases}(a,b,c)\cdot(2,-2,-1)=0\\(a,b,c)\cdot(1,-1,-3)=0\end{cases}\iff\begin{cases}2a-2b-c=0\\a-b-3c=0\end{cases}$$ $$\iff\begin{cases}c=2a-2b\\-5a+5b=0\end{cases}\iff\begin{cases}c=2a-2b\\a=b\end{cases}\iff\begin{cases}c=0\\a=b\end{cases}$$ O vector $\vec u$ pertence à família de vectores $(a,a,0)$, $a\neq0$. Considerando $a=1$, temos $\vec u=(1,1,0)$. Sabemos que $\beta$ tem uma equação do tipo: $x+y+d=0$. Usemos o ponto do plano $A(-1,3,1)$: $-1+3+d=0\iff d=-2$. Então $\beta:x+y-2=0$.</p>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>94.</b> Os pontos $A(1,-3,7)$, $B(2,0,-5)$ e $C(1,1,7)$ são não colineares e pertencem ao plano $\alpha$. Verifique se o vector $\vec u$ é normal ao plano $\alpha$, sendo:</p>
+<p class="q"><b>94.1.</b> $\vec u=(3,-1,12)$ 94.2. $\vec u=(-6,-2,-1)$ 94.3. $\vec u=(12,0,1)$</p>
+<p class="q"><b>95.</b> Considere o prisma pentagonal recto representado na figura.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:186px" src="../../img/11-geo/11-geo-f084.webp" alt="Prisma pentagonal recto"></div><figcaption>Prisma pentagonal recto</figcaption></figure>
+<p>Em relação a um referencial o. n., os vértices $A(-1,2,-3)$, $F(3,-2,5)$ e $G(2,-3,5)$. Determine uma equação do plano: 95.1. $FGH$ 95.2. $ABC$ 95.3. $ABG$.</p>
+<p class="q"><b>96.</b> Relativamente a cada um dos planos seguintes, indique um vector normal e um ponto que lhe pertença.</p>
+<p class="q"><b>96.1.</b> $3x-y+2z=3$ 96.2. $x+z+7=0$ 96.3. $z=6$</p>
+<p class="q"><b>97.</b> Na figura está representada uma pirâmide quadrangular regular. O ponto $M$ é o centro da base. Em relação a um referencial o. n. sabe-se que $M(0,1,-3)$ e $V(2,0,-1)$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:225px" src="../../img/11-geo/11-geo-f085.webp" alt="Pirâmide quadrangular regular"></div><figcaption>Pirâmide quadrangular regular</figcaption></figure>
+<p class="q"><b>97.1.</b> Mostre que $2x-y+2z+7=0$ é uma equação do plano que contém a base da pirâmide.</p>
+<p class="q"><b>97.2.</b> Determine o valor de $k$ para o qual o ponto $P(k,-2,k+1)$ pertence ao plano que contém a base da pirâmide.</p>
+<p class="q"><b>98.</b> Considere os pontos: $A(1,-1,2)$, $B(0,1,-1)$ e $C(3,0,-2)$.</p>
+<p class="q"><b>98.1.</b> Mostre que os pontos $A$, $B$ e $C$ definem um plano.</p>
+<p class="q"><b>98.2.</b> Determine uma equação cartesiana do plano $ABC$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>94.</b> $\overrightarrow{AB}=(1,3,-12)$ e $\overrightarrow{AC}=(0,4,0)$. Um vector normal tem de ser perpendicular a ambos.</p>
+<ul><li><b>94.1</b> $(3,-1,12)\cdot(0,4,0)=-4\ne0$: não é normal.</li><li><b>94.2</b> $(-6,-2,-1)\cdot(0,4,0)=-8\ne0$: não é normal.</li><li><b>94.3</b> $(12,0,1)\cdot(0,4,0)=0$ e $(12,0,1)\cdot(1,3,-12)=12-12=0$: é normal ao plano.</li></ul>
+<p><b>95.</b> Como o prisma é recto, $\overrightarrow{AF}=(4,-4,8)$ é perpendicular às bases, e $B=G-\overrightarrow{AF}=(-2,1,-3)$.</p>
+<ul><li><b>95.1</b> Plano $FGH$ (base superior), normal $(1,-1,2)$ e ponto $F$: $(x-3)-(y+2)+2(z-5)=0\iff x-y+2z-15=0$.</li><li><b>95.2</b> Plano $ABC$ (base inferior), ponto $A$: $(x+1)-(y-2)+2(z+3)=0\iff x-y+2z+9=0$.</li><li><b>95.3</b> Plano $ABG$ (face lateral): $\overrightarrow{AB}=(-1,-1,0)$ e $\overrightarrow{AF}=(1,-1,2)$ dão o normal $(1,-1,-1)$. $x-y-z=0$ (verifica-se com $A$, $B$, $F$ e $G$).</li></ul>
+<p><b>96.1</b> Normal $(3,-1,2)$; ponto $(1,0,0)$. <b>96.2</b> Normal $(1,0,1)$; ponto $(-7,0,0)$. <b>96.3</b> Normal $(0,0,1)$; ponto $(0,0,6)$.</p>
+<p><b>97.1</b> $\overrightarrow{MV}=(2,-1,2)$ é perpendicular à base. Plano por $M(0,1,-3)$: $2x-(y-1)+2(z+3)=0\iff2x-y+2z+7=0$.</p>
+<p><b>97.2</b> $2k+2+2(k+1)+7=0\iff4k+11=0\iff k=-\dfrac{11}4$.</p>
+<p><b>98.1</b> $\overrightarrow{AB}=(-1,2,-3)$ e $\overrightarrow{AC}=(2,1,-4)$ não são colineares (não são proporcionais): os pontos definem um plano.</p>
+<p><b>98.2</b> $\overrightarrow{AB}\times\overrightarrow{AC}=(-5,-10,-5)\parallel(1,2,1)$. $(x-1)+2(y+1)+(z-2)=0\iff x+2y+z-1=0$ (verifica-se com $B$ e $C$).</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="11-t1-21">Marcar como concluída</button></div></article><nav class="lnav"><a href="20.html">← Anterior · 20</a><a href="index.html">☰ Índice</a><a href="22.html">Seguinte · 22 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

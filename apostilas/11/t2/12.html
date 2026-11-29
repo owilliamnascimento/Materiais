@@ -1,0 +1,37 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Função composta de duas funções · Tema 2 – Funções</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">11.ª Classe</a> <span>›</span> <a href="index.html">Tema 2 – Funções</a> <span>›</span> <b>Lição 12</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 2 – Funções · lição 12 de 17</small><h1>Função composta de duas funções</h1><p>Operações com funções</p></div><nav class="lnav"><a href="11.html">← Anterior · 11</a><a href="index.html">☰ Índice</a><a href="13.html">Seguinte · 13 →</a></nav><article class="lesson"><p>Dadas as funções $f(x)=x^2$ e $g(x)=\dfrac1x$, vamos definir uma nova função que se representa por $f\circ g$ (lê-se $f$ após $g$) e que é a **composta de $f$ com $g$**: $(f\circ g)(x)=f(g(x))$.</p>
+<p>Calculemos:</p>
+<ul><li>$(f\circ g)(3)=f(g(3))$; $g(3)=\dfrac13$, então $f(g(3))=\left(\dfrac13\right)^2=\dfrac19$.</li><li>$(f\circ g)(-1)=f(g(-1))$; $g(-1)=\dfrac1{-1}=-1$, então $f(g(-1))=(-1)^2=1$.</li></ul>
+<p>As imagens de $g$ passam a ser os objectos de $f$, ou seja cada elemento $x$ transformado por $g$ passa a pertencer ao domínio de $f$. Por isso se lê "$f$ após $g$", ou seja, "$f$ depois de $g$".</p>
+<p>Determinemos então a expressão geral e o domínio desta nova função. $g(x)=\dfrac1x$; então $(f\circ g)(x)=f(g(x))=\left(\dfrac1x\right)^2=\dfrac1{x^2}$. $D_f=\mathbb R$ e $D_g=\mathbb R\setminus\{0\}$. $$D_{f\circ g}=\{x\in\mathbb R:x\in D_g\wedge g(x)\in D_f\}=\{x\in\mathbb R\wedge x^2\neq0\}=\mathbb R\setminus\{0\}$$</p>
+<div class="box def"><b class="t">Função composta</b>
+<p>Dadas as funções $f$ e $g$: $$(f\circ g)(x)=f(g(x))\qquad D_{f\circ g}=\{x:x\in D_g\wedge g(x)\in D_f\}$$</p>
+</div>
+<p>No caso geral, dadas duas funções $f$ e $g$, é falsa a afirmação: $g\circ f=f\circ g$. No entanto, nos casos em que $g\circ f=f\circ g$, as funções $f$ e $g$ dizem-se <b>permutáveis</b>.</p>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>33.</b> Calcule $(f\circ g)(-2)$ e $(g\circ f)(-2)$, sendo:</p>
+<p class="q"><b>33.1.</b> $f(x)=x-1$ e $g(x)=2x+\dfrac12$ 33.2. $f(x)=\dfrac2x$ e $g(x)=\dfrac1{x+1}$</p>
+<p class="q"><b>34.</b> Caracterize $(f\circ g)(x)$ e $(g\circ f)(x)$, sendo:</p>
+<p class="q"><b>34.1.</b> $f(x)=x^2+1$ e $g(x)=2x-2$ 34.2. $f(x)=\dfrac1{x-4}$ e $g(x)=x^2$ 34.3. $f(x)=\dfrac1x$ e $g(x)=4-3x$</p>
+<p class="q"><b>35.</b> Considere as funções $f$, $g$ e $h$ definidas por: $f(x)=2x+1$; $g(x)=\dfrac1x$; $h(x)=x^3$.</p>
+<p class="q"><b>35.1.</b> Caracterize as funções: a) $g\circ f$ b) $f\circ h$ c) $h\circ f$</p>
+<p class="q"><b>35.2.</b> Mostre que as funções $g$ e $h$ são permutáveis.</p>
+<p class="q"><b>36.</b> Considere a função $g$ tal que $g(x)=\dfrac1x$ e a função $f$ representada graficamente na figura.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:316px" src="../../img/11-fun/11-fun-f025.webp" alt="Gráfico da função f"></div><figcaption>Gráfico da função f</figcaption></figure>
+<p>Calcule: 36.1. $g(f(2))$ 36.2. $f\left(g\left(-\dfrac12\right)\right)$ 36.3. $f(-f(2))$ 36.4. $f(g(0{,}01))$</p>
+<p class="q"><b>37.</b> Para a função $f$ apresentada a seguir, indique duas funções $g$ e $h$ de modo que $f=h\circ g$.</p>
+<p class="q"><b>37.1.</b> $f(x)=(x+5)^2$ 37.2. $f(x)=x^2+5$ 37.3. $f(x)=\dfrac2{x-1}$ 37.4. $f(x)=3-\dfrac1{x+2}$ 37.5. $f(x)=x^2-2x$ 37.6. $f(x)=\dfrac1{4x^2}+1$</p>
+<p class="q"><b>38.</b> Dada a função $f$ definida por $f(x)=x-2$, defina a função $g$, de modo que $(f\circ g)(x)=(g\circ f)(x)$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>33.1</b> $(f\circ g)(-2)=f\left(-\dfrac72\right)=-\dfrac92$ e $(g\circ f)(-2)=g(-3)=-\dfrac{11}2$.</p>
+<p><b>33.2</b> $g(-2)=\dfrac1{-1}=-1$, $(f\circ g)(-2)=f(-1)=-2$. $f(-2)=-1$ e $g(-1)=\dfrac10$: $(g\circ f)(-2)$ não existe.</p>
+<p><b>34.1</b> $(f\circ g)(x)=(2x-2)^2+1=4x^2-8x+5$; $(g\circ f)(x)=2(x^2+1)-2=2x^2$.</p>
+<p><b>34.2</b> $(f\circ g)(x)=\dfrac1{x^2-4}$, $D=\mathbb{R}\setminus\{-2,2\}$; $(g\circ f)(x)=\dfrac1{(x-4)^2}$, $D=\mathbb{R}\setminus\{4\}$.</p>
+<p><b>34.3</b> $(f\circ g)(x)=\dfrac1{4-3x}$, $D=\mathbb{R}\setminus\left\{\dfrac43\right\}$; $(g\circ f)(x)=4-\dfrac3x$, $D=\mathbb{R}\setminus\{0\}$.</p>
+<p><b>35.1</b> a) $(g\circ f)(x)=\dfrac1{2x+1}$, $x\ne-\dfrac12$. b) $(f\circ h)(x)=2x^3+1$. c) $(h\circ f)(x)=(2x+1)^3$.</p>
+<p><b>35.2</b> $(g\circ h)(x)=\dfrac1{x^3}$ e $(h\circ g)(x)=\left(\dfrac1x\right)^3=\dfrac1{x^3}$, ambas em $\mathbb{R}\setminus\{0\}$: $g\circ h=h\circ g$.</p>
+<p><b>36.</b> Pelo gráfico: $f(-4)=0$, $f(-2)=3$, $f(0)=0$, $f(2)=4$ e $f(x)=4$ para $x\ge2$.</p>
+<ul><li><b>36.1</b> $f(2)=4$; $g(4)=\dfrac14$.</li><li><b>36.2</b> $g\left(-\dfrac12\right)=-2$; $f(-2)=3$.</li><li><b>36.3</b> $-f(2)=-4$; $f(-4)=0$.</li><li><b>36.4</b> $g(0{,}01)=100$; $f(100)=4$.</li></ul>
+<p><b>37.1</b> $g(x)=x+5$, $h(x)=x^2$. <b>37.2</b> $g(x)=x^2$, $h(x)=x+5$. <b>37.3</b> $g(x)=x-1$, $h(x)=\dfrac2x$. <b>37.4</b> $g(x)=x+2$, $h(x)=3-\dfrac1x$. <b>37.5</b> $g(x)=x-1$, $h(x)=x^2-1$. <b>37.6</b> $g(x)=4x^2$, $h(x)=\dfrac1x+1$.</p>
+<p><b>38.</b> Por exemplo $g(x)=x+k$ ($k$ constante): $(f\circ g)(x)=x+k-2$ e $(g\circ f)(x)=x-2+k$. (Também serve $g(x)=x$.)</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="11-t2-12">Marcar como concluída</button></div></article><nav class="lnav"><a href="11.html">← Anterior · 11</a><a href="index.html">☰ Índice</a><a href="13.html">Seguinte · 13 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

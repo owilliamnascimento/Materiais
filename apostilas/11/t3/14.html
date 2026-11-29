@@ -1,0 +1,27 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Aplicações financeiras · Tema 3 – Sucessões</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">11.ª Classe</a> <span>›</span> <a href="index.html">Tema 3 – Sucessões</a> <span>›</span> <b>Lição 14</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 3 – Sucessões · lição 14 de 20</small><h1>Aplicações financeiras</h1><p>A sucessão de termo geral (1 + 1/n)^n</p></div><nav class="lnav"><a href="13.html">← Anterior · 13</a><a href="index.html">☰ Índice</a><a href="15.html">Seguinte · 15 →</a></nav><article class="lesson"><p>Normalmente nas aplicações financeiras que os bancos oferecem ao colocar dinheiro a prazo temos duas opções:</p>
+<ul><li><b>juro composto</b> (capitalização dos juros): os juros são reinvestidos e concertem-se em novo capital com direito a juro.</li><li><b>juro simples</b> (sem capitalizações): os juros são colocados numa conta à parte e o capital a receber juro mantém-se.</li></ul>
+<div class="box exemplo"><b class="t">Exemplo</b>
+<p>A Ana depositou 1000 euros numa conta a juro composto de 5% ao ano. Quanto dinheiro terá na conta ao fim de 10 anos?</p>
+<p><b>Resolução.</b> Como o juro é composto estamos perante uma situação de crescimento exponencial (progressão geométrica) com: $r=(100\%+5\%):100=1{,}05$ e $a_0=1000$. Ao fim de 10 anos a Ana terá: $a_{10}=a_0\times r^{10}=1000\times1{,}05^{10}=1628{,}89$ euros.</p>
+</div>
+<p>Podemos, no entanto, tentar definir uma fórmula que represente o capital acumulado ao fim de cada período de capitalização quando estamos perante uma situação de juro composto.</p>
+<p>Exemplo anterior: sendo $C_n$ o capital ao fim de $n$ anos, podemos escrever: $C_n=1000\times(100+5)^n$ ou ainda $C_n=1000\times\left(1+\dfrac5{100}\right)^n$.</p>
+<div class="box def"><b class="t">Juro composto</b>
+<p>Sendo $C$ o capital inicial e $k\%$ a taxa de juro anual, o capital $C_n$ acumulado ao fim de $n$ anos no regime de juro composto é: $$C_n=C_0\times\left(1+\frac k{100}\right)^n$$</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>70.</b> O Ivo decidiu colocar 6 milhões de dobras numa conta a prazo com um juro composto anual de 3%.</p>
+<p class="q"><b>70.1.</b> Quanto rendeu o dinheiro ao fim de 5 anos?</p>
+<p class="q"><b>70.2.</b> Indique o capital acumulado ao fim de 2, de 4 e de 8 anos.</p>
+<p class="q"><b>71.</b> O João depositou 1200 € no banco no início deste ano e pretende mantê-lo depositado durante um período de quatro anos. O banco oferece duas modalidades para rentabilizar o dinheiro: uma com taxa de juro anual de 2,5% com capitalização dos juros no final de cada ano e outra com 2,6% de taxa de juro anual, mas sem capitalizações.</p>
+<p class="q"><b>71.1.</b> Qual das modalidades se torna mais rentável para o João?</p>
+<p class="q"><b>71.2.</b> E no caso de deixar o dinheiro depositado durante cinco anos?</p>
+<p class="q"><b>71.3.</b> Explique em que condições cada uma das modalidades se torna mais rentável.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>70.1</b> $6\times1{,}03^5\approx6{,}956$ milhões; rendeu $\approx0{,}956$ milhões de dobras (cerca de $955\,600$ dobras).</p>
+<p><b>70.2</b> $C_2=6\times1{,}03^2\approx6{,}365$; $C_4=6\times1{,}03^4\approx6{,}753$; $C_8=6\times1{,}03^8\approx7{,}601$ milhões de dobras.</p>
+<p><b>71.1</b> Capitalização: $1200\times1{,}025^4\approx1324{,}58$ €. Sem capitalização: $1200\times(1+4\times0{,}026)=1324{,}80$ €. Em 4 anos é mais rentável a segunda modalidade (2,6%, juros simples).</p>
+<p><b>71.2</b> Capitalização: $1200\times1{,}025^5\approx1357{,}69$ €. Juros simples: $1200\times1{,}13=1356{,}00$ €. Em 5 anos é mais rentável a primeira.</p>
+<p><b>71.3</b> Comparando $1{,}025^n$ com $1+0{,}026n$: para $n\le4$ anos é melhor a de 2,6% sem capitalização; a partir de $n=5$ anos é melhor a de 2,5% com capitalização, porque os juros compostos crescem exponencialmente.</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="11-t3-14">Marcar como concluída</button></div></article><nav class="lnav"><a href="13.html">← Anterior · 13</a><a href="index.html">☰ Índice</a><a href="15.html">Seguinte · 15 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

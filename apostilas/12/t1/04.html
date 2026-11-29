@@ -1,0 +1,39 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Aproximação frequencista de probabilidade · Tema 1 – Probabilidades</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">12.ª Classe</a> <span>›</span> <a href="index.html">Tema 1 – Probabilidades</a> <span>›</span> <b>Lição 4</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 1 – Probabilidades · lição 4 de 17</small><h1>Aproximação frequencista de probabilidade</h1><p>Introdução ao cálculo de probabilidades</p></div><nav class="lnav"><a href="03.html">← Anterior · 3</a><a href="index.html">☰ Índice</a><a href="05.html">Seguinte · 5 →</a></nav><article class="lesson"><p>Consideremos a experiência aleatória: lançamento de um dado. O gráfico seguinte representa a frequência relativa de cada um dos acontecimentos elementares: $\{1\},\{2\},\{3\},\{4\},\{5\},\{6\}$. Com a ajuda do gráfico e relembrando os conceitos de frequência absoluta e relativa, estudados na 10.ª classe, complete a tabela.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:271px" src="../../img/12-prob/12-prob-f014.webp" alt="Resultados de 100 lançamentos"></div><figcaption>Resultados de 100 lançamentos</figcaption></figure>
+<p><b>Resultados de 100 lançamentos</b></p>
+<div class="tw"><table><tr><th>$x_i$</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr><tr><td>$n_i$</td><td>25</td><td>30</td><td>10</td><td>5</td><td>15</td><td>15</td></tr><tr><td>$f_i$</td><td>$\frac{25}{100}=\frac14=0{,}25$</td><td>$\frac{30}{100}=0{,}3$</td><td>$\frac{10}{100}=0{,}1$</td><td>$0{,}05$</td><td>$0{,}15$</td><td></td></tr><tr><td>$f_i\%$</td><td>25%</td><td>30%</td><td></td><td></td><td></td><td></td></tr></table></div>
+<p><b>Resultados de 1000 lançamentos</b></p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:310px" src="../../img/12-prob/12-prob-f015.webp" alt="Resultados de 1000 lançamentos"></div><figcaption>Resultados de 1000 lançamentos</figcaption></figure>
+<div class="tw"><table><tr><th>$x_i$</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr><tr><td>$n_i$</td><td>170</td><td>163</td><td>167</td><td></td><td>165</td><td>167</td></tr><tr><td>$f_i$</td><td>$\frac{170}{1000}=0{,}17$</td><td>$0{,}163$</td><td>$0{,}167$</td><td></td><td>$0{,}165$</td><td>$0{,}167$</td></tr><tr><td>$f_i\%$</td><td>17%</td><td>16,3%</td><td>16,7</td><td></td><td></td><td></td></tr></table></div>
+<p><b>Resultados de 10 000 lançamentos</b></p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:310px" src="../../img/12-prob/12-prob-f016.webp" alt="Resultados de 10 000 lançamentos"></div><figcaption>Resultados de 10 000 lançamentos</figcaption></figure>
+<div class="tw"><table><tr><th>$x_i$</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr><tr><td>$n_i$</td><td>1660</td><td>1670</td><td></td><td></td><td></td><td></td></tr><tr><td>$f_i$</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>$f_i\%$</td><td>16,6%</td><td>16,7%</td><td>16,8%</td><td></td><td></td><td></td></tr></table></div>
+<p>A quantificação da probabilidade de um determinado acontecimento resulta em muitas situações, da observação dos resultados de um grande número de experiências.</p>
+<p>No exemplo estudado verifica-se que à medida que o número de experiências aumenta, as frequências relativas de cada acontecimento elementar tendem a estabilizar em torno dos 0,167, assume-se esse valor como sendo a probabilidade dos referidos acontecimentos.</p>
+<div class="box nota"><b class="t">Nota</b>
+<p>$fr(A)$ representa a frequência relativa de um acontecimento $A$ e é calculada através do quociente entre o número de vezes que $A$ ocorre e o número de experiências efectuadas.</p>
+</div>
+<div class="box def"><b class="t">Probabilidade (frequencista) de um acontecimento A</b>
+<p>Representa-se por $P(A)$ e corresponde ao valor para que tende a estabilizar a frequência relativa da realização desse acontecimento, à medida que aumenta o número de repetições da experiência aleatória.</p>
+<p><b>Nota:</b> quanto maior é o número de vezes que a experiência é repetida, melhor será a estimativa obtida para a probabilidade.</p>
+</div>
+<h3 id="s1">Propriedades da probabilidade</h3>
+<div class="tw"><table><tr><th>Propriedades das frequências relativas</th><th>Propriedades das probabilidades</th></tr><tr><td>$E$ – experiência aleatória em que o espaço de resultados é $\Omega$ e $A$ e $B$ são dois acontecimentos</td><td></td></tr><tr><td>$0\le f_r(A)\le1$</td><td>$0\le P(A)\le1$</td></tr><tr><td>Se $A=\{a,b\}$, então $f_r(A)=f_r(\{a\})+f_r(\{b\})$</td><td>Se $A=\{a,b\}$, então $P(A)=P(\{a\})+P(\{b\})$</td></tr><tr><td>Se $A=\Omega$, então $f_r(A)=1$</td><td>Se $A=\Omega$, então $P(A)=1$</td></tr><tr><td>Se $A=\{\}$, então $f_r(A)=0$</td><td>Se $A=\{\}$, então $P(A)=0$</td></tr><tr><td>Se $A\cap B=\{\}$, então $f_r(A\cup B)=f_r(A)+f_r(B)$</td><td>Se $A\cap B=\{\}$, então $P(A\cup B)=P(A)+P(B)$</td></tr><tr><td>$f_r(\overline A)=1-f_r(A)$</td><td>$P(\overline A)=1-P(A)$</td></tr></table></div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>7.</b> Seja $A$ um acontecimento associado a uma experiência aleatória com espaço de resultados $S$. Quais das seguintes igualdades são necessariamente falsas?</p>
+<p class="q"><b>7.1.</b> $fr(A)=-0{,}2$ 7.2. $fr(A)=1{,}02$ 7.3. $fr(A)=0{,}76$</p>
+<p class="q"><b>8.</b> Uma nova vacina está em fase de testes. Na tabela seguinte estão os registos do número de sucessos no decorrer dos testes.</p>
+<p>| Nº de testes | Nº de sucessos |</p>
+<p>| 200 | 165 |</p>
+<p>| 500 | 423 |</p>
+<p>| 1 000 | 843 |</p>
+<p>| 2 000 | 1 682 |</p>
+<p>| 5 000 | 4 202 |</p>
+<p>| 7 500 | 6 308 |</p>
+<p>| 10 000 | 8 403 |</p>
+<p>Faça uma estimativa para a probabilidade de sucesso da aplicação da vacina num novo paciente. Fundamente a sua resposta.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>7.</b> A frequência relativa está sempre em $[0,1]$. São necessariamente falsas <b>7.1</b> ($-0{,}2&lt;0$) e <b>7.2</b> ($1{,}02&gt;1$). A igualdade 7.3 ($0{,}76$) pode ser verdadeira.</p>
+<p><b>8.</b> Frequências relativas de sucesso: $\dfrac{165}{200}=0{,}825$; $\dfrac{423}{500}=0{,}846$; $\dfrac{843}{1000}=0{,}843$; $\dfrac{1682}{2000}=0{,}841$; $\dfrac{4202}{5000}\approx0{,}840$; $\dfrac{6308}{7500}\approx0{,}841$; $\dfrac{8403}{10000}\approx0{,}840$. Com o aumento do número de testes, a frequência relativa estabiliza em torno de $0{,}84$ (lei dos grandes números). Estimativa para a probabilidade de sucesso: cerca de $0{,}84$ ($84\%$).</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="12-t1-04">Marcar como concluída</button></div></article><nav class="lnav"><a href="03.html">← Anterior · 3</a><a href="index.html">☰ Índice</a><a href="05.html">Seguinte · 5 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

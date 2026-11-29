@@ -1,0 +1,72 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Triângulo de Pascal · Tema 1 – Probabilidades</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">12.ª Classe</a> <span>›</span> <a href="index.html">Tema 1 – Probabilidades</a> <span>›</span> <b>Lição 13</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 1 – Probabilidades · lição 13 de 17</small><h1>Triângulo de Pascal</h1><p>Análise combinatória</p></div><nav class="lnav"><a href="12.html">← Anterior · 12</a><a href="index.html">☰ Índice</a><a href="14.html">Seguinte · 14 →</a></nav><article class="lesson"><div class="box exemplo"><b class="t">Exemplo 5</b>
+<p>Num concurso televisivo, os concorrentes candidatam-se a um prémio mediante a posição atingida por uma bola que é largada na posição P, num aparelho como o representado na figura, e que atinge umas das posições A, B, C, D, E ou F.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:341px" src="../../img/12-prob/12-prob-f039.webp" alt="Aparelho com a bola largada em P"></div><figcaption>Aparelho com a bola largada em P</figcaption></figure>
+<p>Reparemos que: de P a P1 há um único percurso; de P a P2 há um único percurso; de P a P4 há dois percursos; de P a P8 há três percursos.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:256px" src="../../img/12-prob/12-prob-f040.webp" alt="Percursos de P às posições P1 a P9"></div><figcaption>Percursos de P às posições P1 a P9</figcaption></figure>
+<p>Podemos, então construir um "triângulo numérico" com o número de percursos existentes de P a cada um dos pontos.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:364px" src="../../img/12-prob/12-prob-f041.webp" alt="Triângulo numérico com o número de percursos"></div><figcaption>Triângulo numérico com o número de percursos</figcaption></figure>
+</div>
+<div class="box nota"><b class="t">Referência histórica</b>
+<p>Este triângulo numérico foi apresentado por Pascal, matemático francês e por Tartaglia, matemático italiano.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:279px" src="../../img/12-prob/12-prob-f042.webp" alt="Pascal (1623-1662) e Tartaglia (1499-1557)"></div><figcaption>Pascal (1623-1662) e Tartaglia (1499-1557)</figcaption></figure>
+</div>
+<div class="box def"><b class="t">Triângulo de Pascal</b>
+<p>Ao esquema triangular seguinte chama-se <b>triângulo de Pascal</b>, triângulo de Tartaglia ou triângulo aritmético.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:418px" src="../../img/12-prob/12-prob-f043.webp" alt="Triângulo de Pascal: linhas n = 0 a n = 4"></div><figcaption>Triângulo de Pascal: linhas n = 0 a n = 4</figcaption></figure>
+<p>No triângulo de Pascal verifica-se que:</p>
+<ul><li>Os números dos lados oblíquos são sempre iguais a 1.</li><li>Cada termo de uma linha (excepto os extremos) é igual à soma dos que estão em cima.</li><li>Em cada linha, os termos equidistantes dos extremos são iguais.</li></ul>
+</div>
+<div class="box ex"><b class="t">Exercício</b>
+<p class="q"><b>82.</b> Observe o esquema seguinte:</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:240px" src="../../img/12-prob/12-prob-f044.webp" alt="Primeiras linhas do triângulo de Pascal"></div><figcaption>Primeiras linhas do triângulo de Pascal</figcaption></figure>
+<p>Construa a 7.ª linha do triângulo de Pascal ($n=6$) e calcule a soma dos elementos da 8.ª linha.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>82.</b> 7.ª linha ($n=6$): $1,\ 6,\ 15,\ 20,\ 15,\ 6,\ 1$. A soma dos elementos da 8.ª linha ($n=7$) é $2^7=128$.</p>
+</div>
+<h3 id="s1">Propriedades do triângulo de Pascal</h3>
+<p>O triângulo de Pascal pode ser escrito usando combinações. Podem-se constatar algumas propriedades do triângulo de Pascal e que resultam das propriedades dos números combinatórios.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:625px" src="../../img/12-prob/12-prob-f045.webp" alt="Triângulo de Pascal escrito com combinações"></div><figcaption>Triângulo de Pascal escrito com combinações</figcaption></figure>
+<p><b>Propriedade 1:</b> todas as linhas começam e acabam com 1. <i>Demonstração:</i> efectivamente ${}^nC_0={}^nC_n=1$</p>
+<p><b>Propriedade 2:</b> em cada linha, os termos equidistantes dos extremos são iguais. ${}^nC_p={}^nC_{n-p}$, com $n\in\mathbb N_0$, $p\in\mathbb N_0$ e $p\le n$.</p>
+<p><i>Demonstração:</i> temos que: ${}^nC_p=\dfrac{n!}{p!(n-p)!}$ e ${}^nC_{n-p}=\dfrac{n!}{(n-p)![n-(n-p)]!}=\dfrac{n!}{(n-p)!p!}$. Logo: ${}^nC_p={}^nC_{n-p}$</p>
+<p><b>Propriedade 3:</b> cada termo de uma linha (excepto os dos extremos) é igual à soma dos que estão acima: ${}^nC_p+{}^nC_{p+1}={}^{n+1}C_{p+1}$, com $n\in\mathbb N_0$, $p\in\mathbb N_0$ e $p\le n$.</p>
+<p><i>Demonstração:</i> $${}^nC_p+{}^nC_{p+1}=\frac{n!}{p!(n-p)!}+\frac{n!}{(p+1)![n-(p+1)]!}=\frac{n!}{p!(n-p)(n-p-1)!}+\frac{n!}{(p+1)p!(n-p-1)!}=\frac{n!(p+1)+n!(n-p)}{(p+1)!(n-p)!}$$ $$=\frac{n!(p+1+n-p)}{(p+1)!(n-p)!}=\frac{(n+1)!}{(p+1)!(n-p)!}={}^{n+1}C_{p+1}$$ Logo: ${}^nC_p+{}^nC_{p+1}={}^{n+1}C_{p+1}$</p>
+<p><b>Propriedade 4:</b> a soma dos $n+1$ elementos de qualquer linha do triângulo de Pascal é igual a $2^n$, com $n\in\mathbb N_0$.</p>
+<div class="box nota"><b class="t">Nota</b>
+<p>Na linha $n$ o segundo e penúltimo elemento são iguais a $n$ e existem $n+1$ elementos.</p>
+</div>
+<div class="box exemplo"><b class="t">Exemplo 6</b>
+<p>A soma dos três últimos elementos de uma linha do triângulo de Pascal é igual a 106.</p>
+<p><b>6.1.</b> Determinemos o terceiro elemento da linha seguinte. <b>6.2.</b> De que linha estamos a falar?</p>
+<p><b>Resolução. 6.1.</b> Se a soma dos três últimos elementos é 106 então a soma dos três primeiros também é 106 (propriedade 2). Visualizemos no triângulo o que acontece:</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:264px" src="../../img/12-prob/12-prob-f046.webp" alt="Três primeiros elementos de uma linha e da linha seguinte"></div><figcaption>Três primeiros elementos de uma linha e da linha seguinte</figcaption></figure>
+<p>Podemos concluir que $x+y=105$ e pela propriedade 3 sabemos que $z=x+y$. Ou seja, $z$, que representa o 3.º termo da linha seguinte é igual a 105.</p>
+<p><b>6.2.</b> Sabe-se que a soma dos últimos termos da linha é 106, escrevendo em linguagem matemática e usando as combinações vem: ${}^nC_n+{}^nC_{n-1}+{}^nC_{n-2}=106\iff1+n+\dfrac{n!}{(n-2)!2!}=106\iff1+n+\dfrac{(n-1)n}2=106\iff n^2+n-210=0\iff n=\dfrac{-1\pm\sqrt{1+840}}2\iff n=14\vee n=-15$. Como $n\in\mathbb N_0$, conclui-se que $n=14$.</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>83.</b> A soma dos dois últimos elementos de uma linha do triângulo de Pascal é 35.</p>
+<p class="q"><b>83.1.</b> Quantos elementos tem essa linha? 83.2. Indique os três primeiros elementos da linha anterior. 83.3. Indique os três últimos elementos da linha seguinte.</p>
+<p class="q"><b>84.</b> Dois elementos consecutivos de uma linha do triângulo de Pascal são 120 e 45. Indique um elemento maior que estes dois que pertença à linha seguinte.</p>
+<p class="q"><b>85.</b> Indique o(s) valore(s) de $k\in\mathbb N_0$, de modo que:</p>
+<p class="q"><b>85.1.</b> ${}^{10}C_3={}^{10}C_k$ 85.2. ${}^{21}C_5={}^kC_{16}$ 85.3. ${}^{17}C_5+{}^{17}C_6={}^{18}C_k$ 85.4. ${}^{12}C_3+2\,{}^{12}C_4+{}^{12}C_5={}^{14}C_k$</p>
+<p class="q"><b>86.</b> Uma linha do triângulo de Pascal tem 11 elementos. Determina o maior número que faz parte dessa linha.</p>
+<p class="q"><b>87.</b> Uma linha do triângulo de Pascal tem 16 elementos. Determina o número de elementos dessa linha que são maiores que 4000.</p>
+<p class="q"><b>88.</b> O penúltimo elemento de uma linha do triângulo de Pascal é 12. Determine: 88.1. o número de elementos dessa linha. 88.2. a soma dos elementos dessa linha.</p>
+<p class="q"><b>89.</b> Considere os números: 256, 789, 2048, 3576 e 4500. No triângulo de Pascal, calculou-se a soma dos elementos de uma linha e, de seguida, a soma dos elementos de outra linha. Os valores obtidos são representados por dois dos números dados. Identifique-os e explique a razão porque rejeita os outros três números.</p>
+<p class="q"><b>90.</b> A soma dos elementos de uma certa linha do triângulo de Pascal é 512. Para cada elemento da linha há um cartão no qual esse número é escrito. Os cartões foram introduzidos num saco e de seguida retiraram-se, simultaneamente, dois cartões. Determine a probabilidade de: 90.1. um e um só cartão ter o número 1; 90.2. os dois cartões terem o mesmo número.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>83.1</b> Os dois últimos elementos da linha $n$ são $n$ e $1$: $n+1=35\iff n=34$. A linha tem $35$ elementos.</p>
+<p><b>83.2</b> A linha anterior ($n=33$) começa por $1,\ 33,\ {}^{33}C_2=528$.</p>
+<p><b>83.3</b> A linha seguinte ($n=35$) termina em ${}^{35}C_{33}=595,\ 35,\ 1$.</p>
+<p><b>84.</b> $120={}^{10}C_3$ e $45={}^{10}C_2$ (linha $n=10$). Na linha seguinte, ${}^{11}C_3=120+45=165$, que é maior que ambos.</p>
+<p><b>85.</b></p>
+<ul><li><b>85.1</b> ${}^{10}C_3={}^{10}C_k\iff k=3\ \lor\ k=7$.</li><li><b>85.2</b> ${}^{21}C_5={}^{21}C_{16}$: $k=21$.</li><li><b>85.3</b> ${}^{17}C_5+{}^{17}C_6={}^{18}C_6={}^{18}C_{12}$: $k=6\ \lor\ k=12$.</li><li><b>85.4</b> ${}^{12}C_3+{}^{12}C_4={}^{13}C_4$ e ${}^{12}C_4+{}^{12}C_5={}^{13}C_5$; a soma é ${}^{14}C_5={}^{14}C_9$: $k=5\ \lor\ k=9$.</li></ul>
+<p><b>86.</b> Linha com $11$ elementos: $n=10$; o maior elemento é ${}^{10}C_5=252$.</p>
+<p><b>87.</b> Linha com $16$ elementos: $n=15$. Elementos: $1,15,105,455,1365,3003,5005,6435,6435,5005,3003,\dots$ Os maiores que $4000$ são $5005,6435,6435,5005$: <b>4 elementos</b>.</p>
+<p><b>88.</b> O penúltimo elemento da linha $n$ é $n=12$. 88.1 A linha tem $13$ elementos. 88.2 A soma é $2^{12}=4096$.</p>
+<p><b>89.</b> A soma dos elementos da linha $n$ é $2^n$. Dos números dados, são potências de $2$: $256=2^8$ e $2048=2^{11}$. Rejeita-se $789$ (ímpar, diferente de $1$; está entre $2^9=512$ e $2^{10}=1024$), $3576$ (entre $2^{11}=2048$ e $2^{12}=4096$) e $4500$ (entre $2^{12}=4096$ e $2^{13}=8192$), por não serem potências de $2$.</p>
+<p><b>90.</b> $2^n=512\iff n=9$: os cartões têm os números $1,9,36,84,126,126,84,36,9,1$ ($10$ cartões); casos possíveis: $\binom{10}2=45$.</p>
+<ul><li><b>90.1</b> Um e um só com o número $1$: $2\times8=16$, logo $P=\dfrac{16}{45}$.</li><li><b>90.2</b> Os dois com o mesmo número: $5$ pares (um por cada valor repetido), logo $P=\dfrac5{45}=\dfrac19$.</li></ul>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="12-t1-13">Marcar como concluída</button></div></article><nav class="lnav"><a href="12.html">← Anterior · 12</a><a href="index.html">☰ Índice</a><a href="14.html">Seguinte · 14 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

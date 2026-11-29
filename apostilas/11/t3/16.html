@@ -1,0 +1,97 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Infinitamente grandes · Tema 3 – Sucessões</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">11.ª Classe</a> <span>›</span> <a href="index.html">Tema 3 – Sucessões</a> <span>›</span> <b>Lição 16</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 3 – Sucessões · lição 16 de 20</small><h1>Infinitamente grandes</h1><p>Limites de Sucessões</p></div><nav class="lnav"><a href="15.html">← Anterior · 15</a><a href="index.html">☰ Índice</a><a href="17.html">Seguinte · 17 →</a></nav><article class="lesson"><h3 id="s1">Infinitamente grande positivo</h3>
+<p>Consideremos a sucessão $(a_n)$ definida por $a_n=n^2$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:333px" src="../../img/11-suc/11-suc-f021.webp" alt="Gráfico de a_n = n²"></div><figcaption>Gráfico de a_n = n²</figcaption></figure>
+<p>A sucessão $(a_n)$ tende para infinito porque, por muito grande que seja um número escolhido, a partir de determinada ordem todos os termos ultrapassam esse número. Por exemplo, se considerarmos o número 10 000, a partir do termo de ordem 100 todos os termos são superiores a 10 000. Qualquer que seja o número real $L$, a partir de certa ordem todos os termos de $(a_n)$ são maiores que $L$.</p>
+<p>Diz-se que $(a_n)$ é um <b>infinitamente grande positivo</b> e escreve-se: $\lim a_n=+\infty$ ou $a_n\to+\infty$</p>
+<div class="box def"><b class="t">Infinitamente grande positivo</b>
+<p>Uma sucessão $(v_n)$ diz-se um <b>infinitamente grande positivo</b> ($v_n\to+\infty$) se, para todo o número real $L$ que se considere, existe uma ordem $p$ a partir da qual todos os termos da sucessão são maiores que $L$. $$\forall L\in\mathbb R,\ \exists p\in\mathbb N:n&gt;p\Rightarrow v_n&gt;L.$$</p>
+</div>
+<h3 id="s2">Exemplos de infinitamente grandes de referência</h3>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:504px" src="../../img/11-suc/11-suc-f022.webp" alt="Gráficos de a_n = n, b_n = n², c_n = √n e d_n = 2^n"></div><figcaption>Gráficos de a_n = n, b_n = n², c_n = √n e d_n = 2^n</figcaption></figure>
+<div class="box exemplo"><b class="t">Exemplo</b>
+<p>Seja a sucessão $(u_n)$ definida por $u_n=5n-2$.</p>
+<p><b>1.</b> Mostre que a sucessão $(u_n)$ é monótona crescente.</p>
+<p><b>2.</b> Determine a menor ordem a partir da qual todos os termos da sucessão são superiores a 20 000.</p>
+<p><b>3.</b> Prove, usando a definição de infinitamente grande positivo, que $u_n\to+\infty$.</p>
+<p><b>Resolução.</b></p>
+<p><b>1.</b> $u_{n+1}-u_n=5(n+1)-2-(5n-2)=5n+5-2-5n+2=5&gt;0$. Como $u_{n+1}-u_n&gt;0$, podemos concluir que a sucessão dada é monótona crescente.</p>
+<p><b>2.</b> $u_n&gt;20000\iff5n-2&gt;20000\iff n&gt;\dfrac{20002}5\iff n&gt;4000{,}4$. A partir da ordem 4000, todos os termos da sucessão são superiores a 20000.</p>
+<p><b>3.</b> Seja $L$ um número real positivo qualquer: $5n-2&gt;L\iff5n&gt;L+2\iff n&gt;\dfrac{L+2}5$. Portanto qualquer que seja o valor de $L$, existe uma ordem $p$ a partir da qual $u_n&gt;L$. Essa ordem é a parte inteira de $\dfrac{L+2}5$. Logo é um infinitamente grande positivo.</p>
+</div>
+<div class="box nota"><b class="t">Nota</b>
+<p>Há sucessões que não são limitadas superiormente, isto é, o conjunto dos seus termos não é majorado e não são infinitamente grandes positivos.</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>72.</b> Considere as sucessões $(a_n)$ e $(b_n)$ definidas por: $a_n=\dfrac{3n-1}2$ e $b_n=n^2$.</p>
+<p class="q"><b>72.1.</b> Determine uma ordem $p$ a partir da qual se tenha: a) $a_n&gt;2500$ b) $a_n&gt;10^4$ c) $b_n&gt;2500$ d) $b_n&gt;10^4$</p>
+<p class="q"><b>72.2.</b> Qual das duas sucessões cresce mais rapidamente?</p>
+<p class="q"><b>73.</b> Considere a sucessão $(v_n)$ definida por: $v_n=(-1)^n\times n+3n$. A sucessão é um infinitamente grande positivo? Justifique.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>72.1</b> a) $\dfrac{3n-1}2&gt;2500\iff n&gt;1667$: $p=1668$. b) $\dfrac{3n-1}2&gt;10^4\iff3n&gt;20\,001\iff n&gt;6667$: $p=6668$. c) $n^2&gt;2500\iff n&gt;50$: $p=51$. d) $n^2&gt;10^4\iff n&gt;100$: $p=101$.</p>
+<p><b>72.2</b> $(b_n)$ cresce mais rapidamente: atinge os mesmos valores com ordens muito menores.</p>
+<p><b>73.</b> $v_n=4n$ se $n$ é par e $v_n=2n$ se $n$ é ímpar; em qualquer caso $v_n\ge2n$. Dado $L&gt;0$, para $n&gt;\dfrac L2$ tem-se $v_n&gt;L$: é um infinitamente grande positivo.</p>
+</div>
+<div class="box def"><b class="t">Teorema</b>
+<p>Se a sucessão $(v_n)$ é um infinitamente grande positivo e se, a partir de uma certa ordem $p$, $u_n\ge v_n$, então a sucessão $(u_n)$ é um infinitamente grande positivo.</p>
+</div>
+<div class="box exemplo"><b class="t">Exemplo</b>
+<p>Mostre que a sucessão $(a_n)$ de termo geral $a_n=\sqrt{2n+3}$ é um infinitamente grande positivo.</p>
+<p><b>Resolução.</b> Por comparação, tem-se: $2n+3&gt;n\iff\sqrt{2n+3}&gt;\sqrt n$, $\forall n\in\mathbb N$. Sendo $\sqrt{2n+3}&gt;\sqrt n$, $\forall n\in\mathbb N$ e $\sqrt n\to+\infty$, conclui-se que: $\sqrt{2n+3}\to+\infty$.</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>74.</b> Mostre que $(u_n)$ é um infinitamente grande positivo, sendo</p>
+<p class="q"><b>74.1.</b> $u_n=2n-1$ 74.2. $u_n=3n^2$ 74.3. $u_n=\dfrac{-3+5n}2$ 74.4. $u_n=\begin{cases}5&amp;\text{se }n&lt;10\\\sqrt{n-3}&amp;\text{se }n\ge10\end{cases}$</p>
+<p class="q"><b>75.</b> Considere a sucessão $(a_n)$ definida por: $a_n=\begin{cases}-4&amp;\text{se }n&lt;500\\2n&amp;\text{se }n\ge500\end{cases}$</p>
+<p class="q"><b>75.1.</b> A sucessão $(a_n)$ é monótona? Justifique.</p>
+<p class="q"><b>75.2.</b> $(a_n)$ é um infinitamente grande positivo?</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>74.1</b> $2n-1&gt;L\iff n&gt;\dfrac{L+1}2$. <b>74.2</b> $3n^2&gt;L\iff n&gt;\sqrt{\dfrac L3}$. <b>74.3</b> $\dfrac{5n-3}2&gt;L\iff n&gt;\dfrac{2L+3}5$. <b>74.4</b> $\sqrt{n-3}&gt;L\iff n&gt;L^2+3$ (com $n\ge10$). Em cada caso, dado $L&gt;0$, existe uma ordem a partir da qual $u_n&gt;L$: são infinitamente grandes positivos.</p>
+<p><b>75.1</b> $a_n=-4$ até $n=499$ e $a_{500}=1000$, depois cresce: $a_{n+1}\ge a_n$ sempre. É monótona (crescente em sentido lato).</p>
+<p><b>75.2</b> Sim: dado $L&gt;0$, para $n\ge500$ e $n&gt;\dfrac L2$ tem-se $2n&gt;L$.</p>
+</div>
+<h3 id="s3">Infinitamente grande negativo</h3>
+<p>Considerando a sucessão $c_n=-a_n$, ou seja, $c_n=-n^2$, o gráfico da sucessão $(c_n)$ é simétrico do gráfico da sucessão $(a_n)$, relativamente ao eixo das abcissas. Qualquer que seja o número real $L$, a partir de certa ordem todos os termos de $(c_n)$ são menores que $L$. Diz-se que $(c_n)$ é um <b>infinitamente grande negativo</b> e escreve-se: $\lim c_n=-\infty$ ou $c_n\to-\infty$</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:364px" src="../../img/11-suc/11-suc-f023.webp" alt="Gráfico de c_n = −n²"></div><figcaption>Gráfico de c_n = −n²</figcaption></figure>
+<div class="box def"><b class="t">Infinitamente grande negativo</b>
+<p>Uma sucessão $(v_n)$ diz-se um <b>infinitamente grande negativo</b> se e só se $(-v_n)$ é um infinitamente grande positivo. $v_n\to-\infty$ se e só se $-v_n\to+\infty$</p>
+</div>
+<div class="box exemplo"><b class="t">Exemplo</b>
+<p>Seja a sucessão $(v_n)$ definida por $v_n=5-2n^3$.</p>
+<p><b>1.</b> Prove que: $v_n\to-\infty$.</p>
+<p><b>2.</b> Calcule a ordem a partir da qual todos os termos da sucessão são inferiores a $-500$.</p>
+<p><b>Resolução.</b></p>
+<p><b>1.</b> $v_n\to-\infty$ se e só se $-v_n\to+\infty$. Temos que provar que $-v_n=-5+2n^3$ é um infinitamente grande positivo. $n^3\to+\infty$: porque $n^3&gt;n^2$, $\forall n\in\mathbb N\setminus\{1\}$ e $n^2\to+\infty$, pois é um infinitamente grande de referência. Assim, podemos concluir que: $2n^3\to+\infty$ e também que: $2n^3-5\to+\infty$, provando $-v_n\to+\infty$. Então $v_n\to-\infty$.</p>
+<p><b>2.</b> $v_n&lt;-500\iff5-2n^3&lt;-500\iff-2n^3&lt;-505\iff n^3&gt;\dfrac{505}2\iff n&gt;6{,}32\dots$ A partir da ordem 6, todos os termos da sucessão são inferiores a $-500$.</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>76.</b> Sabe-se que a sucessão $u_n=n$ é um infinitamente grande positivo.</p>
+<p class="q"><b>76.1.</b> Mostre que: a) $(2n+5)\to+\infty$ b) $(n^2+2n)\to+\infty$ c) $n^3\to+\infty$</p>
+<p class="q"><b>76.2.</b> A sucessão $(v_n)$ é definida por: $v_n=n^2-10n-2$.</p>
+<p class="q"><b>a)</b> Determine a ordem a partir da qual se tem $v_n&gt;n$.</p>
+<p class="q"><b>b)</b> Justifique que $(v_n)$ é um infinitamente grande positivo.</p>
+<p class="q"><b>77.</b> A sucessão $(w_n)$ satisfaz a condição: $n^2-w_n&lt;0$, $\forall n&gt;150$. Justifique que $(w_n)$ é um infinitamente grande positivo.</p>
+<p class="q"><b>78.</b> Mostre que a sucessão $(u_n)$ é um infinitamente grande negativo sendo:</p>
+<p class="q"><b>78.1.</b> $u_n=1-n^2$ 78.2. $u_n=-\sqrt{n+1}$ 78.3. $u_n=\dfrac{4-n^2}{n+2}$ 78.4. $u_n=\dfrac{3-\sqrt n}5$ 78.5. $u_n=-n^2-10n$ 78.6. $u_n=\dfrac{1-2n^3}{n^2}$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>76.1</b> a) $2n+5&gt;n$ e como $n\to+\infty$, também $2n+5\to+\infty$ (dado $L$, $2n+5&gt;L$ para $n&gt;L$). b) $n^2+2n&gt;n$, logo $&gt;L$ para $n&gt;L$. c) $n^3\ge n$, logo $&gt;L$ para $n&gt;L$.</p>
+<p><b>76.2</b> a) $n^2-10n-2&gt;n\iff n^2-11n-2&gt;0\iff n&gt;\dfrac{11+\sqrt{129}}2\approx11{,}18$: a ordem é $12$ (em $n=12$: $144-132-2=10&gt;0$).</p>
+<p class="q"><b>b)</b> Para $n\ge12$ tem-se $v_n&gt;n$; dado $L&gt;0$, para $n&gt;\max\{12,L\}$ vem $v_n&gt;n&gt;L$. Logo $v_n\to+\infty$.</p>
+<p><b>77.</b> $n^2-w_n&lt;0\iff w_n&gt;n^2\ge n$ para $n&gt;150$. Dado $L&gt;0$, para $n&gt;\max\{150,L\}$ tem-se $w_n&gt;n&gt;L$: $(w_n)$ é infinitamente grande positivo.</p>
+<p><b>78.1</b> $1-n^2&lt;-L\iff n^2&gt;1+L$. <b>78.2</b> $-\sqrt{n+1}&lt;-L\iff n&gt;L^2-1$. <b>78.3</b> $u_n=\dfrac{(2-n)(2+n)}{n+2}=2-n&lt;-L\iff n&gt;L+2$. <b>78.4</b> $\dfrac{3-\sqrt n}5&lt;-L\iff n&gt;(3+5L)^2$. <b>78.5</b> $-n^2-10n\le-n^2&lt;-L$ se $n&gt;\sqrt L$. <b>78.6</b> $u_n=\dfrac1{n^2}-2n\le1-2n&lt;-L$ se $n&gt;\dfrac{L+1}2$. Em todos, dado $L&gt;0$ os termos ficam abaixo de $-L$ a partir de certa ordem.</p>
+</div>
+<h3 id="s4">Infinitamente grande em módulo</h3>
+<p>Considerando agora a sucessão $(d_n)$ definida por: $d_n=(-1)^n\times n^2$. Atendendo a que $d_n=\begin{cases}n^2&amp;\text{se }n\text{ é par}\\-n^2&amp;\text{se }n\text{ é ímpar}\end{cases}$ a sucessão $(d_n)$ não é um infinitamente grande negativo nem é um infinitamente grande positivo.</p>
+<p>No entanto, como $|d_n|=n^2\to+\infty$ diz-se que $(d_n)$ é um <b>infinitamente grande em módulo</b> e escreve-se: $\lim d_n=\infty$ ou $d_n\to\infty$</p>
+<div class="box def"><b class="t">Infinitamente grande em módulo</b>
+<p>Uma sucessão $(w_n)$ diz-se um <b>infinitamente grande em módulo</b> se e só se a sucessão $(|w_n|)$ é um infinitamente grande positivo. $w_n\to\infty$ se e só se $|w_n|\to+\infty$</p>
+</div>
+<div class="box ex"><b class="t">Exercício</b>
+<p class="q"><b>79.</b> Mostre que são infinitamente grandes em módulo:</p>
+<p class="q"><b>79.1.</b> $u_n=(-1)^nn^2$ 79.2. $u_n=(-2)^{3n}-1$ 79.3. $u_n=\dfrac{(-1)^nn^3}{n+1}$ 79.4. $u_n=\left(-\dfrac73\right)^n+7$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>79.1</b> $|u_n|=n^2&gt;L$ para $n&gt;\sqrt L$. <b>79.2</b> $|u_n|=|(-8)^n-1|\ge8^n-1&gt;L$ para $n$ grande. <b>79.3</b> $|u_n|=\dfrac{n^3}{n+1}\ge\dfrac{n^3}{2n}=\dfrac{n^2}2&gt;L$ para $n&gt;\sqrt{2L}$. <b>79.4</b> $|u_n|\ge\left(\dfrac73\right)^n-7&gt;L$ para $n$ grande, porque $\dfrac73&gt;1$. Logo $|u_n|\to+\infty$ nos quatro casos.</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="11-t3-16">Marcar como concluída</button></div></article><nav class="lnav"><a href="15.html">← Anterior · 15</a><a href="index.html">☰ Índice</a><a href="17.html">Seguinte · 17 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

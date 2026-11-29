@@ -1,0 +1,41 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Funções definidas por ramos · Tema 2 – Funções</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">11.ª Classe</a> <span>›</span> <a href="index.html">Tema 2 – Funções</a> <span>›</span> <b>Lição 9</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 2 – Funções · lição 9 de 17</small><h1>Funções definidas por ramos</h1><p>Funções definidas por 2 ou mais ramos</p></div><nav class="lnav"><a href="08.html">← Anterior · 8</a><a href="index.html">☰ Índice</a><a href="10.html">Seguinte · 10 →</a></nav><article class="lesson"><div class="box exemplo"><b class="t">Exemplo 1</b>
+<p>O gráfico de $x=f(t)$ traduz o movimento de um carrinho que descreve uma trajectória rectilínea.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:411px" src="../../img/11-fun/11-fun-f018.webp" alt="Gráfico do movimento de um carrinho"></div><figcaption>Gráfico do movimento de um carrinho</figcaption></figure>
+<p>Se pretendermos definir analiticamente esta função, temos de considerar três intervalos distintos, pois a função tem comportamentos diferentes em cada um deles. No intervalo $[0,2]$ temos um segmento de recta com declive positivo; em $]2,6[$ a função é constante e igual a 10; por fim, no intervalo $[6,10]$ temos um segmento de recta com declive negativo.</p>
+</div>
+<p>Uma função deste tipo diz-se <b>definida por ramos</b> ou <b>troços</b>. Vamos calcular a expressão analítica que define cada um dos ramos.</p>
+<ul><li>**No intervalo $]2,6[$:** a função é constante e igual a 10, logo é definida por $y=10$ se $2&lt;t&lt;6$.</li><li>**No intervalo $[6,10]$:** o 3.º segmento tem como extremos os pontos de coordenadas $(6,10)$ e $(10,0)$, ou seja, o declive é igual a $m=\dfrac{0-10}{10-6}\iff m=-\dfrac{10}4\iff m=-\dfrac52$. Como o ponto $(10,0)$ pertence a este ramo, então: $0=-\dfrac52\times10+b\iff b=25$; logo este ramo é definido por: $y=-\dfrac52t+25$ se $6\le t\le10$.</li><li>**No intervalo $[0,2]$:** o segmento de recta tem como extremos os pontos de coordenadas $(0,0)$ e $(2,10)$. Assim, o declive será $m=\dfrac{10-0}{2-0}\iff m=5$. Temos então $y=5t$ se $0\le t\le2$.</li></ul>
+<p>Podemos agora definir analiticamente a função inicial do seguinte modo: $$f(t)=\begin{cases}5t&amp;\text{se }0\le t\le2\\10&amp;\text{se }2&lt;t&lt;6\\-\dfrac52t+25&amp;\text{se }6\le t\le10\end{cases}$$</p>
+<div class="box exemplo"><b class="t">Exemplo 2</b>
+<p>Represente graficamente a seguinte função e indique o domínio, o contradomínio, os zeros, os extremos, a monotonia, a injectividade e o sinal da função definida por:</p>
+<p>$$g(x)=\begin{cases}-2x-3&amp;\text{se }x\le-1\\x&amp;\text{se }-1&lt;x&lt;2\\-2x+6&amp;\text{se }x\ge2\end{cases}$$</p>
+<p><b>Resolução.</b></p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:287px" src="../../img/11-fun/11-fun-f019.webp" alt="Esboço do gráfico de g"></div><figcaption>Esboço do gráfico de g</figcaption></figure>
+<ul><li>$D_g=\mathbb R$; $D'_g=\mathbb R$; zeros: $-\dfrac32$, $0$, $3$;</li><li>extremos: $f(-1)=-1$ mínimo relativo; $f(2)=2$ máximo relativo;</li><li>monotonia: crescente se $x\in[-1,2]$; decrescente se $x\in]-\infty,-1]\cup[2,+\infty[$;</li><li>não injectiva (tem dois zeros);</li><li>sinal: positiva se $x\in\left]-\infty,-\dfrac32\right[\cup]0,3[$; negativa se $x\in\left]-\dfrac32,0\right[\cup]3,+\infty[$.</li></ul>
+</div>
+<div class="box ex"><b class="t">Exercício</b>
+<p class="q"><b>24.</b> Represente graficamente cada uma das seguintes funções e indique o domínio, o contradomínio, os extremos e zeros.</p>
+<p class="q"><b>24.1.</b> $f(x)=\begin{cases}2x+1&amp;\text{se }x\le0\\x+5&amp;\text{se }x&gt;0\end{cases}$</p>
+<p class="q"><b>24.2.</b> $g(x)=\begin{cases}-x+3&amp;\text{se }x\le-2\\-x&amp;\text{se }x&gt;-2\end{cases}$</p>
+<p class="q"><b>24.3.</b> $h(x)=\begin{cases}x-1&amp;\text{se }x\le2\\1&amp;\text{se }2&lt;x&lt;4\\x-3&amp;\text{se }x\ge4\end{cases}$</p>
+<p class="q"><b>24.4.</b> $g(x)=\begin{cases}2x-x^2&amp;\text{se }x\le2\\x&amp;\text{se }x&gt;2\end{cases}$</p>
+<p class="q"><b>24.5.</b> $h(x)=\begin{cases}x^2+2x&amp;\text{se }x\neq0\\2&amp;\text{se }x=0\end{cases}$</p>
+<p class="q"><b>24.6.</b> $h(x)=\begin{cases}\dfrac{x+2}{x-4}&amp;\text{se }x\ge0\\x^2+3x&amp;\text{se }x&lt;0\end{cases}$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>24.1</b> $f$: recta $y=2x+1$ até $(0,1)$ (incluído) e recta $y=x+5$ para $x&gt;0$ (ponto $(0,5)$ excluído). $D=\mathbb{R}$; $D'=]-\infty,1]\cup\,]5,+\infty[$; sem extremos; zero $x=-\dfrac12$.</p>
+<p><b>24.2</b> $g$: $y=-x+3$ até $(-2,5)$ (incluído) e $y=-x$ para $x&gt;-2$ (ponto $(-2,2)$ excluído). $D=\mathbb{R}$; $D'=]-\infty,2[\,\cup\,[5,+\infty[$; sem extremos; zero $x=0$.</p>
+<p><b>24.3</b> $h$: $y=x-1$ até $(2,1)$, $y=1$ em $]2,4[$ e $y=x-3$ a partir de $(4,1)$ (função contínua). $D=\mathbb{R}$; $D'=\mathbb{R}$; sem extremos; zero $x=1$.</p>
+<p><b>24.4</b> $g$: parábola $y=2x-x^2$ para $x\le2$ (vértice $(1,1)$, termina em $(2,0)$) e recta $y=x$ para $x&gt;2$. $D=\mathbb{R}$; $D'=]-\infty,1]\cup\,]2,+\infty[$; máximo $1$ (em $x=1$); zeros $0$ e $2$.</p>
+<p><b>24.5</b> $h$: parábola $y=x^2+2x$ (vértice $(-1,-1)$) com o ponto $(0,0)$ substituído por $(0,2)$. $D=\mathbb{R}$; $D'=[-1,+\infty[$; mínimo $-1$ (em $x=-1$); zero $x=-2$.</p>
+<p><b>24.6</b> $h$: para $x\ge0$, $\dfrac{x+2}{x-4}=1+\dfrac6{x-4}$ (AV $x=4$); para $x&lt;0$, parábola $y=x^2+3x$ (vértice $\left(-\dfrac32,-\dfrac94\right)$). $D=\mathbb{R}\setminus\{4\}$; $D'=\mathbb{R}$; sem extremos absolutos (mínimo relativo $-\dfrac94$); zero $x=-3$.</p>
+</div>
+<div class="box ex"><b class="t">Exercício</b>
+<p class="q"><b>25.</b> Defina analiticamente as funções representadas graficamente.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:640px" src="../../img/11-fun/11-fun-f020.webp" alt="Funções do exercício 25"></div><figcaption>Funções do exercício 25</figcaption></figure>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>25.</b> Primeira função: $f(x)=\begin{cases}2&amp;\text{se }x&lt;-2\\-x+3&amp;\text{se }-2\le x\le3\\x-3&amp;\text{se }x&gt;3\end{cases}$</p>
+<p>Segunda função (altura $a$ em função do tempo $t$): parábola de vértice $(8,40)$ que passa em $(0,1{,}5)$ e recta de $(8,40)$ a $(11,0)$:</p>
+<p>$a(t)=\begin{cases}-\dfrac{77}{128}(t-8)^2+40&amp;\text{se }0\le t\le8\\-\dfrac{40}3t+\dfrac{440}3&amp;\text{se }8&lt;t\le11\end{cases}$</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="11-t2-09">Marcar como concluída</button></div></article><nav class="lnav"><a href="08.html">← Anterior · 8</a><a href="index.html">☰ Índice</a><a href="10.html">Seguinte · 10 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

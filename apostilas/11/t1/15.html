@@ -1,0 +1,50 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Expressão analítica do produto escalar · Tema 1 – Geometria</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">11.ª Classe</a> <span>›</span> <a href="index.html">Tema 1 – Geometria</a> <span>›</span> <b>Lição 15</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 1 – Geometria · lição 15 de 25</small><h1>Expressão analítica do produto escalar</h1><p>Produto escalar no plano e no espaço</p></div><nav class="lnav"><a href="14.html">← Anterior · 14</a><a href="index.html">☰ Índice</a><a href="16.html">Seguinte · 16 →</a></nav><article class="lesson"><div class="box def"><b class="t">Expressão analítica do produto escalar</b>
+<p><b>No plano:</b> a expressão do produto escalar de dois vectores $\vec u(u_1,u_2)$ e $\vec v(v_1,v_2)$ num referencial ortonormado do plano, em função das suas coordenadas, é $$\vec u\cdot\vec v=u_1v_1+u_2v_2$$ <b>No espaço:</b> a expressão do produto escalar de dois vectores $\vec u(u_1,u_2,u_3)$ e $\vec v(v_1,v_2,v_3)$ num referencial ortonormado do espaço, em função das suas coordenadas, é $$\vec u\cdot\vec v=u_1v_1+u_2v_2+u_3v_3$$</p>
+</div>
+<p>Com este novo método de calcular o produto escalar temos a possibilidade de <b>determinar o ângulo entre dois vectores</b> quando necessário: $$\cos\left(\widehat{\vec u,\vec v}\right)=\frac{\vec u\cdot\vec v}{\lVert\vec u\rVert\times\lVert\vec v\rVert}$$</p>
+<div class="box exemplo"><b class="t">Exemplo</b>
+<p>Considere a figura e determine:</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:326px" src="../../img/11-geo/11-geo-f068.webp" alt="Vectores u, v e w no referencial"></div><figcaption>Vectores u, v e w no referencial</figcaption></figure>
+<p><b>1.</b> $\vec u\cdot\vec w$ e $\vec u\cdot\vec v$, com $\vec u=(2,5)$, $\vec v=(4,-4)$, $\vec w=(-3,-3)$.</p>
+<p>$$\vec u\cdot\vec w=2\times(-3)+5\times(-3)=-21\qquad\vec u\cdot\vec v=2\times4+5\times(-4)=-12$$</p>
+<p><b>2.</b> $\widehat{\vec u,\vec v}$:</p>
+<p>$$\cos\left(\widehat{\vec u,\vec v}\right)=\frac{\vec u\cdot\vec v}{\lVert\vec u\rVert\times\lVert\vec v\rVert}=\frac{-12}{\sqrt{29}\times\sqrt{32}}\Rightarrow\widehat{\vec u,\vec v}\approx113{,}20^\circ$$</p>
+</div>
+<h3 id="s1">Vectores perpendiculares</h3>
+<p>Dados $\vec u$ e $\vec v$ não nulos e $\vec u\perp\vec v$, tem-se $\vec u\cdot\vec v=\lVert\vec u\rVert\times\lVert\vec v\rVert\times\cos90^\circ\iff\vec u\cdot\vec v=0$, porque $\cos90^\circ=0$. Então, dados dois vectores $\vec u$ e $\vec v$ não nulos, em referencial ortonormado, tem-se:</p>
+<div class="box def"><b class="t">Condição de perpendicularidade</b>
+<p><b>No plano,</b> $\vec u(u_1,u_2)$ e $\vec v(v_1,v_2)$: $\;\vec u\perp\vec v\iff u_1v_1+u_2v_2=0$.</p>
+<p><b>No espaço,</b> $\vec u(u_1,u_2,u_3)$ e $\vec v(v_1,v_2,v_3)$: $\;\vec u\perp\vec v\iff u_1v_1+u_2v_2+u_3v_3=0$.</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>75.</b> Considere os vectores $\vec u=(-2,5)$, $\vec v=(3,2)$ e $\vec w=(2,-5)$.</p>
+<p class="q"><b>75.1.</b> Represente os vectores num referencial.</p>
+<p class="q"><b>75.2.</b> Calcule $\lVert\vec u\rVert$, $\lVert\vec v\rVert$, $\lVert\vec w\rVert$.</p>
+<p class="q"><b>75.3.</b> Determine: $\vec v\cdot\vec w$, $\vec u\cdot\vec w$, $\vec u\cdot\vec v$.</p>
+<p class="q"><b>75.4.</b> Determine: $\widehat{\vec u,\vec v}$, $\widehat{\vec v,\vec w}$.</p>
+<p class="q"><b>76.</b> Sendo $A(3,4)$, $B(-2,1)$ e $C(-4,-2)$.</p>
+<p class="q"><b>76.1.</b> Calcule $\overrightarrow{AB}\cdot\overrightarrow{BC}$ e $\overrightarrow{AC}\cdot\overrightarrow{BA}$.</p>
+<p class="q"><b>76.2.</b> Determine o ângulo dos vectores $\overrightarrow{AB}$ e $\overrightarrow{BC}$.</p>
+<p class="q"><b>77.</b> Sendo $\vec u=(4,2)$ escreva:</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:232px" src="../../img/11-geo/11-geo-f069.webp" alt="O vector u"></div><figcaption>O vector u</figcaption></figure>
+<p class="q"><b>77.1.</b> As coordenadas de 3 vectores perpendiculares a $\vec u$.</p>
+<p class="q"><b>77.2.</b> A expressão geral que representa todos os vectores do plano perpendiculares ao vector $\vec u$.</p>
+<p class="q"><b>78.</b> Em relação a um referencial o. n. $(O,\vec i,\vec j)$ considere $A(-1,3)$, $B(-4,-2)$ e $\vec u=(2,-1)$.</p>
+<p class="q"><b>78.1.</b> Calcule: a) $\overrightarrow{AB}\cdot\vec u$ b) $-\vec u\cdot(2\overrightarrow{AB})$ c) $\vec u\cdot(\overrightarrow{AB}+2\vec i)$ d) $(-\vec i+3\vec j)\cdot(3\vec u)$</p>
+<p class="q"><b>78.2.</b> Determine um ponto $P$ pertencente à bissectriz dos quadrantes ímpares que satisfaça a condição: $\overrightarrow{OP}\cdot\overrightarrow{AB}=1$.</p>
+<p class="q"><b>79.</b> Em relação a um referencial o. n. $(O,\vec i,\vec j,\vec k)$ considere $A(1,0,2)$, $B(1,-4,2)$ e $\vec u=(-1,3,1)$. Calcule:</p>
+<p class="q"><b>79.1.</b> $\overrightarrow{AB}\cdot\vec u$ 79.2. $(\vec i-2\vec k)\cdot(-2\overrightarrow{AB})$ 79.3. $3\vec u\cdot(\vec j+\vec k)$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>75.1</b> Os vectores $\vec u=(-2,5)$, $\vec v=(3,2)$ e $\vec w=(2,-5)$ representam-se com origem em $O$ e extremidades nos pontos de mesmas coordenadas.</p>
+<p><b>75.2</b> $\lVert\vec u\rVert=\sqrt{29}$, $\lVert\vec v\rVert=\sqrt{13}$, $\lVert\vec w\rVert=\sqrt{29}$.</p>
+<p><b>75.3</b> $\vec v\cdot\vec w=6-10=-4$; $\vec u\cdot\vec w=-4-25=-29$; $\vec u\cdot\vec v=-6+10=4$.</p>
+<p><b>75.4</b> $\cos\widehat{\vec u,\vec v}=\dfrac4{\sqrt{377}}$, logo $\widehat{\vec u,\vec v}\approx78{,}1^\circ$. $\cos\widehat{\vec v,\vec w}=\dfrac{-4}{\sqrt{377}}$, logo $\widehat{\vec v,\vec w}\approx101{,}9^\circ$.</p>
+<p><b>76.1</b> $\overrightarrow{AB}=(-5,-3)$, $\overrightarrow{BC}=(-2,-3)$: $\overrightarrow{AB}\cdot\overrightarrow{BC}=10+9=19$. $\overrightarrow{AC}=(-7,-6)$, $\overrightarrow{BA}=(5,3)$: $\overrightarrow{AC}\cdot\overrightarrow{BA}=-35-18=-53$.</p>
+<p><b>76.2</b> $\cos\theta=\dfrac{19}{\sqrt{34}\sqrt{13}}=\dfrac{19}{\sqrt{442}}$, logo $\theta\approx25{,}3^\circ$.</p>
+<p><b>77.1</b> $(x,y)\cdot(4,2)=0\iff y=-2x$: por exemplo $(1,-2)$, $(-1,2)$, $(2,-4)$.</p>
+<p><b>77.2</b> $(k,-2k)$, $k\in\mathbb{R}$.</p>
+<p><b>78.1</b> $\overrightarrow{AB}=(-3,-5)$. a) $-6+5=-1$. b) $-\vec u\cdot2\overrightarrow{AB}=-2(-1)=2$. c) $\overrightarrow{AB}+2\vec i=(-1,-5)$; $\vec u\cdot(-1,-5)=-2+5=3$. d) $(-1,3)\cdot(6,-3)=-6-9=-15$.</p>
+<p><b>78.2</b> $P(a,a)$: $\overrightarrow{OP}\cdot\overrightarrow{AB}=-3a-5a=-8a=1\iff a=-\dfrac18$. $P\left(-\dfrac18,-\dfrac18\right)$.</p>
+<p><b>79.</b> $\overrightarrow{AB}=(0,-4,0)$. 79.1: $\overrightarrow{AB}\cdot\vec u=-12$. 79.2: $(1,0,-2)\cdot(0,8,0)=0$. 79.3: $3\vec u\cdot(\vec j+\vec k)=3(3+1)=12$.</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="11-t1-15">Marcar como concluída</button></div></article><nav class="lnav"><a href="14.html">← Anterior · 14</a><a href="index.html">☰ Índice</a><a href="16.html">Seguinte · 16 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

@@ -1,0 +1,75 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Complemento sobre modelo logístico: crescimento populacional · Tema 2 – Funções</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">12.ª Classe</a> <span>›</span> <a href="index.html">Tema 2 – Funções</a> <span>›</span> <b>Lição 9</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 2 – Funções · lição 9 de 30</small><h1>Complemento sobre modelo logístico: crescimento populacional</h1><p>Funções exponenciais e logarítmicas</p></div><nav class="lnav"><a href="08.html">← Anterior · 8</a><a href="index.html">☰ Índice</a><a href="10.html">Seguinte · 10 →</a></nav><article class="lesson"><p>O modelo de crescimento logístico admite que, no início, a população cresce quase exponencialmente, mas a partir de certa altura, tende a estabilizar, existindo, por isso, limites para o crescimento.</p>
+<p>O modelo logístico traduz-se por uma expressão do tipo: $f(x)=\dfrac c{1+ae^{-bx}}$, em que $a$, $b$ e $c$ são constantes positivas.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:310px" src="../../img/12-fun/12-fun-f021.webp" alt="Gráfico de uma função logística"></div><figcaption>Gráfico de uma função logística</figcaption></figure>
+<h3 id="s1">Propriedades das funções logísticas</h3>
+<ul><li>A função só toma valores positivos, logo $f(x)&gt;0$, qualquer que seja o valor de $x$.</li><li>O ponto de intersecção de gráfico de $f$ com o eixo $Oy$ tem as coordenadas $\left(0,\dfrac c{1+a}\right)$.</li><li>$\lim\limits_{x\to-\infty}f(x)=0$</li><li>$\lim\limits_{x\to+\infty}f(x)=c$</li><li>O gráfico da função admite duas assimptotas horizontais que são as rectas de equações $y=0$ e $y=c$.</li></ul>
+<div class="box exemplo"><b class="t">Tarefa</b>
+<p>No mesmo ecossistema existem pombos e garças. A população de pombos é modelada pela função $p(t)=\dfrac6{1+0{,}6e^{-t}}$ e a população de garças por $g(t)=\dfrac5{1+0{,}25e^{-t}}$. O número de pombos e gaivotas está expresso em centenas e o tempo, $t$, em anos.</p>
+<p>1. No instante inicial, qual das populações tem um maior número de indivíduos? Justifique apresentando os cálculos.</p>
+<p>2. Depois de um ano e meio a mesma relação verifica-se?</p>
+<p>3. Quantos meses são necessários para que o número de pombos atinja 500?</p>
+<p>4. Para que valores tende a aproximar-se a população de cada espécie?</p>
+<p><b>Resolução.</b> <b>1.</b> No instante inicial $t=0$, pelo que, o n.º de garças é dado pela expressão $g(0)=\dfrac5{1+0{,}25e^{-0}}=\dfrac5{1{,}25}=4$. Enquanto o número de pombos é dado por $p(0)=\dfrac6{1+0{,}6e^{-0}}=\dfrac6{1{,}6}=3{,}75$. Ora, como $g(0)&gt;p(0)$, a população inicial de garças é superior à população de pombos.</p>
+<p><b>2.</b> O tempo é 1,5 anos. Substituímos o valor de $t$ em ambas as expressões, por este valor: $g(1{,}5)=\dfrac5{1+0{,}25e^{-1{,}5}}\approx4{,}74$; $p(1{,}5)=\dfrac6{1+0{,}6e^{-1{,}5}}\approx5{,}29$. Como $g(1{,}5)&lt;p(1{,}5)$, a relação não se mantém.</p>
+<p><b>3.</b> Para responder a esta questão, igualamos a expressão do n.º de pombos a 5 (centenas).</p>
+<p>$\dfrac6{1+0{,}6e^{-t}}=5\iff6=5\times\left(1+0{,}6e^{-t}\right)\iff6=5+3e^{-t}\iff1=3e^{-t}\iff e^{-t}=\dfrac13\iff-t=\ln\left(\dfrac13\right)\iff t=-\ln\left(\dfrac13\right)\iff t\approx1{,}09$</p>
+<p>Em meses, 1,09 anos corresponde a: $12+0{,}09\times12=13{,}08$. São necessários 14 meses.</p>
+<p><b>4.</b> O limite quando $x$ tende para infinito é o parâmetro $c$, pelo que, o número de garças tende a aproximar-se de 5 centenas e o número de pombos de 6 centenas.</p>
+</div>
+<div class="box nota"><b class="t">Nota</b>
+<p>No MA2 e MA3 tem outras aplicações destas funções a modelos de fenómenos sociais e físicos. Neles desafiamo-lo a aprofundar o seu conhecimento em relação à Evolução da População Mundial e escala de Richter.</p>
+</div>
+<div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>30.</b> O comprimento médio, em centímetros, de dois pequenos animais $A$ e $B$, $x$ dias após o nascimento, é dado por: $a(x)=\dfrac{20}{1+4e^{-0{,}07x}}$ e $b(x)=\dfrac{30}{1+9e^{-0{,}03x}}$, respectivamente.</p>
+<p>30.1 Qual é o comprimento de cada um dos animais na altura do nascimento?</p>
+<p>30.2 Dois animais um $A$ e outro $B$ nasceram no mesmo dia. Quanto é a diferença de comprimento desses animais 2 meses após o nascimento?</p>
+<p>30.3 O que se pode afirmar do comprimento médio dos animais $A$ e $B$ quando adultos?</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>30.1</b> $a(0)=\dfrac{20}{1+4}=4$ cm e $b(0)=\dfrac{30}{1+9}=3$ cm.</p>
+<p><b>30.2</b> Dois meses $\approx60$ dias: $a(60)\approx18{,}87$ cm e $b(60)\approx12{,}06$ cm. A diferença é de cerca de $6{,}81$ cm.</p>
+<p><b>30.3</b> Quando $x\to+\infty$, $e^{-0{,}07x}\to0$ e $e^{-0{,}03x}\to0$: $a(x)\to20$ cm e $b(x)\to30$ cm. Os animais adultos medem, em média, cerca de $20$ cm ($A$) e $30$ cm ($B$).</p>
+</div>
+<div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>31.</b> A expressão $a^{3-2\log_a3}$ com $a&gt;1$ é equivalente a:</p>
+<p>(A) $-a^2$ (B) $9a^3$ (C) $\dfrac{a^3}9$ (D) $-9a^3$</p>
+<p class="q"><b>32.</b> Sejam $a$, $b$ e $c$ três números reais tais que $\log_a(b)=c$. Qual o valor de $\log_a\left(\dfrac ab\right)$?</p>
+<p>(A) $a-c$ (B) $\dfrac ac$ (C) $a+\dfrac bc$ (D) $1-c$</p>
+<p class="q"><b>33.</b> Considere uma função $f$, de domínio $\mathbb R$, definida por $f(x)=e^{x+a}$, onde $a$ designa um certo número real. O gráfico de $f$ intersecta o eixo $Oy$ no ponto de ordenada 2. Indique o valor de $a$.</p>
+<p>(A) $\ln2$ (B) 2 (C) $e^2$ (D) $e+\ln2$</p>
+<p class="q"><b>34.</b> Na figura está parte da representação gráfica da função $f$, de domínio $\mathbb R^+$, definida por $f(x)=\ln x$ (ln designa logaritmo de base $e$). Os pontos $A$ e $C$, que pertencem ao gráfico da função $f$, são vértices de um rectângulo $[ABCD]$, de lados paralelos aos eixos do referencial. As abcissas de $A$ e de $C$ são 4 e 8, respectivamente. Qual é a área do rectângulo $[ABCD]$?</p>
+<p>(A) $\ln64$ (B) $\ln72$ (C) $\ln81$ (D) $\ln16$</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:418px" src="../../img/12-fun/12-fun-f022.webp" alt="Gráfico de f(x) = ln x e o rectângulo [ABCD]"></div><figcaption>Gráfico de f(x) = ln x e o rectângulo [ABCD]</figcaption></figure>
+<p class="q"><b>35.</b> Mostra que:</p>
+<p>35.1 $2^{5+\log_2(3x)}=96x$, $x&gt;0$</p>
+<p>35.2 $\log_{\frac1a}a+\log_b\left(\dfrac1b\right)=-2$, ($a&gt;0\wedge a\ne1$) e ($b&gt;0\wedge b\ne1$)</p>
+<p>35.3 $\log_{a^2}(x)=\dfrac12\log_a(x)$, com $a&gt;0\wedge a\ne1$</p>
+<p class="q"><b>36.</b> Considere as seguintes funções, reais de variável real: $f(x)=1+\log_3\left(9x^2\right)+\log_3\left(\dfrac1x\right)$ e $h(x)=-2e^{x-3}$.</p>
+<p>36.1 Mostre que $f(x)=3+\log_3x$ para $x\in\mathbb R^+$.</p>
+<p>36.2 Determine o valor exacto da abcissa do ponto de intersecção do gráfico de $f$ com a recta $y=4$.</p>
+<p>36.3 Resolva a inequação: $f(x)\le\log_3(x-4)+3$.</p>
+<p>36.4 Resolva a equação $h(x)=h(4)$.</p>
+<p class="q"><b>37.</b> O nível $N$, em decibéis, de um som audível pode ser dado por $N=170+10\log I$, onde $I$ é o valor da intensidade, em certa unidade, do som emitido.</p>
+<p>37.1 Determina o nível de um som de intensidade 0,001.</p>
+<p>37.2 Sabe-se que um som de nível superior ou igual a 100 decibéis é prejudicial à saúde. Conclui daí, a partir de que intensidade devem ser utilizados meios de protecção auditiva.</p>
+<p class="q"><b>38.</b> Considere que a altura $A$ (em metros) de uma criança do sexo masculino pode ser expressa, aproximadamente, em função do seu peso $p$ (em quilogramas), por $A(p)=-0{,}52+0{,}55\ln(p)$, (ln designa logaritmo de base $e$). Recorrendo a métodos analíticos e utilizando a calculadora para efectuar cálculos numéricos, resolva as duas alíneas seguintes.</p>
+<p>38.1 O Jamilson tem 1,4 m de altura. Admitindo que a altura e o peso do Jamilson estão de acordo com a igualdade referida, qual será o seu peso? Apresenta o resultado em quilogramas, arredondado às unidades.</p>
+<p>38.2 Verifica que, para qualquer valor de $p$, a diferença $A(2p)-A(p)$ é constante. Determina um valor aproximado dessa constante (com duas casas decimais) e interpreta esse valor na situação descrita.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>31.</b> $a^{3-2\log_a3}=\dfrac{a^3}{a^{2\log_a3}}=\dfrac{a^3}{9}$. <b>Resposta: (C).</b></p>
+<p><b>32.</b> $\log_a\dfrac ab=\log_aa-\log_ab=1-c$. <b>Resposta: (D).</b></p>
+<p><b>33.</b> $f(0)=e^a=2\iff a=\ln2$. <b>Resposta: (A).</b></p>
+<p><b>34.</b> $A(4,\ln4)$ e $C(8,\ln8)$: largura $8-4=4$ e altura $\ln8-\ln4=\ln2$. Área $=4\ln2=\ln16$. <b>Resposta: (D).</b></p>
+<p><b>35.1</b> $2^{5+\log_2(3x)}=2^5\times2^{\log_2(3x)}=32\times3x=96x$.</p>
+<p><b>35.2</b> $\log_{\frac1a}a=-1$ (pois $\left(\frac1a\right)^{-1}=a$) e $\log_b\dfrac1b=-1$. Soma: $-2$.</p>
+<p><b>35.3</b> $\log_{a^2}x=\dfrac{\ln x}{\ln a^2}=\dfrac{\ln x}{2\ln a}=\dfrac12\log_ax$.</p>
+<p><b>36.1</b> $f(x)=1+\log_39+2\log_3x-\log_3x=1+2+\log_3x=3+\log_3x$.</p>
+<p><b>36.2</b> $3+\log_3x=4\iff x=3$.</p>
+<p><b>36.3</b> Domínio: $x&gt;4$. $3+\log_3x\le\log_3(x-4)+3\iff x\le x-4$, impossível. Conjunto-solução: $\emptyset$.</p>
+<p><b>36.4</b> $-2e^{x-3}=-2e^{1}\iff x-3=1\iff x=4$.</p>
+<p><b>37.1</b> $N=170+10\log(0{,}001)=170-30=140$ dB.</p>
+<p><b>37.2</b> $170+10\log I\ge100\iff\log I\ge-7\iff I\ge10^{-7}$. Devem usar-se meios de protecção auditiva para $I\ge10^{-7}$.</p>
+<p><b>38.1</b> $-0{,}52+0{,}55\ln p=1{,}4\iff\ln p=\dfrac{1{,}92}{0{,}55}\approx3{,}49\iff p\approx33$ kg.</p>
+<p><b>38.2</b> $A(2p)-A(p)=0{,}55\left(\ln(2p)-\ln p\right)=0{,}55\ln2\approx0{,}38$, constante. Cada vez que o peso duplica, a altura da criança aumenta cerca de $0{,}38$ m.</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="12-t2-09">Marcar como concluída</button></div></article><nav class="lnav"><a href="08.html">← Anterior · 8</a><a href="index.html">☰ Índice</a><a href="10.html">Seguinte · 10 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

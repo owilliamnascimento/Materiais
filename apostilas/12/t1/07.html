@@ -1,0 +1,39 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Probabilidade condicionada e probabilidade da intersecção de acontecimentos · Tema 1 – Probabilidades</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">12.ª Classe</a> <span>›</span> <a href="index.html">Tema 1 – Probabilidades</a> <span>›</span> <b>Lição 7</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 1 – Probabilidades · lição 7 de 17</small><h1>Probabilidade condicionada e probabilidade da intersecção de acontecimentos</h1><p>Introdução ao cálculo de probabilidades</p></div><nav class="lnav"><a href="06.html">← Anterior · 6</a><a href="index.html">☰ Índice</a><a href="08.html">Seguinte · 8 →</a></nav><article class="lesson"><p>Consideremos o dominó constituído pelas 28 peças representadas na figura.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:282px" src="../../img/12-prob/12-prob-f030.webp" alt="As 28 peças do dominó"></div><figcaption>As 28 peças do dominó</figcaption></figure>
+<p>Depois de as peças terem sido baralhadas, retira-se uma ao acaso e observa-se a pontuação dessa peça. Sejam $A$ e $B$ os seguintes acontecimentos: $A$: sair uma peça com 4 pontos em pelo menos um dos lados. $B$: a soma dos pontos da peça é 9.</p>
+<p>**Qual a probabilidade de ocorrer o acontecimento $A$?** Entre os 28 casos possíveis há 7 casos favoráveis. Assim, tem-se: $P(A)=\dfrac7{28}=\dfrac14$.</p>
+<p>**Qual a probabilidade de ocorrer o acontecimento $A$, sabendo que ocorreu o acontecimento $B$?** Saber-se que ocorreu o acontecimento $B$ condiciona o número de casos possíveis que passam a ser dois e nesses casos possíveis existe um favorável. Neste caso a probabilidade representa-se por: $P(A|B)$.</p>
+<p>Observe-se que: $P(A|B)=\dfrac12=\dfrac{\#(A\cap B)}{\#B}=\dfrac{\frac{\#(A\cap B)}{\#S}}{\frac{\#B}{\#S}}=\dfrac{P(A\cap B)}{P(B)}$</p>
+<div class="box def"><b class="t">Probabilidade condicionada</b>
+<p>No caso geral, sendo $A$ e $B$ dois acontecimentos associados a uma experiência aleatória e tais que $P(B)\ne0$, a probabilidade condicionada de $A$, sabendo $B$, é: $$P(A|B)=\frac{P(A\cap B)}{P(B)}$$ Da igualdade anterior resulta: $P(A\cap B)=P(A|B)\times P(B)$</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>30.</b> Um casal tem três filhos. Se for igualmente provável nascer uma rapariga ou um rapaz, calcule a probabilidade de:</p>
+<p class="q"><b>30.1.</b> O filho mais velho ser rapaz; 30.2. O filho mais novo ser rapariga; 30.3. O casal ter exactamente duas raparigas, sabendo que o filho mais novo é do sexo feminino.</p>
+<p class="q"><b>31.</b> Num saco há oito bolas numeradas de 1 a 8, sendo cinco cinzentas e três pretas, como é sugerido na figura.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:202px" src="../../img/12-prob/12-prob-f031.webp" alt="Saco com oito bolas numeradas"></div><figcaption>Saco com oito bolas numeradas</figcaption></figure>
+<p>Uma bola é retirada do saco, ao acaso, e observa-se o número e a cor dessa bola. Sejam $A$: sai bola cinza. $B$: sai bola com um número par. Determine:</p>
+<p class="q"><b>31.1.</b> $P(A|B)$ 31.2. $P(B|\overline A)$ 31.3. $P(A|\overline B)$ 31.4. $P(\overline B|A)$ 31.5. $P(\overline A|B)$ 31.6. $P(B|A)$</p>
+<p class="q"><b>32.</b> Considere o lançamento de um dado cúbico, equilibrado, com as faces numeradas de 1 a 6. Determine a probabilidade de sair a face com o número 3 se:</p>
+<p class="q"><b>32.1.</b> não houver qualquer outra informação. 32.2. souber que saiu número par. 32.3. souber que saiu número ímpar.</p>
+<p class="q"><b>33.</b> Numa empresa produzem-se dois tipos de peças, A e B. Sabe-se que: 60% da produção corresponde a peças do tipo A; 2% das peças do tipo A têm defeito; 4% das peças do tipo B têm defeito. Escolheu-se, ao acaso, uma peça e verificou-se que não tem defeito. Qual é a probabilidade de ser uma peça do tipo A?</p>
+<p class="q"><b>34.</b> $A$ e $B$ são dois acontecimentos associados a uma experiência aleatória, tais que: $P(A)=0{,}3$; $P(B)=0{,}6$; $P(A\cup B)=0{,}9$.</p>
+<p class="q"><b>34.1.</b> Os acontecimentos $A$ e $B$ são incompatíveis? Justifique.</p>
+<p class="q"><b>34.2.</b> Determine: a) $P(A|B)$ b) $P(\overline A|\overline B)$</p>
+<p class="q"><b>35.</b> O Ivo desloca-se diariamente para a escola de comboio. Sejam $A$ e $B$ os acontecimentos: $A$: acordar tarde. $B$: perder o comboio. Sabe-se que $P(A|B)=0{,}8$ e $P(B)=0{,}25$.</p>
+<p class="q"><b>35.1.</b> Defina, em linguagem corrente os acontecimentos $B|A$ e $A|B$.</p>
+<p class="q"><b>35.2.</b> Determine $P(A\cap B)$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>30.</b> Cada filho é rapaz ou rapariga com probabilidade $\dfrac12$, independentemente.</p>
+<ul><li><b>30.1</b> $\dfrac12$.</li><li><b>30.2</b> $\dfrac12$.</li><li><b>30.3</b> Sabendo que o mais novo é rapariga, os outros dois têm de incluir exactamente uma rapariga: das $4$ possibilidades (RR, Rr, rR, rr) servem $2$: $P=\dfrac24=\dfrac12$.</li></ul>
+<p><b>31.</b> Bolas cinzentas: $\{1,2,5,6,8\}$; pretas: $\{3,4,7\}$. $A=\{1,2,5,6,8\}$ e $B=\{2,4,6,8\}$.</p>
+<ul><li><b>31.1</b> $P(A|B)=\dfrac{|\{2,6,8\}|}{|B|}=\dfrac34$.</li><li><b>31.2</b> $\overline A=\{3,4,7\}$: $P(B|\overline A)=\dfrac13$.</li><li><b>31.3</b> $\overline B=\{1,3,5,7\}$: $P(A|\overline B)=\dfrac24=\dfrac12$.</li><li><b>31.4</b> $P(\overline B|A)=\dfrac25$.</li><li><b>31.5</b> $P(\overline A|B)=\dfrac14$.</li><li><b>31.6</b> $P(B|A)=\dfrac35$.</li></ul>
+<p><b>32.</b></p>
+<ul><li><b>32.1</b> $\dfrac16$.</li><li><b>32.2</b> $0$ (o $3$ é ímpar).</li><li><b>32.3</b> $\dfrac13$.</li></ul>
+<p><b>33.</b> $P(\text{sem defeito})=0{,}6\times0{,}98+0{,}4\times0{,}96=0{,}972$. $P(A|\text{sem defeito})=\dfrac{0{,}6\times0{,}98}{0{,}972}=\dfrac{0{,}588}{0{,}972}=\dfrac{49}{81}\approx0{,}605$.</p>
+<p><b>34.1</b> $P(A\cap B)=P(A)+P(B)-P(A\cup B)=0{,}3+0{,}6-0{,}9=0$: são incompatíveis.</p>
+<p><b>34.2</b> a) $P(A|B)=0$. b) $P(\overline A|\overline B)=\dfrac{P(\overline{A\cup B})}{P(\overline B)}=\dfrac{0{,}1}{0{,}4}=0{,}25$.</p>
+<p><b>35.1</b> $B|A$: «perder o comboio, sabendo que acordou tarde». $A|B$: «acordar tarde, sabendo que perdeu o comboio».</p>
+<p><b>35.2</b> $P(A\cap B)=P(A|B)\times P(B)=0{,}8\times0{,}25=0{,}2$.</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="12-t1-07">Marcar como concluída</button></div></article><nav class="lnav"><a href="06.html">← Anterior · 6</a><a href="index.html">☰ Índice</a><a href="08.html">Seguinte · 8 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

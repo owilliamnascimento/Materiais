@@ -1,0 +1,59 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Modelo normal; histograma versus função densidade · Tema 1 – Probabilidades</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">12.ª Classe</a> <span>›</span> <a href="index.html">Tema 1 – Probabilidades</a> <span>›</span> <b>Lição 17</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 1 – Probabilidades · lição 17 de 17</small><h1>Modelo normal; histograma versus função densidade</h1><p>Distribuição de frequências relativas e distribuição de probabilidades</p></div><nav class="lnav"><a href="16.html">← Anterior · 16</a><a href="index.html">☰ Índice</a><a href="exercicios.html">Exercícios →</a></nav><article class="lesson"><p>Estudámos variáveis aleatórias discretas e as respectivas distribuições de probabilidades. Deu-se particular destaque ao modelo binomial.</p>
+<p>Vamos estudar agora variáveis aleatórias contínuas e o modelo normal. A distribuição normal é das mais importantes distribuições de probabilidade.</p>
+<p>Consideremos que estávamos interessados em estudar o peso dos alunos do ensino secundário em São Tomé e Príncipe. Seja $X$ a variável aleatória que representa o peso de um aluno, escolhido ao acaso, de entre os alunos santomenses do ensino secundário. A variável aleatória $X$ é contínua. Para estudar a população suponhamos que se recolheu uma amostra e que se representa graficamente os dados por um histograma.</p>
+<p>Considerando cada vez mais observações e consequentemente mais classes para o histograma este, no limite, vai aproximar-se de uma área limitada por uma curva representativa da chamada <b>função densidade de probabilidade</b>. A função densidade, que se representa por uma curva com a forma de sino é, para a população, o equivalente ao histograma para a amostra.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:612px" src="../../img/12-prob/12-prob-f055.webp" alt="Histograma e função densidade"></div><figcaption>Histograma e função densidade</figcaption></figure>
+<h3 id="s1">Modelo normal</h3>
+<p>Assim como no caso das variáveis discretas estudámos o modelo binomial, para o caso de variáveis contínuas vamos estudar o modelo normal.</p>
+<p><b>Características da curva normal:</b></p>
+<ul><li>É simétrica relativamente ao valor médio $\mu$ da variável.</li><li>Tem um máximo para $x=\mu$.</li></ul>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:356px" src="../../img/12-prob/12-prob-f056.webp" alt="Curva normal simétrica em torno de μ"></div><figcaption>Curva normal simétrica em torno de μ</figcaption></figure>
+<ul><li>Quanto maior for o desvio-padrão $\sigma$, mais achatada é a curva.</li></ul>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:256px" src="../../img/12-prob/12-prob-f057.webp" alt="Curvas normais com σ₂ &gt; σ₁"></div><figcaption>Curvas normais com σ₂ &gt; σ₁</figcaption></figure>
+<ul><li>A área compreendida entre a curva e o eixo dos $xx$ é igual a 1.</li></ul>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:372px" src="../../img/12-prob/12-prob-f058.webp" alt="Área sob a curva igual a 1"></div><figcaption>Área sob a curva igual a 1</figcaption></figure>
+<div class="box nota"><b class="t">Observação</b>
+<p>Teoricamente uma variável com distribuição normal assume todos os valores de $\mathbb R$.</p>
+</div>
+<ul><li>A probabilidade de que a variável tome valores no intervalo $[x_i,x_j]$ é igual à área definida pelo eixo dos $xx$, pelo gráfico de função densidade e pelas rectas $x=x_i$ e $x=x_j$.</li></ul>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:356px" src="../../img/12-prob/12-prob-f059.webp" alt="Probabilidade como área entre x_i e x_j"></div><figcaption>Probabilidade como área entre x_i e x_j</figcaption></figure>
+<ul><li>A concavidade da curva muda de sentido para $x_1=\mu-\sigma$ e $x_2=\mu+\sigma$. ($x_1$ e $x_2$ são abcissas dos pontos de inflexão)</li></ul>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:356px" src="../../img/12-prob/12-prob-f060.webp" alt="Pontos de inflexão em μ − σ e μ + σ"></div><figcaption>Pontos de inflexão em μ − σ e μ + σ</figcaption></figure>
+<ul><li>O eixo das abcissas é assimptota da curva.</li><li>A área a baixo da curva distribui-se em intervalos da seguinte forma:</li></ul>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:640px" src="../../img/12-prob/12-prob-f061.webp" alt="Áreas 68,27%, 95,45% e 99,73%"></div><figcaption>Áreas 68,27%, 95,45% e 99,73%</figcaption></figure>
+<p>Uma distribuição normal fica totalmente caracterizada se conhecermos o valor médio $\mu$ e o desvio-padrão $\sigma$.</p>
+<div class="box def"><b class="t">Distribuição normal</b>
+<p>Se uma variável aleatória contínua segue uma distribuição normal de valor médio $\mu$ e desvio-padrão $\sigma$, representa-se por $N(\mu,\sigma)$.</p>
+</div>
+<div class="box exemplo"><b class="t">Exemplo 3</b>
+<p>A distribuição dos pesos dos soldados de um quartel segue uma distribuição normal com $\mu=64$ kg e $\sigma=10$ kg. Determine a percentagem de soldados que pesam: <b>3.1.</b> mais do que 64 kg. <b>3.2.</b> entre 54 kg e 74 kg. <b>3.3.</b> menos do que 54 kg.</p>
+<p><b>Resolução.</b></p>
+<p><b>3.1.</b> $P(X&gt;64)=P(X&gt;\mu)=0{,}5$</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:294px" src="../../img/12-prob/12-prob-f062.webp" alt="Área à direita de μ: 0,5"></div><figcaption>Área à direita de μ: 0,5</figcaption></figure>
+<p>Logo, 50% dos soldados pesam mais do que 64 kg.</p>
+<p><b>3.2.</b> $\mu-\sigma=64-10=54$; $\mu+\sigma=64+10=74$. $P(54&lt;X&lt;74)=P(\mu-\sigma&lt;X&lt;\mu+\sigma)=0{,}6827$</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:310px" src="../../img/12-prob/12-prob-f063.webp" alt="Área entre μ − σ e μ + σ: 0,6827"></div><figcaption>Área entre μ − σ e μ + σ: 0,6827</figcaption></figure>
+<p>Logo, aproximadamente 68,27% dos soldados têm um peso compreendido entre 54 e 74 kg.</p>
+<p><b>3.3.</b> $\mu-\sigma=54$: $P(X&lt;54)=P(X&lt;\mu-\sigma)=0{,}5-\dfrac{0{,}6827}2=0{,}1587$</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:310px" src="../../img/12-prob/12-prob-f064.webp" alt="Área à esquerda de μ − σ"></div><figcaption>Área à esquerda de μ − σ</figcaption></figure>
+<p>Logo, cerca de 15,87% dos soldados têm um peso inferior a 54 kg.</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>113.</b> Os pesos dos parafusos produzidos numa fábrica distribuem-se normalmente com $\mu=56$ g e $\sigma=6$ g. Determine a percentagem de parafusos cujo peso: 113.1. pertence ao intervalo $[50,62]$ (em gramas) 113.2. é inferior a 56 g. 113.3. superior a 62 g.</p>
+<p class="q"><b>114.</b> Os pesos das crianças do sexo masculino de um infantário distribuem-se normalmente com valor médio de 12 kg e desvio padrão de 2 kg. Qual a probabilidade de uma criança daquele infantário, escolhida ao acaso: 114.1. pesar entre 10 kg e 14 kg? 114.2. pesar mais de 14 kg? 114.3. pesar mais de 16 kg?</p>
+<p class="q"><b>115.</b> Os diâmetros, em centímetros, de um certo tipo de peças circulares obdecem à distribuição $N(10;0{,}2)$. Seja $X$ o diâmetro, em cm, das peças circulares. Determine: 115.1. $P(9{,}8\le X\le10{,}2)$ 115.2. $P(X\le9{,}6)$ 115.3. $P(X\ge10{,}2)$ 115.4. $P(9{,}6\le X\le10)$</p>
+<p class="q"><b>116.</b> Uma distribuição das classificações de 500 provas de um exame, na escala de 0 a 20, é representada por uma curva normal $N(11,3)$.</p>
+<p class="q"><b>116.1.</b> Qual é a percentagem de provas que foram classificadas com, pelo menos 14 valores?</p>
+<p class="q"><b>116.2.</b> Escolhida ao acaso uma das provas, qual a probabilidade da classificação: a) estar compreendida entre 8 e 14? b) estar compreendida entre 14 e 17? c) não ser inferior a 5 valores?</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p>Usa-se a distribuição normal com $\mu$ e $\sigma$; os valores seguem da regra $68\%-95\%-99{,}7\%$ e da tabela da normal.</p>
+<p><b>113.</b> $\mu=56$ e $\sigma=6$.</p>
+<ul><li><b>113.1</b> $[50,62]=[\mu-\sigma,\mu+\sigma]$: cerca de $68{,}3\%$.</li><li><b>113.2</b> Inferior a $56$ ($=\mu$): $50\%$.</li><li><b>113.3</b> Superior a $62$ ($\mu+\sigma$): $\dfrac{100-68{,}3}2\approx15{,}9\%$.</li></ul>
+<p><b>114.</b> $\mu=12$ e $\sigma=2$.</p>
+<ul><li><b>114.1</b> $[10,14]=[\mu-\sigma,\mu+\sigma]$: $\approx0{,}683$.</li><li><b>114.2</b> Mais de $14$: $\approx0{,}159$.</li><li><b>114.3</b> Mais de $16$ ($\mu+2\sigma$): $\approx\dfrac{1-0{,}9545}2\approx0{,}023$.</li></ul>
+<p><b>115.</b> $X\sim N(10;0{,}2)$.</p>
+<ul><li><b>115.1</b> $[9{,}8;10{,}2]=[\mu-\sigma,\mu+\sigma]$: $\approx0{,}683$.</li><li><b>115.2</b> $X\le9{,}6=\mu-2\sigma$: $\approx0{,}023$.</li><li><b>115.3</b> $X\ge10{,}2=\mu+\sigma$: $\approx0{,}159$.</li><li><b>115.4</b> $[9{,}6;10]=[\mu-2\sigma,\mu]$: $\dfrac{0{,}9545}2\approx0{,}477$.</li></ul>
+<p><b>116.</b> $N(11,3)$.</p>
+<ul><li><b>116.1</b> $14=\mu+\sigma$: $\approx15{,}9\%$ (cerca de $79$ das $500$ provas).</li><li><b>116.2</b> a) $[8,14]=[\mu-\sigma,\mu+\sigma]$: $\approx0{,}683$. b) $[14,17]=[\mu+\sigma,\mu+2\sigma]$: $0{,}9772-0{,}8413\approx0{,}136$. c) Não inferior a $5=\mu-2\sigma$: $\approx0{,}977$.</li></ul>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="12-t1-17">Marcar como concluída</button></div></article><nav class="lnav"><a href="16.html">← Anterior · 16</a><a href="index.html">☰ Índice</a><a href="exercicios.html">Exercícios →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

@@ -1,0 +1,118 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Equações trigonométricas · Tema 1 – Geometria</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">11.ª Classe</a> <span>›</span> <a href="index.html">Tema 1 – Geometria</a> <span>›</span> <b>Lição 11</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 1 – Geometria · lição 11 de 25</small><h1>Equações trigonométricas</h1><p>Ângulo e arco generalizado // Funções e equações trigonométricas</p></div><nav class="lnav"><a href="10.html">← Anterior · 10</a><a href="index.html">☰ Índice</a><a href="12.html">Seguinte · 12 →</a></nav><article class="lesson"><p>As equações trigonométricas resolvem variadíssimas questões relativas às funções que acabámos de estudar. Pela forma como estas funções de ângulo ou arco foram definidas, recorrendo às coordenadas de um ponto do lado extremidade, conclui-se imediatamente que as equações trigonométricas, quando possíveis, têm infinitas soluções. A resolução de equações trigonométricas deverá ser sempre acompanhada do círculo trigonométrico.</p>
+<h3 id="s1">Resolver equações do tipo $\sin x=a$</h3>
+<div class="box exemplo"><b class="t">Exemplo 1</b>
+<p>Resolva em $\mathbb R$ a seguinte equação $\sin x=\dfrac13$.</p>
+<p><b>Resolução.</b> Com a calculadora é muito fácil encontrar uma solução para a equação:</p>
+<p>$$\sin x=\frac13\iff x=\sin^{-1}\!\left(\frac13\right)\iff x=19{,}47^\circ\quad\text{ou}\quad x=0{,}34\text{ rad}$$</p>
+<p>(modo <i>deg</i> para graus; modo <i>rad</i> para radianos). Mas a verdade é que esta equação tem outras soluções. Consultando o gráfico concluímos que existem infinitas soluções.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:612px" src="../../img/11-geo/11-geo-f053.webp" alt="Gráfico de sin x e a recta y = 1/3: infinitas soluções"></div><figcaption>Gráfico de sin x e a recta y = 1/3: infinitas soluções</figcaption></figure>
+<p>Para conseguirmos escrever todas estas soluções vamos usar o círculo trigonométrico. No intervalo de $[0,2\pi]$, a equação tem duas soluções. $\frac13$ não corresponde ao seno de nenhum ângulo conhecido, por isso, temos que usar a calculadora: $\alpha=0{,}34$ rad e $\pi-\alpha=2{,}80$ rad.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:271px" src="../../img/11-geo/11-geo-f054.webp" alt="Círculo trigonométrico: α e π − α"></div><figcaption>Círculo trigonométrico: α e π − α</figcaption></figure>
+<p>Falta, agora, considerar todos os ângulos que têm o mesmo lado extremidade e lado origem mas com amplitudes diferentes:</p>
+<p>$$x=0{,}34+2k\pi\quad\vee\quad x=2{,}80+2k\pi,\ k\in\mathbb Z$$</p>
+<p>Conjunto solução $=\{0{,}34+2k\pi,\ k\in\mathbb Z\}\cup\{2{,}80+2k\pi,\ k\in\mathbb Z\}$.</p>
+</div>
+<div class="box def"><b class="t">Equações do tipo $\sin x=a$</b>
+<p>De um modo geral para as equações do tipo $\sin x=a$ tem-se:</p>
+<ul><li>a equação só tem soluções se $a\in[-1,1]$;</li><li>no intervalo $[0,2\pi[$ existem dois valores que têm o mesmo seno: $\alpha$ e $\pi-\alpha$;</li><li>$\sin x=\sin\alpha\iff x=\alpha+2k\pi\ \vee\ x=\pi-\alpha+2k\pi,\ k\in\mathbb Z$.</li></ul>
+</div>
+<div class="box exemplo"><b class="t">Exemplo 2</b>
+<p>Resolva a equação $\sin x=1$ no intervalo $[-2\pi,3\pi]$.</p>
+<p><b>Resolução.</b> 1 é o valor do seno de um ângulo conhecido: $\dfrac\pi2$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:186px" src="../../img/11-geo/11-geo-f055.webp" alt="Círculo trigonométrico: sin x = 1"></div><figcaption>Círculo trigonométrico: sin x = 1</figcaption></figure>
+<p>Analisando o círculo trigonométrico concluímos que $x=\dfrac\pi2+2k\pi$, $k\in\mathbb Z$. Para encontrarmos as soluções no intervalo dado basta substituir o $k$ por valores de $\mathbb Z$:</p>
+<div class="tw"><table><tr><td>$k=-1$</td><td>$x=\frac\pi2-2\pi=-\frac{3\pi}2$ ✓</td></tr><tr><td>$k=0$</td><td>$x=\frac\pi2$ ✓</td></tr><tr><td>$k=1$</td><td>$x=\frac\pi2+2\pi=\frac{5\pi}2$ ✓</td></tr><tr><td>$k=2$</td><td>$x=\frac\pi2+4\pi=\frac{9\pi}2$ ✗ (fora do intervalo)</td></tr></table></div>
+<p>$CS=\left\{-\dfrac{3\pi}2,\dfrac\pi2,\dfrac{5\pi}2\right\}$.</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>57.</b> Resolva em $\mathbb R$, cada uma das seguintes equações:</p>
+<p class="q"><b>57.1.</b> $\sin x=-1$ 57.2. $\sin x=0$ 57.3. $2\sin x+1=0$ 57.4. $\sin(2x)=0$ 57.5. $\sin x=\dfrac15$ 57.6. $\sin(2x)=\pi$ 57.7. $\sin x=-\dfrac{\sqrt2}2$ 57.8. $\sin(3x)=-\dfrac{\sqrt3}2$</p>
+<p class="q"><b>58.</b> Resolva no intervalo $[0,2\pi[$, cada uma das seguintes equações:</p>
+<p class="q"><b>58.1.</b> $6\sin x-3=0$ 58.2. $2\sin x=\dfrac12$ 58.3. $\sin\left(\dfrac x2\right)=\dfrac{\sqrt3}2$ 58.4. $\sin\left(\dfrac x2\right)=-\dfrac{\sqrt3}2$</p>
+<p class="q"><b>59.</b> Determine as abcissas dos pontos de intersecção dos gráficos das funções reais de variável real, representadas por:</p>
+<p class="q"><b>59.1.</b> $y_1=\sin(2x)$; $y_2=-\dfrac12$</p>
+<p class="q"><b>59.2.</b> $y_1=2\sin\left(\dfrac x2\right)$; $y_2=-1$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>57.1</b> $x=-\dfrac\pi2+2k\pi$.</p>
+<p><b>57.2</b> $x=k\pi$.</p>
+<p><b>57.3</b> $\sin x=-\dfrac12\iff x=-\dfrac\pi6+2k\pi\ \lor\ x=\dfrac{7\pi}6+2k\pi$.</p>
+<p><b>57.4</b> $2x=k\pi\iff x=\dfrac{k\pi}2$.</p>
+<p><b>57.5</b> $x=\arcsin\dfrac15+2k\pi\ \lor\ x=\pi-\arcsin\dfrac15+2k\pi$ ($\arcsin\dfrac15\approx0{,}2014$).</p>
+<p><b>57.6</b> Impossível, porque $\pi&gt;1$.</p>
+<p><b>57.7</b> $x=-\dfrac\pi4+2k\pi\ \lor\ x=\dfrac{5\pi}4+2k\pi$.</p>
+<p><b>57.8</b> $3x=-\dfrac\pi3+2k\pi\ \lor\ 3x=\dfrac{4\pi}3+2k\pi\iff x=-\dfrac\pi9+\dfrac{2k\pi}3\ \lor\ x=\dfrac{4\pi}9+\dfrac{2k\pi}3$.</p>
+<p><b>58.1</b> $\sin x=\dfrac12$: $x=\dfrac\pi6$ ou $x=\dfrac{5\pi}6$.</p>
+<p><b>58.2</b> $\sin x=\dfrac14$: $x\approx0{,}253$ ou $x\approx2{,}889$.</p>
+<p><b>58.3</b> $\dfrac x2\in[0,\pi[$ e $\sin\dfrac x2=\dfrac{\sqrt3}2$: $\dfrac x2=\dfrac\pi3$ ou $\dfrac{2\pi}3$, logo $x=\dfrac{2\pi}3$ ou $x=\dfrac{4\pi}3$.</p>
+<p><b>58.4</b> Como $\dfrac x2\in[0,\pi[$, $\sin\dfrac x2\ge0$: não há soluções.</p>
+<p><b>59.1</b> $\sin2x=-\dfrac12\iff2x=-\dfrac\pi6+2k\pi\ \lor\ 2x=\dfrac{7\pi}6+2k\pi\iff x=-\dfrac\pi{12}+k\pi\ \lor\ x=\dfrac{7\pi}{12}+k\pi$.</p>
+<p><b>59.2</b> $\sin\dfrac x2=-\dfrac12\iff\dfrac x2=-\dfrac\pi6+2k\pi\ \lor\ \dfrac x2=\dfrac{7\pi}6+2k\pi\iff x=-\dfrac\pi3+4k\pi\ \lor\ x=\dfrac{7\pi}3+4k\pi$.</p>
+</div>
+<h3 id="s2">Resolver equações do tipo $\cos x=a$</h3>
+<div class="box exemplo"><b class="t">Exemplo 2</b>
+<p>Resolva em $\mathbb R$ a seguinte equação $1-2\cos x=0$.</p>
+<p><b>Resolução.</b> $1-2\cos x=0\iff-2\cos x=-1\iff\cos x=\dfrac12$. $\dfrac12$ é o valor do co-seno de um ângulo conhecido: $\dfrac\pi3$. Desenhando no círculo trigonométrico encontramos dois valores: $\alpha=\dfrac\pi3$ e $-\alpha=-\dfrac\pi3$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:232px" src="../../img/11-geo/11-geo-f056.webp" alt="Círculo trigonométrico: cos x = 1/2"></div><figcaption>Círculo trigonométrico: cos x = 1/2</figcaption></figure>
+<p>Então temos $x=\dfrac\pi3+2k\pi\ \vee\ x=-\dfrac\pi3+2k\pi$, $k\in\mathbb Z$.</p>
+</div>
+<div class="box def"><b class="t">Equações do tipo $\cos x=a$</b>
+<p>De um modo geral para as equações do tipo $\cos x=a$ tem-se:</p>
+<ul><li>a equação só tem soluções se $a\in[-1,1]$;</li><li>no intervalo $[-\pi,\pi[$ existem dois valores que têm o mesmo co-seno: $\alpha$ e $-\alpha$;</li><li>$\cos x=\cos\alpha\iff x=\alpha+2k\pi\ \vee\ x=-\alpha+2k\pi,\ k\in\mathbb Z$.</li></ul>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>60.</b> Resolva em $\mathbb R$, cada uma das seguintes equações:</p>
+<p class="q"><b>60.1.</b> $2\sin(2x)=0$ 60.2. $\cos x+\dfrac{\sqrt3}2=0$ 60.3. $5\cos x=1$ 60.4. $2\cos(2x)+1=0$</p>
+<p class="q"><b>61.</b> Resolva em $\mathbb R$, cada uma das seguintes equações:</p>
+<p class="q"><b>61.1.</b> $3\tan x+\sqrt3=0$ 61.2. $\tan(2x)-2=0$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>60.1</b> $\sin2x=0\iff x=\dfrac{k\pi}2$.</p>
+<p><b>60.2</b> $\cos x=-\dfrac{\sqrt3}2\iff x=\pm\dfrac{5\pi}6+2k\pi$.</p>
+<p><b>60.3</b> $\cos x=\dfrac15\iff x=\pm\arccos\dfrac15+2k\pi$ ($\approx\pm1{,}369+2k\pi$).</p>
+<p><b>60.4</b> $\cos2x=-\dfrac12\iff2x=\pm\dfrac{2\pi}3+2k\pi\iff x=\pm\dfrac\pi3+k\pi$.</p>
+<p><b>61.1</b> $\tan x=-\dfrac{\sqrt3}3\iff x=-\dfrac\pi6+k\pi$.</p>
+<p><b>61.2</b> $\tan2x=2\iff2x=\arctan2+k\pi\iff x=\dfrac{\arctan2}2+\dfrac{k\pi}2$ ($\approx0{,}554+\dfrac{k\pi}2$).</p>
+</div>
+<h3 id="s3">Resolver equações do tipo $\tan x=a$</h3>
+<div class="box exemplo"><b class="t">Exemplo 3</b>
+<p>Resolva em $\mathbb R$ a seguinte equação $\tan x=1$.</p>
+<p><b>Resolução.</b> No intervalo $\left]-\dfrac\pi2,\dfrac\pi2\right[$, $\tan x=1$ para $x=\dfrac\pi4$. Como o período da função $y=\tan x$ é $\pi$, vem: $\tan x=1\iff x=\dfrac\pi4+k\pi$, $k\in\mathbb Z$.</p>
+</div>
+<div class="box def"><b class="t">Equações do tipo $\tan x=a$</b>
+<p>De um modo geral para as equações do tipo $\tan x=a$ tem-se: $\tan x=\tan\alpha\iff x=\alpha+k\pi$, $k\in\mathbb Z$.</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>62.</b> Resolva, em $\mathbb R$, as seguintes equações:</p>
+<p class="q"><b>62.1.</b> $2\cos x+1=0$ 62.2. $\cos x-0{,}3=0$ 62.3. $\sin x\cdot\cos x+\sin x=0$ 62.4. $\sqrt3\tan x-1=0$ 62.5. $\tan^2x-3=0$ 62.6. $\tan^2x+\tan x=0$ 62.7. $\cos(2x)+\cos(x)=0$</p>
+<p class="q"><b>63.</b> Resolva no intervalo $[0,2\pi]$, as equações:</p>
+<p class="q"><b>63.1.</b> $\sqrt3=2\cos(2x)$ 63.2. $3\tan x-\sqrt3=0$</p>
+<p class="q"><b>64.</b> A figura representa um sector circular de raio 5 m. Determine o valor exacto e um valor aproximado para a área da parte colorida.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:248px" src="../../img/11-geo/11-geo-f057.webp" alt="Sector circular de raio 5 m e ângulo de 120°"></div><figcaption>Sector circular de raio 5 m e ângulo de 120°</figcaption></figure>
+<p class="q"><b>65.</b> Um campo de jogos é formado por um sector circular de centro $O$ e dois triângulos, como se mostra na figura. De acordo com os dados, determine:</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:219px" src="../../img/11-geo/11-geo-f058.webp" alt="Campo de jogos"></div><figcaption>Campo de jogos</figcaption></figure>
+<p class="q"><b>65.1.</b> o perímetro do campo.</p>
+<p class="q"><b>65.2.</b> a área do campo.</p>
+<p class="q"><b>66.</b> Observe o gráfico seguinte:</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:566px" src="../../img/11-geo/11-geo-f059.webp" alt="Gráficos de f, g e h"></div><figcaption>Gráficos de f, g e h</figcaption></figure>
+<p class="q"><b>66.1.</b> As funções $f$, $g$ e $h$ são funções trigonométricas. Identifique cada uma delas.</p>
+<p class="q"><b>66.2.</b> Indique um intervalo onde a função: seno seja negativa; co-seno seja positiva; tangente seja negativa; seno seja crescente; co-seno seja decrescente.</p>
+<p class="q"><b>66.3.</b> Quando a função seno tem um zero o que acontece à função tangente?</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>62.1</b> $\cos x=-\dfrac12\iff x=\pm\dfrac{2\pi}3+2k\pi$.</p>
+<p><b>62.2</b> $\cos x=0{,}3\iff x=\pm\arccos0{,}3+2k\pi$ ($\approx\pm1{,}266+2k\pi$).</p>
+<p><b>62.3</b> $\sin x(\cos x+1)=0\iff\sin x=0\lor\cos x=-1$, isto é $x=k\pi$.</p>
+<p><b>62.4</b> $\tan x=\dfrac1{\sqrt3}\iff x=\dfrac\pi6+k\pi$.</p>
+<p><b>62.5</b> $\tan x=\pm\sqrt3\iff x=\pm\dfrac\pi3+k\pi$.</p>
+<p><b>62.6</b> $\tan x(\tan x+1)=0\iff x=k\pi\lor x=-\dfrac\pi4+k\pi$.</p>
+<p><b>62.7</b> $\cos2x=-\cos x=\cos(\pi-x)\iff2x=\pi-x+2k\pi\lor2x=-(\pi-x)+2k\pi\iff x=\dfrac\pi3+\dfrac{2k\pi}3\lor x=-\pi+2k\pi$. A segunda família está contida na primeira, logo $x=\dfrac\pi3+\dfrac{2k\pi}3$.</p>
+<p><b>63.1</b> $\cos2x=\dfrac{\sqrt3}2\iff x=\pm\dfrac\pi{12}+k\pi$: em $[0,2\pi]$, $x\in\left\{\dfrac\pi{12},\dfrac{11\pi}{12},\dfrac{13\pi}{12},\dfrac{23\pi}{12}\right\}$.</p>
+<p><b>63.2</b> $\tan x=\dfrac{\sqrt3}3$: $x=\dfrac\pi6$ ou $x=\dfrac{7\pi}6$.</p>
+<p><b>64.</b> A parte colorida é o sector de $360^\circ-120^\circ=240^\circ=\dfrac{4\pi}3$ rad: $A=\dfrac12r^2\theta=\dfrac12\times25\times\dfrac{4\pi}3=\dfrac{50\pi}3\approx52{,}36\ \text{m}^2$.</p>
+<p><b>65.</b> (leitura da figura: ângulo de $160^\circ$ ao centro, lados de $95$ m e ângulos de $45^\circ$ junto ao vértice inferior) Em cada triângulo, o ângulo em $O$ é $\dfrac{360^\circ-160^\circ}2=100^\circ$ e em $V$ é $45^\circ$. Pela lei dos senos, o raio do sector é $r=\dfrac{95\sin45^\circ}{\sin100^\circ}\approx68{,}21$ m.</p>
+<ul><li><b>65.1</b> Arco: $r\times\dfrac{8\pi}9\approx190{,}48$ m. Perímetro $\approx190{,}48+2\times95\approx380{,}48$ m.</li><li><b>65.2</b> Sector: $\dfrac12r^2\times\dfrac{8\pi}9\approx6496{,}7\ \text{m}^2$. Cada triângulo: $\dfrac12\times r\times95\times\sin35^\circ\approx1858{,}3\ \text{m}^2$. Área total $\approx10\,213\ \text{m}^2$.</li></ul>
+<p><b>66.1</b> $f$ é a tangente (tem assímptotas), $g$ é o co-seno (vale $1$ em $x=0$) e $h$ é o seno (vale $0$ em $x=0$).</p>
+<p><b>66.2</b> Por exemplo: seno negativa em $]-\pi,0[$; co-seno positiva em $\left]-\dfrac\pi2,\dfrac\pi2\right[$; tangente negativa em $\left]-\dfrac\pi2,0\right[$; seno crescente em $\left]-\dfrac\pi2,\dfrac\pi2\right[$; co-seno decrescente em $]0,\pi[$.</p>
+<p><b>66.3</b> Quando o seno tem um zero, a tangente também tem um zero ($\tan x=\dfrac{\sin x}{\cos x}$ e, nesses pontos, $\cos x=\pm1\ne0$).</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="11-t1-11">Marcar como concluída</button></div></article><nav class="lnav"><a href="10.html">← Anterior · 10</a><a href="index.html">☰ Índice</a><a href="12.html">Seguinte · 12 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

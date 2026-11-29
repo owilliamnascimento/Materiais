@@ -1,0 +1,64 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Resolução de problemas · Tema 3 – Sucessões</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">11.ª Classe</a> <span>›</span> <a href="index.html">Tema 3 – Sucessões</a> <span>›</span> <b>Lição 13</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 3 – Sucessões · lição 13 de 20</small><h1>Resolução de problemas</h1><p>Progressões Geométricas</p></div><nav class="lnav"><a href="12.html">← Anterior · 12</a><a href="index.html">☰ Índice</a><a href="14.html">Seguinte · 14 →</a></nav><article class="lesson"><p>Muitas situações da vida real podem ser traduzidas por modelos matemáticos que são progressões aritméticas (crescimento linear) ou progressões geométricas (crescimento exponencial). Vejamos alguns exemplos.</p>
+<div class="box exemplo"><b class="t">Exemplo 1</b>
+<p>No dia 1 de Março, a D. Laura abriu a padaria "Pão Quente" e no final dos seis meses de actividade concluiu que:</p>
+<ul><li>durante o primeiro mês de negócio vendeu 5000 pães;</li><li>durante os cinco meses as suas vendas subiram em 500 pães por mês.</li></ul>
+<p>O equipamento que tem disponível permite-lhe produzir e vender 10 000 pães por mês.</p>
+<p><b>1.1.</b> Admitindo que o aumento de clientes continua com a mesma regularidade, quando terá necessidade de aumentar a sua capacidade de produção?</p>
+<p><b>1.2.</b> Quantos pães terá vendido no final dos seis primeiros meses de funcionamento?</p>
+<p><b>Resolução.</b></p>
+<p><b>1.1. 1.º Passo: formular o modelo de crescimento.</b> O texto refere que o número de pães vendidos aumenta de uma forma constante de 500 pães por mês e, portanto, estamos perante um modelo de crescimento linear (progressão aritmética). O número de pães é dado em milhares e o início da contagem é 1 de Março. Assim, seja $P_n$ o número de pães, em milhares, vendidos $n$ meses, após a abertura. O número de pães vendidos aumentou 500 (0,5 milhares) por mês. Então: $P_{n+1}-P_n=0{,}5$; $r=0{,}5$. As vendas no 1.º mês são de 5000 pães (5 milhares). Como $n=0$ corresponde ao dia 1 de Março, $n=1$ corresponderá ao dia 1 de Abril (um mês depois). $P_1=5$.</p>
+<p><b>2.º Passo: escrever o termo geral.</b> $P_n=P_1+(n-1)\times r$</p>
+<p>$P_n=5+(n-1)\times0{,}5\iff P_n=5+0{,}5n-0{,}5\iff P_n=0{,}5n+4{,}5$</p>
+<p><b>3.º Passo: responder à questão.</b> Para fazermos uma previsão para as vendas de 10 000 pães, podemos usar o termo geral: $P_n=0{,}5n+4{,}5$; $10=0{,}5n+4{,}5\iff5{,}5=0{,}5n\iff n=11$. $n=11$ corresponderá ao 11.º mês de laboração da padaria. Em Janeiro do ano seguinte, após ter aberto a padaria, a D. Laura necessitou de ampliar a sua capacidade de produção.</p>
+<p><b>1.2.</b> Para responder a esta questão vamos aplicar a fórmula da soma dos $n$ primeiros termos de uma p. aritmética.</p>
+<p>$S_n=\dfrac{u_1+u_n}2\times n\iff S_6=\dfrac{u_1+u_6}2\times6\iff S_6=\dfrac{5+7{,}5}2\times6\iff S_6=37{,}5$; $u_6=0{,}5\times6+4{,}5=7{,}5$</p>
+<p>Ao fim de 6 meses de laboração a padaria "Pão Quente" terá vendido 37 500 pães.</p>
+</div>
+<div class="box nota"><b class="t">Nota</b>
+<p>$100\%+20\%=120\%$; $120\%=\dfrac{120}{100}=1{,}2$. Aumentar 20% é o mesmo que multiplicar por 1,2.</p>
+<p>$100\%-30\%=70\%$; $70\%=\dfrac{70}{100}=0{,}7$. Decrescer 30% é o mesmo que multiplicar por 0,7.</p>
+</div>
+<div class="box exemplo"><b class="t">Exemplo 2</b>
+<p>Sabe-se que numa reserva ecológica uma população de aves aumenta 20% ao ano. No ano 2000 a população de aves era de 120 aves. Admitindo que o crescimento se processa sempre do mesmo modo qual terá sido a dimensão da população em 2005? E qual será a população em 2010?</p>
+<p><b>Resolução.</b></p>
+<p><b>1.º Passo: formular o modelo de crescimento.</b> Pela situação descrita a população altera-se aumentando segundo um <b>factor fixo</b> (20%). Estamos perante um modelo de crescimento exponencial (progressão geométrica). Assim seja $(P_n)$ o número de aves $n$ anos após 2000. Considere-se o valor inicial da população $P_0=120$. A população aumenta 20% ao ano. Então $r=1{,}2$.</p>
+<p><b>2.º Passo: escrever o termo geral.</b> $P_n=P_0\times r^{n-0}\iff P_n=120\times1{,}2^n$</p>
+<p><b>3.º Passo: responder à questão.</b> Cálculo da população em 2005 corresponde a $P_5$: $P_5=120\times1{,}2^5\iff P_5=298{,}6$. A população de aves em 2005 será, aproximadamente, 299.</p>
+<p>Cálculo da população em 2010 corresponde a $P_{10}$: $P_{10}=120\times1{,}2^{10}\iff P_{10}=743$. A população de aves em 2010 será, aproximadamente, 743.</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>62.</b> Um mentiroso conta uma mentira a três amigos. Ao fim de 10 minutos cada um deles conta-a a outros três, por sua vez, a contam em 10 minutos a outros três (cada um). Quantas pessoas, incluindo o mentiroso, conhecem a mentira ao fim de uma hora?</p>
+<p class="q"><b>63.</b> Considere que, após a aquisição de um automóvel, este sofre uma desvalorização anual de 15%. O Sr. Fausto comprou recentemente um automóvel novo por 30 000 €.</p>
+<p class="q"><b>63.1.</b> Determine uma expressão geral que traduza o valor do automóvel em função do número $n$ de anos decorridos após a sua compra.</p>
+<p class="q"><b>63.2.</b> Calcule o valor aproximado, em euros, de quantia que poderá render o carro ao Sr. Fausto, caso este o venda daqui a 5 anos.</p>
+<p class="q"><b>64.</b> Num stand de automóveis um cliente comprou uma viatura usada nas seguintes condições:</p>
+<ul><li>o pagamento é feito em 12 prestações;</li><li>a primeira prestação tem o valor de 2 milhões de dobras;</li><li>cada uma das restantes prestações tem um acréscimo de 20% sobre o valor pago na prestação anterior.</li></ul>
+<p class="q"><b>64.1.</b> Qual o valor da 3.ª prestação?</p>
+<p class="q"><b>64.2.</b> Seja $(v_n)$ o valor da prestação de ordem $n$ ($1\le n\le12$).</p>
+<p class="q"><b>a)</b> Escreva $v_{n+1}$ em função de $v_n$. b) Calcule $v_7$. c) Calcule o valor pago pela viatura.</p>
+<p class="q"><b>65.</b> Duas amigas foram passar férias aos Estados Unidos e resolveram trabalhar para ganharem algum dinheiro extra. Teriam que trabalhar no mínimo 20 horas e só ao fim desse tempo receberiam o dinheiro correspondente ao trabalho. Tinham três hipóteses para escolherem a forma de pagamento:</p>
+<p>1.ª H: 50 dólares por hora.</p>
+<p>2.ª H: a primeira hora 8 dólares e cada hora seguinte teria um aumento de 5 dólares relativamente à hora anterior.</p>
+<p>3.ª H: a primeira hora seria 0,005 do dólar e cada hora seguinte seria o dobro da anterior.</p>
+<p>Qual a melhor hipótese? E a pior?</p>
+<p class="q"><b>66.</b> O Vítor tinha um mealheiro onde guardou 500 mil dobras e resolveu aí colocar todos os meses, 50 mil dobras. Se $t$ é o total de dinheiro no mealheiro e $n$ o número de meses, ao fim de quantos meses terá o Vítor 2650 mil dobras no mealheiro?</p>
+<p class="q"><b>67.</b> De uma pipa de vinho retira-se diariamente 1/4 do seu conteúdo. Se a pipa tem 510 litros, qual é a quantidade de vinho que fica na pipa ao fim de 10 dias?</p>
+<p class="q"><b>68.</b> A população duma vila diminui 12% cada ano. Se em 1992 tinha 5000 habitantes, quantos terá no ano 2010?</p>
+<p class="q"><b>69.</b> Uma bola caiu de 9 m de altura e, cada vez que bate no chão, sobe 80% da altura máxima anterior.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:271px" src="../../img/11-suc/11-suc-f019.webp" alt="Bola a saltar a partir de 9 m"></div><figcaption>Bola a saltar a partir de 9 m</figcaption></figure>
+<p class="q"><b>69.1.</b> Qual é a altura máxima que a bola atinge no 3.º salto?</p>
+<p class="q"><b>69.2.</b> Que altura atinge a bola depois de bater $n$ vezes no chão?</p>
+<p class="q"><b>69.3.</b> Quantas vezes já bateu a bola no chão para não subir mais de 1,80 m?</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>62.</b> Em cada 10 minutos o número de pessoas que sabem a mentira pela primeira vez é multiplicado por 3: $1,3,9,27,81,243,729$ (instante 0 e seis intervalos de 10 minutos). Total: $\dfrac{3^7-1}2=1093$ pessoas.</p>
+<p><b>63.1</b> $V(n)=30\,000\times0{,}85^n$.</p>
+<p><b>63.2</b> $V(5)=30\,000\times0{,}85^5\approx13\,311$ €.</p>
+<p><b>64.1</b> $v_1=2$, $v_2=2{,}4$, $v_3=2{,}88$ milhões de dobras.</p>
+<p><b>64.2</b> a) $v_{n+1}=1{,}2\,v_n$. b) $v_7=2\times1{,}2^6\approx5{,}97$ milhões. c) $S_{12}=2\times\dfrac{1{,}2^{12}-1}{0{,}2}\approx79{,}16$ milhões de dobras.</p>
+<p><b>65.</b> Em 20 horas: 1.ª hipótese $20\times50=1000$ dólares. 2.ª (p. a., $a_1=8$, $r=5$): $u_{20}=103$ e $S=\dfrac{8+103}2\times20=1110$ dólares. 3.ª (p. g., $a_1=0{,}005$, $r=2$): $S=0{,}005\times(2^{20}-1)=5242{,}875$ dólares. A melhor é a 3.ª hipótese e a pior a 1.ª.</p>
+<p><b>66.</b> $t=500+50n=2650\iff n=43$ meses.</p>
+<p><b>67.</b> Fica $\dfrac34$ do conteúdo em cada dia: $510\times\left(\dfrac34\right)^{10}\approx28{,}7$ litros.</p>
+<p><b>68.</b> De 1992 a 2010 são 18 anos: $5000\times0{,}88^{18}\approx501$ habitantes.</p>
+<p><b>69.1</b> $9\times0{,}8^3=4{,}608$ m. <b>69.2</b> $h_n=9\times0{,}8^n$. <b>69.3</b> $9\times0{,}8^n\le1{,}8\iff0{,}8^n\le0{,}2\iff n\ge\dfrac{\ln0{,}2}{\ln0{,}8}\approx7{,}2$: a partir de $n=8$ batidas ($0{,}8^7\approx0{,}21&gt;0{,}2$ e $0{,}8^8\approx0{,}17&lt;0{,}2$).</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="11-t3-13">Marcar como concluída</button></div></article><nav class="lnav"><a href="12.html">← Anterior · 12</a><a href="index.html">☰ Índice</a><a href="14.html">Seguinte · 14 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

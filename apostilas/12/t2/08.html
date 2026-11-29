@@ -1,0 +1,131 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Equações e inequações envolvendo funções exponenciais e logarítmicas · Tema 2 – Funções</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">12.ª Classe</a> <span>›</span> <a href="index.html">Tema 2 – Funções</a> <span>›</span> <b>Lição 8</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 2 – Funções · lição 8 de 30</small><h1>Equações e inequações envolvendo funções exponenciais e logarítmicas</h1><p>Funções exponenciais e logarítmicas</p></div><nav class="lnav"><a href="07.html">← Anterior · 7</a><a href="index.html">☰ Índice</a><a href="09.html">Seguinte · 9 →</a></nav><article class="lesson"><h3 id="s1">Regras operatórias de exponenciais e logaritmos</h3>
+<p>Da mesma forma que existem regras que facilitam o cálculo operatório de potências, também existem regras que facilitam o cálculo logarítmico. Como operações inversas, podemos entender as regras para os logaritmos fazendo um paralelismo com as regras existentes para as operações com potências.</p>
+<div class="tw"><table><tr><th>Regras operatórias da função exponencial</th><th></th><th>Regras operatórias dos logaritmos</th></tr><tr><td>$a^{\log_a(x)}=x$</td><td>identidade</td><td>$\log_a(a^x)=x$</td></tr><tr><td>$a^x\times a^y=a^{x+y}$</td><td>Multiplicação ↔ Adição</td><td>$\log_a(xy)=\log_a(x)+\log_a(y)$</td></tr><tr><td>$a^x:a^y=a^{x-y}$</td><td>Divisão ↔ Subtração</td><td>$\log_a(x\div y)=\log_a(x)-\log_a(y)$</td></tr><tr><td>$(a^x)^p=a^{x\times p}$</td><td>Potência ↔ Multiplicação por valor real</td><td>$\log_a(x^p)=p\log_a(x)$, $p\in\mathbb R$</td></tr><tr><td>$\sqrt[n]{a^x}=a^{\frac xn}$</td><td>Raíz ↔ Divisão por valor natural</td><td>$\log_a\left(\sqrt[n]x\right)=\dfrac{\log_a(x)}n$</td></tr></table></div>
+<div class="box nota"><b class="t">Desafio</b>
+<p>As propriedades de operações com logaritmos podem ser demonstradas a partir das regras das operações de potências que lhe estão associadas e fazendo as substituições certas, utilizando as igualdades da identidade. Por exemplo para a regra que transforma a adição de logaritmos no logaritmo do produto, experimenta as substituições: $\log_a(x)=u$; $\log_a(y)=v$ (1) ⇒ $x=a^u$; $y=a^v$ (2). Assim, por (2), vem $\log_a(xy)=\log_a(a^u\times a^v)$. Depois de utilizares as propriedades da multiplicação de potências com a mesma base, a identidade ($a^{\log_a(x)}=x$) e (1), certamente que obténs o pretendido. Experimenta fazer a demonstração desta e das outras propriedades. Poderás confirmar os teus resultados consultando um manual de 12.º ano ou alguns de 11.º ano.</p>
+</div>
+<div class="box exemplo"><b class="t">Tarefa</b>
+<p>Utilizando as propriedades dos logaritmos: 1.1. Simplifica a expressão: $\ln(3)+\ln(x^2)+\ln(x)$; 1.2. Escreve como um só logaritmo: $\log(x^2)+\log x-\log\sqrt x$.</p>
+<p><b>Resolução.</b> <b>1.1</b> $\ln(3)+\ln(x^2)+\ln(x)=\ln(3\times x^2\times x)=\ln\left(3x^3\right)$</p>
+<p><b>1.2</b> Aplicando as propriedades dos logaritmos temos: $\log(x^2)+\log x-\log\sqrt x=2\log x+\log x-\dfrac{\log x}2=\left(2+1-\dfrac12\right)\log x=\dfrac52\log x$</p>
+</div>
+<h3 id="s2">Mudança de base</h3>
+<p>No caso dos logaritmos existe a necessidade de acrescentar uma outra regra (de ouro!) para simplificarmos o cálculo de logaritmos, principalmente utilizando a calculadora. Na verdade, a calculadora só permite efectuar directamente, o cálculo de logaritmos em duas bases: <b>10</b> e $e$. Como determinar por exemplo $\log_5(125)$? Para responder a esta questão teremos que utilizar o artifício da <b>mudança de base</b>. Vejamos: é possível calcular, por exemplo, $\log_5125$, usando logaritmos de base $e$ e de base 10.</p>
+<p>Seja: $y=\log_5125\iff5^y=125\iff5^y=5^3\iff y=3$. Aplicando $\ln$ (base $e$) aos dois membros em (1), vem: $\ln5^y=\ln125\iff y\ln5=\ln125\iff y=\dfrac{\ln125}{\ln5}$. Fazendo na calculadora $\dfrac{\ln125}{\ln5}=3$. Similarmente, aplicando $\log$ (base 10) aos dois membros em (1), obtemos: $\log_5125=\dfrac{\log125}{\log5}=3$.</p>
+<p>Generalizando, vem: $$\log_a(x)=\frac{\log_b(x)}{\log_b(a)},\ b\in\mathbb R^+\setminus\{1\}$$ fazendo a mudança para a base 10 ou, similarmente, $\log_a(x)=\dfrac{\ln(x)}{\ln(a)}$, optando pelo logaritmo de base $e$.</p>
+<p>Na calculadora, para calcularmos $\log_37$, fazemos $\log_37=\dfrac{\log7}{\log3}\approx1{,}771$ ou $\log_37=\dfrac{\ln7}{\ln3}\approx1{,}771$.</p>
+<div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>18.</b> Calcule, utilizando as propriedades dos logaritmos: 18.1 $\log_2(64\times16)$ 18.2 $\log_3\left(\dfrac{81}{27}\right)$ 18.3 $\log_2(32)^8$</p>
+<p class="q"><b>19.</b> Use as propriedades dos logaritmos para escrever na forma de um único logaritmo: 19.1 $\ln\left(x^2\right)+\ln(x)-\ln\left(\sqrt x\right)$ 19.2 $2\log(6)-3\log(3)$ 19.3 $\ln\left(x^6\right)-\ln\left(x^2\right)+2\ln(x)$</p>
+<p class="q"><b>20.</b> Considera $\log(5)\approx0{,}7$ e $\log(13)\approx1{,}1$ e utilizando as propriedades dos logaritmos determina o valor numérico de: 20.1 $\log(65)$ 20.2 $\log(0{,}2)$ 20.3 $\log\left(\dfrac5{13}\right)$ 20.4 $\log\left(\sqrt{\dfrac{13}{65}}\right)$</p>
+<p class="q"><b>21.</b> Sabe-se que $\log_2(a)=\dfrac15$. Determine o valor de $\log_2\left(\dfrac{a^5}8\right)$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>18.</b> 18.1 $\log_2(64\times16)=6+4=10$. 18.2 $\log_3\dfrac{81}{27}=\log_33=1$. 18.3 $\log_2\left(32^8\right)=8\times5=40$.</p>
+<p><b>19.</b> 19.1 $\ln\dfrac{x^2\cdot x}{\sqrt x}=\ln\left(x^{\frac52}\right)$. 19.2 $\log36-\log27=\log\dfrac43$. 19.3 $\ln\dfrac{x^6\cdot x^2}{x^2}=\ln\left(x^6\right)$.</p>
+<p><b>20.</b> 20.1 $\log65=\log5+\log13\approx1{,}8$. 20.2 $\log0{,}2=-\log5\approx-0{,}7$. 20.3 $\log5-\log13\approx-0{,}4$. 20.4 $\dfrac{13}{65}=\dfrac15$, logo $\log\sqrt{\dfrac15}=-\dfrac12\log5\approx-0{,}35$.</p>
+<p><b>21.</b> $\log_2\dfrac{a^5}8=5\log_2a-\log_28=5\times\dfrac15-3=-2$.</p>
+</div>
+<h3 id="s3">Equações envolvendo exponenciais e logaritmos</h3>
+<p>Tal como é possível transformar a equação numa igualdade entre exponenciais com a mesma base, pela mesma propriedade (injectividade da função) podemos também transformar a equação numa igualdade de logaritmo com a mesma base:</p>
+<div class="box def"><b class="t">Injectividade do logaritmo</b>
+<p>$$\log_a(x)=\log_a(y)\iff x=y,\ \forall x,y\in\mathbb R^+\ \text{e}\ a\in\mathbb R^+\setminus\{1\}$$</p>
+</div>
+<div class="box exemplo"><b class="t">Tarefa</b>
+<p>Resolve cada uma das seguintes equações: 1.1 $\log(x^2)=\log(2x)$ 1.2 $\log(x+1)-\log x=\log(2x)$</p>
+<p><b>Resolução.</b> <b>1.1</b> Começamos por definir o domínio onde a equação é válida tendo em conta que o argumento do logaritmo só pode tomar valores positivos. Domínio da equação: $x^2&gt;0\wedge2x&gt;0\iff x&gt;0$. Logo, $D=]0,+\infty[$.</p>
+<p>$\log(x^2)=\log(2x)\iff x^2=2x\iff x^2-2x=0\iff x(x-2)=0\iff x=0\vee x=2$. Como 0 não pertence ao domínio da equação logarítmica, esta equação tem apenas a solução 2. $C.S.=\{2\}$</p>
+<p><b>1.2</b> Domínio da equação: $x+1&gt;0\wedge x&gt;0\wedge2x&gt;0$. Logo, $D=]0,+\infty[$.</p>
+<p>$\log(x+1)-\log x=\log(2x)\iff\log\left(\dfrac{x+1}x\right)=\log(2x)$. Como a função logarítmica decimal ($a&gt;1$) é injectiva, vem: $\dfrac{x+1}x=2x\iff\dfrac{x+1}x-2x=0\iff\dfrac{x+1-2x^2}x=0\iff-2x^2+x+1=0\wedge x\ne0\iff\left(x=-\dfrac12\vee x=1\right)\wedge x\ne0$</p>
+<p>Como $-\dfrac12$ não pertence ao domínio da equação só existe uma solução. $C.S.=\{1\}$. Repare que neste caso foi necessário utilizar uma das propriedades dos logaritmos, nomeadamente $\log_a(x)-\log_a(y)=\log_a(x\div y)$.</p>
+</div>
+<div class="box nota"><b class="t">Recordar</b>
+<p>A solução de equações racionais coincide com soluções que sejam simultaneamente zeros do numerador e em que o denominador <b>não</b> se anule.</p>
+</div>
+<div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>22.</b> Resolva, em $\mathbb R$, cada uma das seguintes condições:</p>
+<p>22.1 $\log_5x=0$ 22.2 $\log_x10=\dfrac14$ 22.3 $\log(x)+\log(40)=2$ 22.4 $\log(x-3)-\log(2x-9)=0$ 22.5 $\ln(\ln(5x))=0$ 22.6 $x=\log_{36}6$ 22.7 $\log_{\sqrt2}(x+1)=8$ 22.8 $2\ln(x)=\ln(75-10x)$ 22.9 $\log_2(x+2)=0$ 22.10* $\log_5\left(25^x+6\right)=x+1$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<ul><li><b>22.1</b> $x=5^0=1$.</li><li><b>22.2</b> $x^{\frac14}=10\iff x=10^4$.</li><li><b>22.3</b> $\log(40x)=2\iff40x=100\iff x=\dfrac52$.</li><li><b>22.4</b> $x-3=2x-9\iff x=6$ (cumpre $x&gt;3$ e $2x-9&gt;0$).</li><li><b>22.5</b> $\ln(5x)=1\iff x=\dfrac e5$.</li><li><b>22.6</b> $36^x=6\iff x=\dfrac12$.</li><li><b>22.7</b> $x+1=\left(\sqrt2\right)^8=16\iff x=15$.</li><li><b>22.8</b> $x^2=75-10x\iff x^2+10x-75=0\iff x=5\ \lor\ x=-15$; só $x=5$ é válido ($x&gt;0$).</li><li><b>22.9</b> $x+2=1\iff x=-1$.</li><li><b>22.10</b> $25^x+6=5\cdot5^x$; com $t=5^x$: $t^2-5t+6=0\iff t=2\ \lor\ t=3$, logo $x=\log_52$ ou $x=\log_53$.</li></ul>
+</div>
+<p><b>Será que agora já estamos em condições de resolver todas as equações exponenciais?</b> De facto, aplicando o logaritmo como inverso da exponencial e a mudança de base, vem: $$3^x=2\iff x=\log_23\iff x=\frac{\log3}{\log2}\approx1{,}58\ (2\ \text{c.d.})$$</p>
+<div class="box nota"><b class="t">Nota</b>
+<p>Algumas equações envolvendo logaritmos podem ser resolvidas através de uma equação exponencial equivalente e algumas equações com a incógnita em expoente podem ser resolvidas usando logaritmos. Tal equivalência é possível atendendo a que: $\log_a(x)=y\iff x=a^y$ e $a^x=y\iff x=\log_ay$</p>
+</div>
+<div class="box exemplo"><b class="t">Tarefa</b>
+<p>Resolve a seguinte equação: 1.1 $1-\log_4(x)=\log_4(5-x)$</p>
+<p><b>Resolução.</b> <b>1.1</b> Domínio da equação: $x&gt;0\wedge5-x&gt;0\iff x&gt;0\wedge x&lt;5\iff0&lt;x&lt;5$. Logo, $D=]0,5[$.</p>
+<p>$1-\log_4(x)=\log_4(5-x)\iff1=\log_4(x)+\log_4(5-x)\iff$ (aplicando $\log_a(xy)=\log_a(x)+\log_a(y)$)</p>
+<p>$\iff1=\log_4(x(5-x))\iff$ (aplicando a equivalência $\log_a(x)=y\iff x=a^y$)</p>
+<p>$\iff x(5-x)=4^1\iff5x-x^2-4=0\iff x=\dfrac{-5\pm\sqrt{5^2-4\times(-1)\times(-4)}}{2\times(-1)}\iff x=\dfrac{-5\pm\sqrt9}{-2}\iff x=\dfrac{-5\pm3}{-2}\iff x=1\vee x=4$</p>
+<p>A fórmula resolvente permitiu determinar soluções da equação de 2.º grau, 1 e 4. Como ambas estão entre 0 e 5, ambas são solução da equação inicial. Nesta equação, foi utilizada a equivalência entre logaritmos e exponencial, bem como uma das propriedades dos logaritmos.</p>
+</div>
+<div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>23.</b> Resolva, em $\mathbb R$, cada uma das seguintes equações:</p>
+<p>23.1 $3^{2x-1}=\sqrt3$ 23.2 $3^x=50$ 23.3 $e^{3x}-4=6$</p>
+<p class="q"><b>24.</b> Resolva, em $\mathbb R$, cada uma das seguintes equações:</p>
+<p>24.1 $\log\left(x^2\right)=\log(2x)$ 24.2 $4e^{2x}+3=403$ 24.3 $\log_3(x)=5$ 24.4 $2^x=80$ 24.5 $3^{2x-1}=\sqrt3$ 24.6 $x\log(1{,}25)+3x\log(20)=1$ 24.7 $\ln(1-3x)=-1$ 24.8 $\ln\left(x^2-4\right)=\ln(1-4x)$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>23.</b> 23.1 $2x-1=\dfrac12\iff x=\dfrac34$. 23.2 $x=\log_350=\dfrac{\ln50}{\ln3}\approx3{,}56$. 23.3 $e^{3x}=10\iff x=\dfrac{\ln10}3\approx0{,}77$.</p>
+<p><b>24.</b></p>
+<ul><li><b>24.1</b> $x&gt;0$ e $x^2=2x\iff x=2$.</li><li><b>24.2</b> $e^{2x}=100\iff x=\dfrac{\ln100}2=\ln10\approx2{,}30$.</li><li><b>24.3</b> $x=3^5=243$.</li><li><b>24.4</b> $x=\log_280\approx6{,}32$.</li><li><b>24.5</b> $x=\dfrac34$.</li><li><b>24.6</b> $\log(1{,}25)+3\log20=\log(1{,}25\times8000)=\log10\,000=4$, logo $4x=1\iff x=\dfrac14$.</li><li><b>24.7</b> $1-3x=e^{-1}\iff x=\dfrac{1-e^{-1}}3\approx0{,}21$.</li><li><b>24.8</b> $x^2-4=1-4x\iff x^2+4x-5=0\iff x=1\ \lor\ x=-5$. Para $x=1$, $x^2-4&lt;0$; só $x=-5$ é válido.</li></ul>
+</div>
+<h3 id="s4">Inequações exponenciais e logarítmicas</h3>
+<div class="box def"><b class="t">Monotonia do logaritmo</b>
+<p>A função logarítmica com base $a$ superior a 1 é estritamente crescente. Isso permite concluir: $$\log_a(x)&lt;\log_a(y)\iff x&lt;y,\ \forall x,y\in\mathbb R^+\ \text{e}\ a&gt;1$$ $$\log_a(x)&gt;\log_a(y)\iff x&gt;y,\ \forall x,y\in\mathbb R^+\ \text{e}\ a&gt;1$$</p>
+</div>
+<div class="box exemplo"><b class="t">Tarefa</b>
+<p>Resolve a seguinte inequação: $\dfrac{4-\log_2(x-1)}{1-3^{1-x}}&gt;0$</p>
+<p><b>Resolução.</b> Começamos por determinar o domínio onde a expressão é válida: $D=\{x\in\mathbb R:x-1&gt;0\wedge1-3^{1-x}\ne0\}=]1;+\infty[$, pois $x&gt;1\wedge-3^{1-x}\ne-1\iff x&gt;1\wedge3^{1-x}\ne1\iff x&gt;1\wedge1-x\ne0\iff x&gt;1$.</p>
+<p>Para resolver a inequação racional, utilizaremos um quadro de sinais. Para isso determinamos em antecipado os zeros do numerador e denominador.</p>
+<p>$4-\log_2(x-1)=0\iff\log_2(x-1)=4\iff x-1=4^2\iff x=16+1\iff x=17$</p>
+<p>$1-3^{1-x}=0\iff3^{1-x}=1\iff1-x=0\iff x=1$</p>
+<div class="tw"><table><tr><th>$x$</th><th>$-\infty$</th><th>1</th><th></th><th>17</th><th>$+\infty$</th></tr><tr><td>$4-\log_2(x-1)$</td><td></td><td></td><td>$+$</td><td>0</td><td>$-$</td></tr><tr><td>$1-3^{1-x}$</td><td>$-$</td><td>0</td><td>$+$</td><td>$+$</td><td>$+$</td></tr><tr><td>$\dfrac{4-\log_2(x-1)}{1-3^{1-x}}$</td><td></td><td></td><td>$+$</td><td>0</td><td>$-$</td></tr></table></div>
+<p>Assim, vem: $\dfrac{4-\log_2(x-1)}{1-3^{1-x}}&gt;0\iff x\in]1,17[$</p>
+</div>
+<div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>25.</b> Resolva, em $\mathbb R$, cada uma das seguintes inequações:</p>
+<p>25.1 $4^{3x+1}&lt;\left(\sqrt2\right)^{2x}$ 25.2 $2e^{x+2}&gt;3$ 25.3 $\log_2(x+2)\le0$ 25.4 $\log_7(1-x)&gt;3$</p>
+<p class="q"><b>26.</b> Considere a função $g(x)=1+\log_3(2-5x)$.</p>
+<p>26.1 Determine o domínio e os zeros de $g$.</p>
+<p>26.2 Resolva as condições: $g(x)\le3$; $g(x)&gt;1$</p>
+<p class="q"><b>27.</b> Seja $f$ a função definida em $\mathbb R^+$ por: $f(x)=\log_2\left(8x^2\right)-\log_2(x)$.</p>
+<p>27.1 Mostre que $f(x)=3+\log_2(x)$, para qualquer $x\in\mathbb R^+$.</p>
+<p>27.2 Determine a abcissa do ponto de gráfico de $f$ com a recta de equação $y=8$.</p>
+<p>27.3 Resolva, em $\mathbb R$, a condição $f(x)&lt;2$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>25.</b></p>
+<ul><li><b>25.1</b> $2^{6x+2}&lt;2^x\iff6x+2&lt;x\iff x&lt;-\dfrac25$.</li><li><b>25.2</b> $e^{x+2}&gt;\dfrac32\iff x&gt;\ln\dfrac32-2\approx-1{,}59$.</li><li><b>25.3</b> $0&lt;x+2\le1\iff x\in]-2,-1]$.</li><li><b>25.4</b> $1-x&gt;7^3=343\iff x&lt;-342$.</li></ul>
+<p><b>26.1</b> $2-5x&gt;0\iff x&lt;\dfrac25$: $D_g=\left]-\infty,\dfrac25\right[$. Zeros: $\log_3(2-5x)=-1\iff2-5x=\dfrac13\iff x=\dfrac13$.</p>
+<p><b>26.2</b> $g(x)\le3\iff\log_3(2-5x)\le2\iff0&lt;2-5x\le9\iff x\in\left[-\dfrac75,\dfrac25\right[$.</p>
+<p>$g(x)&gt;1\iff\log_3(2-5x)&gt;0\iff2-5x&gt;1\iff x&lt;\dfrac15$.</p>
+<p><b>27.1</b> $f(x)=\log_28+2\log_2x-\log_2x=3+\log_2x$.</p>
+<p><b>27.2</b> $3+\log_2x=8\iff\log_2x=5\iff x=32$.</p>
+<p><b>27.3</b> $3+\log_2x&lt;2\iff\log_2x&lt;-1\iff0&lt;x&lt;\dfrac12$.</p>
+</div>
+<p>No estudo analítico de situações de modelação matemática de exponenciais e logaritmos é-nos exigida, além do conhecimento das regras operatórias, a destreza na resolução de (in)equações exponenciais e logarítmicas. Vejamos um exemplo.</p>
+<div class="box exemplo"><b class="t">Tarefa</b>
+<p>Admita que a altura $h$, em metros, das plantas de uma dada espécie é dada em função do tempo $t$ ($t\ge1$), em meses, por: $h(t)=0{,}32+0{,}98\ln(t)$ (ln é log de base $e$). Uma planta tem 50 cm de altura. Quantos meses tem a planta?</p>
+<p><b>Resolução.</b> 50 cm = 0,5 m. $h(t)=0{,}5\iff0{,}32+0{,}98\ln(t)=0{,}5\iff0{,}98\ln(t)=0{,}18\iff\ln(t)=\dfrac{0{,}18}{0{,}98}\iff\ln(t)\approx0{,}184\iff t=e^{0{,}184}\iff t\approx1{,}2$ ($\ln(t)=y\iff t=e^y$).</p>
+<p>Logo, a planta tem, aproximadamente, 1,2 meses, ou seja, 1 mês e 6 dias.</p>
+</div>
+<div class="box ex"><b class="t">Para resolver</b>
+<p class="q"><b>28.</b> Um paciente sujeito a um certo tratamento médico mantém, $t$ horas após a aplicação, uma quantidade, $M$, em miligramas do medicamento administrado, dada pela relação: $M(t)=250^{1-0{,}1t}$</p>
+<p>28.1 Qual a quantidade de medicamento aplicada ao doente?</p>
+<p>28.2 Sabe-se que a substância foi aplicada às 10 horas.</p>
+<p>28.3 A que horas se reduzirá a metade a quantidade ainda existente no corpo do paciente?</p>
+<p>28.4 Para fazer efeito, a quantidade de medicamento não deverá ser inferior a 50 mg. A que horas deverá ser administrada nova dose? Apresenta o resultado em horas e minutos arredondado às unidades.</p>
+<p class="q"><b>29.</b> Segundo a escala de Richter a magnitude $M$ de um tremor de terra, com epicentro a 100 km do sismógrafo e a amplitude $A$, em milímetros, registada pela máquina estão relacionadas pela equação: $M=3+\log_{10}A$.</p>
+<p>29.1 Qual a magnitude de um tremor de terra com amplitude de 2 milímetros? Apresenta o resultado arredondado às décimas.</p>
+<p>29.2 Uma determinada ponte foi concebida para resistir a um tremor de terra cuja magnitude seja o dobro da magnitude de um tremor de terra de 2 milímetros de amplitude. Qual será a amplitude de tal tremor de terra?</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>28.1</b> $M(0)=250^1=250$ mg.</p>
+<p><b>28.3</b> $250^{1-0{,}1t}=125\iff1-0{,}1t=\dfrac{\ln125}{\ln250}\approx0{,}8745\iff t\approx1{,}26$ h, isto é, $1$ h $15$ min depois. Aplicada às $10$ h, reduz-se a metade às $11$ h $15$ min.</p>
+<p><b>28.4</b> $250^{1-0{,}1t}=50\iff1-0{,}1t=\dfrac{\ln50}{\ln250}\approx0{,}7085\iff t\approx2{,}915$ h $\approx2$ h $55$ min. A nova dose deve ser administrada às $12$ h $55$ min.</p>
+<p><b>29.1</b> $M=3+\log2\approx3{,}3$.</p>
+<p><b>29.2</b> Magnitude: $2(3+\log2)=6+2\log2$. $6+2\log2=3+\log A\iff\log A=3+\log4\iff A=10^3\times4=4000$ mm.</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="12-t2-08">Marcar como concluída</button></div></article><nav class="lnav"><a href="07.html">← Anterior · 7</a><a href="index.html">☰ Índice</a><a href="09.html">Seguinte · 9 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

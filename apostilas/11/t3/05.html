@@ -1,0 +1,131 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sucessões limitadas · Tema 3 – Sucessões</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">11.ª Classe</a> <span>›</span> <a href="index.html">Tema 3 – Sucessões</a> <span>›</span> <b>Lição 5</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 3 – Sucessões · lição 5 de 20</small><h1>Sucessões limitadas</h1><p>Sucessões. Definições</p></div><nav class="lnav"><a href="04.html">← Anterior · 4</a><a href="index.html">☰ Índice</a><a href="06.html">Seguinte · 6 →</a></nav><article class="lesson"><p>Seja $P$ um subconjunto de $\mathbb R$. Consideremos $P=]1,5]$.</p>
+<ul><li>O número $a$ é um <b>majorante</b> do conjunto $P$ se e só se $a$ é maior ou igual que qualquer elemento do conjunto $P$. Temos, por exemplo, $a=5$.</li><li>O número $b$ é um <b>minorante</b> do conjunto $P$ se e só se $b$ é menor ou igual que qualquer elemento do conjunto $P$. Temos, por exemplo, $b=1$.</li></ul>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:271px" src="../../img/11-suc/11-suc-f007.webp" alt="Conjunto dos minorantes e dos majorantes de P"></div><figcaption>Conjunto dos minorantes e dos majorantes de P</figcaption></figure>
+<div class="box def"><b class="t">Sucessão limitada</b>
+<p>Uma sucessão $(u_n)$ diz-se <b>limitada</b> se o conjunto dos seus termos é majorado e minorado: $(u_n)$ é limitada se e só se $\exists m,M\in\mathbb R:m\le u_n\le M$, $\forall n\in\mathbb N$.</p>
+</div>
+<h3 id="s1">Exemplos de sucessões limitadas e não limitadas</h3>
+<div class="box exemplo"><b class="t">Exemplo 1</b>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:271px" src="../../img/11-suc/11-suc-f008.webp" alt="Gráfico de u_n = 2n + 1"></div><figcaption>Gráfico de u_n = 2n + 1</figcaption></figure>
+<p>Sucessão <b>não limitada</b> (é minorada, não é majorada): $3\le u_n$, $\forall n\in\mathbb N$.</p>
+</div>
+<div class="box exemplo"><b class="t">Exemplo 2</b>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:310px" src="../../img/11-suc/11-suc-f009.webp" alt="Gráfico de u_n = 4 − 1/n"></div><figcaption>Gráfico de u_n = 4 − 1/n</figcaption></figure>
+<p>Sucessão <b>limitada</b> (é minorada e majorada): $3\le u_n\le4$, $\forall n\in\mathbb N$.</p>
+</div>
+<div class="box exemplo"><b class="t">Exemplo 3</b>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:294px" src="../../img/11-suc/11-suc-f010.webp" alt="Gráfico de u_n = (−1)^n × 2"></div><figcaption>Gráfico de u_n = (−1)^n × 2</figcaption></figure>
+<p>Sucessão <b>limitada</b> (é minorada e majorada): $-2\le u_n\le2$, $\forall n\in\mathbb N$.</p>
+</div>
+<div class="box exemplo"><b class="t">Exemplo 4</b>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:313px" src="../../img/11-suc/11-suc-f011.webp" alt="Gráfico de u_n = −√n"></div><figcaption>Gráfico de u_n = −√n</figcaption></figure>
+<p>Sucessão <b>não limitada</b> (é majorada, não é minorada): $u_n\le-1$, $\forall n\in\mathbb N$.</p>
+</div>
+<div class="box exemplo"><b class="t">Exemplo 5</b>
+<p>Consideremos a sucessão $a_n=\dfrac1n$. Calculando alguns termos: $1,\dfrac12,\dfrac13,\dfrac14,\dots$ Podemos concluir que a sucessão é limitada uma vez que: $0&lt;a_n\le1$, $\forall n\in\mathbb N$.</p>
+</div>
+<div class="box exemplo"><b class="t">Exemplo 6</b>
+<p>Consideremos agora a sucessão $b_n=10+\dfrac1n$. Partindo do exemplo anterior sabemos que: $0&lt;\dfrac1n\le1$, $\forall n\in\mathbb N$ (enquadramento de referência). Adicionando 10 a cada um dos membros vem: $10&lt;10+\dfrac1n\le11$, $\forall n\in\mathbb N$.</p>
+<p>Ou seja, $b_n$ é limitada uma vez que: $10&lt;b_n\le11$, $\forall n\in\mathbb N$.</p>
+</div>
+<div class="box exemplo"><b class="t">Exemplo 7</b>
+<p>Consideremos agora a sucessão $c_n=\dfrac{5n+3}{n+1}$. Efectuando a divisão: $c_n=5-\dfrac2{n+1}$.</p>
+<p>$0&lt;\dfrac1n\le1$, $\forall n\in\mathbb N$</p>
+<p>$0&lt;\dfrac1{n+1}\le\dfrac12$ → multiplicando por 2: $0&lt;\dfrac2{n+1}\le1$ → multiplicando por $-1$: $-1\le-\dfrac2{n+1}&lt;0$ → somando 5: $4\le5-\dfrac2{n+1}&lt;5$, $\forall n\in\mathbb N$.</p>
+<p>A sucessão é limitada uma vez que $4\le c_n&lt;5$, $\forall n\in\mathbb N$.</p>
+</div>
+<div class="box nota"><b class="t">Nota</b>
+<p>Recorde que: se $a&lt;b&lt;c$ então $-c&lt;-b&lt;-a$.</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>10.</b> Mostre que são limitadas as sucessões definidas por:</p>
+<p class="q"><b>10.1.</b> $u_n=1+\dfrac1n$ 10.2. $u_n=(-1)^n\cdot\dfrac1n$ 10.3. $u_n=\dfrac{3n+10}n$ 10.4. $u_n=\begin{cases}\dfrac1n&amp;\text{se }n\text{ é par}\\-1&amp;\text{se }n\text{ é ímpar}\end{cases}$ 10.5. $u_n=2-\dfrac5{n^2}$</p>
+<p class="q"><b>11.</b> Mostre que não são limitadas as sucessões definidas por:</p>
+<p class="q"><b>11.1.</b> $a_n=\dfrac{n^2+1}n$ 11.2. $u_n=\begin{cases}-3&amp;\text{se }n\text{ é ímpar}\\n+3&amp;\text{se }n\text{ é par}\end{cases}$</p>
+<p class="q"><b>12.</b> Dada a sucessão: $u_n=\dfrac{n^2-n}3+(-1)^n$</p>
+<p class="q"><b>12.1.</b> Calcule $u_1,u_2,u_3,u_4$, e represente-os graficamente.</p>
+<p class="q"><b>12.2.</b> Justifique que $(u_n)$ não é monótona.</p>
+<p class="q"><b>12.3.</b> Verifique se 31 é termo da sucessão.</p>
+<p class="q"><b>12.4.</b> Utilize a calculadora para determinar a ordem de um termo que seja maior do que 1 000, outro maior do que 10 000 e um terceiro maior do que 100 000. Será limitada a sucessão dada?</p>
+<p class="q"><b>13.</b> Considere a sucessão $u_n=\dfrac{n+1}2$.</p>
+<p class="q"><b>13.1.</b> Indique um número do intervalo $]6,7]$ que não seja termo da sucessão.</p>
+<p class="q"><b>13.2.</b> Mostre que $u_n\ge1$, $\forall n\in\mathbb N$. A sucessão é minorada?</p>
+<p class="q"><b>14.</b> Escreva uma expressão analítica que possa gerar a seguinte sequência:</p>
+<p class="q"><b>14.1.</b> $8,16,24,32,\dots$ 14.2. $2,-2,2,-2,2,\dots$ 14.3. $-2,2,-2,2,-2,\dots$ 14.4. $4,6,8,10,12,\dots$ 14.5. $3,5,7,9,11,\dots$ 14.6. $2,5,8,11,14,\dots$</p>
+<p class="q"><b>15.</b> Defina por recorrência, as sucessões:</p>
+<p class="q"><b>15.1.</b> $1,\dfrac12,\dfrac14,\dfrac18,\dfrac1{16},\dots$ 15.2. $-\dfrac12,\dfrac14,-\dfrac18,\dfrac1{16},\dots$</p>
+<p class="q"><b>16.</b> Considere a sucessão $c_n=2n-1$.</p>
+<p class="q"><b>16.1.</b> Represente graficamente $(c_n)$ para $n&lt;6$.</p>
+<p class="q"><b>16.2.</b> Determine: $c_{10}$, $c_{100}$, $c_{n+1}$, $c_{t+7}$ ($t\in\mathbb N$).</p>
+<p class="q"><b>16.3.</b> Indique quantos termos inferiores a 100 tem a sucessão.</p>
+<p class="q"><b>16.4.</b> Quantos termos da sucessão são maiores ou iguais a 1000?</p>
+<p class="q"><b>16.5.</b> Estude a sucessão quanto à monotonia.</p>
+<p class="q"><b>16.6.</b> A sucessão é limitada? Justifique.</p>
+<p class="q"><b>17.</b> Qual das seguintes afirmações é verdadeira?</p>
+<p>(A) A expressão $u_n=\dfrac{n+1}{n-1}$ define uma sucessão.</p>
+<p>(B) O domínio de uma sucessão é um subconjunto qualquer de $\mathbb R$.</p>
+<p>(C) O contradomínio de uma sucessão é $\mathbb R$.</p>
+<p>(D) Uma sucessão é uma função real de variável natural.</p>
+<p class="q"><b>18.</b> Diga justificadamente, quais das seguintes afirmações são falsas?</p>
+<p class="q"><b>18.1.</b> Trata-se de uma representação de uma sucessão monótona.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:412px" src="../../img/11-suc/11-suc-f012.webp" alt="Representação gráfica 18.1"></div><figcaption>Representação gráfica 18.1</figcaption></figure>
+<p class="q"><b>18.2.</b> Trata-se de uma representação de uma sucessão limitada.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:418px" src="../../img/11-suc/11-suc-f013.webp" alt="Representação gráfica 18.2"></div><figcaption>Representação gráfica 18.2</figcaption></figure>
+<p class="q"><b>18.3.</b> A sucessão de termo geral $u_n=(-1)^3\times10^3$ é limitada.</p>
+<p class="q"><b>18.4.</b> Uma sucessão limitada é uma sucessão monótona.</p>
+<p class="q"><b>18.5.</b> Uma sucessão monótona crescente é limitada inferiormente.</p>
+<p class="q"><b>18.6.</b> Uma sucessão não monótona é uma sucessão limitada.</p>
+<p class="q"><b>19.</b> Estude quanto à monotonia e limitação a sucessão de termo geral: $u_n=(-1)^n\dfrac{n+1}n$, $\forall n\in\mathbb N$.</p>
+<p class="q"><b>20.</b> Partindo de um quadrado de lado 1 metro, construímos uma sequência de quadrados, unindo sucessivamente os pontos médios dos lados.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:186px" src="../../img/11-suc/11-suc-f014.webp" alt="Sequência de quadrados inscritos"></div><figcaption>Sequência de quadrados inscritos</figcaption></figure>
+<p class="q"><b>20.1.</b> Escreva os cinco primeiros termos da sequência referente à área dos quadrados obtidos.</p>
+<p class="q"><b>20.2.</b> Sugira uma expressão geral que permita determinar a área do quadrado conhecida a ordem da sequência.</p>
+<p class="q"><b>20.3.</b> Qual será a expressão geral da sucessão dos lados dos quadrados?</p>
+<p class="q"><b>21.</b> Dada a sucessão de termo geral $v_n=\dfrac{n+6}{3n}$:</p>
+<p class="q"><b>21.1.</b> Calcule a soma dos três primeiros termos.</p>
+<p class="q"><b>21.2.</b> Estude a monotonia da sucessão.</p>
+<p class="q"><b>21.3.</b> Verifique que $v_n=\dfrac13+\dfrac2n$ e justifique que a sucessão é limitada.</p>
+<p class="q"><b>21.4.</b> Defina algebricamente uma sucessão $(w_n)$ sabendo que $w_n=v_n$ para $n&gt;9$ e $(w_n)$ não é monótona.</p>
+<p class="q"><b>22.</b> A sucessão $(u_n)$ satisfaz a condição $-2&lt;u_n\le5$, $\forall n\in\mathbb N$. Indique, das hipóteses apresentadas, afirmação necessariamente verdadeira.</p>
+<p>(A) $2&lt;|u_n|\le5$, $\forall n\in\mathbb N$. (B) $|u_n|\le2$, $\forall n\in\mathbb N$. (C) $0\le|u_n|\le5$, $\forall n\in\mathbb N$. (D) $|u_n|\ge2$, $\forall n\in\mathbb N$.</p>
+<p class="q"><b>23.</b> Dê um exemplo de uma sucessão $(u_n)$ que satisfaça as condições:</p>
+<p class="q"><b>23.1.</b> decrescente e de termos positivos.</p>
+<p class="q"><b>23.2.</b> crescente e $u_n&lt;4$, $\forall n\in\mathbb N$.</p>
+<p class="q"><b>23.3.</b> decrescente e $u_n&gt;4$, $\forall n\in\mathbb N$.</p>
+<p class="q"><b>23.4.</b> não limitada $u_n\ge2$, $\forall n\in\mathbb N$.</p>
+<p class="q"><b>24.</b> Dada a sucessão definida por $a_n=\dfrac n{n+3}$ mostre que:</p>
+<p class="q"><b>24.1.</b> $\dfrac14\le a_n$ 24.2. a sucessão é limitada.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>10.1</b> $0&lt;\dfrac1n\le1\Rightarrow1&lt;u_n\le2$. <b>10.2</b> $|u_n|=\dfrac1n\le1$. <b>10.3</b> $u_n=3+\dfrac{10}n$, logo $3&lt;u_n\le13$. <b>10.4</b> os termos de ordem par valem $\dfrac1n\in\left]0,\dfrac12\right]$ e os de ordem ímpar valem $-1$: $-1\le u_n\le\dfrac12$. <b>10.5</b> $0&lt;\dfrac5{n^2}\le5\Rightarrow-3\le u_n&lt;2$. Em todos os casos há um minorante e um majorante, logo as sucessões são limitadas.</p>
+<p><b>11.1</b> $a_n=n+\dfrac1n&gt;n$. Dado qualquer $L&gt;0$, para $n&gt;L$ tem-se $a_n&gt;L$: não é majorada, logo não é limitada.</p>
+<p><b>11.2</b> Os termos de ordem par são $n+3&gt;n$, que ultrapassam qualquer $L$. Não é majorada, logo não é limitada.</p>
+<p><b>12.1</b> $u_1=-1$, $u_2=\dfrac53$, $u_3=1$, $u_4=5$. Marcam-se os pontos $(1,-1)$, $\left(2,\frac53\right)$, $(3,1)$, $(4,5)$.</p>
+<p><b>12.2</b> $u_1&lt;u_2$ e $u_2&gt;u_3$: nem crescente nem decrescente.</p>
+<p><b>12.3</b> Se $n$ é par: $\dfrac{n^2-n}3+1=31\iff n^2-n-90=0\iff n=10$ (par, serve). Logo $u_{10}=31$: é termo. (Para $n$ ímpar a equação $\frac{n^2-n}3=32$ não dá solução inteira.)</p>
+<p><b>12.4</b> Por exemplo: $u_{56}\approx1027{,}7&gt;1000$, $u_{174}=10\,035&gt;10\,000$ e $u_{549}=100\,283&gt;100\,000$. Os termos crescem sem limite: a sucessão não é majorada, logo não é limitada.</p>
+<p><b>13.1</b> $u_n=\dfrac{n+1}2$ toma os valores $1,\ 1{,}5,\ 2,\ 2{,}5,\dots$, múltiplos de $0{,}5$. Por exemplo, $6{,}25\in\left]6,7\right]$ não é termo (daria $n=11{,}5$).</p>
+<p><b>13.2</b> $n\ge1\Rightarrow n+1\ge2\Rightarrow u_n\ge1$. Sim, é minorada (por 1).</p>
+<p><b>14.1</b> $8n$. <b>14.2</b> $2\times(-1)^{n+1}$. <b>14.3</b> $2\times(-1)^n$. <b>14.4</b> $2n+2$. <b>14.5</b> $2n+1$. <b>14.6</b> $3n-1$.</p>
+<p><b>15.1</b> $a_1=1$ e $a_{n+1}=\dfrac12a_n$. <b>15.2</b> $a_1=-\dfrac12$ e $a_{n+1}=-\dfrac12a_n$.</p>
+<p><b>16.1</b> Pontos $(1,1)$, $(2,3)$, $(3,5)$, $(4,7)$, $(5,9)$.</p>
+<p><b>16.2</b> $c_{10}=19$; $c_{100}=199$; $c_{n+1}=2(n+1)-1=2n+1$; $c_{t+7}=2(t+7)-1=2t+13$.</p>
+<p><b>16.3</b> $2n-1&lt;100\iff n&lt;50{,}5$: são 50 termos.</p>
+<p><b>16.4</b> $2n-1\ge1000\iff n\ge500{,}5$: todos os termos com $n\ge501$, isto é, infinitos termos.</p>
+<p><b>16.5</b> $c_{n+1}-c_n=2&gt;0$: estritamente crescente.</p>
+<p><b>16.6</b> Não é limitada: é minorada por 1, mas não é majorada (os termos crescem sem limite).</p>
+<p><b>17.</b> (D). Em (A), $u_1$ não existe (divisão por 0). Em (B) o domínio é $\mathbb N$ (ou um subconjunto de $\mathbb N$). Em (C) o contradomínio é um subconjunto de $\mathbb R$ (em geral, não $\mathbb R$).</p>
+<p><b>18.</b> São falsas: <b>18.1</b>, <b>18.2</b>, <b>18.4</b>, <b>18.6</b>. 18.1: os termos sobem e descem ($1,2,3,1,2,3$), logo não é monótona. 18.2: a amplitude das oscilações aumenta (os termos afastam-se do eixo), pelo que não é limitada. 18.3: é verdadeira, $u_n=-1\,000$ é constante, logo limitada. 18.4: falsa, $(-1)^n$ é limitada e não é monótona. 18.5: verdadeira, $u_n\ge u_1$. 18.6: falsa, $(-1)^nn$ não é monótona e também não é limitada (o contrário, ser limitada, não se segue de não ser monótona).</p>
+<p><b>19.</b> $u_n=(-1)^n\left(1+\dfrac1n\right)$: $u_1=-2$, $u_2=\dfrac32$, $u_3=-\dfrac43$; os sinais alternam, logo não é monótona. $|u_n|=1+\dfrac1n\le2$, logo $-2\le u_n\le2$: é limitada.</p>
+<p><b>20.1</b> As áreas são $1,\ \dfrac12,\ \dfrac14,\ \dfrac18,\ \dfrac1{16}$ (cada quadrado tem metade da área do anterior).</p>
+<p><b>20.2</b> $A_n=\left(\dfrac12\right)^{n-1}$.</p>
+<p><b>20.3</b> $l_n=\sqrt{A_n}=\left(\dfrac{1}{\sqrt2}\right)^{n-1}=\left(\dfrac{\sqrt2}2\right)^{n-1}$.</p>
+<p><b>21.1</b> $v_1=\dfrac73$, $v_2=\dfrac43$, $v_3=1$: soma $=\dfrac{14}3$.</p>
+<p><b>21.2</b> $v_n=\dfrac13+\dfrac2n$ e $v_{n+1}-v_n=\dfrac2{n+1}-\dfrac2n&lt;0$: estritamente decrescente.</p>
+<p><b>21.3</b> $\dfrac13+\dfrac2n=\dfrac{n+6}{3n}$. Como $0&lt;\dfrac2n\le2$, tem-se $\dfrac13&lt;v_n\le\dfrac73$: é limitada.</p>
+<p><b>21.4</b> Por exemplo $w_n=\begin{cases}0&amp;\text{se }n\le9\\v_n&amp;\text{se }n&gt;9\end{cases}$: $w_9=0&lt;w_{10}=\dfrac8{15}$ e $w_{10}&gt;w_{11}$, logo não é monótona.</p>
+<p><b>22.</b> (C). Se $-2&lt;u_n\le5$ então $|u_n|\le5$, e $|u_n|\ge0$ sempre. As outras podem falhar: (A) com $u_n=0$; (B) com $u_n=5$; (D) com $u_n=0$.</p>
+<p><b>23.1</b> $u_n=\dfrac1n$. <b>23.2</b> $u_n=4-\dfrac1n$. <b>23.3</b> $u_n=4+\dfrac1n$. <b>23.4</b> $u_n=n+1$ (ou $n+2$, $2n$…).</p>
+<p><b>24.1</b> $a_n-\dfrac14=\dfrac{4n-(n+3)}{4(n+3)}=\dfrac{3(n-1)}{4(n+3)}\ge0$.</p>
+<p><b>24.2</b> $a_n&lt;1$ pois $n&lt;n+3$, e $a_n\ge\dfrac14$: $\dfrac14\le a_n&lt;1$, logo limitada.</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="11-t3-05">Marcar como concluída</button></div></article><nav class="lnav"><a href="04.html">← Anterior · 4</a><a href="index.html">☰ Índice</a><a href="06.html">Seguinte · 6 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

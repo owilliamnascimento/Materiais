@@ -1,0 +1,503 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Exercícios · Tema 3 – Sucessões</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">11.ª Classe</a> <span>›</span> <a href="index.html">Tema 3 – Sucessões</a> <span>›</span> <b>Exercícios</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 3 – Sucessões</small><h1>Exercícios</h1><p>Todos os exercícios do tema, por lição.</p></div><div class="exlist"><article class="lesson"><h3><a href="03.html">Lição 3 · Modos de definir uma sucessão</a></h3><div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>1.</b> Determine os 4 primeiros termos de cada uma das sucessões:</p>
+<p class="q"><b>1.1.</b> $a_n=3n-1$ 1.2. $b_n=\dfrac n{n+1}$ 1.3. $c_n=(-1)^n\cdot\dfrac n{n^2+1}$ 1.4. $d_n=\begin{cases}4&amp;\text{se }n\ge3\\n&amp;\text{se }n&lt;3\end{cases}$</p>
+<p class="q"><b>2.</b> Considere a sucessão de termo geral: $u_n=\dfrac{n^2+3}n$.</p>
+<p class="q"><b>2.1.</b> Determine o termo de ordem 18 e o de ordem $n+1$.</p>
+<p class="q"><b>2.2.</b> Verifique se 12,25 é termo da sucessão, e, em caso afirmativo indique a sua ordem.</p>
+<p class="q"><b>3.</b> Considere a sucessão: $u_n=-n^2-7n$.</p>
+<p class="q"><b>3.1.</b> Calcule os quatro primeiros termos e represente-os graficamente.</p>
+<p class="q"><b>3.2.</b> Verifique se 30 é termo da sucessão.</p>
+<p class="q"><b>3.3.</b> Determine a ordem a partir da qual os termos da sucessão são negativos.</p>
+<p class="q"><b>4.</b> Determine os quatro primeiros termos da sucessão $(u_n)$, sabendo que: $u_1=4$ e $u_n=1-u_{n-1}$, $n\ge2$. Descreva a regularidade que encontra nos termos da sucessão.</p>
+<p class="q"><b>5.</b> Considere a sucessão $(b_n)$ definida por recorrência: $\begin{cases}b_1=5\\b_n=3+b_{n-1},\ n\ge2\end{cases}$</p>
+<p class="q"><b>5.1.</b> Escreva alguns termos da sucessão. O que observou?</p>
+<p class="q"><b>5.2.</b> Faça uma previsão para um processo que permita encontrar qualquer termo da sucessão conhecida a sua ordem.</p>
+<p class="q"><b>6.</b> Defina por um processo de recorrência uma sucessão cujos primeiros termos são: $1,5,9,13,17,\dots$</p>
+<p class="q"><b>7.</b> Defina por um processo de recorrência a conhecida sucessão de Fibonacci apresentada na introdução.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>1.1</b> $a_1=2$, $a_2=5$, $a_3=8$, $a_4=11$. <b>1.2</b> $b_1=\dfrac12$, $b_2=\dfrac23$, $b_3=\dfrac34$, $b_4=\dfrac45$. <b>1.3</b> $c_1=-\dfrac12$, $c_2=\dfrac25$, $c_3=-\dfrac3{10}$, $c_4=\dfrac4{17}$. <b>1.4</b> $d_1=1$, $d_2=2$, $d_3=4$, $d_4=4$.</p>
+<p><b>2.1</b> $u_{18}=\dfrac{18^2+3}{18}=\dfrac{327}{18}=\dfrac{109}6$. $u_{n+1}=\dfrac{(n+1)^2+3}{n+1}=\dfrac{n^2+2n+4}{n+1}$.</p>
+<p><b>2.2</b> $\dfrac{n^2+3}n=12{,}25\iff n^2-12{,}25n+3=0\iff n=12$ ou $n=0{,}25$. Só $n=12\in\mathbb N$: 12,25 é termo e tem ordem 12.</p>
+<p><b>3.1</b> $u_1=-8$, $u_2=-18$, $u_3=-30$, $u_4=-44$. No gráfico marcam-se os pontos isolados $(1,-8)$, $(2,-18)$, $(3,-30)$, $(4,-44)$.</p>
+<p><b>3.2</b> $-n^2-7n=30\iff n^2+7n+30=0$, equação impossível (discriminante $49-120&lt;0$). Logo 30 não é termo.</p>
+<p><b>3.3</b> $-n^2-7n=-n(n+7)&lt;0$ para todo o $n\in\mathbb N$: os termos são negativos desde a ordem 1.</p>
+<p><b>4.</b> $u_1=4$, $u_2=1-4=-3$, $u_3=1-(-3)=4$, $u_4=-3$. Os termos alternam entre $4$ e $-3$ (os de ordem ímpar valem 4 e os de ordem par valem $-3$).</p>
+<p><b>5.1</b> $b_1=5$, $b_2=8$, $b_3=11$, $b_4=14$, $\dots$ Cada termo obtém-se somando 3 ao anterior.</p>
+<p><b>5.2</b> $b_n=5+3(n-1)=3n+2$.</p>
+<p><b>6.</b> $u_1=1$ e $u_{n+1}=u_n+4$, $n\in\mathbb N$.</p>
+<p><b>7.</b> $f_1=1$, $f_2=1$ e $f_n=f_{n-1}+f_{n-2}$ para $n\ge3$ (cada termo é a soma dos dois anteriores).</p>
+</div></article><article class="lesson"><h3><a href="04.html">Lição 4 · Sucessões monótonas</a></h3><div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>8.</b> Estude a monotonia das seguintes sucessões definidas por:</p>
+<p class="q"><b>8.1.</b> $a_n=-n+2$ 8.2. $b_n=6+(-1)^n$ 8.3. $c_n=6-\dfrac1n$ 8.4. $d_n=\dfrac{n+3}{n+1}$ 8.5. $e_n=(3-n)^2$ 8.6. $f_n=\begin{cases}5&amp;\text{se }n&lt;6\\n-1&amp;\text{se }n\ge6\end{cases}$</p>
+<p class="q"><b>9.</b> Considere a sucessão de termo geral: $f_n=\begin{cases}n&amp;\text{se }n\le3\\n-2&amp;\text{se }n&gt;3\end{cases}$</p>
+<p class="q"><b>9.1.</b> Mostre que: $\forall n\in\mathbb N$, $n&lt;3\Rightarrow f_{n+1}-f_n&gt;0$ e $\forall n\in\mathbb N$, $n&gt;3\Rightarrow f_{n+1}-f_n&gt;0$.</p>
+<p class="q"><b>9.2.</b> A sucessão dada é monótona?</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>8.1</b> $a_{n+1}-a_n=-1&lt;0$: estritamente decrescente.</p>
+<p><b>8.2</b> $b_n$ vale $5,7,5,7,\dots$: não é monótona.</p>
+<p><b>8.3</b> $c_{n+1}-c_n=\dfrac1n-\dfrac1{n+1}=\dfrac1{n(n+1)}&gt;0$: estritamente crescente.</p>
+<p><b>8.4</b> $d_n=1+\dfrac2{n+1}$ e $d_{n+1}-d_n=\dfrac2{n+2}-\dfrac2{n+1}&lt;0$: estritamente decrescente.</p>
+<p><b>8.5</b> $e_n=4,1,0,1,4,\dots$ (decresce até $n=3$ e cresce a seguir): não é monótona.</p>
+<p><b>8.6</b> $f_n=5$ até $n=6$ ($f_6=5$) e depois $f_7=6,f_8=7,\dots$: $f_{n+1}\ge f_n$ para todo o $n$, com igualdades. É monótona crescente em sentido lato (não estritamente).</p>
+<p><b>9.1</b> Se $n&lt;3$ então $n+1\le3$ e $f_{n+1}-f_n=(n+1)-n=1&gt;0$. Se $n&gt;3$ então $f_{n+1}-f_n=(n+1-2)-(n-2)=1&gt;0$.</p>
+<p><b>9.2</b> Não. $f_3=3$ e $f_4=2$ (logo $f_4-f_3=-1&lt;0$), enquanto $f_2&lt;f_3$. A sucessão $1,2,3,2,3,4,\dots$ não é monótona.</p>
+</div></article><article class="lesson"><h3><a href="05.html">Lição 5 · Sucessões limitadas</a></h3><div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>10.</b> Mostre que são limitadas as sucessões definidas por:</p>
+<p class="q"><b>10.1.</b> $u_n=1+\dfrac1n$ 10.2. $u_n=(-1)^n\cdot\dfrac1n$ 10.3. $u_n=\dfrac{3n+10}n$ 10.4. $u_n=\begin{cases}\dfrac1n&amp;\text{se }n\text{ é par}\\-1&amp;\text{se }n\text{ é ímpar}\end{cases}$ 10.5. $u_n=2-\dfrac5{n^2}$</p>
+<p class="q"><b>11.</b> Mostre que não são limitadas as sucessões definidas por:</p>
+<p class="q"><b>11.1.</b> $a_n=\dfrac{n^2+1}n$ 11.2. $u_n=\begin{cases}-3&amp;\text{se }n\text{ é ímpar}\\n+3&amp;\text{se }n\text{ é par}\end{cases}$</p>
+<p class="q"><b>12.</b> Dada a sucessão: $u_n=\dfrac{n^2-n}3+(-1)^n$</p>
+<p class="q"><b>12.1.</b> Calcule $u_1,u_2,u_3,u_4$, e represente-os graficamente.</p>
+<p class="q"><b>12.2.</b> Justifique que $(u_n)$ não é monótona.</p>
+<p class="q"><b>12.3.</b> Verifique se 31 é termo da sucessão.</p>
+<p class="q"><b>12.4.</b> Utilize a calculadora para determinar a ordem de um termo que seja maior do que 1 000, outro maior do que 10 000 e um terceiro maior do que 100 000. Será limitada a sucessão dada?</p>
+<p class="q"><b>13.</b> Considere a sucessão $u_n=\dfrac{n+1}2$.</p>
+<p class="q"><b>13.1.</b> Indique um número do intervalo $]6,7]$ que não seja termo da sucessão.</p>
+<p class="q"><b>13.2.</b> Mostre que $u_n\ge1$, $\forall n\in\mathbb N$. A sucessão é minorada?</p>
+<p class="q"><b>14.</b> Escreva uma expressão analítica que possa gerar a seguinte sequência:</p>
+<p class="q"><b>14.1.</b> $8,16,24,32,\dots$ 14.2. $2,-2,2,-2,2,\dots$ 14.3. $-2,2,-2,2,-2,\dots$ 14.4. $4,6,8,10,12,\dots$ 14.5. $3,5,7,9,11,\dots$ 14.6. $2,5,8,11,14,\dots$</p>
+<p class="q"><b>15.</b> Defina por recorrência, as sucessões:</p>
+<p class="q"><b>15.1.</b> $1,\dfrac12,\dfrac14,\dfrac18,\dfrac1{16},\dots$ 15.2. $-\dfrac12,\dfrac14,-\dfrac18,\dfrac1{16},\dots$</p>
+<p class="q"><b>16.</b> Considere a sucessão $c_n=2n-1$.</p>
+<p class="q"><b>16.1.</b> Represente graficamente $(c_n)$ para $n&lt;6$.</p>
+<p class="q"><b>16.2.</b> Determine: $c_{10}$, $c_{100}$, $c_{n+1}$, $c_{t+7}$ ($t\in\mathbb N$).</p>
+<p class="q"><b>16.3.</b> Indique quantos termos inferiores a 100 tem a sucessão.</p>
+<p class="q"><b>16.4.</b> Quantos termos da sucessão são maiores ou iguais a 1000?</p>
+<p class="q"><b>16.5.</b> Estude a sucessão quanto à monotonia.</p>
+<p class="q"><b>16.6.</b> A sucessão é limitada? Justifique.</p>
+<p class="q"><b>17.</b> Qual das seguintes afirmações é verdadeira?</p>
+<p>(A) A expressão $u_n=\dfrac{n+1}{n-1}$ define uma sucessão.</p>
+<p>(B) O domínio de uma sucessão é um subconjunto qualquer de $\mathbb R$.</p>
+<p>(C) O contradomínio de uma sucessão é $\mathbb R$.</p>
+<p>(D) Uma sucessão é uma função real de variável natural.</p>
+<p class="q"><b>18.</b> Diga justificadamente, quais das seguintes afirmações são falsas?</p>
+<p class="q"><b>18.1.</b> Trata-se de uma representação de uma sucessão monótona.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:412px" src="../../img/11-suc/11-suc-f012.webp" alt="Representação gráfica 18.1"></div><figcaption>Representação gráfica 18.1</figcaption></figure>
+<p class="q"><b>18.2.</b> Trata-se de uma representação de uma sucessão limitada.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:418px" src="../../img/11-suc/11-suc-f013.webp" alt="Representação gráfica 18.2"></div><figcaption>Representação gráfica 18.2</figcaption></figure>
+<p class="q"><b>18.3.</b> A sucessão de termo geral $u_n=(-1)^3\times10^3$ é limitada.</p>
+<p class="q"><b>18.4.</b> Uma sucessão limitada é uma sucessão monótona.</p>
+<p class="q"><b>18.5.</b> Uma sucessão monótona crescente é limitada inferiormente.</p>
+<p class="q"><b>18.6.</b> Uma sucessão não monótona é uma sucessão limitada.</p>
+<p class="q"><b>19.</b> Estude quanto à monotonia e limitação a sucessão de termo geral: $u_n=(-1)^n\dfrac{n+1}n$, $\forall n\in\mathbb N$.</p>
+<p class="q"><b>20.</b> Partindo de um quadrado de lado 1 metro, construímos uma sequência de quadrados, unindo sucessivamente os pontos médios dos lados.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:186px" src="../../img/11-suc/11-suc-f014.webp" alt="Sequência de quadrados inscritos"></div><figcaption>Sequência de quadrados inscritos</figcaption></figure>
+<p class="q"><b>20.1.</b> Escreva os cinco primeiros termos da sequência referente à área dos quadrados obtidos.</p>
+<p class="q"><b>20.2.</b> Sugira uma expressão geral que permita determinar a área do quadrado conhecida a ordem da sequência.</p>
+<p class="q"><b>20.3.</b> Qual será a expressão geral da sucessão dos lados dos quadrados?</p>
+<p class="q"><b>21.</b> Dada a sucessão de termo geral $v_n=\dfrac{n+6}{3n}$:</p>
+<p class="q"><b>21.1.</b> Calcule a soma dos três primeiros termos.</p>
+<p class="q"><b>21.2.</b> Estude a monotonia da sucessão.</p>
+<p class="q"><b>21.3.</b> Verifique que $v_n=\dfrac13+\dfrac2n$ e justifique que a sucessão é limitada.</p>
+<p class="q"><b>21.4.</b> Defina algebricamente uma sucessão $(w_n)$ sabendo que $w_n=v_n$ para $n&gt;9$ e $(w_n)$ não é monótona.</p>
+<p class="q"><b>22.</b> A sucessão $(u_n)$ satisfaz a condição $-2&lt;u_n\le5$, $\forall n\in\mathbb N$. Indique, das hipóteses apresentadas, afirmação necessariamente verdadeira.</p>
+<p>(A) $2&lt;|u_n|\le5$, $\forall n\in\mathbb N$. (B) $|u_n|\le2$, $\forall n\in\mathbb N$. (C) $0\le|u_n|\le5$, $\forall n\in\mathbb N$. (D) $|u_n|\ge2$, $\forall n\in\mathbb N$.</p>
+<p class="q"><b>23.</b> Dê um exemplo de uma sucessão $(u_n)$ que satisfaça as condições:</p>
+<p class="q"><b>23.1.</b> decrescente e de termos positivos.</p>
+<p class="q"><b>23.2.</b> crescente e $u_n&lt;4$, $\forall n\in\mathbb N$.</p>
+<p class="q"><b>23.3.</b> decrescente e $u_n&gt;4$, $\forall n\in\mathbb N$.</p>
+<p class="q"><b>23.4.</b> não limitada $u_n\ge2$, $\forall n\in\mathbb N$.</p>
+<p class="q"><b>24.</b> Dada a sucessão definida por $a_n=\dfrac n{n+3}$ mostre que:</p>
+<p class="q"><b>24.1.</b> $\dfrac14\le a_n$ 24.2. a sucessão é limitada.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>10.1</b> $0&lt;\dfrac1n\le1\Rightarrow1&lt;u_n\le2$. <b>10.2</b> $|u_n|=\dfrac1n\le1$. <b>10.3</b> $u_n=3+\dfrac{10}n$, logo $3&lt;u_n\le13$. <b>10.4</b> os termos de ordem par valem $\dfrac1n\in\left]0,\dfrac12\right]$ e os de ordem ímpar valem $-1$: $-1\le u_n\le\dfrac12$. <b>10.5</b> $0&lt;\dfrac5{n^2}\le5\Rightarrow-3\le u_n&lt;2$. Em todos os casos há um minorante e um majorante, logo as sucessões são limitadas.</p>
+<p><b>11.1</b> $a_n=n+\dfrac1n&gt;n$. Dado qualquer $L&gt;0$, para $n&gt;L$ tem-se $a_n&gt;L$: não é majorada, logo não é limitada.</p>
+<p><b>11.2</b> Os termos de ordem par são $n+3&gt;n$, que ultrapassam qualquer $L$. Não é majorada, logo não é limitada.</p>
+<p><b>12.1</b> $u_1=-1$, $u_2=\dfrac53$, $u_3=1$, $u_4=5$. Marcam-se os pontos $(1,-1)$, $\left(2,\frac53\right)$, $(3,1)$, $(4,5)$.</p>
+<p><b>12.2</b> $u_1&lt;u_2$ e $u_2&gt;u_3$: nem crescente nem decrescente.</p>
+<p><b>12.3</b> Se $n$ é par: $\dfrac{n^2-n}3+1=31\iff n^2-n-90=0\iff n=10$ (par, serve). Logo $u_{10}=31$: é termo. (Para $n$ ímpar a equação $\frac{n^2-n}3=32$ não dá solução inteira.)</p>
+<p><b>12.4</b> Por exemplo: $u_{56}\approx1027{,}7&gt;1000$, $u_{174}=10\,035&gt;10\,000$ e $u_{549}=100\,283&gt;100\,000$. Os termos crescem sem limite: a sucessão não é majorada, logo não é limitada.</p>
+<p><b>13.1</b> $u_n=\dfrac{n+1}2$ toma os valores $1,\ 1{,}5,\ 2,\ 2{,}5,\dots$, múltiplos de $0{,}5$. Por exemplo, $6{,}25\in\left]6,7\right]$ não é termo (daria $n=11{,}5$).</p>
+<p><b>13.2</b> $n\ge1\Rightarrow n+1\ge2\Rightarrow u_n\ge1$. Sim, é minorada (por 1).</p>
+<p><b>14.1</b> $8n$. <b>14.2</b> $2\times(-1)^{n+1}$. <b>14.3</b> $2\times(-1)^n$. <b>14.4</b> $2n+2$. <b>14.5</b> $2n+1$. <b>14.6</b> $3n-1$.</p>
+<p><b>15.1</b> $a_1=1$ e $a_{n+1}=\dfrac12a_n$. <b>15.2</b> $a_1=-\dfrac12$ e $a_{n+1}=-\dfrac12a_n$.</p>
+<p><b>16.1</b> Pontos $(1,1)$, $(2,3)$, $(3,5)$, $(4,7)$, $(5,9)$.</p>
+<p><b>16.2</b> $c_{10}=19$; $c_{100}=199$; $c_{n+1}=2(n+1)-1=2n+1$; $c_{t+7}=2(t+7)-1=2t+13$.</p>
+<p><b>16.3</b> $2n-1&lt;100\iff n&lt;50{,}5$: são 50 termos.</p>
+<p><b>16.4</b> $2n-1\ge1000\iff n\ge500{,}5$: todos os termos com $n\ge501$, isto é, infinitos termos.</p>
+<p><b>16.5</b> $c_{n+1}-c_n=2&gt;0$: estritamente crescente.</p>
+<p><b>16.6</b> Não é limitada: é minorada por 1, mas não é majorada (os termos crescem sem limite).</p>
+<p><b>17.</b> (D). Em (A), $u_1$ não existe (divisão por 0). Em (B) o domínio é $\mathbb N$ (ou um subconjunto de $\mathbb N$). Em (C) o contradomínio é um subconjunto de $\mathbb R$ (em geral, não $\mathbb R$).</p>
+<p><b>18.</b> São falsas: <b>18.1</b>, <b>18.2</b>, <b>18.4</b>, <b>18.6</b>. 18.1: os termos sobem e descem ($1,2,3,1,2,3$), logo não é monótona. 18.2: a amplitude das oscilações aumenta (os termos afastam-se do eixo), pelo que não é limitada. 18.3: é verdadeira, $u_n=-1\,000$ é constante, logo limitada. 18.4: falsa, $(-1)^n$ é limitada e não é monótona. 18.5: verdadeira, $u_n\ge u_1$. 18.6: falsa, $(-1)^nn$ não é monótona e também não é limitada (o contrário, ser limitada, não se segue de não ser monótona).</p>
+<p><b>19.</b> $u_n=(-1)^n\left(1+\dfrac1n\right)$: $u_1=-2$, $u_2=\dfrac32$, $u_3=-\dfrac43$; os sinais alternam, logo não é monótona. $|u_n|=1+\dfrac1n\le2$, logo $-2\le u_n\le2$: é limitada.</p>
+<p><b>20.1</b> As áreas são $1,\ \dfrac12,\ \dfrac14,\ \dfrac18,\ \dfrac1{16}$ (cada quadrado tem metade da área do anterior).</p>
+<p><b>20.2</b> $A_n=\left(\dfrac12\right)^{n-1}$.</p>
+<p><b>20.3</b> $l_n=\sqrt{A_n}=\left(\dfrac{1}{\sqrt2}\right)^{n-1}=\left(\dfrac{\sqrt2}2\right)^{n-1}$.</p>
+<p><b>21.1</b> $v_1=\dfrac73$, $v_2=\dfrac43$, $v_3=1$: soma $=\dfrac{14}3$.</p>
+<p><b>21.2</b> $v_n=\dfrac13+\dfrac2n$ e $v_{n+1}-v_n=\dfrac2{n+1}-\dfrac2n&lt;0$: estritamente decrescente.</p>
+<p><b>21.3</b> $\dfrac13+\dfrac2n=\dfrac{n+6}{3n}$. Como $0&lt;\dfrac2n\le2$, tem-se $\dfrac13&lt;v_n\le\dfrac73$: é limitada.</p>
+<p><b>21.4</b> Por exemplo $w_n=\begin{cases}0&amp;\text{se }n\le9\\v_n&amp;\text{se }n&gt;9\end{cases}$: $w_9=0&lt;w_{10}=\dfrac8{15}$ e $w_{10}&gt;w_{11}$, logo não é monótona.</p>
+<p><b>22.</b> (C). Se $-2&lt;u_n\le5$ então $|u_n|\le5$, e $|u_n|\ge0$ sempre. As outras podem falhar: (A) com $u_n=0$; (B) com $u_n=5$; (D) com $u_n=0$.</p>
+<p><b>23.1</b> $u_n=\dfrac1n$. <b>23.2</b> $u_n=4-\dfrac1n$. <b>23.3</b> $u_n=4+\dfrac1n$. <b>23.4</b> $u_n=n+1$ (ou $n+2$, $2n$…).</p>
+<p><b>24.1</b> $a_n-\dfrac14=\dfrac{4n-(n+3)}{4(n+3)}=\dfrac{3(n-1)}{4(n+3)}\ge0$.</p>
+<p><b>24.2</b> $a_n&lt;1$ pois $n&lt;n+3$, e $a_n\ge\dfrac14$: $\dfrac14\le a_n&lt;1$, logo limitada.</p>
+</div></article><article class="lesson"><h3><a href="06.html">Lição 6 · Definição e monotonia de uma progressão aritmética</a></h3><div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>25.</b> Escreva os 5 primeiros termos de uma p. a. em que o 1.º termo é 3 e a razão é: 25.1. 5 25.2. $-5$ 25.3. 0</p>
+<p class="q"><b>26.</b> Averigúe se são ou não p. a. as sucessões seguintes e, em caso afirmativo, indique a razão da progressão e a sua monotonia.</p>
+<p class="q"><b>26.1.</b> $a_n=\dfrac12-2n$ 26.2. $b_n=(n-1)(n+1)$ 26.3. $\begin{cases}u_1=2\\u_{n+1}=u_n+3\end{cases}$ 26.4. $v_n=\dfrac{1-5n}3$</p>
+<p class="q"><b>27.</b> Sabe-se que $(w_n)$ é uma p. a. de razão 4.</p>
+<p class="q"><b>27.1.</b> Determine $w_{23}$ se $w_{20}=73$.</p>
+<p class="q"><b>27.2.</b> Determine $w_6$ se $w_8=25$.</p>
+<p class="q"><b>28.</b> Determine a razão de cada uma das seguintes p. a. sabendo que:</p>
+<p class="q"><b>28.1.</b> $u_{10}=-3$ e $u_5=-12$ 28.2. $u_6=-27$ e $u_{13}=-62$</p>
+<p class="q"><b>29.</b> Determine o termo 101 da sucessão de números pares.</p>
+<p class="q"><b>30.</b> Escreva o termo geral de uma p. a. em que:</p>
+<p class="q"><b>30.1.</b> $u_1=3$ e $r=10$ 30.2. $u_2=10$ e $u_4=20$ 30.3. $u_3=-1$ e $r=5$ 30.4. $u_{10}=8$ e $u_{15}=23$</p>
+<p class="q"><b>31.</b> Determine o termo de ordem 600 na p. a. em que os cinco primeiros termos são: $-\dfrac12,0,\dfrac12,1,\dfrac32$.</p>
+<p class="q"><b>32.</b> Escreva uma expressão geral do termo geral de uma progressão aritmética $(u_n)$ sabendo que $u_1+u_6=26\wedge u_4+u_8=46$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>25.1</b> $3,8,13,18,23$. <b>25.2</b> $3,-2,-7,-12,-17$. <b>25.3</b> $3,3,3,3,3$.</p>
+<p><b>26.1</b> $a_{n+1}-a_n=-2$ constante: p. a. de razão $-2$, decrescente.</p>
+<p><b>26.2</b> $b_n=n^2-1$: $0,3,8,\dots$ (diferenças $3$ e $5$): não é p. a.</p>
+<p><b>26.3</b> $u_{n+1}-u_n=3$: p. a. de razão $3$, crescente.</p>
+<p><b>26.4</b> $v_{n+1}-v_n=\dfrac{-5(n+1)+5n}3=-\dfrac53$: p. a. de razão $-\dfrac53$, decrescente.</p>
+<p><b>27.1</b> $w_{23}=w_{20}+3\times4=85$. <b>27.2</b> $w_6=w_8-2\times4=17$.</p>
+<p><b>28.1</b> $5r=-3-(-12)=9\Rightarrow r=\dfrac95$. <b>28.2</b> $7r=-62-(-27)=-35\Rightarrow r=-5$.</p>
+<p><b>29.</b> Os pares são $2,4,6,\dots$: $u_n=2n$, logo $u_{101}=202$.</p>
+<p><b>30.1</b> $u_n=3+10(n-1)=10n-7$.</p>
+<p><b>30.2</b> $2r=10\Rightarrow r=5$, $u_1=5$: $u_n=5n$.</p>
+<p><b>30.3</b> $u_1=-1-2\times5=-11$: $u_n=-11+5(n-1)=5n-16$.</p>
+<p><b>30.4</b> $5r=15\Rightarrow r=3$, $u_1=8-27=-19$: $u_n=3n-22$.</p>
+<p><b>31.</b> $u_1=-\dfrac12$, $r=\dfrac12$: $u_n=\dfrac{n-2}2$, logo $u_{600}=299$.</p>
+<p><b>32.</b> $u_1+u_6=2u_1+5r=26$ e $u_4+u_8=2u_1+10r=46$. Subtraindo: $5r=20$, $r=4$ e $u_1=3$. Logo $u_n=3+4(n-1)=4n-1$.</p>
+</div></article><article class="lesson"><h3><a href="07.html">Lição 7 · Termo geral de uma progressão aritmética</a></h3><div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>33.</b> Numa p. a. o 1.º termo é $-3$ e a razão é 2.</p>
+<p class="q"><b>33.1.</b> Calcule o 10.º termo.</p>
+<p class="q"><b>33.2.</b> Escreva uma expressão do termo geral.</p>
+<p class="q"><b>34.</b> Calcule a razão de uma p. a. em que o primeiro termo é 12 e o 11.º termo é 42.</p>
+<p class="q"><b>35.</b> Numa p. a. $(a_n)$ tem-se: $a_6=10$ e $a_{10}=9$. Calcule $a_{15}$.</p>
+<p class="q"><b>36.</b> Calcule $b_{50}$ de uma p. a. $(b_n)$, sabendo que $b_{35}=9$ e $b_{45}=17$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>33.1</b> $u_{10}=-3+9\times2=15$. <b>33.2</b> $u_n=-3+2(n-1)=2n-5$.</p>
+<p><b>34.</b> $12+10r=42\Rightarrow r=3$.</p>
+<p><b>35.</b> $4r=a_{10}-a_6=-1\Rightarrow r=-\dfrac14$. $a_{15}=a_{10}+5r=9-\dfrac54=\dfrac{31}4$.</p>
+<p><b>36.</b> $10r=b_{45}-b_{35}=8\Rightarrow r=\dfrac45$. $b_{50}=b_{45}+5r=17+4=21$.</p>
+</div></article><article class="lesson"><h3><a href="08.html">Lição 8 · Soma de n termos consecutivos de uma progressão aritmética</a></h3><div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>37.</b> Um atleta resolveu aumentar em cada dia 3 km nos treinos. Se no 1.º dia correu 20 km, quantos quilómetros correu no total ao fim de 20 dias?</p>
+<p class="q"><b>38.</b> Uma sucessão é definida do seguinte modo: $a_1=-5$ e $a_{n+1}=a_n+3$.</p>
+<p class="q"><b>38.1.</b> Mostre que $(a_n)$ é uma progressão aritmética e indique a razão da progressão.</p>
+<p class="q"><b>38.2.</b> Escreva $a_n$ em função de $n$.</p>
+<p class="q"><b>38.3.</b> Calcule a soma dos 13 termos consecutivos a partir do 6.º inclusive.</p>
+<p class="q"><b>38.4.</b> Determine $n$ sabendo que $a_6+a_7+\dots+a_n=913$.</p>
+<p class="q"><b>39.</b> Considere $(u_n)$ uma progressão aritmética de razão $r$, sendo $u_1$ o primeiro termo e $S_n$ a soma dos $n$ primeiros termos da sucessão.</p>
+<p class="q"><b>39.1.</b> Se $u_1=3$ e $r=4$, calcule $u_7$; $u_{15}$ e $S_{10}$.</p>
+<p class="q"><b>39.2.</b> Se $u_5=6$ e $r=-2$, calcule $u_{10}$ e $S_5$.</p>
+<p class="q"><b>39.3.</b> Se $u_4=16$ e $u_9=34$, calcule $u_{10}$ e $r$.</p>
+<p class="q"><b>39.4.</b> Se $r=3$, $u_5=17$ e $S_n=549$, calcule $u_1$ e $n$.</p>
+<p class="q"><b>39.5.</b> Se $u_4+u_5+u_6=63$ e $u_{10}+u_{12}=102$, calcule $r$ e $u_1$.</p>
+<p class="q"><b>40.</b> Utilizando os conhecimentos sobre progressões aritméticas, calcule: 40.1. $7+14+21+\dots+77$ 40.2. $14+10{,}5+7+3{,}5+\dots+(-17{,}5)$</p>
+<p class="q"><b>41.</b> Estude a monotonia das progressões aritméticas definidas por: 41.1. $u_n=1+7n$ 41.2. $u_n=\dfrac14-13n$ 41.3. $u_n=-3$</p>
+<p class="q"><b>42.</b> Numa progressão aritmética o primeiro e o sétimo termos são, respectivamente, 7 e 49. Calcule a soma dos 30 primeiros termos.</p>
+<p class="q"><b>43.</b> Determine a soma de todos os múltiplos de 4 com três algarismos.</p>
+<p class="q"><b>44.</b> Admita que três números reais representados por $x$, $x^2$ e $2x$ são termos consecutivos de uma progressão aritmética (não constante). Determine esses três números.</p>
+<p class="q"><b>45.</b> Um auditório tem 30 filas de lugares sentados. Na primeira fila tem 15 lugares, na segunda fila 17, na terceira 19 e assim sucessivamente.</p>
+<p class="q"><b>45.1.</b> Escreva o termo geral da sucessão $(v_n)$ cujos termos representam o número de lugares em cada fila.</p>
+<p class="q"><b>45.2.</b> Quantos lugares tem a fila número 8?</p>
+<p class="q"><b>45.3.</b> Quantos lugares tem o auditório?</p>
+<p class="q"><b>46.</b> Das seguintes sucessões, qual delas é uma p. a.?</p>
+<p>(A) $2,4,8,16,\dots$ (B) $2,3,5,7,11,\dots$ (C) $\dfrac12,\dfrac23,\dfrac34,\dfrac45,\dots$ (D) $1+\sqrt3,2+\sqrt3,3+\sqrt3,\dots$</p>
+<p class="q"><b>47.</b> Se a razão de uma progressão aritmética é 5, qual das seguintes afirmações é falsa?</p>
+<p>(A) $u_{n+1}=u_n+5$, $\forall n\in\mathbb N$ (B) $u_{n+1}&gt;u_n$, $\forall n\in\mathbb N$ (C) $u_n-u_{n+1}=-5$, $\forall n\in\mathbb N$ (D) $u_n=u_1+5n$, $\forall n\in\mathbb N$</p>
+<p class="q"><b>48.</b> Em relação a uma p. a. $(t_n)$, sabe-se que: $t_{16}=43$ e $t_{18}=48$. Calcule: 48.1. $t_{500}-t_{480}$ 48.2. $t_{n+2}-t_{n-1}$</p>
+<p class="q"><b>49.</b> Após uma lesão, uma atleta iniciou um programa de recuperação física que consistia no seguinte:</p>
+<ul><li>no 1.º dia, um certo exercício é executado durante 10 minutos;</li><li>nos dias seguintes, há um acréscimo de 4 minutos ao tempo dedicado ao mesmo exercício no dia anterior.</li></ul>
+<p class="q"><b>49.1.</b> Quanto tempo dedicou ao exercício no 15.º dia de recuperação?</p>
+<p class="q"><b>49.2.</b> O plano é alterado quando o atleta totalizar 16h dedicadas ao exercício. Para quantos dias foi proposto o plano inicial?</p>
+<p class="q"><b>49.3.</b> Nos últimos dez dias de aplicação do plano inicial, quantas horas foram dedicadas ao exercício?</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>37.</b> P. a. com $u_1=20$ e $r=3$: $u_{20}=20+19\times3=77$. $S_{20}=\dfrac{20+77}2\times20=970$ km.</p>
+<p><b>38.1</b> $a_{n+1}-a_n=3$ constante: é p. a. de razão $3$. <b>38.2</b> $a_n=-5+3(n-1)=3n-8$.</p>
+<p><b>38.3</b> Do 6.º ao 18.º termo: $a_6=10$, $a_{18}=46$, $S=\dfrac{10+46}2\times13=364$.</p>
+<p><b>38.4</b> São $n-5$ termos: $\dfrac{a_6+a_n}2(n-5)=\dfrac{3n+2}2(n-5)=913\iff3n^2-13n-1836=0\iff n=27$ (a outra raiz é negativa).</p>
+<p><b>39.1</b> $u_7=3+6\times4=27$; $u_{15}=3+14\times4=59$; $u_{10}=39$ e $S_{10}=\dfrac{3+39}2\times10=210$.</p>
+<p><b>39.2</b> $u_{10}=u_5+5r=-4$; $u_1=6+8=14$ e $S_5=\dfrac{14+6}2\times5=50$.</p>
+<p><b>39.3</b> De $u_9-u_4=5r=18$ vem $r=\dfrac{18}5=3{,}6$ e $u_{10}=34+3{,}6=37{,}6$.</p>
+<p><b>39.4</b> $u_1=17-4\times3=5$. $S_n=\dfrac{2\times5+3(n-1)}2n=\dfrac{n(3n+7)}2=549\iff3n^2+7n-1098=0\iff n=18$.</p>
+<p><b>39.5</b> $u_4+u_5+u_6=3u_5=63\Rightarrow u_5=21$; $u_{10}+u_{12}=2u_{11}=102\Rightarrow u_{11}=51$. Então $6r=30$, $r=5$ e $u_1=21-20=1$.</p>
+<p><b>40.1</b> $7,14,\dots,77$: 11 termos, $S=\dfrac{7+77}2\times11=462$.</p>
+<p><b>40.2</b> $r=-3{,}5$ e $-17{,}5=14-3{,}5(n-1)\Rightarrow n=10$; $S=\dfrac{14-17{,}5}2\times10=-17{,}5$.</p>
+<p><b>41.1</b> $r=7&gt;0$: crescente. <b>41.2</b> $r=-13&lt;0$: decrescente. <b>41.3</b> $r=0$: constante.</p>
+<p><b>42.</b> $7+6r=49\Rightarrow r=7$; $u_{30}=7+29\times7=210$; $S_{30}=\dfrac{7+210}2\times30=3255$.</p>
+<p><b>43.</b> Múltiplos de 4 com três algarismos: $100,104,\dots,996$. Número de termos: $\dfrac{996-100}4+1=225$. Soma: $\dfrac{100+996}2\times225=123\,300$.</p>
+<p><b>44.</b> $x^2-x=2x-x^2\iff2x^2-3x=0\iff x=0$ ou $x=\dfrac32$. Com $x=0$ a progressão seria constante $0,0,0$, excluída. Logo $x=\dfrac32$ e os números são $\dfrac32,\ \dfrac94,\ 3$ (razão $\dfrac34$).</p>
+<p><b>45.1</b> $v_n=15+2(n-1)=2n+13$. <b>45.2</b> $v_8=29$ lugares. <b>45.3</b> $v_{30}=73$; $S_{30}=\dfrac{15+73}2\times30=1320$ lugares.</p>
+<p><b>46.</b> (D): diferença constante $1$. (A) é geométrica, (B) são os primos, (C) tem diferenças diferentes.</p>
+<p><b>47.</b> (D) é falsa: o correto é $u_n=u_1+5(n-1)$.</p>
+<p><b>48.</b> $2r=48-43=5\Rightarrow r=2{,}5$. <b>48.1</b> $t_{500}-t_{480}=20r=50$. <b>48.2</b> $t_{n+2}-t_{n-1}=3r=7{,}5$.</p>
+<p><b>49.1</b> $u_n=10+4(n-1)=4n+6$: $u_{15}=66$ minutos.</p>
+<p><b>49.2</b> $16\text{ h}=960$ min. $S_n=\dfrac{10+4n+6}2n=n(2n+8)=960\iff n^2+4n-480=0\iff n=20$. O plano era para 20 dias.</p>
+<p><b>49.3</b> Dias 11 a 20: $u_{11}=50$, $u_{20}=86$: $S=\dfrac{50+86}2\times10=680$ min $=\dfrac{34}3\text{ h}\approx11{,}3$ h (11 h 20 min).</p>
+</div></article><article class="lesson"><h3><a href="09.html">Lição 9 · Definição</a></h3><div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>50.</b> Escreva os cinco primeiros termos de uma progressão geométrica em que:</p>
+<p class="q"><b>50.1.</b> $a_1=-3$ e $r=2$ 50.2. $a_2=10$ e $r=-2$ 50.3. $a_4=-1$ e $r=-1$ 50.4. $a_4=6$ e $a_2=3$</p>
+<p class="q"><b>51.</b> Calcule o 8.º termo de uma p. g. sabendo que o 5.º termo é 5 e a razão é 0,2.</p>
+<p class="q"><b>52.</b> Verifique se são progressões geométricas e, em caso afirmativo, indique a razão das sucessões de termos gerais:</p>
+<p class="q"><b>52.1.</b> $5^{1-n}$ 52.2. $\left(\dfrac12\right)^{n+3}$ 52.3. $2\times\left(\dfrac13\right)^{3-n}$ 52.4. $(-1)^{2n+1}$ 52.5. $\dfrac{-1}{5^n}$ 52.6. $-\dfrac n2\times(0{,}4)^{n+1}$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>50.1</b> $-3,-6,-12,-24,-48$.</p>
+<p><b>50.2</b> $a_1=\dfrac{10}{-2}=-5$: $-5,10,-20,40,-80$.</p>
+<p><b>50.3</b> $a_3=\dfrac{-1}{-1}=1$, $a_2=-1$, $a_1=1$: $1,-1,1,-1,1$.</p>
+<p><b>50.4</b> $r^2=\dfrac{a_4}{a_2}=2\Rightarrow r=\pm\sqrt2$, $a_1=\dfrac3r$. Se $r=\sqrt2$: $\dfrac{3\sqrt2}2,3,3\sqrt2,6,6\sqrt2$. Se $r=-\sqrt2$: $-\dfrac{3\sqrt2}2,3,-3\sqrt2,6,-6\sqrt2$.</p>
+<p><b>51.</b> $a_8=a_5\times r^3=5\times0{,}2^3=0{,}04$.</p>
+<p><b>52.1</b> $\dfrac{u_{n+1}}{u_n}=\dfrac15$: p. g., $r=\dfrac15$. <b>52.2</b> p. g., $r=\dfrac12$. <b>52.3</b> $2\times3^{n-3}$: p. g., $r=3$. <b>52.4</b> $(-1)^{2n+1}=-1$ constante: p. g. de razão $1$. <b>52.5</b> $-\left(\dfrac15\right)^n$: p. g., $r=\dfrac15$. <b>52.6</b> $\dfrac{u_{n+1}}{u_n}=\dfrac{n+1}n\times0{,}4$ não é constante: não é p. g.</p>
+</div></article><article class="lesson"><h3><a href="10.html">Lição 10 · Termo geral de uma progressão geométrica</a></h3><div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>53.</b> Determine o 10.º termo de uma progressão geométrica em que: $u_7+u_6=-486$ e a razão é 3.</p>
+<p class="q"><b>54.</b> Determine o termo geral de uma progressão geométrica em que:</p>
+<p class="q"><b>54.1.</b> $a_2=6$ e $a_3=18$ 54.2. $a_2=8$ e $a_4=128$ 54.3. $a_1=8$ e $a_6=-\dfrac14$</p>
+<p class="q"><b>55.</b> Calcule o 10.º termo e o termo geral da progressão geométrica:</p>
+<p class="q"><b>55.1.</b> $\dfrac13;\dfrac19;\dfrac1{27};\dfrac1{81};\dots$ 55.2. $\dfrac15;\dfrac25;\dfrac45;\dfrac85;\dots$ 55.3. $12;6;3;1{,}5;\dots$</p>
+<p class="q"><b>56.</b> Estude quanto à monotonia as p. g. do exercício 54.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>53.</b> $u_6+u_7=u_6(1+3)=-486\Rightarrow u_6=-121{,}5$. $u_{10}=u_6\times3^4=-121{,}5\times81=-9841{,}5$.</p>
+<p><b>54.1</b> $r=3$, $a_1=2$: $a_n=2\times3^{n-1}$.</p>
+<p><b>54.2</b> $r^2=16\Rightarrow r=\pm4$. Se $r=4$: $a_1=2$, $a_n=2\times4^{n-1}$. Se $r=-4$: $a_1=-2$, $a_n=-2\times(-4)^{n-1}$.</p>
+<p><b>54.3</b> $r^5=\dfrac{-1/4}8=-\dfrac1{32}\Rightarrow r=-\dfrac12$: $a_n=8\times\left(-\dfrac12\right)^{n-1}$.</p>
+<p><b>55.1</b> $a_n=\left(\dfrac13\right)^n$; $a_{10}=\dfrac1{3^{10}}=\dfrac1{59\,049}$.</p>
+<p><b>55.2</b> $r=2$: $a_n=\dfrac15\times2^{n-1}$; $a_{10}=\dfrac{512}5$.</p>
+<p><b>55.3</b> $r=\dfrac12$: $a_n=12\times\left(\dfrac12\right)^{n-1}$; $a_{10}=\dfrac{12}{512}=\dfrac3{128}$.</p>
+<p><b>56.</b> 54.1: $a_1&gt;0$, $r=3&gt;1$: crescente. 54.2: com $r=4$, crescente; com $r=-4$ não é monótona (os sinais alternam). 54.3: $r&lt;0$, não monótona.</p>
+</div></article><article class="lesson"><h3><a href="12.html">Lição 12 · Soma de n termos consecutivos de uma progressão geométrica</a></h3><div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>57.</b> Calcule a soma dos 10 primeiros termos de uma progressão geométrica de termo geral $a_n=\left(\dfrac12\right)^{n-2}$</p>
+<p class="q"><b>58.</b> Calcule: 58.1. $\dfrac14+\dfrac18+\dfrac1{16}+\dots+\dfrac1{2^{21}}$ 58.2. $\dfrac13+\dfrac16+\dfrac1{12}+\dots+\dfrac1{1536}$</p>
+<p class="q"><b>59.</b> A sucessão $(u_n)$ é uma progressão geométrica de razão 0,3 e $u_2=0{,}9$.</p>
+<p class="q"><b>59.1.</b> Escreva o termo geral da progressão.</p>
+<p class="q"><b>59.2.</b> Determine o termo de ordem 20.</p>
+<p class="q"><b>59.3.</b> Calcule a soma dos 20 primeiros termos.</p>
+<p class="q"><b>60.</b> A soma dos $n$ primeiros termos de uma progressão geométrica é 2186. Determine $n$, sabendo que a razão da progressão é 3 e o primeiro termo é 2.</p>
+<p class="q"><b>61.</b> A soma dos seis primeiros termos de uma p. g. $(u_n)$ de razão 1/2 é 63/8.</p>
+<p class="q"><b>61.1.</b> Determine $u_1$ e $u_{20}$.</p>
+<p class="q"><b>61.2.</b> Escreva a expressão do termo geral.</p>
+<p class="q"><b>61.3.</b> Calcule a soma dos 10 termos consecutivos a partir do 20.º termo, inclusive.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>57.</b> $a_1=2$, $r=\dfrac12$: $S_{10}=2\times\dfrac{1-\left(\frac12\right)^{10}}{1-\frac12}=4\left(1-\dfrac1{1024}\right)=\dfrac{1023}{256}\approx3{,}996$.</p>
+<p><b>58.1</b> Os termos são $\dfrac1{2^2},\dots,\dfrac1{2^{21}}$: 20 termos, $a_1=\dfrac14$, $r=\dfrac12$: $S=\dfrac14\times\dfrac{1-2^{-20}}{1/2}=\dfrac12-2^{-21}=\dfrac{2^{20}-1}{2^{21}}=\dfrac{1\,048\,575}{2\,097\,152}$.</p>
+<p><b>58.2</b> $\dfrac1{1536}=\dfrac13\left(\dfrac12\right)^{9}$: são 10 termos. $S=\dfrac13\times\dfrac{1-2^{-10}}{1/2}=\dfrac23\times\dfrac{1023}{1024}=\dfrac{341}{512}$.</p>
+<p><b>59.1</b> $u_1=\dfrac{0{,}9}{0{,}3}=3$: $u_n=3\times0{,}3^{n-1}$. <b>59.2</b> $u_{20}=3\times0{,}3^{19}\approx3{,}5\times10^{-10}$. <b>59.3</b> $S_{20}=3\times\dfrac{1-0{,}3^{20}}{0{,}7}\approx4{,}286$.</p>
+<p><b>60.</b> $S_n=2\times\dfrac{3^n-1}{3-1}=3^n-1=2186\iff3^n=2187=3^7\iff n=7$.</p>
+<p><b>61.1</b> $S_6=u_1\times\dfrac{1-\frac1{64}}{\frac12}=\dfrac{63}{32}u_1=\dfrac{63}8\Rightarrow u_1=4$. $u_{20}=4\times2^{-19}=2^{-17}=\dfrac1{131\,072}$.</p>
+<p><b>61.2</b> $u_n=4\times\left(\dfrac12\right)^{n-1}=2^{3-n}$.</p>
+<p><b>61.3</b> Primeiro termo $u_{20}=2^{-17}$, 10 termos: $S=2^{-17}\times\dfrac{1-2^{-10}}{1/2}=2^{-16}\left(1-2^{-10}\right)=\dfrac{1023}{2^{26}}\approx1{,}5\times10^{-5}$.</p>
+</div></article><article class="lesson"><h3><a href="13.html">Lição 13 · Resolução de problemas</a></h3><div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>62.</b> Um mentiroso conta uma mentira a três amigos. Ao fim de 10 minutos cada um deles conta-a a outros três, por sua vez, a contam em 10 minutos a outros três (cada um). Quantas pessoas, incluindo o mentiroso, conhecem a mentira ao fim de uma hora?</p>
+<p class="q"><b>63.</b> Considere que, após a aquisição de um automóvel, este sofre uma desvalorização anual de 15%. O Sr. Fausto comprou recentemente um automóvel novo por 30 000 €.</p>
+<p class="q"><b>63.1.</b> Determine uma expressão geral que traduza o valor do automóvel em função do número $n$ de anos decorridos após a sua compra.</p>
+<p class="q"><b>63.2.</b> Calcule o valor aproximado, em euros, de quantia que poderá render o carro ao Sr. Fausto, caso este o venda daqui a 5 anos.</p>
+<p class="q"><b>64.</b> Num stand de automóveis um cliente comprou uma viatura usada nas seguintes condições:</p>
+<ul><li>o pagamento é feito em 12 prestações;</li><li>a primeira prestação tem o valor de 2 milhões de dobras;</li><li>cada uma das restantes prestações tem um acréscimo de 20% sobre o valor pago na prestação anterior.</li></ul>
+<p class="q"><b>64.1.</b> Qual o valor da 3.ª prestação?</p>
+<p class="q"><b>64.2.</b> Seja $(v_n)$ o valor da prestação de ordem $n$ ($1\le n\le12$).</p>
+<p class="q"><b>a)</b> Escreva $v_{n+1}$ em função de $v_n$. b) Calcule $v_7$. c) Calcule o valor pago pela viatura.</p>
+<p class="q"><b>65.</b> Duas amigas foram passar férias aos Estados Unidos e resolveram trabalhar para ganharem algum dinheiro extra. Teriam que trabalhar no mínimo 20 horas e só ao fim desse tempo receberiam o dinheiro correspondente ao trabalho. Tinham três hipóteses para escolherem a forma de pagamento:</p>
+<p>1.ª H: 50 dólares por hora.</p>
+<p>2.ª H: a primeira hora 8 dólares e cada hora seguinte teria um aumento de 5 dólares relativamente à hora anterior.</p>
+<p>3.ª H: a primeira hora seria 0,005 do dólar e cada hora seguinte seria o dobro da anterior.</p>
+<p>Qual a melhor hipótese? E a pior?</p>
+<p class="q"><b>66.</b> O Vítor tinha um mealheiro onde guardou 500 mil dobras e resolveu aí colocar todos os meses, 50 mil dobras. Se $t$ é o total de dinheiro no mealheiro e $n$ o número de meses, ao fim de quantos meses terá o Vítor 2650 mil dobras no mealheiro?</p>
+<p class="q"><b>67.</b> De uma pipa de vinho retira-se diariamente 1/4 do seu conteúdo. Se a pipa tem 510 litros, qual é a quantidade de vinho que fica na pipa ao fim de 10 dias?</p>
+<p class="q"><b>68.</b> A população duma vila diminui 12% cada ano. Se em 1992 tinha 5000 habitantes, quantos terá no ano 2010?</p>
+<p class="q"><b>69.</b> Uma bola caiu de 9 m de altura e, cada vez que bate no chão, sobe 80% da altura máxima anterior.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:271px" src="../../img/11-suc/11-suc-f019.webp" alt="Bola a saltar a partir de 9 m"></div><figcaption>Bola a saltar a partir de 9 m</figcaption></figure>
+<p class="q"><b>69.1.</b> Qual é a altura máxima que a bola atinge no 3.º salto?</p>
+<p class="q"><b>69.2.</b> Que altura atinge a bola depois de bater $n$ vezes no chão?</p>
+<p class="q"><b>69.3.</b> Quantas vezes já bateu a bola no chão para não subir mais de 1,80 m?</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>62.</b> Em cada 10 minutos o número de pessoas que sabem a mentira pela primeira vez é multiplicado por 3: $1,3,9,27,81,243,729$ (instante 0 e seis intervalos de 10 minutos). Total: $\dfrac{3^7-1}2=1093$ pessoas.</p>
+<p><b>63.1</b> $V(n)=30\,000\times0{,}85^n$.</p>
+<p><b>63.2</b> $V(5)=30\,000\times0{,}85^5\approx13\,311$ €.</p>
+<p><b>64.1</b> $v_1=2$, $v_2=2{,}4$, $v_3=2{,}88$ milhões de dobras.</p>
+<p><b>64.2</b> a) $v_{n+1}=1{,}2\,v_n$. b) $v_7=2\times1{,}2^6\approx5{,}97$ milhões. c) $S_{12}=2\times\dfrac{1{,}2^{12}-1}{0{,}2}\approx79{,}16$ milhões de dobras.</p>
+<p><b>65.</b> Em 20 horas: 1.ª hipótese $20\times50=1000$ dólares. 2.ª (p. a., $a_1=8$, $r=5$): $u_{20}=103$ e $S=\dfrac{8+103}2\times20=1110$ dólares. 3.ª (p. g., $a_1=0{,}005$, $r=2$): $S=0{,}005\times(2^{20}-1)=5242{,}875$ dólares. A melhor é a 3.ª hipótese e a pior a 1.ª.</p>
+<p><b>66.</b> $t=500+50n=2650\iff n=43$ meses.</p>
+<p><b>67.</b> Fica $\dfrac34$ do conteúdo em cada dia: $510\times\left(\dfrac34\right)^{10}\approx28{,}7$ litros.</p>
+<p><b>68.</b> De 1992 a 2010 são 18 anos: $5000\times0{,}88^{18}\approx501$ habitantes.</p>
+<p><b>69.1</b> $9\times0{,}8^3=4{,}608$ m. <b>69.2</b> $h_n=9\times0{,}8^n$. <b>69.3</b> $9\times0{,}8^n\le1{,}8\iff0{,}8^n\le0{,}2\iff n\ge\dfrac{\ln0{,}2}{\ln0{,}8}\approx7{,}2$: a partir de $n=8$ batidas ($0{,}8^7\approx0{,}21&gt;0{,}2$ e $0{,}8^8\approx0{,}17&lt;0{,}2$).</p>
+</div></article><article class="lesson"><h3><a href="14.html">Lição 14 · Aplicações financeiras</a></h3><div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>70.</b> O Ivo decidiu colocar 6 milhões de dobras numa conta a prazo com um juro composto anual de 3%.</p>
+<p class="q"><b>70.1.</b> Quanto rendeu o dinheiro ao fim de 5 anos?</p>
+<p class="q"><b>70.2.</b> Indique o capital acumulado ao fim de 2, de 4 e de 8 anos.</p>
+<p class="q"><b>71.</b> O João depositou 1200 € no banco no início deste ano e pretende mantê-lo depositado durante um período de quatro anos. O banco oferece duas modalidades para rentabilizar o dinheiro: uma com taxa de juro anual de 2,5% com capitalização dos juros no final de cada ano e outra com 2,6% de taxa de juro anual, mas sem capitalizações.</p>
+<p class="q"><b>71.1.</b> Qual das modalidades se torna mais rentável para o João?</p>
+<p class="q"><b>71.2.</b> E no caso de deixar o dinheiro depositado durante cinco anos?</p>
+<p class="q"><b>71.3.</b> Explique em que condições cada uma das modalidades se torna mais rentável.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>70.1</b> $6\times1{,}03^5\approx6{,}956$ milhões; rendeu $\approx0{,}956$ milhões de dobras (cerca de $955\,600$ dobras).</p>
+<p><b>70.2</b> $C_2=6\times1{,}03^2\approx6{,}365$; $C_4=6\times1{,}03^4\approx6{,}753$; $C_8=6\times1{,}03^8\approx7{,}601$ milhões de dobras.</p>
+<p><b>71.1</b> Capitalização: $1200\times1{,}025^4\approx1324{,}58$ €. Sem capitalização: $1200\times(1+4\times0{,}026)=1324{,}80$ €. Em 4 anos é mais rentável a segunda modalidade (2,6%, juros simples).</p>
+<p><b>71.2</b> Capitalização: $1200\times1{,}025^5\approx1357{,}69$ €. Juros simples: $1200\times1{,}13=1356{,}00$ €. Em 5 anos é mais rentável a primeira.</p>
+<p><b>71.3</b> Comparando $1{,}025^n$ com $1+0{,}026n$: para $n\le4$ anos é melhor a de 2,6% sem capitalização; a partir de $n=5$ anos é melhor a de 2,5% com capitalização, porque os juros compostos crescem exponencialmente.</p>
+</div></article><article class="lesson"><h3><a href="16.html">Lição 16 · Infinitamente grandes</a></h3><div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>72.</b> Considere as sucessões $(a_n)$ e $(b_n)$ definidas por: $a_n=\dfrac{3n-1}2$ e $b_n=n^2$.</p>
+<p class="q"><b>72.1.</b> Determine uma ordem $p$ a partir da qual se tenha: a) $a_n&gt;2500$ b) $a_n&gt;10^4$ c) $b_n&gt;2500$ d) $b_n&gt;10^4$</p>
+<p class="q"><b>72.2.</b> Qual das duas sucessões cresce mais rapidamente?</p>
+<p class="q"><b>73.</b> Considere a sucessão $(v_n)$ definida por: $v_n=(-1)^n\times n+3n$. A sucessão é um infinitamente grande positivo? Justifique.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>72.1</b> a) $\dfrac{3n-1}2&gt;2500\iff n&gt;1667$: $p=1668$. b) $\dfrac{3n-1}2&gt;10^4\iff3n&gt;20\,001\iff n&gt;6667$: $p=6668$. c) $n^2&gt;2500\iff n&gt;50$: $p=51$. d) $n^2&gt;10^4\iff n&gt;100$: $p=101$.</p>
+<p><b>72.2</b> $(b_n)$ cresce mais rapidamente: atinge os mesmos valores com ordens muito menores.</p>
+<p><b>73.</b> $v_n=4n$ se $n$ é par e $v_n=2n$ se $n$ é ímpar; em qualquer caso $v_n\ge2n$. Dado $L&gt;0$, para $n&gt;\dfrac L2$ tem-se $v_n&gt;L$: é um infinitamente grande positivo.</p>
+</div></article><article class="lesson"><h3><a href="16.html">Lição 16 · Infinitamente grandes</a></h3><div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>74.</b> Mostre que $(u_n)$ é um infinitamente grande positivo, sendo</p>
+<p class="q"><b>74.1.</b> $u_n=2n-1$ 74.2. $u_n=3n^2$ 74.3. $u_n=\dfrac{-3+5n}2$ 74.4. $u_n=\begin{cases}5&amp;\text{se }n&lt;10\\\sqrt{n-3}&amp;\text{se }n\ge10\end{cases}$</p>
+<p class="q"><b>75.</b> Considere a sucessão $(a_n)$ definida por: $a_n=\begin{cases}-4&amp;\text{se }n&lt;500\\2n&amp;\text{se }n\ge500\end{cases}$</p>
+<p class="q"><b>75.1.</b> A sucessão $(a_n)$ é monótona? Justifique.</p>
+<p class="q"><b>75.2.</b> $(a_n)$ é um infinitamente grande positivo?</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>74.1</b> $2n-1&gt;L\iff n&gt;\dfrac{L+1}2$. <b>74.2</b> $3n^2&gt;L\iff n&gt;\sqrt{\dfrac L3}$. <b>74.3</b> $\dfrac{5n-3}2&gt;L\iff n&gt;\dfrac{2L+3}5$. <b>74.4</b> $\sqrt{n-3}&gt;L\iff n&gt;L^2+3$ (com $n\ge10$). Em cada caso, dado $L&gt;0$, existe uma ordem a partir da qual $u_n&gt;L$: são infinitamente grandes positivos.</p>
+<p><b>75.1</b> $a_n=-4$ até $n=499$ e $a_{500}=1000$, depois cresce: $a_{n+1}\ge a_n$ sempre. É monótona (crescente em sentido lato).</p>
+<p><b>75.2</b> Sim: dado $L&gt;0$, para $n\ge500$ e $n&gt;\dfrac L2$ tem-se $2n&gt;L$.</p>
+</div></article><article class="lesson"><h3><a href="16.html">Lição 16 · Infinitamente grandes</a></h3><div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>76.</b> Sabe-se que a sucessão $u_n=n$ é um infinitamente grande positivo.</p>
+<p class="q"><b>76.1.</b> Mostre que: a) $(2n+5)\to+\infty$ b) $(n^2+2n)\to+\infty$ c) $n^3\to+\infty$</p>
+<p class="q"><b>76.2.</b> A sucessão $(v_n)$ é definida por: $v_n=n^2-10n-2$.</p>
+<p class="q"><b>a)</b> Determine a ordem a partir da qual se tem $v_n&gt;n$.</p>
+<p class="q"><b>b)</b> Justifique que $(v_n)$ é um infinitamente grande positivo.</p>
+<p class="q"><b>77.</b> A sucessão $(w_n)$ satisfaz a condição: $n^2-w_n&lt;0$, $\forall n&gt;150$. Justifique que $(w_n)$ é um infinitamente grande positivo.</p>
+<p class="q"><b>78.</b> Mostre que a sucessão $(u_n)$ é um infinitamente grande negativo sendo:</p>
+<p class="q"><b>78.1.</b> $u_n=1-n^2$ 78.2. $u_n=-\sqrt{n+1}$ 78.3. $u_n=\dfrac{4-n^2}{n+2}$ 78.4. $u_n=\dfrac{3-\sqrt n}5$ 78.5. $u_n=-n^2-10n$ 78.6. $u_n=\dfrac{1-2n^3}{n^2}$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>76.1</b> a) $2n+5&gt;n$ e como $n\to+\infty$, também $2n+5\to+\infty$ (dado $L$, $2n+5&gt;L$ para $n&gt;L$). b) $n^2+2n&gt;n$, logo $&gt;L$ para $n&gt;L$. c) $n^3\ge n$, logo $&gt;L$ para $n&gt;L$.</p>
+<p><b>76.2</b> a) $n^2-10n-2&gt;n\iff n^2-11n-2&gt;0\iff n&gt;\dfrac{11+\sqrt{129}}2\approx11{,}18$: a ordem é $12$ (em $n=12$: $144-132-2=10&gt;0$).</p>
+<p class="q"><b>b)</b> Para $n\ge12$ tem-se $v_n&gt;n$; dado $L&gt;0$, para $n&gt;\max\{12,L\}$ vem $v_n&gt;n&gt;L$. Logo $v_n\to+\infty$.</p>
+<p><b>77.</b> $n^2-w_n&lt;0\iff w_n&gt;n^2\ge n$ para $n&gt;150$. Dado $L&gt;0$, para $n&gt;\max\{150,L\}$ tem-se $w_n&gt;n&gt;L$: $(w_n)$ é infinitamente grande positivo.</p>
+<p><b>78.1</b> $1-n^2&lt;-L\iff n^2&gt;1+L$. <b>78.2</b> $-\sqrt{n+1}&lt;-L\iff n&gt;L^2-1$. <b>78.3</b> $u_n=\dfrac{(2-n)(2+n)}{n+2}=2-n&lt;-L\iff n&gt;L+2$. <b>78.4</b> $\dfrac{3-\sqrt n}5&lt;-L\iff n&gt;(3+5L)^2$. <b>78.5</b> $-n^2-10n\le-n^2&lt;-L$ se $n&gt;\sqrt L$. <b>78.6</b> $u_n=\dfrac1{n^2}-2n\le1-2n&lt;-L$ se $n&gt;\dfrac{L+1}2$. Em todos, dado $L&gt;0$ os termos ficam abaixo de $-L$ a partir de certa ordem.</p>
+</div></article><article class="lesson"><h3><a href="16.html">Lição 16 · Infinitamente grandes</a></h3><div class="box ex"><b class="t">Exercício</b>
+<p class="q"><b>79.</b> Mostre que são infinitamente grandes em módulo:</p>
+<p class="q"><b>79.1.</b> $u_n=(-1)^nn^2$ 79.2. $u_n=(-2)^{3n}-1$ 79.3. $u_n=\dfrac{(-1)^nn^3}{n+1}$ 79.4. $u_n=\left(-\dfrac73\right)^n+7$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>79.1</b> $|u_n|=n^2&gt;L$ para $n&gt;\sqrt L$. <b>79.2</b> $|u_n|=|(-8)^n-1|\ge8^n-1&gt;L$ para $n$ grande. <b>79.3</b> $|u_n|=\dfrac{n^3}{n+1}\ge\dfrac{n^3}{2n}=\dfrac{n^2}2&gt;L$ para $n&gt;\sqrt{2L}$. <b>79.4</b> $|u_n|\ge\left(\dfrac73\right)^n-7&gt;L$ para $n$ grande, porque $\dfrac73&gt;1$. Logo $|u_n|\to+\infty$ nos quatro casos.</p>
+</div></article><article class="lesson"><h3><a href="17.html">Lição 17 · Infinitamente pequenos ou infinitésimos</a></h3><div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>80.</b> Considere as sucessões $(u_n)$ e $(v_n)$ definidas por: $u_n=\dfrac1{3n}$ e $v_n=\dfrac1{n+1}$.</p>
+<p class="q"><b>80.1.</b> Dado um número real positivo $\delta$, determine a ordem a partir da qual $u_n&lt;\delta$, se: a) $\delta=0{,}25$ b) $\delta=0{,}01$</p>
+<p class="q"><b>80.2.</b> Determine quantos termos da sucessão $(v_n)$ não satisfazem a condição $v_n&lt;0{,}05$.</p>
+<p class="q"><b>81.</b> Mostre que são infinitésimos:</p>
+<p class="q"><b>81.1.</b> $u_n=\dfrac3{n+1}$ 81.2. $u_n=\dfrac{-2}{2+n}$ 81.3. $u_n=5n^{-1}$ 81.4. $u_n=\dfrac1{2\sqrt n}$</p>
+<p class="q"><b>82.</b> Sabendo que $\left(\dfrac1n\right)\to0$, mostre que:</p>
+<p class="q"><b>82.1.</b> $\left(\dfrac1{n^2}\right)\to0$ 82.2. $\left(\dfrac1{3n+1}\right)\to0$ 82.3. $\left(\dfrac{-1}{2n+1}\right)\to0$</p>
+<p class="q"><b>83.</b> Considere as sucessões $(u_n)$, $(v_n)$ e $(w_n)$: $u_n=n^2+3$; $v_n=2^n+n$; $w_n=\dfrac3{2n+1}$</p>
+<p class="q"><b>83.1.</b> Justifique que: a) $(u_n)\to+\infty$ b) $(v_n)\to+\infty$ c) $(w_n)\to0$</p>
+<p class="q"><b>83.2.</b> Quando $n\to+\infty$, qual o comportamento das sucessões: a) $\left(\dfrac1{u_n}\right)$ b) $\left(\dfrac1{v_n}\right)$ c) $\left(\dfrac1{w_n}\right)$</p>
+<p class="q"><b>84.</b> Das seguintes sucessões, indique os infinitésimos e infinitamente grandes positivos.</p>
+<p class="q"><b>84.1.</b> $u_n=(1{,}3)^n$ 84.2. $v_n=3^{-n}$ 84.3. $w_n=\dfrac{2^n}{2^{2n}}$ 84.4. $t_n=\dfrac{(-1)^n}{3^{2n}}$</p>
+<p class="q"><b>85.</b> Considere a família de sucessões: $(u_n):n\mapsto(2k-1)^n$, $k\in\mathbb R$. Determine para que valores de $k$, $(u_n)$ é um: 85.1. infinitésimo. 85.2. infinitamente grande positivo.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>80.1</b> a) $\dfrac1{3n}&lt;0{,}25\iff n&gt;\dfrac43$: a partir da ordem $2$. b) $\dfrac1{3n}&lt;0{,}01\iff n&gt;33{,}\overline3$: a partir da ordem $34$.</p>
+<p><b>80.2</b> $\dfrac1{n+1}&lt;0{,}05\iff n&gt;19$. Não satisfazem: $n=1,\dots,19$, isto é, $19$ termos.</p>
+<p><b>81.1</b> $\dfrac3{n+1}&lt;\delta\iff n&gt;\dfrac3\delta-1$. <b>81.2</b> $\dfrac2{n+2}&lt;\delta\iff n&gt;\dfrac2\delta-2$. <b>81.3</b> $\dfrac5n&lt;\delta\iff n&gt;\dfrac5\delta$. <b>81.4</b> $\dfrac1{2\sqrt n}&lt;\delta\iff n&gt;\dfrac1{4\delta^2}$. Para todo o $\delta&gt;0$ existe ordem a partir da qual $|u_n|&lt;\delta$: são infinitésimos.</p>
+<p><b>82.1</b> $\dfrac1{n^2}\le\dfrac1n&lt;\delta$ para $n&gt;\dfrac1\delta$. <b>82.2</b> $\dfrac1{3n+1}&lt;\dfrac1n&lt;\delta$ para $n&gt;\dfrac1\delta$. <b>82.3</b> $\left|\dfrac{-1}{2n+1}\right|=\dfrac1{2n+1}&lt;\dfrac1n&lt;\delta$ para $n&gt;\dfrac1\delta$.</p>
+<p><b>83.1</b> a) $n^2+3&gt;n^2\ge n$, logo $\to+\infty$. b) $2^n+n&gt;n$, logo $\to+\infty$. c) $\dfrac3{2n+1}&lt;\dfrac3n&lt;\delta$ para $n&gt;\dfrac3\delta$, logo $\to0$.</p>
+<p><b>83.2</b> a) $\dfrac1{u_n}\to0$. b) $\dfrac1{v_n}\to0$. c) $w_n\to0^+$, logo $\dfrac1{w_n}=\dfrac{2n+1}3\to+\infty$.</p>
+<p><b>84.</b> Infinitésimos: $v_n=\left(\dfrac13\right)^n$, $w_n=\left(\dfrac12\right)^n$ e $t_n=\left(-\dfrac19\right)^n$ (razão com módulo menor que 1). Infinitamente grande positivo: $u_n=1{,}3^n$ (razão maior que 1).</p>
+<p><b>85.1</b> $(2k-1)^n$ é infinitésimo se $|2k-1|&lt;1\iff0&lt;k&lt;1$. <b>85.2</b> É infinitamente grande positivo se $2k-1&gt;1\iff k&gt;1$.</p>
+</div></article><article class="lesson"><h3><a href="18.html">Lição 18 · Limites de sucessões e convergência</a></h3><div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>86.</b> Considere as sucessões $(u_n)$ e $(v_n)$ definidas por: $u_n=\dfrac{n+1}{2n}$ e $v_n=\dfrac{3n+1}n$.</p>
+<p class="q"><b>86.1.</b> Determine a partir de que ordem se tem: $\left|u_n-\dfrac12\right|&lt;0{,}01$</p>
+<p class="q"><b>86.2.</b> Determine a ordem a partir da qual $v_n\in]3-\delta,3+\delta[$ se: a) $\delta=0{,}01$ b) $\delta=0{,}002$ c) $\delta=10^{-4}$</p>
+<p class="q"><b>87.</b> Considere a sucessão $(v_n)$ definida por: $v_n=\dfrac{2n}{n+1}$.</p>
+<p class="q"><b>87.1.</b> Determine a menor ordem a partir da qual todos os termos pertencem: a) ao intervalo $]2-0{,}1;2+0{,}1[$ b) $V_{0{,}03}(2)$</p>
+<p class="q"><b>87.2.</b> Mostre que $(u_n)$ é convergente para 2.</p>
+<p class="q"><b>88.</b> Considere a sucessão $(v_n)$ de termo geral: $v_n=\begin{cases}\dfrac1{10}&amp;\text{se }n\text{ ímpar}\\\dfrac1n&amp;\text{se }n\text{ par}\end{cases}$</p>
+<p class="q"><b>88.1.</b> Calcule os três primeiros termos da sucessão.</p>
+<p class="q"><b>88.2.</b> A sucessão $(v_n)$ é monótona?</p>
+<p class="q"><b>88.3.</b> Determine o número de termos que não pertencem à vizinhança $V_{0{,}15}(0)$.</p>
+<p class="q"><b>88.4.</b> Existe uma ordem a partir da qual todos os termos da sucessão pertencem a $V_{0{,}01}(0)$? Justifique.</p>
+<p class="q"><b>88.5.</b> A sucessão $(v_n)$ converge para zero? Justifique.</p>
+<p class="q"><b>89.</b> Considere as sucessões $(a_n)$ e $(b_n)$ definidas por: $a_n=\dfrac{n-2}{n+1}$ e $b_n=\dfrac3{2n-1}$.</p>
+<p class="q"><b>89.1.</b> Mostre que $(a_n)\to1$. 89.2. Mostre que $(b_n)$ é um infinitésimo.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>86.1</b> $\left|\dfrac{n+1}{2n}-\dfrac12\right|=\dfrac1{2n}&lt;0{,}01\iff n&gt;50$: a partir da ordem $51$.</p>
+<p><b>86.2</b> $v_n=3+\dfrac1n$, $|v_n-3|=\dfrac1n&lt;\delta$: a) $\delta=0{,}01$: $n&gt;100$, ordem $101$. b) $\delta=0{,}002$: $n&gt;500$, ordem $501$. c) $\delta=10^{-4}$: $n&gt;10^4$, ordem $10\,001$.</p>
+<p><b>87.1</b> $|v_n-2|=\left|\dfrac{2n}{n+1}-2\right|=\dfrac2{n+1}$. a) $\dfrac2{n+1}&lt;0{,}1\iff n&gt;19$: a menor ordem é $20$. b) $\dfrac2{n+1}&lt;0{,}03\iff n&gt;65{,}\overline6$: a menor ordem é $66$.</p>
+<p><b>87.2</b> (A sucessão em causa é $(v_n)$.) $\dfrac2{n+1}&lt;\delta\iff n&gt;\dfrac2\delta-1$: para todo o $\delta&gt;0$ há ordem a partir da qual $v_n\in\,]2-\delta,2+\delta[$, logo $v_n\to2$.</p>
+<p><b>88.1</b> $v_1=\dfrac1{10}$, $v_2=\dfrac12$, $v_3=\dfrac1{10}$.</p>
+<p><b>88.2</b> Não: $v_1&lt;v_2&gt;v_3$.</p>
+<p><b>88.3</b> $V_{0{,}15}(0)=]-0{,}15;0{,}15[$. Os termos ímpares ($0{,}1$) pertencem; os pares $\dfrac1n\ge0{,}15\iff n\le6{,}\overline6$: $n=2,4,6$. São $3$ termos fora da vizinhança.</p>
+<p><b>88.4</b> Não: todos os termos de ordem ímpar valem $0{,}1&gt;0{,}01$, logo há infinitos termos fora de $V_{0{,}01}(0)$.</p>
+<p><b>88.5</b> Não converge para zero: pela alínea anterior, para $\delta=0{,}01$ não existe ordem a partir da qual todos os termos estão em $V_\delta(0)$.</p>
+<p><b>89.1</b> $|a_n-1|=\left|\dfrac{n-2-n-1}{n+1}\right|=\dfrac3{n+1}&lt;\delta\iff n&gt;\dfrac3\delta-1$. Logo $a_n\to1$.</p>
+<p><b>89.2</b> $0&lt;\dfrac3{2n-1}&lt;\delta\iff n&gt;\dfrac12\left(\dfrac3\delta+1\right)$. Logo $b_n\to0$.</p>
+</div></article><article class="lesson"><h3><a href="18.html">Lição 18 · Limites de sucessões e convergência</a></h3><div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>90.</b> Seja a sucessão $(u_n)$ definida por: $u_n=\dfrac{4n+7}{2n+1}$.</p>
+<p class="q"><b>90.1.</b> Mostre que $u_n=2+\dfrac5{2n+1}$, $\forall n\in\mathbb N$.</p>
+<p class="q"><b>90.2.</b> Estude $(u_n)$ quanto à monotonia.</p>
+<p class="q"><b>90.3.</b> Indique um majorante e um minorante do conjunto dos termos da sucessão.</p>
+<p class="q"><b>90.4.</b> Mostre que $(u_n)\to2$.</p>
+<p class="q"><b>91.</b> Dê exemplo de uma sucessão $(v_n)$ que satisfaça as condições:</p>
+<p class="q"><b>91.1.</b> monótona não convergente. 91.2. monótona e limitada. 91.3. limitada e não convergente. 91.4. crescente e convergente para 4. 91.5. decrescente e convergente para 1. 91.6. não monótona e convergente para 3.</p>
+<p class="q"><b>92.</b> Considere a sucessão de termo geral: $u_n=\dfrac{3n-1}{n+2}$.</p>
+<p class="q"><b>92.1.</b> Estude $(u_n)$ quanto à monotonia. 92.2. Prove que $(u_n)$ é limitada. 92.3. Mostre que $(u_n)\to3$.</p>
+<p class="q"><b>93.</b> Considere a sucessão de termo geral: $v_n=\dfrac{7n}{n+4}$.</p>
+<p class="q"><b>93.1.</b> Estude $(v_n)$ quanto à monotonia. 93.2. Justifique que a sucessão é limitada. 93.3. Mostre que $(v_n)\to7$.</p>
+<p class="q"><b>94.</b> Dê exemplo de uma sucessão que verifique as condições:</p>
+<p class="q"><b>94.1.</b> é crescente e não é infinitamente grande positivo.</p>
+<p class="q"><b>94.2.</b> é não limitada e não é um infinitamente grande.</p>
+<p class="q"><b>94.3.</b> é infinitamente grande negativo e não é decrescente.</p>
+<p class="q"><b>95.</b> Seja $(v_n)$ a sucessão de termo geral: $v_n=\begin{cases}1+\dfrac1n&amp;\text{se }n\text{ ímpar}\\1-\dfrac1n&amp;\text{se }n\text{ par}\end{cases}$ Justifique que $(v_n)$ é convergente e não é monótona.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>90.1</b> $2+\dfrac5{2n+1}=\dfrac{4n+2+5}{2n+1}=\dfrac{4n+7}{2n+1}$.</p>
+<p><b>90.2</b> $\dfrac5{2n+1}$ decresce com $n$: $(u_n)$ é estritamente decrescente.</p>
+<p><b>90.3</b> $2&lt;u_n\le u_1=\dfrac{11}3$. Majorante: $\dfrac{11}3$ (ou $4$); minorante: $2$.</p>
+<p><b>90.4</b> $|u_n-2|=\dfrac5{2n+1}&lt;\delta\iff n&gt;\dfrac12\left(\dfrac5\delta-1\right)$. Logo $u_n\to2$.</p>
+<p><b>91.</b> Exemplos: <b>91.1</b> $v_n=n$. <b>91.2</b> $v_n=\dfrac1n$. <b>91.3</b> $v_n=(-1)^n$. <b>91.4</b> $v_n=4-\dfrac1n$. <b>91.5</b> $v_n=1+\dfrac1n$. <b>91.6</b> $v_n=3+\dfrac{(-1)^n}n$.</p>
+<p><b>92.1</b> $u_n=3-\dfrac7{n+2}$ e $u_{n+1}-u_n=\dfrac7{n+2}-\dfrac7{n+3}&gt;0$: crescente.</p>
+<p><b>92.2</b> $u_1=\dfrac23\le u_n&lt;3$: limitada.</p>
+<p><b>92.3</b> $|u_n-3|=\dfrac7{n+2}&lt;\delta\iff n&gt;\dfrac7\delta-2$. Logo $u_n\to3$.</p>
+<p><b>93.1</b> $v_n=7-\dfrac{28}{n+4}$: crescente. <b>93.2</b> $\dfrac75\le v_n&lt;7$: limitada. <b>93.3</b> $|v_n-7|=\dfrac{28}{n+4}&lt;\delta\iff n&gt;\dfrac{28}\delta-4$. Logo $v_n\to7$.</p>
+<p><b>94.1</b> $u_n=-\dfrac1n$. <b>94.2</b> $u_n=\begin{cases}n&amp;\text{se }n\text{ par}\\0&amp;\text{se }n\text{ ímpar}\end{cases}$ (não é majorada mas tem termos nulos arbitrariamente longe). <b>94.3</b> $u_n=-n+(-1)^n$: $u_1=-2$, $u_2=-1$, $u_3=-4$; $\to-\infty$ e não é decrescente.</p>
+<p><b>95.</b> $|v_n-1|=\dfrac1n\to0$, logo $v_n\to1$ (é convergente). Mas $v_1=2$, $v_2=\dfrac12$, $v_3=\dfrac43$: $v_1&gt;v_2&lt;v_3$, não é monótona.</p>
+</div></article><article class="lesson"><h3><a href="18.html">Lição 18 · Limites de sucessões e convergência</a></h3><div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>96.</b> Considera as sucessões $(u_n)$ e $(v_n)$ tais que: $u_n=2+\dfrac5n$ e $v_n=2+\dfrac4n$. Dê exemplo de uma sucessão $(w_n)$ que satisfaça a condição $v_n\le w_n\le u_n$ para todos os valores de $n$ a partir de uma certa ordem.</p>
+<p class="q"><b>97.</b> Recorrendo ao teorema das sucessões enquadradas, mostre que a sucessão de termo geral: $u_n=\dfrac n{n^2+1}$ é um infinitésimo.</p>
+<p class="q"><b>98.</b> Dada a sucessão de termo geral $u_n=\left(1+\dfrac1n\right)^n$, sabe-se que $2&lt;u_n&lt;3$, $\forall n&gt;1$. Mostre que $\lim\left(\dfrac{u_n}n\right)=0$.</p>
+<p class="q"><b>99.</b> Dada a sucessão te termo geral: $u_n=\dfrac n{4n+1}$</p>
+<p class="q"><b>99.1.</b> Prove que: $\dfrac15\le u_n&lt;\dfrac14$, $\forall n\in\mathbb N$.</p>
+<p class="q"><b>99.2.</b> Calcule $\lim u_n$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>96.</b> Por exemplo $w_n=2+\dfrac{4{,}5}n$: $\dfrac4n&lt;\dfrac{4{,}5}n&lt;\dfrac5n$ para todo o $n$.</p>
+<p><b>97.</b> $0&lt;\dfrac n{n^2+1}&lt;\dfrac n{n^2}=\dfrac1n$ e $\dfrac1n\to0$. Pelo teorema das sucessões enquadradas, $u_n\to0$: é um infinitésimo.</p>
+<p><b>98.</b> Como $2&lt;u_n&lt;3$, $\dfrac2n&lt;\dfrac{u_n}n&lt;\dfrac3n$ e $\dfrac2n\to0$, $\dfrac3n\to0$. Logo $\lim\dfrac{u_n}n=0$.</p>
+<p><b>99.1</b> $u_n&lt;\dfrac14\iff4n&lt;4n+1$, verdade. $u_n\ge\dfrac15\iff5n\ge4n+1\iff n\ge1$, verdade.</p>
+<p><b>99.2</b> $\dfrac14-u_n=\dfrac1{4(4n+1)}\to0$, logo $\lim u_n=\dfrac14$.</p>
+</div></article><article class="lesson"><h3><a href="19.html">Lição 19 · Problemas de limites com progressões</a></h3><div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>100.</b> Calcule a soma de todos os termos das seguintes progressões aritméticas:</p>
+<p class="q"><b>100.1.</b> $\dfrac32,\dfrac72,\dfrac{11}2,\dfrac{15}2,\dfrac{19}2,\dots$ 100.2. $-10,-6,-2,2,6,\dots$</p>
+<p class="q"><b>101.</b> Numa progressão geométrica o primeiro termo é 64 e o quarto termo é 1.</p>
+<p class="q"><b>101.1.</b> Escreva uma expressão para o termo geral da progressão.</p>
+<p class="q"><b>101.2.</b> Calcule a soma de todos os seus termos.</p>
+<p class="q"><b>102.</b> Considere a progressão: $p_n=\dfrac{2^n}{5^{n-1}}$</p>
+<p class="q"><b>102.1.</b> Prove que $(p_n)$ é uma p. g.</p>
+<p class="q"><b>102.2.</b> Determine a soma dos 10 primeiros termos.</p>
+<p class="q"><b>102.3.</b> Determine a soma de todos os termos da progressão $(p_n)$.</p>
+<p class="q"><b>103.</b> Uma bola é largada de uma altura de 6 metros. Sabendo que cada vez que a bola bate no solo e volta a saltar, atinge $\dfrac34$ da altura anterior, determine a soma das alturas que a bola atingiu.</p>
+<p class="q"><b>104.</b> Conta-se que um príncipe do oriente quis recompensar o seu súbdito Sessa pela invenção do Xadrez. O inventor ao ser questionado respondeu: <i>"O tabuleiro de Xadrez está dividido em 64 quadrados: quero apenas um grão de trigo no primeiro quadrado, 2 no segundo, quatro no terceiro, oito no quarto e assim sucessivamente, até ao último."</i></p>
+<p class="q"><b>104.1.</b> Determine o número de grãos de trigo que Sessa pediu.</p>
+<p class="q"><b>104.2.</b> E se o tabuleiro tivesse um número infinito de casas?</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>100.1</b> $u_n=\dfrac32+2(n-1)$, $r=2&gt;0$: $S_n=\dfrac n2(2n+1)\to+\infty$. A soma de todos os termos é $+\infty$ (não é finita).</p>
+<p><b>100.2</b> $r=4&gt;0$: $S_n=\dfrac{-20+4(n-1)}2n=2n^2-12n\to+\infty$. A soma é $+\infty$.</p>
+<p><b>101.1</b> $r^3=\dfrac1{64}\Rightarrow r=\dfrac14$: $u_n=64\times\left(\dfrac14\right)^{n-1}$. <b>101.2</b> $S=\dfrac{64}{1-\frac14}=\dfrac{256}3$.</p>
+<p><b>102.1</b> $p_n=5\left(\dfrac25\right)^n$ e $\dfrac{p_{n+1}}{p_n}=\dfrac25$ constante: p. g. de razão $\dfrac25$, $p_1=2$.</p>
+<p><b>102.2</b> $S_{10}=2\times\dfrac{1-\left(\frac25\right)^{10}}{\frac35}=\dfrac{10}3\left(1-\left(\dfrac25\right)^{10}\right)\approx3{,}333$.</p>
+<p><b>102.3</b> $S=\dfrac2{1-\frac25}=\dfrac{10}3$.</p>
+<p><b>103.</b> Alturas atingidas após cada ressalto: $\dfrac34\times6=4{,}5,\ 3{,}375,\dots$, p. g. de razão $\dfrac34$: $S=\dfrac{4{,}5}{1-\frac34}=18$ m. (Se se incluir também a altura inicial de $6$ m, de onde a bola foi largada, o total é $24$ m.)</p>
+<p><b>104.1</b> $1+2+4+\dots+2^{63}=2^{64}-1=18\,446\,744\,073\,709\,551\,615\approx1{,}8\times10^{19}$ grãos.</p>
+<p><b>104.2</b> A p. g. tem razão $2&gt;1$: a soma $1+2+4+\dots\to+\infty$. O príncipe não conseguiria pagar.</p>
+</div></article></div></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

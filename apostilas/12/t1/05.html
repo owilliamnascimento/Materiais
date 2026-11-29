@@ -1,0 +1,143 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Definição clássica de probabilidade ou de Laplace · Tema 1 – Probabilidades</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">12.ª Classe</a> <span>›</span> <a href="index.html">Tema 1 – Probabilidades</a> <span>›</span> <b>Lição 5</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 1 – Probabilidades · lição 5 de 17</small><h1>Definição clássica de probabilidade ou de Laplace</h1><p>Introdução ao cálculo de probabilidades</p></div><nav class="lnav"><a href="04.html">← Anterior · 4</a><a href="index.html">☰ Índice</a><a href="06.html">Seguinte · 6 →</a></nav><article class="lesson"><p>A primeira definição que se conhece de probabilidade foi enunciada por Pierre Simon Laplace (1749 – 1827). Esta definição só pode ser aplicada quando os acontecimentos elementares são igualmente prováveis (equiprováveis).</p>
+<p>Assim não podemos calcular a probabilidade de uma carica ficar voltada para cima usando a regra de Laplace. Neste e em muitos outros casos teríamos que recorrer à experiência (noção frequencista de probabilidade).</p>
+<p>No entanto, no caso de lançamento de dados e moedas, extracção de bolas, fichas e cartas de um baralho e em todas as situações em que os acontecimentos elementares são equiprováveis podemos calcular, com vantagem, a probabilidade usando a definição clássica de probabilidade (regra de Laplace).</p>
+<div class="box def"><b class="t">Lei de Laplace ou regra de Laplace</b>
+<p>Se os acontecimentos elementares forem equiprováveis, a probabilidade de um acontecimento $A$ é igual ao quociente entre o número de casos favoráveis ao acontecimento e o número de casos possíveis. $$P(A)=\frac{\text{n.º de casos favoráveis a }A}{\text{n.º de casos possíveis}}$$</p>
+</div>
+<p>A regra de Laplace apenas se aplica no caso do conjunto de resultados ser finito.</p>
+<div class="box exemplo"><b class="t">Exemplo 1</b>
+<p>Na figura está representada uma roleta dividida em 8 sectores circulares geometricamente iguais.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:186px" src="../../img/12-prob/12-prob-f017.webp" alt="Roleta com 8 sectores"></div><figcaption>Roleta com 8 sectores</figcaption></figure>
+<p><b>1.1.</b> Consideremos a experiência I: rodar a roleta e observar qual o número indicado pela seta. Qual é a probabilidade dos seguintes acontecimentos? A: sair um número menor que 3. B: sair um número par. C: sair um número negativo.</p>
+<p><b>Resolução.</b> Antes de calcular a probabilidade de cada um dos acontecimentos, definamos em extensão cada um deles para podermos ver com certeza quais os casos favoráveis: $I=\{1,2,3,4,5,6,7,8\}$; $A=\{1,2\}$; $B=\{2,4,6,8\}$; $C=\{\ \}$.</p>
+<p>$P(A)=\dfrac28=\dfrac14=0{,}25$; $P(B)=\dfrac48=\dfrac12=0{,}5$; $P(C)=\dfrac08=0$</p>
+<p><b>1.2.</b> Consideremos a experiência II: rodar a roleta duas vezes e considerar o produto dos números saídos. Qual a probabilidade dos seguintes acontecimentos? D: o produto ser um número ímpar. E: o produto ser maior que 5.</p>
+<p><b>Resolução.</b> Para calcular a probabilidade de cada um dos acontecimentos é útil definir o espaço amostral. Nesta experiência vamos usar uma tabela de dupla entrada:</p>
+<div class="tw"><table><tr><th>$\times$</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th></tr><tr><td>1</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td></tr><tr><td>2</td><td>2</td><td>4</td><td>6</td><td>8</td><td>10</td><td>12</td><td>14</td><td>16</td></tr><tr><td>3</td><td>3</td><td>6</td><td>9</td><td>12</td><td>15</td><td>18</td><td>21</td><td>24</td></tr><tr><td>4</td><td>4</td><td>8</td><td>12</td><td>16</td><td>20</td><td>24</td><td>28</td><td>32</td></tr><tr><td>5</td><td>5</td><td>10</td><td>15</td><td>20</td><td>25</td><td>30</td><td>35</td><td>40</td></tr><tr><td>6</td><td>6</td><td>12</td><td>18</td><td>24</td><td>30</td><td>36</td><td>42</td><td>48</td></tr><tr><td>7</td><td>7</td><td>14</td><td>21</td><td>28</td><td>35</td><td>42</td><td>49</td><td>56</td></tr><tr><td>8</td><td>8</td><td>16</td><td>24</td><td>32</td><td>40</td><td>48</td><td>56</td><td>64</td></tr></table></div>
+<p>$P(D)=\dfrac{16}{64}=\dfrac14=0{,}25$; $P(E)=\dfrac{54}{64}=\dfrac{27}{32}=0{,}84$</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>9.</b> Na figura estão representadas as planificações de dois dados equilibrados, A e B. As faces estão pontuadas conforme a figura ilustra.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:271px" src="../../img/12-prob/12-prob-f018.webp" alt="Planificações dos dados A e B"></div><figcaption>Planificações dos dados A e B</figcaption></figure>
+<p>Indique o espaço de resultados de cada uma das seguintes experiências aleatórias e a probabilidade dos respectivos acontecimentos elementares:</p>
+<p class="q"><b>9.1.</b> Lançar o dado A e observar o número de pontos da face que fica voltada para cima.</p>
+<p class="q"><b>9.2.</b> Lançar o dado B e observar o número de pontos da face que fica voltada para cima.</p>
+<p class="q"><b>10.</b> Um saco contém bolas brancas e bolas pretas. Retira-se ao acaso uma bola. A probabilidade de ser branca é $\dfrac45$.</p>
+<p class="q"><b>10.1.</b> Se existirem 3 bolas pretas, quantas são as bolas brancas?</p>
+<p class="q"><b>10.2.</b> Se existirem 40 bolas no total, quantas delas são pretas?</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>9.1</b> Pela planificação, o dado $A$ tem as faces $1,1,2,2,3,3$. $S=\{1,2,3\}$ e $P(1)=P(2)=P(3)=\dfrac13$.</p>
+<p><b>9.2</b> O dado $B$ tem as faces $1,1,1,2,3,3$. $S=\{1,2,3\}$ e $P(1)=\dfrac12$, $P(2)=\dfrac16$, $P(3)=\dfrac13$.</p>
+<p><b>10.1</b> A probabilidade de ser preta é $\dfrac15$. Com $3$ pretas, o total é $15$ e há $12$ brancas.</p>
+<p><b>10.2</b> Com $40$ bolas, as pretas são $\dfrac15\times40=8$.</p>
+</div>
+<div class="box exemplo"><b class="t">Exemplo 2</b>
+<p>Num teste há três afirmações, para as quais cada aluno deve indicar se é verdadeira (V) ou falsa (F). A Joana responde às três questões ao acaso. Seja $C$ o acontecimento: "A Joana acerta em, pelo menos, uma afirmação". Determine a probabilidade de $C$.</p>
+<p><b>Resolução.</b> Para cada afirmação, a Joana tem duas possibilidades: acertar – <b>A</b> ou errar – <b>E</b>. A contagem dos casos possíveis e dos casos favoráveis fica facilitada com recurso a uma representação em diagrama de árvore.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:197px" src="../../img/12-prob/12-prob-f019.webp" alt="Diagrama de árvore das três afirmações"></div><figcaption>Diagrama de árvore das três afirmações</figcaption></figure>
+<p>$S=\{(A,A,A),(A,A,E),(A,E,A),(A,E,E),(E,A,A),(E,A,E),(E,E,A),(E,E,E)\}$</p>
+<p>$C=\{(A,A,A),(A,A,E),(A,E,A),(A,E,E),(E,A,A),(E,A,E),(E,E,A)\}$</p>
+<p>Conclui-se, então, que há oito casos possíveis igualmente prováveis e sete casos favoráveis. Por aplicação da lei de Laplace vem: $P(C)=\dfrac78$.</p>
+<p><i>Raciocínio alternativo:</i> $C$: A Joana acerta em, pelo menos, uma afirmação. $\overline C$: A Joana errou todas as afirmações. $\overline C=\{(E,E,E)\}$. Então: $P(\overline C)=\dfrac18$. Como $P(C)=1-P(\overline C)$ tem-se $P(C)=1-\dfrac18=\dfrac78$.</p>
+</div>
+<div class="box exemplo"><b class="t">Exemplo 3</b>
+<p>Na cidade X existem dois jornais com publicação semanal, o "Tira-Teimas" e o "Semanário". Numa sondagem feita a 200 pessoas da cidade foi obtida a seguinte informação: 70 pessoas assinam o "Tira-Teimas", 120 pessoas assinam o "Semanário" e 50 não assinam nenhum dos dois.</p>
+<p><b>3.1.</b> Quantas pessoas assinam os dois jornais?</p>
+<p><b>3.2.</b> Escolhendo uma pessoa ao acaso qual a probabilidade de ela assinar apenas o jornal "Semanário"?</p>
+<p><b>Resolução.</b></p>
+<p><b>3.1.</b> Para facilmente respondermos às questões vamos construir um diagrama de Venn. $70+120+50=240$. Isso quer dizer que 40 pessoas assinam os dois jornais simultaneamente.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:302px" src="../../img/12-prob/12-prob-f020.webp" alt="Diagrama de Venn dos jornais: 30, 40, 80 e 50"></div><figcaption>Diagrama de Venn dos jornais: 30, 40, 80 e 50</figcaption></figure>
+<p><b>3.2.</b> $P(\text{apenas Semanário})=\dfrac{80}{200}=0{,}4$</p>
+</div>
+<p>Em problemas anteriores já surgiram situações de experiências que envolviam mais do que uma experiência simples: lançar dois dados, lançar três moedas, tirar de um saco sucessivamente três bolas… Com o exemplo seguinte vamos aprofundar alguns métodos para a resolução deste tipo de problemas.</p>
+<div class="box exemplo"><b class="t">Exemplo 4</b>
+<p>Temos um saco com 5 fichas com o número 1 e três fichas com o número 2. Retiramos uma ficha do saco e tomamos nota do número, colocamos de novo a ficha no saco e retiramos nova ficha. Qual a probabilidade das duas fichas terem o número 2?</p>
+<p><b>Resolução.</b> Esta experiência é composta por duas experiências simples. Para calcularmos a probabilidade nestas situações procura-se o método mais conveniente para contar os casos favoráveis e os casos possíveis. Vamos resolver este problema por três métodos diferentes.</p>
+<p><b>1.º método:</b> vamos construir uma tabela de dupla entrada para contarmos os casos favoráveis e os casos possíveis.</p>
+<div class="tw"><table><tr><th>Dado 1 \ Dado 2</th><th>1</th><th>1</th><th>1</th><th>1</th><th>1</th><th>2</th><th>2</th><th>2</th></tr><tr><td>1</td><td>(1, 1)</td><td>(1, 1)</td><td>(1, 1)</td><td>(1, 1)</td><td>(1, 1)</td><td>(1, 2)</td><td>(1, 2)</td><td>(1, 2)</td></tr><tr><td>1</td><td>(1, 1)</td><td>(1, 1)</td><td>(1, 1)</td><td>(1, 1)</td><td>(1, 1)</td><td>(1, 2)</td><td>(1, 2)</td><td>(1, 2)</td></tr><tr><td>1</td><td>(1, 1)</td><td>(1, 1)</td><td>(1, 1)</td><td>(1, 1)</td><td>(1, 1)</td><td>(1, 2)</td><td>(1, 2)</td><td>(1, 2)</td></tr><tr><td>1</td><td>(1, 1)</td><td>(1, 1)</td><td>(1, 1)</td><td>(1, 1)</td><td>(1, 1)</td><td>(1, 2)</td><td>(1, 2)</td><td>(1, 2)</td></tr><tr><td>1</td><td>(1, 1)</td><td>(1, 1)</td><td>(1, 1)</td><td>(1, 1)</td><td>(1, 1)</td><td>(1, 2)</td><td>(1, 2)</td><td>(1, 2)</td></tr><tr><td>2</td><td>(2, 1)</td><td>(2, 1)</td><td>(2, 1)</td><td>(2, 1)</td><td>(2, 1)</td><td><b>(2, 2)</b></td><td><b>(2, 2)</b></td><td><b>(2, 2)</b></td></tr><tr><td>2</td><td>(2, 1)</td><td>(2, 1)</td><td>(2, 1)</td><td>(2, 1)</td><td>(2, 1)</td><td><b>(2, 2)</b></td><td><b>(2, 2)</b></td><td><b>(2, 2)</b></td></tr><tr><td>2</td><td>(2, 1)</td><td>(2, 1)</td><td>(2, 1)</td><td>(2, 1)</td><td>(2, 1)</td><td><b>(2, 2)</b></td><td><b>(2, 2)</b></td><td><b>(2, 2)</b></td></tr></table></div>
+<p>Para que as duas fichas tenham o número dois, temos 9 casos favoráveis em 64 possíveis: $P(\text{pedida})=\dfrac9{64}$</p>
+<p><b>2.º método: regra do produto.</b></p>
+<p>Casos possíveis: 1.ª tiragem × 2.ª tiragem $=8\times8=64$. Casos favoráveis: 1.ª tiragem × 2.ª tiragem $=3\times3=9$. $P(\text{pedida})=\dfrac9{64}$</p>
+<p><b>3.º método:</b> no diagrama seguinte estão representadas as probabilidades correspondentes a cada uma das tiragens.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:457px" src="../../img/12-prob/12-prob-f021.webp" alt="Diagrama de árvore das duas tiragens com probabilidades 5/8 e 3/8"></div><figcaption>Diagrama de árvore das duas tiragens com probabilidades 5/8 e 3/8</figcaption></figure>
+<p>Para determinar a probabilidade de termos dois 2 o raciocínio é: "Em $\dfrac38$ dos casos a 1.ª ficha é 2 e a 2.ª ficha é também 2 em $\dfrac38$ dos casos." $P(\text{pedida})=\dfrac38\times\dfrac38=\dfrac9{64}$</p>
+</div>
+<div class="box nota"><b class="t">Notas</b>
+<ul><li>Dois acontecimentos $A$ e $B$ de uma experiência aleatória dizem-se equiprováveis quando: $P(A)=P(B)$.</li><li>Na resolução de um exercício que envolva um acontecimento do tipo "… pelo menos …" é aconselhável verificar se o recurso ao acontecimento contrário simplifica a sua resolução.</li></ul>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>11.</b> De um baralho com 52 cartas é retirada uma ao acaso.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:243px" src="../../img/12-prob/12-prob-f022.webp" alt="Cartas de um baralho de 52 cartas"></div><figcaption>Cartas de um baralho de 52 cartas</figcaption></figure>
+<p>Determine a probabilidade do acontecimento:</p>
+<p class="q"><b>11.1.</b> sair uma carta de copas. 11.2. sair uma carta que não seja de paus. 11.3. sair um rei.</p>
+<p class="q"><b>12.</b> Numa caixa há 10 bolas indistinguíveis ao tacto, que diferem apenas na cor: 5 vermelhas, 3 amarelas e 2 pretas. Considere a experiência aleatória que consiste em retirar, ao acaso, uma bola e observar a cor. Dê um exemplo de um acontecimento cuja probabilidade de ocorrer seja:</p>
+<p class="q"><b>12.1.</b> 50% 12.2. $\dfrac15$ 12.3. 80% 12.4. 0,7</p>
+<p class="q"><b>13.</b> Numa turma de 22 alunos, 10 praticam futebol, 11 praticam basquetebol e 5 praticam os dois desportos referidos.</p>
+<p class="q"><b>13.1.</b> De acordo com os dados construa um diagrama de Venn.</p>
+<p class="q"><b>13.2.</b> Encontrou-se ao acaso um dos alunos da turma. Qual a probabilidade de ele: a) praticar natação? b) praticar apenas futebol?</p>
+<p class="q"><b>14.</b> Considere uma caixa com quatro camisolas, uma de cada cor, e uma caixa com quatro saias, com as mesmas cores das camisolas. Retirou-se ao acaso, uma camisola e uma saia. Qual a probabilidade de obter uma saia e uma camisola da mesma cor?</p>
+<p class="q"><b>15.</b> Na figura estão representadas duas caixas.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:202px" src="../../img/12-prob/12-prob-f023.webp" alt="Caixas A e B com fichas numeradas"></div><figcaption>Caixas A e B com fichas numeradas</figcaption></figure>
+<p>A caixa A contém cinco fichas numeradas de 1 a 5 e a caixa B contém três fichas numeradas de 1 a 3. Considere a experiência aleatória que consiste em retirar, ao caso, uma ficha de cada caixa e registar os números das fichas. Determine a probabilidade de:</p>
+<p class="q"><b>15.1.</b> o número da ficha que é retirada da caixa A ser menor que o número da ficha da caixa B.</p>
+<p class="q"><b>15.2.</b> a soma dos números das fichas ser um número ímpar.</p>
+<p class="q"><b>15.3.</b> as fichas terem o mesmo número.</p>
+<p class="q"><b>16.</b> Um inquérito feito a 60 funcionários de uma empresa, relativamente ao transporte público utilizado permitiu concluir que: 25 utilizam autocarro; 18 utilizam o comboio; 20 não utilizam transporte público. Escolhe-se ao caso, um dos 60 funcionários. Determine a probabilidade de o funcionário escolhido utilizar:</p>
+<p class="q"><b>16.1.</b> o comboio. 16.2. dois transportes públicos. 16.3. apenas um transporte público.</p>
+<p class="q"><b>17.</b> Numa caixa há bombons sendo uns de café e outros de licor. Retirando ao acaso, um bombom da caixa, a probabilidade de ser de café é 24%. Quantos são os bombons de licor sabendo que há seis de café?</p>
+<p class="q"><b>18.</b> Uma moeda de 500 dobras é lançada três vezes consecutivas. Determine a probabilidade de ocorrer:</p>
+<p class="q"><b>18.1.</b> três vezes a face coroa. 18.2. pelo menos uma vez, a face coroa. 18.3. no máximo uma vez, a face coroa.</p>
+<p class="q"><b>19.</b> Sabe-se que os acontecimentos elementares de uma experiência aleatória são equiprováveis e designados por $A$, $B$, $C$ e $D$. Determine: 19.1. $P(A)$ 19.2. $P(\overline B)$ 19.3. $P(A\cup B)$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>11.1</b> $\dfrac{13}{52}=\dfrac14$. <b>11.2</b> $\dfrac{39}{52}=\dfrac34$. <b>11.3</b> $\dfrac4{52}=\dfrac1{13}$.</p>
+<p><b>12.</b> (Exemplos.)</p>
+<ul><li><b>12.1</b> $50\%$: «sair bola vermelha» ($\frac5{10}$).</li><li><b>12.2</b> $\dfrac15$: «sair bola preta» ($\frac2{10}$).</li><li><b>12.3</b> $80\%$: «não sair bola preta» ($\frac8{10}$).</li><li><b>12.4</b> $0{,}7$: «não sair bola amarela» ($\frac7{10}$).</li></ul>
+<p><b>13.1</b> Só futebol: $10-5=5$; só basquetebol: $11-5=6$; ambos: $5$; nenhum dos dois: $22-16=6$.</p>
+<p><b>13.2</b> a) Os dados não referem a natação. Se a pergunta for sobre o basquetebol, $P=\dfrac{11}{22}=\dfrac12$. b) Apenas futebol: $\dfrac5{22}$.</p>
+<p><b>14.</b> Há $4\times4=16$ pares e $4$ têm a mesma cor: $P=\dfrac4{16}=\dfrac14$.</p>
+<p><b>15.</b> Há $5\times3=15$ pares.</p>
+<ul><li><b>15.1</b> $a&lt;b$: $(1,2),(1,3),(2,3)$: $\dfrac3{15}=\dfrac15$.</li><li><b>15.2</b> Soma ímpar: $(1,2),(2,1),(2,3),(3,2),(4,1),(4,3),(5,2)$: $\dfrac7{15}$.</li><li><b>15.3</b> Mesmo número: $(1,1),(2,2),(3,3)$: $\dfrac3{15}=\dfrac15$.</li></ul>
+<p><b>16.</b> Usam algum transporte $60-20=40$; os que usam os dois são $25+18-40=3$.</p>
+<ul><li><b>16.1</b> $\dfrac{18}{60}=\dfrac3{10}$.</li><li><b>16.2</b> $\dfrac3{60}=\dfrac1{20}$.</li><li><b>16.3</b> $\dfrac{40-3}{60}=\dfrac{37}{60}$.</li></ul>
+<p><b>17.</b> $6$ bombons são $24\%$ do total, logo o total é $\dfrac6{0{,}24}=25$ e há $25-6=19$ bombons de licor.</p>
+<p><b>18.</b></p>
+<ul><li><b>18.1</b> $\left(\dfrac12\right)^3=\dfrac18$.</li><li><b>18.2</b> $1-\dfrac18=\dfrac78$.</li><li><b>18.3</b> No máximo uma coroa: $\dfrac18+\dfrac38=\dfrac12$.</li></ul>
+<p><b>19.</b> Cada acontecimento elementar tem probabilidade $\dfrac14$.</p>
+<ul><li><b>19.1</b> $P(A)=\dfrac14$.</li><li><b>19.2</b> $P(\overline B)=\dfrac34$.</li><li><b>19.3</b> $P(A\cup B)=\dfrac12$.</li></ul>
+</div>
+<div class="box ex"><b class="t">Exercícios (continuação)</b>
+<p class="q"><b>20.</b> Numa <i>slot machine</i> é gerada aleatoriamente uma sequência de quatro algarismos, em cada jogada.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:194px" src="../../img/12-prob/12-prob-f024.webp" alt="Slot machine"></div><figcaption>Slot machine</figcaption></figure>
+<p>Cada elemento da sequência pode tomar valor de 0 a 9.</p>
+<p class="q"><b>20.1.</b> Numa jogada, quantos são os resultados possíveis?</p>
+<p class="q"><b>20.2.</b> Qual a probabilidade da sequência ter pelo menos um 1?</p>
+<p class="q"><b>20.3.</b> Qual a probabilidade da sequência ser o ano em que nasceu? Apresente o resultado na forma de potência de base 10.</p>
+<p class="q"><b>21.</b> Retiram-se duas cartas ao acaso de um baralho de 52, sucessivamente e sem reposição. Determine a probabilidade de:</p>
+<p class="q"><b>21.1.</b> ambas serem reis. 21.2. nenhuma ser ás. 21.3. ambas serem de copas. 21.4. ambas serem do mesmo naipe. 21.5. sair um e um só rei.</p>
+<p class="q"><b>22.</b> Numa turma de 30 alunos, as suas idades e sexos estão distribuídos como se indica na tabela:</p>
+<div class="tw"><table><tr><th>Idade</th><th>Rapazes</th><th>Raparigas</th></tr><tr><td>16</td><td>5</td><td>6</td></tr><tr><td>17</td><td>7</td><td>8</td></tr><tr><td>18</td><td>3</td><td>1</td></tr></table></div>
+<p class="q"><b>22.1.</b> Encontrou-se ao acaso um aluno da turma. Qual é a probabilidade de que seja uma rapariga de 17 anos?</p>
+<p class="q"><b>22.2.</b> Seleccionaram-se dois alunos da turma ao acaso.</p>
+<p class="q"><b>a)</b> Determine a probabilidade de serem dois rapazes de idades diferentes.</p>
+<p class="q"><b>b)</b> Determine a probabilidade de terem mesma idade mas serem de sexos diferentes.</p>
+<p class="q"><b>23.</b> Na figura encontra-se representado um alvo circular de raio $r$, sendo o raio do círculo menor metade do raio do alvo. Admita que se lança um dardo que atinge sempre o alvo e que todos os pontos têm igual probabilidade de serem atingidos.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:101px" src="../../img/12-prob/12-prob-f025.webp" alt="Alvo circular"></div><figcaption>Alvo circular</figcaption></figure>
+<p class="q"><b>23.1.</b> Mostre que a probabilidade de acertar na coroa circular de cor branca é 75%.</p>
+<p class="q"><b>23.2.</b> Admita que se pretende construir um novo alvo, com raio igual ao dobro do raio anterior e com uma nova região como é sugerido na figura.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:181px" src="../../img/12-prob/12-prob-f026.webp" alt="Novo alvo com três regiões"></div><figcaption>Novo alvo com três regiões</figcaption></figure>
+<p>Justifique a afirmação: "A probabilidade do dardo acertar na região correspondente ao alvo anterior é 25%."</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>20.1</b> $10^4=10\,000$.</p>
+<p><b>20.2</b> $1-\dfrac{9^4}{10^4}=1-0{,}6561=0{,}3439$.</p>
+<p><b>20.3</b> Só uma sequência corresponde ao ano: $P=\dfrac1{10^4}=10^{-4}$.</p>
+<p><b>21.</b></p>
+<ul><li><b>21.1</b> $\dfrac4{52}\times\dfrac3{51}=\dfrac1{221}$.</li><li><b>21.2</b> $\dfrac{48}{52}\times\dfrac{47}{51}=\dfrac{188}{221}$.</li><li><b>21.3</b> $\dfrac{13}{52}\times\dfrac{12}{51}=\dfrac1{17}$.</li><li><b>21.4</b> Depois da 1.ª carta, restam $12$ do mesmo naipe em $51$: $\dfrac{12}{51}=\dfrac4{17}$.</li><li><b>21.5</b> $2\times\dfrac4{52}\times\dfrac{48}{51}=\dfrac{32}{221}$.</li></ul>
+<p><b>22.1</b> $\dfrac8{30}=\dfrac4{15}$.</p>
+<p><b>22.2</b> Número de casos possíveis: $\binom{30}2=435$.</p>
+<ul><li><b>a)</b> Rapazes: $5,7,3$ (idades $16,17,18$). Pares de idades diferentes: $5\times7+5\times3+7\times3=71$. $P=\dfrac{71}{435}$.</li><li><b>b)</b> Mesma idade e sexos diferentes: $5\times6+7\times8+3\times1=89$. $P=\dfrac{89}{435}$.</li></ul>
+<p><b>23.1</b> Área do alvo: $\pi r^2$; área do círculo menor: $\pi\left(\dfrac r2\right)^2=\dfrac{\pi r^2}4$. Coroa branca: $\pi r^2-\dfrac{\pi r^2}4=\dfrac34\pi r^2$, logo $P=\dfrac34=75\%$.</p>
+<p><b>23.2</b> O novo alvo tem raio $2r$ e área $\pi(2r)^2=4\pi r^2$. A região do alvo anterior tem área $\pi r^2$, logo $P=\dfrac{\pi r^2}{4\pi r^2}=\dfrac14=25\%$.</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="12-t1-05">Marcar como concluída</button></div></article><nav class="lnav"><a href="04.html">← Anterior · 4</a><a href="index.html">☰ Índice</a><a href="06.html">Seguinte · 6 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

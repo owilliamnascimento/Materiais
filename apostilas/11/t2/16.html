@@ -1,0 +1,42 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Função inversa de uma função injectiva · Tema 2 – Funções</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">11.ª Classe</a> <span>›</span> <a href="index.html">Tema 2 – Funções</a> <span>›</span> <b>Lição 16</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 2 – Funções · lição 16 de 17</small><h1>Função inversa de uma função injectiva</h1><p>Inversa de uma função</p></div><nav class="lnav"><a href="15.html">← Anterior · 15</a><a href="index.html">☰ Índice</a><a href="17.html">Seguinte · 17 →</a></nav><article class="lesson"><div class="box nota"><b class="t">Recorde: função injectiva</b>
+<p>$f:A\to\mathbb R$ é uma função injectiva se: $\forall x_1,x_2\in A$, $x_1\neq x_2\Rightarrow f(x_1)\neq f(x_2)$. Graficamente, uma função não é injectiva se existir pelo menos uma recta horizontal que intersecta mais do que uma vez o gráfico da função.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:465px" src="../../img/11-fun/11-fun-f030.webp" alt="Função não injectiva e função injectiva"></div><figcaption>Função não injectiva e função injectiva</figcaption></figure>
+</div>
+<p>Seja $f$ uma função real de variável real, definida por: $f(x)=2x+4$. Determinemos a expressão analítica da inversa de $f$.</p>
+<p>1. <b>1.º</b> Substitui-se $f(x)$ por $y$: $y=2x+4$. 2. <b>2.º</b> Resolve-se a equação em ordem a $x$: $y=2x+4\iff x=\dfrac y2-2$. 3. <b>3.º</b> Utilizando $x$ como variável independente e utilizando $f^{-1}$ para representar a <b>função inversa</b> de $f$ vem: $f^{-1}(x)=\dfrac x2-2$.</p>
+<p>Sendo $f$ e $f^{-1}$ funções inversas uma da outra, satisfazem a seguinte condição: se $f(a)=b$, então $f^{-1}(b)=a$. Se o ponto $(a,b)$ pertence ao gráfico de $f$, então o ponto $(b,a)$ pertence ao gráfico $f^{-1}$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:403px" src="../../img/11-fun/11-fun-f031.webp" alt="Gráficos de f, f⁻¹ e da recta y = x"></div><figcaption>Gráficos de f, f⁻¹ e da recta y = x</figcaption></figure>
+<p>Quando representadas num mesmo referencial, os respectivos gráficos são simétricos em relação à recta de equação $y=x$. Observe-se que o domínio de $f$ coincide com o contradomínio de $f^{-1}$. Analogamente, o domínio de $f^{-1}$ coincide com o contradomínio de $f$.</p>
+<p>Mas nem sempre uma função admite função inversa, vejamos por exemplo a função $g(x)=x^2$. Existem elementos distintos com a mesma imagem, por exemplo: $g(2)=g(-2)=4$. Ao estabelecer-se a correspondência inversa de $g$, o elemento 4 passa a ter duas imagens, $-2$ e $2$, o que não é compatível com a definição de função. Isto acontece porque $g$ não é injectiva.</p>
+<p>**Uma função $f$ admite função inversa se e só se $f$ é injectiva.**</p>
+<div class="box def"><b class="t">Função inversa</b>
+<p>Seja $f$ uma função real de variável real $A$ e injectiva, $f:A\to\mathbb R$, $x\mapsto f(x)$. Se $B$ é o contradomínio de $f$, isto é $B=f(A)$, chama-se <b>função inversa</b> de $f$ e representa-se por $f^{-1}$ à função: $$f^{-1}:B\to A,\quad x\mapsto f^{-1}(x)$$ Em que $f^{-1}(f(x))=x$, $\forall x\in A$.</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>51.</b> Observe a representação gráfica de função $f$ de domínio $[-4,4]$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:333px" src="../../img/11-fun/11-fun-f032.webp" alt="Gráfico da função f"></div><figcaption>Gráfico da função f</figcaption></figure>
+<p class="q"><b>51.1.</b> Indique o contradomínio de função $f$.</p>
+<p class="q"><b>51.2.</b> Seja $f^{-1}$ a função inversa de $f$. Determine: a) $f^{-1}(-2)$ b) $f^{-1}(4)$ c) $f^{-1}(0)$ d) $(f\circ f^{-1})(4)$</p>
+<p class="q"><b>51.3.</b> Faça uma representação gráfica da função $f^{-1}$.</p>
+<p class="q"><b>52.</b> Caracterize a função inversa de $f$, sendo:</p>
+<p class="q"><b>52.1.</b> $f(x)=\dfrac6x$ 52.2. $f(x)=\dfrac2{x-3}$ 52.3. $f(x)=6x+1$ 52.4. $f(x)=5x-7$ 52.5. $f(x)=\dfrac2{x+5}$ 52.6. $f(x)=\dfrac{2x}{x-3}$</p>
+<p class="q"><b>53.</b> Indique, justificando, qual das seguintes funções admite inversa:</p>
+<p class="q"><b>53.1.</b> $a(x)=2x^3+3$ 53.2. $b(x)=\dfrac2{x^2+1}$ 53.3. $c(x)=\dfrac{x+2}{3x-4}$</p>
+<p class="q"><b>54.</b> Com um exemplo, mostre que a inversa de uma função afim é também uma função afim e que as rectas representativas dos seus gráficos têm declives inversos.</p>
+<p class="q"><b>55.</b> Dê exemplo de uma função ímpar que: 55.1. tenha inversa. 55.2. não tenha inversa.</p>
+<p class="q"><b>56.</b> Mostre que se uma função é par, então não tem inversa.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>51.1</b> $f$ passa pelos pontos $(-4,-2)$, $(-2,-1)$, $(0,0)$, $(2,4)$ e $(4,5)$: $D'_f=[-2,5]$.</p>
+<p><b>51.2</b> a) $f^{-1}(-2)=-4$. b) $f^{-1}(4)=2$. c) $f^{-1}(0)=0$. d) $(f\circ f^{-1})(4)=4$.</p>
+<p><b>51.3</b> O gráfico de $f^{-1}$ é o simétrico do de $f$ em relação à recta $y=x$: passa pelos pontos $(-2,-4)$, $(-1,-2)$, $(0,0)$, $(4,2)$ e $(5,4)$.</p>
+<p><b>52.1</b> $f^{-1}(x)=\dfrac6x$.</p>
+<ul><li><b>52.2</b> $f^{-1}(x)=3+\dfrac2x=\dfrac{3x+2}x$.</li><li><b>52.3</b> $f^{-1}(x)=\dfrac{x-1}6$.</li><li><b>52.4</b> $f^{-1}(x)=\dfrac{x+7}5$.</li><li><b>52.5</b> $f^{-1}(x)=\dfrac2x-5$.</li><li><b>52.6</b> $y=\dfrac{2x}{x-3}\iff x=\dfrac{3y}{y-2}$: $f^{-1}(x)=\dfrac{3x}{x-2}$.</li></ul>
+<p><b>53.1</b> $a$ é estritamente crescente, logo injectiva: admite inversa.</p>
+<p><b>53.2</b> $b$ é par e não constante: $b(-1)=b(1)$ com $-1\ne1$; não é injectiva e não admite inversa.</p>
+<p><b>53.3</b> $c(x)=\dfrac{x+2}{3x-4}$ admite inversa: $y(3x-4)=x+2\iff x=\dfrac{4y+2}{3y-1}$, resolvível de modo único.</p>
+<p><b>54.</b> Por exemplo $f(x)=2x+1$: $y=2x+1\iff x=\dfrac{y-1}2$, logo $f^{-1}(x)=\dfrac12x-\dfrac12$. É afim, e os declives $2$ e $\dfrac12$ são inversos.</p>
+<p><b>55.1</b> $f(x)=x$ (ou $f(x)=x^3$).</p>
+<p><b>55.2</b> $f(x)=x^3-x$ (ímpar, mas $f(-1)=f(0)=f(1)=0$; não é injectiva).</p>
+<p><b>56.</b> Se $f$ é par, para qualquer $x\ne0$ do domínio, $f(-x)=f(x)$ com $-x\ne x$: dois objectos distintos têm a mesma imagem, logo $f$ não é injectiva e não tem inversa.</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="11-t2-16">Marcar como concluída</button></div></article><nav class="lnav"><a href="15.html">← Anterior · 15</a><a href="index.html">☰ Índice</a><a href="17.html">Seguinte · 17 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>
