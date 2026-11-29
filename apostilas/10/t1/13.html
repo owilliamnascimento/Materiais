@@ -1,0 +1,45 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Leis de De Morgan · Tema 1 – Geometria</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">10.ª Classe</a> <span>›</span> <a href="index.html">Tema 1 – Geometria</a> <span>›</span> <b>Lição 13</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 1 – Geometria · lição 13 de 35</small><h1>Leis de De Morgan</h1><p>Referenciais e condições no plano e no espaço</p></div><nav class="lnav"><a href="12.html">← Anterior · 12</a><a href="index.html">☰ Índice</a><a href="14.html">Seguinte · 14 →</a></nav><article class="lesson"><p>Considera o domínio plano representado na figura.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:294px" src="../../img/10-geo/10-geo-f054.webp" alt="Faixa vertical −2 ≤ x ≤ 1"></div><figcaption>Faixa vertical −2 ≤ x ≤ 1</figcaption></figure>
+<p>Este domínio pode ser definido pela <b>conjunção</b> de duas condições: $x\ge-2\wedge x\le1$.</p>
+<p>A representação geométrica do conjunto de pontos que não fazem parte do domínio plano dado é a representada na figura seguinte.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:279px" src="../../img/10-geo/10-geo-f055.webp" alt="Complementar da faixa"></div><figcaption>Complementar da faixa</figcaption></figure>
+<p>Este domínio pode ser definido pela <b>disjunção</b> de duas condições: $x&lt;-2\vee x&gt;1$.</p>
+<p>Comparando as duas situações, conclui-se que:</p>
+<div class="box res"><b class="t">Leis de De Morgan</b>
+<p>$$\sim(x\ge-2\wedge x\le1)=x&lt;-2\vee x&gt;1$$</p>
+<p>$$\sim(x&lt;-2\vee x&gt;1)=x\ge-2\wedge x\le1$$</p>
+</div>
+<div class="box nota"><b class="t">Nota histórica</b>
+<p><b>Augustus De Morgan</b> (1806–1871), matemático inglês nascido na Índia, onde o pai foi oficial. Foi professor na Universidade de Londres, onde evidenciou grande capacidade de ensino e de investigação. Gostava de enigmas, alguns dos quais reunidos pela viúva, Sophia Elizabeth De Morgan, no livro <i>Budget of Paradoxes</i>, publicado em 1882.</p>
+</div>
+<h3 id="s1">Quadro resumo</h3>
+<p>Num dado universo, são dadas duas condições $a(x)$ e $b(x)$, sendo $A$ e $B$ os respectivos conjuntos-solução.</p>
+<div class="tw"><table><tr><th>Condição</th><th>Conjunto-solução</th></tr><tr><td>$a(x)$</td><td>$A$</td></tr><tr><td>$b(x)$</td><td>$B$</td></tr><tr><td>$a(x)\wedge b(x)$ (conjunção)</td><td>$A\cap B$</td></tr><tr><td>$a(x)\vee b(x)$ (disjunção)</td><td>$A\cup B$</td></tr><tr><td>$\sim a(x)$</td><td>$\overline A$ (complementar)</td></tr><tr><td>$\sim b(x)$</td><td>$\overline B$ (complementar)</td></tr></table></div>
+<div class="tw"><table><tr><th>Leis de De Morgan</th><th>Conjuntos</th></tr><tr><td>$\sim(a(x)\wedge b(x))\Leftrightarrow\sim a(x)\vee\sim b(x)$</td><td>$\overline{A\cap B}=\overline A\cup\overline B$</td></tr><tr><td>$\sim(a(x)\vee b(x))\Leftrightarrow\sim a(x)\wedge\sim b(x)$</td><td>$\overline{A\cup B}=\overline A\cap\overline B$</td></tr></table></div>
+<div class="box nota"><b class="t">Nota</b>
+<p>$\overline P$ é o complementar de $P$, isto é, o conjunto de todos os pontos de $\mathbb{R}^2$ que não pertencem a $P$. Tem-se $P\cap\overline P=\emptyset$ e $P\cup\overline P=\mathbb{R}^2$.</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>36.</b> Sem utilizar o símbolo $\sim$, escreve as condições equivalentes a:</p>
+<p class="q"><b>36.1.</b> $\sim(x\ge3)$</p>
+<p class="q"><b>36.2.</b> $\sim(y&lt;1)$</p>
+<p class="q"><b>36.3.</b> $\sim(x\le3\wedge x\ge2)$</p>
+<p class="q"><b>36.4.</b> $\sim(x&gt;7\vee x\le5)$</p>
+<p class="q"><b>36.5.</b> $\sim(x\ge2\wedge y\le5)$</p>
+<p class="q"><b>36.6.</b> $\sim(x\ge-1\wedge y\le3)$</p>
+<p class="q"><b>37.</b> Considera a região representada a sombreado:</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:209px" src="../../img/10-geo/10-geo-f056.webp" alt="Região sombreada"></div><figcaption>Região sombreada</figcaption></figure>
+<p>Das seguintes condições, indica a que a define:</p>
+<p>(A) $|y|\ge2$ (B) $|y|&gt;2$ (C) $\sim(y&lt;2)$ (D) $\sim(y\le2)$</p>
+<p class="q"><b>38.</b> O conjunto de pontos definido pela condição $\sim(y&gt;x\vee y&lt;0)\wedge x\le2$ é:</p>
+<p>(A) um rectângulo.</p>
+<p>(B) um quadrado.</p>
+<p>(C) um triângulo.</p>
+<p>(D) um paralelogramo não rectângulo.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>36.1</b> $x&lt;3$.</p>
+<ul><li><b>36.2</b> $y\ge1$.</li><li><b>36.3</b> $x&gt;3\vee x&lt;2$.</li><li><b>36.4</b> $x\le7\wedge x&gt;5$, isto é, $5&lt;x\le7$.</li><li><b>36.5</b> $x&lt;2\vee y&gt;5$.</li><li><b>36.6</b> $x&lt;-1\vee y&gt;3$.</li></ul>
+<p><b>37.</b> A região é o semiplano $y\ge2$ (fronteira incluída). $\sim(y&lt;2)\iff y\ge2$. Resposta: <b>(C)</b>.</p>
+<p><b>38.</b> $\sim(y&gt;x\vee y&lt;0)\iff y\le x\wedge y\ge0$; juntando $x\le2$: $0\le y\le x\le2$, o triângulo de vértices $(0,0)$, $(2,0)$ e $(2,2)$. Resposta: <b>(C)</b>.</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="10-t1-13">Marcar como concluída</button></div></article><nav class="lnav"><a href="12.html">← Anterior · 12</a><a href="index.html">☰ Índice</a><a href="14.html">Seguinte · 14 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

@@ -1,0 +1,80 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Função cumulativa · Tema 3 – Estatística</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">10.ª Classe</a> <span>›</span> <a href="index.html">Tema 3 – Estatística</a> <span>›</span> <b>Lição 8</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 3 – Estatística · lição 8 de 21</small><h1>Função cumulativa</h1><p>Organização e interpretação de dados</p></div><nav class="lnav"><a href="07.html">← Anterior · 7</a><a href="index.html">☰ Índice</a><a href="09.html">Seguinte · 9 →</a></nav><article class="lesson"><p>Associada a cada uma das frequências acumuladas, existe uma outra forma de representar a amostra. Trata-se de uma função real de variável real que designamos por <b>função cumulativa</b>.</p>
+<div class="box exemplo"><b class="t">Exemplo C – Variáveis discretas</b>
+<p>A primeira parte de um teste da 10.ª classe é de escolha múltipla. Após a correcção da primeira parte do teste, fez-se um estudo em relação ao número de respostas correctas dadas por cada aluno.</p>
+<div class="tw"><table><tr><th>$x_i$</th><th>$n_i$</th><th>$f_i$</th><th>$N_i$</th><th>$F_i$</th></tr><tr><td>2</td><td>3</td><td>0,12</td><td>3</td><td>0,12</td></tr><tr><td>3</td><td>5</td><td>0,20</td><td>8</td><td>0,32</td></tr><tr><td>4</td><td>11</td><td>0,44</td><td>19</td><td>0,76</td></tr><tr><td>5</td><td>6</td><td>0,24</td><td>25</td><td>1</td></tr><tr><td>Total</td><td>$N=25$</td><td>1</td><td></td><td></td></tr></table></div>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:640px" src="../../img/10-est/10-est-f017.webp" alt="Frequências absolutas, absolutas acumuladas e relativas acumuladas (Exemplo C)"></div><figcaption>Frequências absolutas, absolutas acumuladas e relativas acumuladas (Exemplo C)</figcaption></figure>
+</div>
+<p>A função cumulativa indica, para cada valor real $x$, a frequência absoluta (ou relativa) de observações menores ou iguais a $x$.</p>
+<p>$$N(x)=\begin{cases}0&amp;\text{se }x&lt;2\\3&amp;\text{se }2\le x&lt;3\\8&amp;\text{se }3\le x&lt;4\\19&amp;\text{se }4\le x&lt;5\\25&amp;\text{se }x\ge5\end{cases}$$</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:341px" src="../../img/10-est/10-est-f018.webp" alt="Gráfico da função cumulativa"></div><figcaption>Gráfico da função cumulativa</figcaption></figure>
+<div class="box def"><b class="t">Função cumulativa</b>
+<p>Sendo $x$ uma variável quantitativa discreta que toma os valores ordenados $x_0,x_1,x_2,\dots,x_k$, e as respectivas frequências absolutas $n_0,n_1,n_2,\dots,n_k$, a função cumulativa é obtida fazendo: $$N(x)=\begin{cases}0&amp;\text{se }x&lt;x_0\\n_0&amp;\text{se }x_0\le x&lt;x_1\\n_0+n_1&amp;\text{se }x_1\le x&lt;x_2\\\dots\\n_0+n_1+n_2+\dots+n_k&amp;\text{se }x\ge x_k\end{cases}$$</p>
+</div>
+<div class="box exemplo"><b class="t">Exemplo D – Variáveis contínuas</b>
+<p>A seguinte tabela representa a distribuição das alturas dos jogadores de uma equipa de basquetebol.</p>
+<div class="tw"><table><tr><th>Alturas dos jogadores (m)</th><th>$n_i$</th><th>$f_i$</th><th>$N_i$</th><th>$F_i$</th></tr><tr><td>$[1{,}75;\,1{,}83[$</td><td>3</td><td>0,17</td><td>3</td><td>0,17</td></tr><tr><td>$[1{,}83;\,1{,}91[$</td><td>4</td><td>0,22</td><td>7</td><td>0,39</td></tr><tr><td>$[1{,}91;\,1{,}99[$</td><td>6</td><td>0,33</td><td>13</td><td>0,72</td></tr><tr><td>$[1{,}99;\,2{,}07[$</td><td>3</td><td>0,17</td><td>16</td><td>0,89</td></tr><tr><td>$[2{,}07;\,2{,}15[$</td><td>2</td><td>0,11</td><td>18</td><td>1</td></tr><tr><td>Total</td><td>$N=18$</td><td>1</td><td></td><td></td></tr></table></div>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>30.</b> Com base no gráfico da função cumulativa do exemplo C, responde às seguintes questões:</p>
+<p class="q"><b>30.1.</b> Qual foi o mínimo de respostas correctas dadas pelos alunos?</p>
+<p class="q"><b>30.2.</b> Quantos alunos acertaram menos de 4 respostas?</p>
+<p class="q"><b>30.3.</b> Quantos alunos acertaram menos de 5 respostas?</p>
+<p class="q"><b>31.</b> Com o objectivo de fazer um estudo sobre o número de recargas de 50 000 dbs compradas em 15 dias, fez-se uma sondagem, tendo-se organizado os resultados na seguinte tabela:</p>
+<div class="tw"><table><tr><th>N.º de recargas compradas ($x_i$)</th><th>Frequência absoluta ($n_i$)</th></tr><tr><td>0</td><td>15</td></tr><tr><td>1</td><td>70</td></tr><tr><td>2</td><td>54</td></tr><tr><td>3</td><td>42</td></tr><tr><td>4</td><td>15</td></tr><tr><td>5</td><td>4</td></tr></table></div>
+<p>Desenha o gráfico da função cumulativa de frequências absolutas.</p>
+<p class="q"><b>32.</b> Uma companhia de seguros estudou, para uma amostra de 2500 apólices, o número de acidentes registados nos primeiros 5 anos de seguro. As conclusões estão representadas na função cumulativa seguinte.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:333px" src="../../img/10-est/10-est-f019.webp" alt="Função cumulativa do número de acidentes"></div><figcaption>Função cumulativa do número de acidentes</figcaption></figure>
+<p class="q"><b>32.1.</b> Qual é a percentagem de apólices com 2 acidentes?</p>
+<p class="q"><b>32.2.</b> Em quantas apólices se registaram menos de 2 acidentes?</p>
+<p class="q"><b>32.3.</b> Em quantas apólices se registaram dois ou três acidentes?</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>30.1</b> O mínimo foi $2$ respostas correctas.</p>
+<p><b>30.2</b> Menos de $4$: $N(3)=8$ alunos.</p>
+<p><b>30.3</b> Menos de $5$: $N(4)=19$ alunos.</p>
+<p><b>31.</b> $N=15+70+54+42+15+4=200$. Frequências absolutas acumuladas: $15$, $85$, $139$, $181$, $196$, $200$. Função em escada: $N(x)=0$ se $x&lt;0$; $15$ se $0\le x&lt;1$; $85$ se $1\le x&lt;2$; $139$ se $2\le x&lt;3$; $181$ se $3\le x&lt;4$; $196$ se $4\le x&lt;5$; $200$ se $x\ge5$.</p>
+<p><b>32.</b> Lendo o gráfico: $F(0)=0{,}45$, $F(1)=0{,}74$, $F(2)=0{,}91$, $F(3)=0{,}96$, $F(4)=1$.</p>
+<ul><li><b>32.1</b> $0{,}91-0{,}74=0{,}17$, isto é, $17\%$.</li><li><b>32.2</b> Menos de $2$ acidentes: $0{,}74\times2500=1850$ apólices.</li><li><b>32.3</b> Dois ou três: $0{,}96-0{,}74=0{,}22$, ou seja, $550$ apólices.</li></ul>
+</div>
+<h3 id="s1">Polígono de frequências acumuladas e função cumulativa</h3>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:457px" src="../../img/10-est/10-est-f020.webp" alt="Histograma e polígono de frequências absolutas simples"></div><figcaption>Histograma e polígono de frequências absolutas simples</figcaption></figure>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:589px" src="../../img/10-est/10-est-f021.webp" alt="Histograma e polígono de frequências absolutas acumuladas"></div><figcaption>Histograma e polígono de frequências absolutas acumuladas</figcaption></figure>
+<p>Unindo o ponto inferior do primeiro rectângulo com os pontos superiores dos rectângulos do histograma de frequências absolutas acumuladas obtemos o <b>polígono de frequências acumuladas</b>. Se prolongarmos os limites do polígono na horizontal obtemos o gráfico da função cumulativa. Podemos ainda ajustar uma curva (desenhada à mão) que melhor se ajuste e passe pelos pontos assinalados.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:434px" src="../../img/10-est/10-est-f022.webp" alt="Polígono de frequências acumuladas e função cumulativa"></div><figcaption>Polígono de frequências acumuladas e função cumulativa</figcaption></figure>
+<div class="box nota"><b class="t">Nota</b>
+<p>De igual forma se define função cumulativa para as frequências relativas acumuladas, que se representa por $F(x)$, quer para variáveis discretas ou contínuas.</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>33.</b> Num bairro da cidade de São Tomé inquiriu-se em cada casa quantos televisores possuíam. Foram obtidos os seguintes resultados:</p>
+<div class="tw"><table><tr><th>N.º de TV ($x_i$)</th><th>$n_i$</th></tr><tr><td>0</td><td>16</td></tr><tr><td>1</td><td>10</td></tr><tr><td>2</td><td>3</td></tr><tr><td>3</td><td>3</td></tr></table></div>
+<p class="q"><b>33.1.</b> Completa a tabela com a frequência relativa e as frequências acumuladas.</p>
+<p class="q"><b>33.2.</b> Esboça o gráfico da função cumulativa.</p>
+<p class="q"><b>33.3.</b> Quantas casas têm menos de três televisores?</p>
+<p class="q"><b>34.</b> O gráfico da função cumulativa das frequências relativas representa o número de acidentes semanais que ocorreram numa estrada de São Tomé durante 40 semanas. Constrói o gráfico da função cumulativa das frequências absolutas simples.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:294px" src="../../img/10-est/10-est-f023.webp" alt="Função cumulativa das frequências relativas"></div><figcaption>Função cumulativa das frequências relativas</figcaption></figure>
+<p class="q"><b>35.</b> Num posto de abastecimento de combustível fez-se o registo da quantidade, em litros, do abastecimento efectuado por 50 viaturas:</p>
+<div class="tw"><table><tr><th>N.º de litros</th><th>$n_i$</th></tr><tr><td>$[0,7[$</td><td>15</td></tr><tr><td>$[7,14[$</td><td>12</td></tr><tr><td>$[14,21[$</td><td>10</td></tr><tr><td>$[21,28[$</td><td>7</td></tr><tr><td>$[28,35[$</td><td>4</td></tr><tr><td>$[35,42[$</td><td>2</td></tr></table></div>
+<p class="q"><b>35.1.</b> Constrói o histograma e o polígono de frequências absolutas referente à distribuição.</p>
+<p class="q"><b>35.2.</b> Elabora uma tabela de frequências acumuladas.</p>
+<p class="q"><b>35.3.</b> Constrói o histograma e o polígono de frequências absolutas acumuladas.</p>
+<p class="q"><b>36.</b> O histograma da figura representa o tempo das chamadas realizadas a partir de um telefone fixo de um escritório durante o mês de Janeiro deste ano.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:294px" src="../../img/10-est/10-est-f024.webp" alt="Duração das chamadas"></div><figcaption>Duração das chamadas</figcaption></figure>
+<p class="q"><b>36.1.</b> Constrói uma tabela de frequências correspondente ao gráfico apresentado.</p>
+<p class="q"><b>36.2.</b> Qual a percentagem de chamadas de duração inferior a 2 minutos?</p>
+<p class="q"><b>36.3.</b> Constrói o gráfico da função cumulativa de frequências absolutas.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>33.1</b> $N=32$.</p>
+<div class="tw"><table><tr><th>$x_i$</th><th>$n_i$</th><th>$f_i$</th><th>$N_i$</th><th>$F_i$</th></tr><tr><td>0</td><td>16</td><td>0,500</td><td>16</td><td>0,500</td></tr><tr><td>1</td><td>10</td><td>0,3125</td><td>26</td><td>0,8125</td></tr><tr><td>2</td><td>3</td><td>0,09375</td><td>29</td><td>0,90625</td></tr><tr><td>3</td><td>3</td><td>0,09375</td><td>32</td><td>1</td></tr></table></div>
+<p><b>33.2</b> Função em escada: $0$ se $x&lt;0$; $0{,}5$ em $[0,1[$; $0{,}8125$ em $[1,2[$; $0{,}90625$ em $[2,3[$; $1$ para $x\ge3$.</p>
+<p><b>33.3</b> Menos de três televisores: $N(2)=29$ casas.</p>
+<p><b>34.</b> Pelo gráfico, $F=0{,}3$ em $[0,1[$, $0{,}7$ em $[1,2[$, $0{,}9$ em $[2,3[$ e $1$ a partir de $3$. Com $40$ semanas: $n_i=12,16,8,4$ para $0,1,2,3$ acidentes. Frequências absolutas acumuladas: $12,28,36,40$. O gráfico pedido é a escada com esses valores.</p>
+<p><b>35.1</b> Histograma e polígono: barras de largura $7$ e alturas $15,12,10,7,4,2$; o polígono une os pontos médios dos topos.</p>
+<p><b>35.2</b></p>
+<div class="tw"><table><tr><th>Litros</th><th>$n_i$</th><th>$N_i$</th></tr><tr><td>$[0,7[$</td><td>15</td><td>15</td></tr><tr><td>$[7,14[$</td><td>12</td><td>27</td></tr><tr><td>$[14,21[$</td><td>10</td><td>37</td></tr><tr><td>$[21,28[$</td><td>7</td><td>44</td></tr><tr><td>$[28,35[$</td><td>4</td><td>48</td></tr><tr><td>$[35,42[$</td><td>2</td><td>50</td></tr></table></div>
+<p><b>35.3</b> Histograma e polígono com as alturas $15,27,37,44,48,50$ (o polígono acumulado une os pontos $(7,15),(14,27),\dots,(42,50)$, partindo de $(0,0)$).</p>
+<p><b>36.1</b></p>
+<div class="tw"><table><tr><th>Tempo (s)</th><th>$n_i$</th><th>$N_i$</th></tr><tr><td>$[0,30[$</td><td>12</td><td>12</td></tr><tr><td>$[30,60[$</td><td>25</td><td>37</td></tr><tr><td>$[60,90[$</td><td>38</td><td>75</td></tr><tr><td>$[90,120[$</td><td>42</td><td>117</td></tr><tr><td>$[120,150[$</td><td>27</td><td>144</td></tr><tr><td>$[150,180[$</td><td>19</td><td>163</td></tr><tr><td>$[180,210[$</td><td>10</td><td>173</td></tr><tr><td>$[210,240[$</td><td>4</td><td>177</td></tr></table></div>
+<p><b>36.2</b> Duração inferior a $2$ minutos ($120$ s): $117$ chamadas em $177$, isto é, $\dfrac{117}{177}\approx66{,}1\%$.</p>
+<p><b>36.3</b> Gráfico em escada com os valores acumulados $12,37,75,117,144,163,173,177$ nos extremos superiores das classes.</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="10-t3-08">Marcar como concluída</button></div></article><nav class="lnav"><a href="07.html">← Anterior · 7</a><a href="index.html">☰ Índice</a><a href="09.html">Seguinte · 9 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

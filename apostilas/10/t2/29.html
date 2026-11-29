@@ -1,0 +1,51 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Zeros e factorização de um polinómio · Tema 2 – Funções</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">10.ª Classe</a> <span>›</span> <a href="index.html">Tema 2 – Funções</a> <span>›</span> <b>Lição 29</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 2 – Funções · lição 29 de 31</small><h1>Zeros e factorização de um polinómio</h1><p>Funções polinomiais. Polinómios</p></div><nav class="lnav"><a href="28.html">← Anterior · 28</a><a href="index.html">☰ Índice</a><a href="30.html">Seguinte · 30 →</a></nav><article class="lesson"><p>O resultado anterior revela-se muito útil quando queremos decompor um polinómio em factores de primeiro grau. Estudemos alguns exemplos.</p>
+<div class="box exemplo"><b class="t">Exemplo 1</b>
+<p>Decompor em factores o polinómio $P(x)=3x^2-x-4$.</p>
+<p>Como o polinómio é do 2.º grau utilizamos a fórmula resolvente para calcular as suas raízes:</p>
+<p>$$3x^2-x-4=0\Leftrightarrow x=\frac{1\pm\sqrt{1-4\times3\times(-4)}}{2\times3}\Leftrightarrow x=\frac{1\pm\sqrt{49}}6\Leftrightarrow x=\frac{1\pm7}6\Leftrightarrow x=\frac43\vee x=-1$$</p>
+<p>Como $\alpha_1=-1$ e $\alpha_2=\dfrac43$, $P(x)$ é divisível por $x+1$ e por $x-\dfrac43$. Então: $P(x)=3(x+1)\left(x-\dfrac43\right)$.</p>
+</div>
+<div class="box exemplo"><b class="t">Exemplo 2</b>
+<p>Decompor o polinómio $A(x)=2x^3-7x^2-14x-5$ sabendo que é divisível por $x+1$.</p>
+<p>Se o polinómio é divisível por $x+1$, $-1$ é uma raiz do polinómio. Calculemos o quociente de $A(x)$ por $x+1$ aplicando a regra de Ruffini:</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:480px" src="../../img/10-fun/10-fun-f085.webp" alt="Regra de Ruffini: divisão de A(x) por x + 1"></div><figcaption>Regra de Ruffini: divisão de A(x) por x + 1</figcaption></figure>
+<p>$Q(x)=2x^2-9x-5$. Podemos, portanto, escrever $A(x)=(x+1)(2x^2-9x-5)$. Mas, como o segundo factor é um polinómio de grau 2, utilizamos a fórmula resolvente para determinar, se existirem, as raízes deste factor:</p>
+<p>$$2x^2-9x-5=0\Leftrightarrow x=\frac{9\pm\sqrt{81-4\times2\times(-5)}}{2\times2}=\frac{9\pm\sqrt{121}}4\Leftrightarrow x=\frac{9\pm11}4\Leftrightarrow x=5\vee x=-\frac12$$</p>
+<p>Temos assim as raízes $\alpha_1=-1$, $\alpha_2=-\dfrac12$ e $\alpha_3=5$; $a_0=2$:</p>
+<p>$$A(x)=2(x+1)\left(x+\frac12\right)(x-5)$$</p>
+</div>
+<div class="box exemplo"><b class="t">Exemplo 3</b>
+<p>Decompor em factores o polinómio $B(x)=3x^4-9x^2+6$ sabendo que $-1$ e $1$ são raízes do polinómio.</p>
+<p>Calculemos o quociente de $3x^4-9x^2+6$ por $x+1$ e por $x-1$ utilizando a regra de Ruffini.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:488px" src="../../img/10-fun/10-fun-f086.webp" alt="Regra de Ruffini aplicada duas vezes"></div><figcaption>Regra de Ruffini aplicada duas vezes</figcaption></figure>
+<p>$Q(x)=3x^2-6$. Podemos, portanto, escrever $B(x)=(x+1)(x-1)(3x^2-6)$. Vamos agora determinar, se existirem, as raízes de $3x^2-6$:</p>
+<p>$$3x^2-6=0\Leftrightarrow3x^2=6\Leftrightarrow x^2=\frac63\Leftrightarrow x^2=2\Leftrightarrow x=\pm\sqrt2$$</p>
+<p>O polinómio tem 4 raízes: $-\sqrt2$, $-1$, $1$, $\sqrt2$ e $a_0=3$. Então: $B(x)=3(x+\sqrt2)(x+1)(x-1)(x-\sqrt2)$.</p>
+</div>
+<div class="box res"><b class="t">Decomposição em factores</b>
+<p>Se um polinómio tiver grau $n$, poderá ter no máximo $n$ raízes $\alpha_1,\alpha_2,\alpha_3,\dots,\alpha_n$. A sua decomposição será:</p>
+<p>$$P(x)=a_0(x-\alpha_1)(x-\alpha_2)\dots(x-\alpha_n)$$</p>
+<p>em que $a_0$ é o coeficiente do termo de mais alto grau.</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>75.</b> Decompõe em factores os polinómios seguintes:</p>
+<p class="q"><b>75.1.</b> $x^2-5x+6$ 75.2. $6x^2-19x+10$ 75.3. $66+5x-x^2$</p>
+<p class="q"><b>75.4.</b> $x^3+2x^2+5x$ 75.5. $x^3-49x$</p>
+<p class="q"><b>75.6.</b> $x^3+2x^2-x+6$, sendo $-3$ uma das raízes.</p>
+<p class="q"><b>75.7.</b> $x^4+3x^3-x^2-3x$, sabendo que admite as raízes 1 e $-1$.</p>
+<p class="q"><b>75.8.</b> $-x^3+x^2+x+95$, sabendo que é divisível por $x-5$.</p>
+<p class="q"><b>76.</b> De um polinómio $P(x)$ de terceiro grau sabemos que: $-2$, $2$ e $3$ são os seus zeros e $P(-1)=1$. Determina $P(x)$.</p>
+<p class="q"><b>77.</b> Determina o polinómio $A(x)$ de quarto grau, sabendo que 2 e 1 são zeros de multiplicidade 2 e o resto da divisão de $A(x)$ por $x+1$ é 3.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>75.1</b> $(x-2)(x-3)$.</p>
+<p><b>75.2</b> Zeros $\dfrac52$ e $\dfrac23$: $6\left(x-\dfrac52\right)\left(x-\dfrac23\right)=(2x-5)(3x-2)$.</p>
+<p><b>75.3</b> $-x^2+5x+66$ tem zeros $-6$ e $11$: $-(x+6)(x-11)$.</p>
+<p><b>75.4</b> $x(x^2+2x+5)$; o factor de $2.º$ grau tem $\Delta=4-20&lt;0$, é irredutível.</p>
+<p><b>75.5</b> $x(x^2-49)=x(x-7)(x+7)$.</p>
+<p><b>75.6</b> Ruffini com $-3$: linha $1,-1,2,0$, logo $(x+3)(x^2-x+2)$ ($\Delta=1-8&lt;0$).</p>
+<p><b>75.7</b> $x(x^3+3x^2-x-3)=x\left[x^2(x+3)-(x+3)\right]=x(x+3)(x-1)(x+1)$.</p>
+<p><b>75.8</b> Ruffini com $5$: linha $-1,-4,-19,0$, logo $-(x-5)(x^2+4x+19)$ ($\Delta=16-76&lt;0$).</p>
+<p><b>76.</b> $P(x)=a(x+2)(x-2)(x-3)$. $P(-1)=a\times1\times(-3)\times(-4)=12a=1\iff a=\dfrac1{12}$. Logo $P(x)=\dfrac1{12}(x+2)(x-2)(x-3)=\dfrac1{12}(x^3-3x^2-4x+12)$.</p>
+<p><b>77.</b> $A(x)=a(x-2)^2(x-1)^2$. $A(-1)=a\times9\times4=36a=3\iff a=\dfrac1{12}$. Logo $A(x)=\dfrac1{12}(x-2)^2(x-1)^2$.</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="10-t2-29">Marcar como concluída</button></div></article><nav class="lnav"><a href="28.html">← Anterior · 28</a><a href="index.html">☰ Índice</a><a href="30.html">Seguinte · 30 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

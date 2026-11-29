@@ -1,0 +1,79 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Equações e inequações de grau superior a 2 · Tema 2 – Funções</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">10.ª Classe</a> <span>›</span> <a href="index.html">Tema 2 – Funções</a> <span>›</span> <b>Lição 30</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 2 – Funções · lição 30 de 31</small><h1>Equações e inequações de grau superior a 2</h1><p>Funções polinomiais. Polinómios</p></div><nav class="lnav"><a href="29.html">← Anterior · 29</a><a href="index.html">☰ Índice</a><a href="31.html">Seguinte · 31 →</a></nav><article class="lesson"><p>Não dispondo de fórmulas resolventes, a resolução de equações e inequações do 3.º e do 4.º grau far-se-á pela lei do anulamento do produto, nos casos em que é fácil encontrar uma ou duas raízes algébricas, ou graficamente.</p>
+<div class="box exemplo"><b class="t">Exemplo 1</b>
+<p>Sendo $P(x)=x^3-2x^2-x+2$, resolver a equação $P(x)=0$.</p>
+<p>É necessário «descobrir» uma raiz do polinómio. Como o termo independente é 2, é possível que o polinómio $P(x)$ seja divisível por $x-2$. Vamos verificar utilizando a regra de Ruffini.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:310px" src="../../img/10-fun/10-fun-f087.webp" alt="Regra de Ruffini: divisão de P(x) por x − 2"></div><figcaption>Regra de Ruffini: divisão de P(x) por x − 2</figcaption></figure>
+<p>$Q(x)=x^2-1$. As raízes de $x^2-1$ são $-1$ e $1$. Então $P(x)=(x-2)(x+1)(x-1)$. Agora que o polinómio está decomposto em factores, podemos resolver a equação $P(x)=0$ através da lei do anulamento do produto:</p>
+<p>$$P(x)=0\Leftrightarrow(x-2)(x+1)(x-1)=0\Leftrightarrow x=2\vee x=-1\vee x=1$$</p>
+<p>$S=\{-1,1,2\}$</p>
+</div>
+<div class="box exemplo"><b class="t">Exemplo 2</b>
+<p>Resolver a equação $2x^3+9x^2+12x+4=0$, sabendo que uma das raízes é $-2$. Vamos dividir $P(x)=2x^3+9x^2+12x+4$ por $x+2$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:294px" src="../../img/10-fun/10-fun-f088.webp" alt="Regra de Ruffini: divisão de P(x) por x + 2"></div><figcaption>Regra de Ruffini: divisão de P(x) por x + 2</figcaption></figure>
+<p>$Q(x)=2x^2+5x+2$. As raízes de $2x^2+5x+2$ são $-2$ e $-\dfrac12$. $P(x)=2(x+2)^2\left(x+\dfrac12\right)$.</p>
+<p>Agora que o 1.º membro da equação está decomposto num produto de factores podemos resolver a equação através da lei do anulamento do produto. Repara que o polinómio tem duas raízes $-2$, ou seja, $-2$ é raiz <b>dupla</b>. A raiz $-\dfrac12$ é raiz simples.</p>
+<p>$$P(x)=0\Leftrightarrow x+2=0\vee x+\frac12=0\Leftrightarrow x=-2\vee x=-\frac12$$</p>
+<p>Logo, $S=\left\{-2,-\dfrac12\right\}$.</p>
+</div>
+<div class="box exemplo"><b class="t">Exemplo 3</b>
+<p>Considera $P(x)=4x^4-15x^2-4$ e determina o conjunto de valores de $x$ para os quais: a) $P(x)=0$ (equação biquadrada); b) $P(x)&gt;0$ (inequação).</p>
+<p><b>Resolução.</b></p>
+<p><b>a)</b> A equação $4x^4-15x^2-4=0$ é do 4.º grau e tem nulos os termos do 3.º grau e do 1.º grau. A esta equação chama-se <b>equação biquadrada</b>. Para resolvermos uma equação biquadrada, fazemos uma mudança de variável de modo a obter uma equação do 2.º grau. Se na equação $4x^4-15x^2-4=0$ substituirmos $x^2$ por $y$, vem $4y^2-15y-4=0$. Calculemos as raízes desta nova equação:</p>
+<p>$$y=\frac{15\pm\sqrt{225-4\times4\times(-4)}}{2\times4}\Leftrightarrow y=\frac{15\pm17}8\Leftrightarrow y=4\vee y=-\frac14$$</p>
+<p>Como $x^2=y$, vem $x^2=4\Leftrightarrow x=-2\vee x=2$ e $x^2=-\dfrac14$ é impossível. Então $P(x)=0\Leftrightarrow x=2\vee x=-2$; $\ S=\{-2,2\}$.</p>
+<p><b>b)</b> Trata-se de resolver a inequação $P(x)&gt;0$. Decompondo o 1.º membro em factores, vem $4(x^2-4)\left(x^2+\dfrac14\right)&gt;0$. Visto que $\left(x^2+\dfrac14\right)&gt;0$, $\forall x\in\mathbb{R}$, temos que estudar $(x^2-4)&gt;0\Leftrightarrow x&lt;-2\vee x&gt;2$. O conjunto das soluções é $S=\,]-\infty,-2[\,\cup\,]2,+\infty[$.</p>
+</div>
+<div class="box exemplo"><b class="t">Exemplo 4</b>
+<p>Determina quais os números reais cujo cubo é menor que o próprio número.</p>
+<p><b>Resolução.</b> $x^3&lt;x\Leftrightarrow x^3-x&lt;0\Leftrightarrow x(x^2-1)&lt;0$.</p>
+<p>Neste caso qualquer dos factores pode ser positivo ou negativo, pelo que é conveniente organizar um quadro onde se registam os sinais de cada um dos factores. O factor $x$ anula-se para $x=0$ e é do 1.º grau; o factor $x^2-1$ anula-se para $x=\pm1$, é do 2.º grau e é positivo fora do intervalo das raízes. Marcam-se num eixo os valores que anulam cada um dos factores, por ordem crescente, e sob ele constrói-se o quadro de sinais.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:640px" src="../../img/10-fun/10-fun-f089.webp" alt="Quadro de sinais de x(x² − 1)"></div><figcaption>Quadro de sinais de x(x² − 1)</figcaption></figure>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:333px" src="../../img/10-fun/10-fun-f090.webp" alt="Sinal dos factores x − 1 e x² − 1"></div><figcaption>Sinal dos factores x − 1 e x² − 1</figcaption></figure>
+<div class="tw"><table><tr><th>$x$</th><th>$]-\infty,-1[$</th><th>$-1$</th><th>$]-1,0[$</th><th>$0$</th><th>$]0,1[$</th><th>$1$</th><th>$]1,+\infty[$</th></tr><tr><td>$x$</td><td>$-$</td><td>$-$</td><td>$-$</td><td>$0$</td><td>$+$</td><td>$+$</td><td>$+$</td></tr><tr><td>$x^2-1$</td><td>$+$</td><td>$0$</td><td>$-$</td><td>$-$</td><td>$-$</td><td>$0$</td><td>$+$</td></tr><tr><td>$x(x^2-1)$</td><td>$-$</td><td>$0$</td><td>$+$</td><td>$0$</td><td>$-$</td><td>$0$</td><td>$+$</td></tr></table></div>
+<p>O produto é negativo para $x\in\,]-\infty,-1[\,\cup\,]0,1[$. Os números reais que satisfazem esta condição são os desta reunião de intervalos. Se a condição fosse $x^3\le x$, o conjunto das soluções seria $S=\,]-\infty,-1]\,\cup\,[0,1]$.</p>
+</div>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>78.</b> Resolve as equações:</p>
+<p class="q"><b>78.1.</b> $p^4-13p^2+36=0$</p>
+<p class="q"><b>78.2.</b> $x^4-15x^2-16=0$</p>
+<p class="q"><b>78.3.</b> $16x^4-8x^2-1=0$</p>
+<p class="q"><b>78.4.</b> $x^4-13x^2+36=0$, sabendo que tem as raízes 2 e 3.</p>
+<p class="q"><b>78.5.</b> $6x^3-11x^2+6x-1=0$, sabendo que tem a raiz 1.</p>
+<p class="q"><b>79.</b> Resolve cada uma das equações depois de descobrir uma das raízes:</p>
+<p class="q"><b>79.1.</b> $x^3+2x^2-x-2=0$</p>
+<p class="q"><b>79.2.</b> $m^3+3m^2-4m-12=0$</p>
+<p class="q"><b>80.</b> O polinómio $P(x)=x^4+2x^3-4x^2-2x+3$ admite raízes que são divisores inteiros do termo independente.</p>
+<p class="q"><b>80.1.</b> Decompõe $P(x)$ em factores.</p>
+<p class="q"><b>80.2.</b> Resolve a equação $P(x)=0$.</p>
+<p class="q"><b>81.</b> Resolve as inequações:</p>
+<p class="q"><b>81.1.</b> $x^3-6x^2+8x\le0$</p>
+<p class="q"><b>81.2.</b> $x^3-2x^2-5x+6\ge0$</p>
+<p class="q"><b>81.3.</b> $(x-2)^2\times(x-1)^3\ge0$</p>
+<p class="q"><b>81.4.</b> $(x^2-9)(x+2)&lt;0$</p>
+<p class="q"><b>81.5.</b> $m^4+2m^3-3m^2-8m-4\le0$</p>
+<p class="q"><b>81.6.</b> $(3-x)(x^2-100)\le0$</p>
+<p class="q"><b>82.</b> Considera o polinómio $P(x)=3x^4-ax^2+1$, com $a\in\mathbb{R}$.</p>
+<p class="q"><b>82.1.</b> Determina $a$ de modo que o polinómio seja divisível por $x+1$.</p>
+<p class="q"><b>82.2.</b> Considera $a=2$ e resolve a condição $P(x)\ge0$.</p>
+<p class="q"><b>83.</b> Determina os números reais tais que o seu quadrado é maior que o dobro do seu cubo.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>78.1</b> Fazendo $y=p^2$: $y^2-13y+36=0\iff y=4\lor y=9$. $p=\pm2$ ou $p=\pm3$.</p>
+<p><b>78.2</b> $y=x^2$: $y^2-15y-16=0\iff y=16\lor y=-1$. Como $x^2=-1$ é impossível, $x=\pm4$.</p>
+<p><b>78.3</b> $y=x^2$: $16y^2-8y-1=0\iff y=\dfrac{8\pm8\sqrt2}{32}=\dfrac{1\pm\sqrt2}4$. Só $y=\dfrac{1+\sqrt2}4&gt;0$ serve: $x=\pm\dfrac{\sqrt{1+\sqrt2}}2$.</p>
+<p><b>78.4</b> É a equação de 78.1: $x=-3,-2,2,3$.</p>
+<p><b>78.5</b> Ruffini com $1$: linha $6,-5,1,0$. $6x^2-5x+1=0\iff x=\dfrac12\lor x=\dfrac13$. $S=\left\{\dfrac13,\dfrac12,1\right\}$.</p>
+<p><b>79.1</b> $x=1$ é raiz. Ruffini: $1,3,2,0$; $x^2+3x+2=0\iff x=-1\lor x=-2$. $S=\{-2,-1,1\}$.</p>
+<p><b>79.2</b> $m=2$ é raiz ($8+12-8-12=0$). Ruffini: $1,5,6,0$; $m^2+5m+6=0\iff m=-2\lor m=-3$. $S=\{-3,-2,2\}$.</p>
+<p><b>80.1</b> $P(1)=1+2-4-2+3=0$. Ruffini com $1$: $1,3,-1,-3,0$, logo $P=(x-1)(x^3+3x^2-x-3)=(x-1)(x+3)(x^2-1)$. Assim, $P(x)=(x-1)^2(x+1)(x+3)$.</p>
+<p><b>80.2</b> $P(x)=0\iff x=1$ (dupla) $\lor\ x=-1\lor x=-3$.</p>
+<p><b>81.1</b> $x(x-2)(x-4)\le0$: $S=]-\infty,0]\cup[2,4]$.</p>
+<p><b>81.2</b> $x^3-2x^2-5x+6=(x-1)(x-3)(x+2)$ (Ruffini com $1$: $1,-1,-6,0$). $S=[-2,1]\cup[3,+\infty[$.</p>
+<p><b>81.3</b> $(x-2)^2\ge0$, e vale $0$ em $x=2$. O sinal depende de $(x-1)^3\ge0\iff x\ge1$. $S=[1,+\infty[$.</p>
+<p><b>81.4</b> $(x-3)(x+3)(x+2)&lt;0$: $S=]-\infty,-3[\,\cup\,]-2,3[$.</p>
+<p><b>81.5</b> $m^4+2m^3-3m^2-8m-4=(m-2)(m+1)^2(m+2)$ (Ruffini com $2$ e com $-1$). O sinal é o de $(m-2)(m+2)$, excepto em $m=-1$, onde é nulo. $S=[-2,2]$.</p>
+<p><b>81.6</b> $(3-x)(x-10)(x+10)\le0\iff(x-3)(x-10)(x+10)\ge0$: $S=[-10,3]\cup[10,+\infty[$.</p>
+<p><b>82.1</b> $P(-1)=3-a+1=0\iff a=4$.</p>
+<p><b>82.2</b> $P(x)=3x^4-2x^2+1$. Com $y=x^2$: $3y^2-2y+1$ tem $\Delta=4-12&lt;0$ e $a&gt;0$, logo é sempre positivo. $P(x)\ge0$ para todo o $x$: $S=\mathbb{R}$.</p>
+<p><b>83.</b> $x^2&gt;2x^3\iff x^2(1-2x)&gt;0\iff x&lt;\dfrac12\land x\ne0$. São os números de $]-\infty,0[\,\cup\,]0,\dfrac12[$.</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="10-t2-30">Marcar como concluída</button></div></article><nav class="lnav"><a href="29.html">← Anterior · 29</a><a href="index.html">☰ Índice</a><a href="31.html">Seguinte · 31 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

@@ -1,0 +1,43 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Divisão inteira de polinómios · Tema 2 – Funções</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">10.ª Classe</a> <span>›</span> <a href="index.html">Tema 2 – Funções</a> <span>›</span> <b>Lição 26</b></div></div></header><main class="wrap"><div class="hero"><small>Tema 2 – Funções · lição 26 de 31</small><h1>Divisão inteira de polinómios</h1><p>Funções polinomiais. Polinómios</p></div><nav class="lnav"><a href="25.html">← Anterior · 25</a><a href="index.html">☰ Índice</a><a href="27.html">Seguinte · 27 →</a></nav><article class="lesson"><p>No conjunto $\mathbb{N}$, efectuar a divisão inteira de um número $A$ por um número $B$ é encontrar um número natural $Q$ (quociente) e um número natural $R$ (resto), tais que $A=B\times Q+R$, com $0\le R&lt;B$.</p>
+<div class="box nota"><b class="t">Em $\mathbb{N}$</b>
+<p>$38475:42=914$, com resto 7, ou seja, $38475=42\times914+7$. Dividendo $=$ divisor $\times$ quociente $+$ resto.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:240px" src="../../img/10-fun/10-fun-f081.webp" alt="Divisão inteira de 38475 por 42"></div><figcaption>Divisão inteira de 38475 por 42</figcaption></figure>
+</div>
+<p>No conjunto dos polinómios tudo se passa de modo idêntico. A divisão inteira do polinómio $A(x)$ pelo polinómio $B(x)$ consiste em determinar dois polinómios $Q(x)$ e $R(x)$ tais que $$A(x)=B(x)\times Q(x)+R(x)$$ sendo o grau de $R(x)$ menor que o grau de $B(x)$, ou $R(x)=0$. Quando $R(x)=0$ diz-se que a divisão é <b>exacta</b>.</p>
+<h3 id="s1">Algoritmo da divisão inteira</h3>
+<div class="box exemplo"><b class="t">Exemplo</b>
+<p>Calculemos o quociente e o resto da divisão inteira do polinómio $A(x)=-3x^2+5x^4+x-1$ pelo polinómio $B(x)=x+2$.</p>
+<figure class="fig"><div class="frame"><img loading="lazy" style="width:640px" src="../../img/10-fun/10-fun-f082.webp" alt="Algoritmo da divisão inteira de A(x) por B(x)"></div><figcaption>Algoritmo da divisão inteira de A(x) por B(x)</figcaption></figure>
+<p>1.º) Ordenam-se os polinómios dividendo e divisor segundo as potências decrescentes de $x$, escrevendo também os termos nulos quando o dividendo não é um polinómio completo.</p>
+<p>2.º) Divide-se o termo de maior grau do polinómio dividendo pelo termo de maior grau do polinómio divisor. Obtemos o termo de maior grau do polinómio quociente: $5x^4:x=5x^3$.</p>
+<p>3.º) Multiplica-se esse termo do quociente por cada um dos termos do polinómio divisor e escreve-se o simétrico do produto por baixo do monómio do mesmo grau que se encontra no dividendo. Em seguida adicionam-se os monómios do mesmo grau e obtém-se o primeiro resto parcial.</p>
+<p>4.º) Divide-se o termo de maior grau do resto parcial pelo termo de maior grau do polinómio divisor para obtermos o segundo termo do quociente: $-10x^3:x=-10x^2$.</p>
+<p>O processo repete-se até que o polinómio resto tenha um grau inferior ao do polinómio divisor.</p>
+<p>Portanto, $Q(x)=5x^3-10x^2+17x-33$ e $R(x)=65$.</p>
+</div>
+<p>O grau do quociente é igual à diferença entre os graus do dividendo e do divisor. O quociente é de grau 3: grau 4 (do dividendo) $-$ grau 1 (do divisor).</p>
+<div class="box ex"><b class="t">Exercícios</b>
+<p class="q"><b>67.</b> Calcula e escreve o resultado na forma do polinómio reduzido e ordenado:</p>
+<p class="q"><b>67.1.</b> $(x+1)^2-3x(-x+1)$</p>
+<p class="q"><b>67.2.</b> $(x^2+4)-(2-x)(2+x)$</p>
+<p class="q"><b>67.3.</b> $-(x-3)^2-(x-1)(x+3)$</p>
+<p class="q"><b>68.</b> Determina o quociente e o resto da divisão inteira de:</p>
+<p class="q"><b>68.1.</b> $3x^4-4x^3-5x+10$ por $3x+2$</p>
+<p class="q"><b>68.2.</b> $x^4-8$ por $x^2+2$</p>
+<p class="q"><b>68.3.</b> $x^4-8$ por $x^2+x$</p>
+<p class="q"><b>69.</b> Determina o polinómio que:</p>
+<p class="q"><b>69.1.</b> dividido por $x^2+3x-1$ tem como quociente $3x-2$ e resto $5x+4$.</p>
+<p class="q"><b>69.2.</b> dividido por $x^3-1$ tem como quociente $x^2-1$ e resto $x-1$.</p>
+<p class="q"><b>69.3.</b> dividido por $x-1$ tem como quociente $x^2+x+1$ e resto zero.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>67.1</b> $x^2+2x+1+3x^2-3x=4x^2-x+1$.</p>
+<p><b>67.2</b> $x^2+4-(4-x^2)=2x^2$.</p>
+<p><b>67.3</b> $-(x^2-6x+9)-(x^2+2x-3)=-2x^2+4x-6$.</p>
+<p><b>68.1</b> $Q(x)=x^3-2x^2+\dfrac43x-\dfrac{23}9$ e $R=\dfrac{136}9$. (Verificação: $P\!\left(-\dfrac23\right)=\dfrac{136}9$.)</p>
+<p><b>68.2</b> $Q(x)=x^2-2$ e $R(x)=-4$.</p>
+<p><b>68.3</b> $Q(x)=x^2-x+1$ e $R(x)=-x-8$.</p>
+<p><b>69.1</b> $(x^2+3x-1)(3x-2)+5x+4=3x^3+7x^2-4x+6$.</p>
+<p><b>69.2</b> $(x^3-1)(x^2-1)+x-1=x^5-x^3-x^2+x$.</p>
+<p><b>69.3</b> $(x-1)(x^2+x+1)=x^3-1$.</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="10-t2-26">Marcar como concluída</button></div></article><nav class="lnav"><a href="25.html">← Anterior · 25</a><a href="index.html">☰ Índice</a><a href="27.html">Seguinte · 27 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>
