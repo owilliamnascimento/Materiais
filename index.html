@@ -29647,7 +29647,8 @@ function desenhar(q) {
     return `<details class="uc"${abre}>
       <summary><span class="uc-nome">${destaque(uc.nome, q)}${uc.temas ? "" : `<span class="uc-info">${esc(uc.info || "")}</span>`}</span></summary>
       <div class="uc-corpo">
-        ${uc.temas ? grupoTemas(temas, q) : `${grupo("livros", "Livros", livros, q, "ficheiro")}
+        ${uc.temas ? `${grupoTemas(temas, q)}
+        ${grupo("videos", "Vídeos", videos, q, "video")}` : `${grupo("livros", "Livros", livros, q, "ficheiro")}
         ${grupo("slides", "Slides", slides, q, "ficheiro")}
         ${grupo("videos", "Vídeos", videos, q, "video")}
         ${uc.tabelas ? grupo("tabelas", "Tabelas estatísticas", tabelas, q, "ficheiro") : ""}
