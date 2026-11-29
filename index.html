@@ -347,6 +347,29 @@
   .qz-topico span { flex: 1; font-weight: 700; }
   .qz-topico em { font-style: normal; opacity: .75; font-size: .9rem; }
   .btn-amarelo:disabled { opacity: .45; cursor: not-allowed; }
+
+  /* ---------- Nova organização: separadores (Matemática · Inglês · Superior) ---------- */
+  .v-tabs{display:flex;gap:4px;background:#E4ECF8;border-radius:14px;padding:4px;margin:6px 0 16px}
+  .v-tabs a{flex:1;text-align:center;padding:10px 6px;border-radius:11px;font-weight:800;font-size:.95rem;color:#4B5D7F;text-decoration:none}
+  .v-tabs a.on{background:#fff;color:var(--acento);box-shadow:0 1px 3px rgba(15,42,74,.12)}
+  .v-card{background:#fff;border:1px solid var(--borda);border-radius:16px;box-shadow:0 6px 20px rgba(15,42,74,.07);padding:6px 16px;margin-bottom:14px}
+  .v-row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 0;border-top:1px solid #EDF1F8;text-decoration:none;color:var(--ink)}
+  .v-row:first-child{border-top:0}.v-row b{display:block;font-size:1.05rem}.v-row small{color:var(--ink-soft)}.v-row i{font-style:normal;color:#7B8AA6;font-size:1.4rem}
+  .v-h{font-weight:800;font-size:1.15rem;margin:18px 2px 8px}
+  .v-back{display:inline-block;margin:4px 0 6px;color:var(--acento);font-weight:800;text-decoration:none}
+  .v-tit{font-size:1.6rem;font-weight:800;margin:0 0 10px;letter-spacing:-.02em}
+  .v-pills{display:flex;gap:6px;overflow-x:auto;margin:0 0 12px;padding-bottom:4px}
+  .v-pills a{white-space:nowrap;background:#fff;border:1px solid var(--borda);border-radius:999px;padding:8px 14px;font-weight:700;font-size:.9rem;color:#4B5D7F;text-decoration:none}
+  .v-pills a.on{background:var(--acento);border-color:var(--acento);color:#fff}
+  .v-aula{display:flex;align-items:center;gap:8px;padding:12px 0;border-top:1px solid #EDF1F8}.v-aula:first-child{border-top:0}
+  .v-aula b{color:var(--acento);min-width:22px;font-size:.85rem}
+  .v-tt{flex:1;font-weight:700;line-height:1.25}
+  .v-bs{display:flex;gap:5px;flex:none}
+  .v-b{border-radius:999px;padding:7px 11px;font-weight:700;font-size:.78rem;text-decoration:none;white-space:nowrap}
+  .v-b1{background:var(--acento);color:#fff}.v-b2{background:#fff;color:#1D4ED8;border:1.5px solid #BCD0FB;padding:5.5px 9.5px}.v-b3{background:#0F9D8A;color:#fff}
+  .v-breve,.v-vazio{color:var(--ink-soft);font-size:.9rem}.v-vazio{padding:12px 0;margin:0}
+  .v-tt{min-width:0;overflow-wrap:anywhere}
+  @media (max-width:560px){.v-aula{gap:6px}.v-tt{font-size:.78rem}.v-bs{gap:3px}.v-b{padding:6px 6px;font-size:.6rem}.v-b2{padding:4.5px 4.5px}.v-aula b{min-width:18px}}
 </style>
 </head>
 <body>
@@ -29630,7 +29653,7 @@ function grupoTemas(itens, q) {
   </section>`;
 }
 
-function desenhar(q) {
+function desenharBusca(q) {
   const lista = $("lista");
   let total = 0, ucsVisiveis = 0;
   const html = UCS.map((uc, ix) => {
@@ -30120,6 +30143,109 @@ function medirTopo() {
 medirTopo();
 window.addEventListener("resize", medirTopo);
 window.addEventListener("load", medirTopo);
+
+/* =====================================================================
+   NOVA ORGANIZAÇÃO — separadores Matemática · Inglês · Superior
+   ===================================================================== */
+const TIPOS = [["slides","Slides"],["livros","Livros"],["videos","Vídeos"],["tabelas","Tabelas"],["fichas","Fichas"],["trabalhos","Trabalhos"],["avaliacoes","Avaliações"]];
+const areaDe = uc => /^Matemática –/.test(uc.nome) ? "mat" : /^Inglês/.test(uc.nome) ? "ing" : "sup";
+const ixDe = a => UCS.map((u, i) => i).filter(i => areaDe(UCS[i]) === a);
+let VISTA = { aba: "mat" };
+function lerVista() {
+  let m = location.hash.match(/^#\/(mat|ing|sup)$/);
+  if (m) return { aba: m[1] };
+  m = location.hash.match(/^#\/uc\/(\d+)(?:\/([a-z]+))?$/);
+  if (m && UCS[+m[1]]) return { uc: +m[1], tipo: m[2] || "" };
+  return null;
+}
+function vBotoes(it) {
+  if (it.youtube) return `<a class="v-b v-b1" href="${esc(it.youtube)}" target="_blank" rel="noopener">Abrir</a>`;
+  if (it.drive) {
+    const id = encodeURIComponent(it.drive);
+    return `<a class="v-b v-b1" href="https://drive.google.com/file/d/${id}/view" target="_blank" rel="noopener">Abrir</a>` +
+           `<a class="v-b v-b2" href="https://drive.google.com/uc?export=download&id=${id}" rel="noopener">Descarregar</a>`;
+  }
+  if (it.url) return `<a class="v-b v-b1" href="${esc(it.url)}" target="_blank" rel="noopener">Abrir</a>` +
+                     `<a class="v-b v-b2" href="${esc(it.url)}" target="_blank" rel="noopener">Descarregar</a>`;
+  return `<span class="v-breve">Em breve</span>`;
+}
+function vExercicios(it) {
+  if (it.drive) return `<a class="v-b v-b3" href="https://drive.google.com/file/d/${encodeURIComponent(it.drive)}/view" target="_blank" rel="noopener">Exercícios</a>`;
+  if (it.url) return `<a class="v-b v-b3" href="${esc(it.url)}" target="_blank" rel="noopener">Exercícios</a>`;
+  return "";
+}
+function vLinhas(itens) {
+  const re = /^\s*(?:Aula\s*)?(\d{1,3})\s*[-–:.]?\s*(.*)$/i;
+  const linhas = [], mapa = new Map();
+  itens.forEach(it => {
+    const m = it.titulo.match(re);
+    if (!m) { linhas.push({ n: "", t: it.titulo, a: it }); return; }
+    const ex = /^Exerc/i.test(m[2]);
+    const t = ex ? m[2].replace(/^Exerc[^:]*:\s*/i, "") : m[2];
+    let l = mapa.get(m[1]);
+    if (!l || (ex ? l.e : l.a)) { l = { n: m[1].padStart(2, "0"), t: t, a: null, e: null }; mapa.set(m[1], l); linhas.push(l); }
+    if (ex) l.e = it; else { l.a = it; l.t = t; }
+  });
+  return linhas.map(l => {
+    if (!l.a && l.e) return { n: l.n, t: "Exercícios: " + l.t, a: l.e, e: null };
+    return l;
+  });
+}
+function vLista(itens, tipo) {
+  if (!itens.length) return `<p class="v-vazio">Ainda sem materiais.</p>`;
+  const linhas = tipo === "slides" ? vLinhas(itens) : itens.map(it => ({ n: "", t: it.titulo, a: it, e: null }));
+  return linhas.map(l => `<div class="v-aula">${l.n ? `<b>${esc(l.n)}</b>` : ""}<span class="v-tt">${esc(l.t)}</span>` +
+    `<div class="v-bs">${vBotoes(l.a)}${l.e ? vExercicios(l.e) : ""}</div></div>`).join("");
+}
+function vAbas(aba) {
+  const a = (k, t) => `<a href="#/${k}"${aba === k ? ' class="on"' : ""}>${t}</a>`;
+  return `<nav class="v-tabs">${a("mat", "Secundário")}${a("sup", "Superior")}${a("ing", "Inglês")}</nav>`;
+}
+function vResumo(uc) {
+  if (uc.temas) { const un = /^Unidade/.test(uc.temas[0].titulo); return uc.temas.length + (un ? " unidades" : " temas"); }
+  const p = [], n = k => (uc[k] || []).length;
+  if (n("livros")) p.push(n("livros") + (n("livros") === 1 ? " livro" : " livros"));
+  if (n("slides")) p.push(n("slides") + " slides");
+  if (n("videos")) p.push(n("videos") + (n("videos") === 1 ? " vídeo" : " vídeos"));
+  if (n("fichas")) p.push(n("fichas") + " fichas");
+  if (n("trabalhos")) p.push(n("trabalhos") + " trabalhos");
+  if (n("avaliacoes")) p.push(n("avaliacoes") + " avaliações");
+  return p.join(" · ") || "Em breve";
+}
+function vDisciplina(ix, tipo, voltar) {
+  const uc = UCS[ix];
+  let h = voltar ? `<a class="v-back" href="#/${voltar}">‹ Disciplinas</a>` : "";
+  if (voltar || areaDe(uc) !== "ing") h += `<h2 class="v-tit">${esc(uc.nome)}</h2>`;
+  if (uc.temas) {
+    h += `<div class="v-h">Unidades e temas</div><div class="v-card">` +
+      uc.temas.map(t => `<div class="v-aula"><span class="v-tt">${esc(t.titulo)}</span><div class="v-bs"><a class="v-b v-b1" href="${esc(t.url)}">Abrir</a></div></div>`).join("") + `</div>`;
+    h += `<div class="v-h">Vídeos</div><div class="v-card">${vLista(uc.videos || [], "videos")}</div>`;
+  } else {
+    const ativos = TIPOS.filter(([k]) => (uc[k] || []).length);
+    if (!ativos.length) h += `<div class="v-card"><p class="v-vazio">Em breve.</p></div>`;
+    else {
+      const t = ativos.some(([k]) => k === tipo) ? tipo : ativos[0][0];
+      h += `<div class="v-pills">` + ativos.map(([k, nome]) =>
+        `<a href="#/uc/${ix}/${k}"${k === t ? ' class="on"' : ""}>${nome} ${(uc[k] || []).length}</a>`).join("") + `</div>`;
+      h += `<div class="v-card">${vLista(uc[t], t)}</div>`;
+    }
+  }
+  return h + `<div class="v-quiz">${grupoQuiz(uc, ix)}</div>`;
+}
+function desenhar(q) {
+  if (q) return desenharBusca(q);
+  const v = lerVista(); if (v) VISTA = v;
+  let h;
+  if (VISTA.uc != null) h = vDisciplina(VISTA.uc, VISTA.tipo, areaDe(UCS[VISTA.uc]) === "ing" ? "ing" : areaDe(UCS[VISTA.uc]));
+  else if (VISTA.aba === "ing") h = vAbas("ing") + vDisciplina(ixDe("ing")[0], "", "");
+  else {
+    const lista = ixDe(VISTA.aba).map(i => `<a class="v-row" href="#/uc/${i}"><span><b>${esc(UCS[i].nome)}</b><small>${esc(vResumo(UCS[i]))}</small></span><i>›</i></a>`).join("");
+    h = vAbas(VISTA.aba) + `<div class="v-h" style="margin-top:0">${VISTA.aba === "mat" ? "Escolha a classe" : "Escolha a disciplina"}</div><div class="v-card">${lista}</div>`;
+  }
+  $("lista").innerHTML = h;
+  $("estado").textContent = "";
+}
+window.addEventListener("hashchange", () => { if (lerVista() && !$("q").value.trim()) { desenhar(""); window.scrollTo(0, 0); } });
 desenhar("");
 </script>
 <script data-goatcounter="https://williamnascimento.goatcounter.com/count"
