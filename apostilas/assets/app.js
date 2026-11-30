@@ -72,3 +72,8 @@ var u=pl?'https://www.youtube.com/playlist?list='+i:'https://www.youtube.com/wat
 h+='<a class="vid" href="'+u+'" target="_blank" rel="noopener"><span class="vid-i">▶</span><span class="vid-x">'+t+'<small>Explicamat · abre no YouTube</small></span></a>'});
 var d=document.createElement('div');d.className='vids';d.innerHTML=h;art.parentNode.insertBefore(d,art)};
 document.head.appendChild(s)})();
+;(function(){var me=document.currentScript||document.querySelector('script[src$="app.js"]');if(!me)return;var base=me.src.replace(/app\.js(\?.*)?$/,'');var h=document.head;
+function L(rel,href,extra){var l=document.createElement('link');l.rel=rel;l.href=href;if(extra)for(var k in extra)l.setAttribute(k,extra[k]);h.appendChild(l)}
+if(!document.querySelector('link[rel~="icon"]')){L('icon',base+'logo.svg',{type:'image/svg+xml'});L('icon',base+'icon-192.png',{type:'image/png',sizes:'192x192'})}
+if(!document.querySelector('link[rel="apple-touch-icon"]'))L('apple-touch-icon',base+'apple-touch-icon.png');
+if(!document.querySelector('meta[name="apple-mobile-web-app-title"]')){var m=document.createElement('meta');m.name='apple-mobile-web-app-title';m.content='Materiais';h.appendChild(m)}})();
