@@ -38,7 +38,8 @@ if(SPKE.has(l)){e++;continue}
 if(SPKP.has(l)||/[à-ÿ]/.test(l)){if(i>0&&/^[A-ZÀ-Ý]/.test(w))continue;return false}}
 return e>0}
 var SVG='<svg viewBox="0 0 24 24" width="1.1em" height="1.1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
-function clean(t){return t.replace(/^\s*\d+[.)]\s*/,'').replace(/\s+/g,' ').replace(/\s*\/\s*/g,', ').replace(/[→·]/g,',').replace(/\(([^)]*)\)/g,', $1,').replace(/\s+,/g,',').trim()}
+function fixI(t){return /^\s*I[\s.,!?]*$/.test(t)?'eye':t}
+function clean(t){return fixI(t).replace(/^\s*\d+[.)]\s*/,'').replace(/\s+/g,' ').replace(/\s*\/\s*/g,', ').replace(/[→·]/g,',').replace(/\(([^)]*)\)/g,', $1,').replace(/\s+,/g,',').trim()}
 function btn(txt){var b=document.createElement('button');b.type='button';b.className='spk';b.setAttribute('aria-label','Ouvir a pronúncia');b.title='Ouvir';b.dataset.t=clean(txt);b.innerHTML=SVG;return b}
 var main=document.querySelector('main');if(!main)return;var done=[];
 function ok(el){return !el.closest(NOT)&&!done.some(function(d){return d===el||d.contains(el)})}
@@ -77,3 +78,4 @@ function L(rel,href,extra){var l=document.createElement('link');l.rel=rel;l.href
 if(!document.querySelector('link[rel~="icon"]')){L('icon',base+'logo.svg',{type:'image/svg+xml'});L('icon',base+'icon-192.png',{type:'image/png',sizes:'192x192'})}
 if(!document.querySelector('link[rel="apple-touch-icon"]'))L('apple-touch-icon',base+'apple-touch-icon.png');
 if(!document.querySelector('meta[name="apple-mobile-web-app-title"]')){var m=document.createElement('meta');m.name='apple-mobile-web-app-title';m.content='Materiais';h.appendChild(m)}})();
+;(function(){[].slice.call(document.querySelectorAll('.lesson table')).forEach(function(t){var rows=t.rows,ok=rows.length>1,i;for(i=0;i<rows.length&&ok;i++){var c=rows[i].cells[0];if(!c||c.textContent.replace(/\s+/g,'').length>4)ok=false}if(ok&&rows[0].cells.length>3)t.classList.add('nm')})})();
