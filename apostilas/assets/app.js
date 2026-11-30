@@ -62,3 +62,13 @@ document.addEventListener('click',function(e){var b=e.target.closest&&e.target.c
 speechSynthesis.cancel();if(cur){cur.classList.remove('on')}if(cur===b){cur=null;return}
 var u=new SpeechSynthesisUtterance(b.dataset.t);u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=.85;cur=b;b.classList.add('on');
 var off=function(){b.classList.remove('on');if(cur===b)cur=null};u.onend=off;u.onerror=off;speechSynthesis.speak(u)},true)})();
+;(function(){var m=location.pathname.match(/apostilas\/(\d+)\/(t\d+)\/(\d+)\.html/);if(!m)return;var key=m[1]+'/'+m[2]+'/'+m[3];
+var me=document.currentScript||document.querySelector('script[src$="app.js"]');if(!me)return;
+var s=document.createElement('script');s.src=me.src.replace(/app\.js(\?.*)?$/,'videos.js');
+s.onload=function(){var D=window.VIDEOS;if(!D||!D.m||!D.m[key])return;var art=document.querySelector('article.lesson');if(!art)return;
+var h='<div class="vid-t">▶ Vídeos para esta lição</div>';
+D.m[key].forEach(function(id){var pl=id.indexOf('pl:')===0;var i=pl?id.slice(3):id;var t=pl?D.p[i]:D.v[i];if(!t)return;
+var u=pl?'https://www.youtube.com/playlist?list='+i:'https://www.youtube.com/watch?v='+i;
+h+='<a class="vid" href="'+u+'" target="_blank" rel="noopener"><span class="vid-i">▶</span><span class="vid-x">'+t+'<small>Explicamat · abre no YouTube</small></span></a>'});
+var d=document.createElement('div');d.className='vids';d.innerHTML=h;art.parentNode.insertBefore(d,art)};
+document.head.appendChild(s)})();
