@@ -1,0 +1,74 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Grupo II – resposta aberta · Exame Nacional</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">12.ª Classe</a> <span>›</span> <a href="index.html">Exame Nacional</a> <span>›</span> <b>Lição 12</b></div></div></header><main class="wrap"><div class="hero"><small>Exame Nacional · lição 12 de 22</small><h1>Grupo II – resposta aberta</h1><p>2023 - 1.ª fase</p></div><nav class="lnav"><a href="11.html">← Anterior · 11</a><a href="index.html">☰ Índice</a><a href="13.html">Seguinte · 13 →</a></nav><article class="lesson"><p>Cotações (pontos): 1 – 15; 2.1 – 10; 2.2 – 15; 3.1 – 28; 4.1 – 25; 4.2 – 20; 5.1 – 20; 6.1 – 17. Total da prova: 200.</p>
+<div class="box ex"><b class="t">Questão 1</b>
+<p>Seja $\Omega$ um espaço de resultados associado a uma determinada experiência aleatória. Sejam $A$ e $B$ dois acontecimentos $(A\subset\Omega$ e $B\subset\Omega)$. Mostra que:</p>
+<p>$$P(\overline A\cap\overline B)+P(A)=P(\overline B)+P(A\cap B)$$</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p>Pelas leis de De Morgan, $\overline A\cap\overline B=\overline{A\cup B}$, logo</p>
+<p>$P(\overline A\cap\overline B)=1-P(A\cup B)=1-\big(P(A)+P(B)-P(A\cap B)\big)=1-P(A)-P(B)+P(A\cap B)$.</p>
+<p>Somando $P(A)$ aos dois membros:</p>
+<p>$P(\overline A\cap\overline B)+P(A)=1-P(B)+P(A\cap B)=P(\overline B)+P(A\cap B)$, porque $P(\overline B)=1-P(B)$. $\blacksquare$</p>
+</div>
+<div class="box ex"><b class="t">Questão 2</b>
+<p>Num encontro de Países Africanos de Língua Oficial Portuguesa (PALOP) estão presentes 152 participantes dos países São Tomé e Príncipe e Cabo Verde respectivamente. Sabe-se que 72 são homens, 84 são cabo-verdianos e ainda que 32 dos santomenses são mulheres. Escolhe-se, ao acaso, um dos participantes.</p>
+<p><b>2.1.</b> Qual é a probabilidade de a pessoa escolhida ser santomense?</p>
+<p><b>2.2.</b> Sabendo que a pessoa escolhida é uma mulher, qual é a probabilidade de ser santomense?</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p>Santomenses: $152-84=68$. Mulheres: $152-72=80$. Santomenses mulheres: $32$, logo santomenses homens: $68-32=36$; cabo-verdianos homens: $72-36=36$; cabo-verdianas: $84-36=48$ (e $32+48=80$ ✓).</p>
+<div class="tw"><table><tr><th></th><th>Homens</th><th>Mulheres</th><th>Total</th></tr><tr><td>Santomenses</td><td>36</td><td>32</td><td>68</td></tr><tr><td>Cabo-verdianos</td><td>36</td><td>48</td><td>84</td></tr><tr><td>Total</td><td>72</td><td>80</td><td>152</td></tr></table></div>
+<p><b>2.1.</b> $P(\text{santomense})=\dfrac{68}{152}=\dfrac{17}{38}$.</p>
+<p><b>2.2.</b> $P(\text{santomense}\mid\text{mulher})=\dfrac{32}{80}=\dfrac25$.</p>
+</div>
+<div class="box ex"><b class="t">Questão 3</b>
+<p>Considera a função real de variável real definida em $\mathbb R\setminus\{-1\}$ por</p>
+<p>$$h(x)=\begin{cases}\dfrac{x-1}{x^2-1}&amp;\text{se }x&lt;1\wedge x\neq-1\\[4pt]\dfrac k4+1&amp;\text{se }x=1\\[4pt]\dfrac{\sqrt x-1}{x-1}&amp;\text{se }x&gt;1\end{cases}$$</p>
+<p>onde $k$ é um número real.</p>
+<p><b>3.1.</b> Determina $k$ de forma que $h$ seja contínua em $x=1$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p>Para $h$ ser contínua em $x=1$ é preciso $\lim_{x\to1^-}h(x)=\lim_{x\to1^+}h(x)=h(1)$.</p>
+<p>À esquerda: $\displaystyle\lim_{x\to1^-}\dfrac{x-1}{(x-1)(x+1)}=\lim_{x\to1^-}\dfrac1{x+1}=\dfrac12$.</p>
+<p>À direita: $\displaystyle\lim_{x\to1^+}\dfrac{\sqrt x-1}{x-1}=\lim_{x\to1^+}\dfrac{(\sqrt x-1)(\sqrt x+1)}{(x-1)(\sqrt x+1)}=\lim_{x\to1^+}\dfrac{x-1}{(x-1)(\sqrt x+1)}=\dfrac12$.</p>
+<p>Os limites laterais coincidem (valem $\dfrac12$); falta $h(1)=\dfrac12$: $\dfrac k4+1=\dfrac12\iff\dfrac k4=-\dfrac12\iff k=-2$.</p>
+</div>
+<div class="box ex"><b class="t">Questão 4</b>
+<p>Considera a função $f$, de domínio $\mathbb R\setminus\{-3\}$, definida por $f(x)=x\,e^{\frac1{x+3}}$. Estuda a função $f$ quanto:</p>
+<p><b>4.1.</b> à existência de assimptotas ao seu gráfico;</p>
+<p><b>4.2.</b> ao sentido das concavidades do seu gráfico e à existência de pontos de inflexão.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p>(O expoente de $e$ está pouco nítido na fotografia; li $\dfrac1{x+3}$, o que é coerente com o domínio $\mathbb R\setminus\{-3\}$.)</p>
+<p><b>4.1.</b> <i>Assimptotas verticais.</i> O único ponto a analisar é $x=-3$:</p>
+<p>$\displaystyle\lim_{x\to-3^+}x\,e^{\frac1{x+3}}=-3\cdot e^{+\infty}=-\infty$, logo a recta $x=-3$ é assimptota vertical. (À esquerda: $\lim_{x\to-3^-}x\,e^{\frac1{x+3}}=-3\cdot e^{-\infty}=-3\cdot0=0$, que é finito.)</p>
+<p><i>Assimptotas não verticais</i> (quando $x\to\pm\infty$): $m=\displaystyle\lim\dfrac{f(x)}x=\lim e^{\frac1{x+3}}=e^0=1$.</p>
+<p>$b=\displaystyle\lim\big(f(x)-x\big)=\lim x\left(e^{\frac1{x+3}}-1\right)=\lim\dfrac{x}{x+3}\cdot\dfrac{e^{u}-1}{u}$ com $u=\dfrac1{x+3}\to0$; pelo limite notável $\dfrac{e^u-1}u\to1$ e como $\dfrac x{x+3}\to1$, obtém-se $b=1$.</p>
+<p>A recta $y=x+1$ é assimptota oblíqua ao gráfico, quando $x\to+\infty$ e quando $x\to-\infty$. Não há assimptotas horizontais (pois $m\ne0$).</p>
+<p><b>4.2.</b> Para $x\ne-3$:</p>
+<p>$f'(x)=e^{\frac1{x+3}}+x\,e^{\frac1{x+3}}\cdot\dfrac{-1}{(x+3)^2}=e^{\frac1{x+3}}\cdot\dfrac{x^2+5x+9}{(x+3)^2}$,</p>
+<p>$f''(x)=-\dfrac{5x+18}{(x+3)^4}\,e^{\frac1{x+3}}$.</p>
+<p>Como $e^{\frac1{x+3}}&gt;0$ e $(x+3)^4&gt;0$, o sinal de $f''$ é o de $-(5x+18)$, que se anula em $x=-\dfrac{18}5$.</p>
+<div class="tw"><table><tr><th>$x$</th><th>$-\infty$</th><th>$-\dfrac{18}5$</th><th>$-3$</th><th>$+\infty$</th></tr><tr><td>Sinal de $f''$</td><td>+</td><td>0</td><td>−</td><td>−</td></tr><tr><td>Gráfico de $f$</td><td>∪</td><td>P.I.</td><td>∩</td><td>∩</td></tr></table></div>
+<p>O gráfico tem a concavidade voltada para cima em $\left]-\infty,-\dfrac{18}5\right[$ e voltada para baixo em $\left]-\dfrac{18}5,-3\right[$ e em $]-3,+\infty[$. Tem um único ponto de inflexão, de abcissa $-\dfrac{18}5$, e ordenada $f\left(-\dfrac{18}5\right)=-\dfrac{18}5e^{-5/3}$.</p>
+</div>
+<div class="box ex"><b class="t">Questão 5</b>
+<p>Num museu, a temperatura ambiente, em graus centígrados, $t$ horas após as zero horas do dia 1 de Abril de 2023, é dada, aproximadamente, por $T(t)=15+0{,}1t^2e^{-0{,}15t}$, com $t\in[0,20]$.</p>
+<p><b>5.1.</b> Determina o instante em que a temperatura atingiu o valor máximo, recorrendo a métodos exclusivamente analíticos. Apresenta o resultado em horas e minutos, apresentando os minutos arredondados às unidades.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p>$T'(t)=0{,}1\left(2t\,e^{-0{,}15t}-0{,}15t^2e^{-0{,}15t}\right)=0{,}1\,t\,e^{-0{,}15t}(2-0{,}15t)$.</p>
+<p>Em $[0,20]$: $T'(t)=0\iff t=0\vee t=\dfrac2{0{,}15}=\dfrac{40}3$.</p>
+<div class="tw"><table><tr><th>$t$</th><th>$0$</th><th>$\dfrac{40}3$</th><th>$20$</th></tr><tr><td>Sinal de $T'$</td><td>0</td><td>+ 0 −</td><td>−</td></tr><tr><td>$T$</td><td>15</td><td>máx.</td><td>mín. local relativo no extremo</td></tr></table></div>
+<p>$T'&gt;0$ em $\left]0,\dfrac{40}3\right[$ e $T'&lt;0$ em $\left]\dfrac{40}3,20\right[$, logo $T$ é máxima em $t=\dfrac{40}3\approx13{,}33$ horas, $T\!\left(\dfrac{40}3\right)\approx17{,}4$ °C. Como $\dfrac13\text{ h}=20$ min, o máximo ocorreu às <b>13 h 20 min</b> do dia 1 de Abril de 2023.</p>
+</div>
+<div class="box ex"><b class="t">Questão 6</b>
+<p>Considera, em $\mathbb C$, conjunto dos números complexos, a equação $z^3=\left(\dfrac{-\sqrt3+i}{\sqrt2\,i}\right)^6$.</p>
+<p><b>6.1.</b> Determina o número complexo que é solução da equação e cujo afixo, no plano complexo, pertence ao terceiro quadrante. Apresenta o resultado na forma $a+bi$, com $a,b\in\mathbb R$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p>(A expressão do enunciado foi lida como $\left(\dfrac{-\sqrt3+i}{\sqrt2\,i}\right)^6$.)</p>
+<p>$\dfrac{-\sqrt3+i}{\sqrt2\,i}=\dfrac{(-\sqrt3+i)(-i)}{\sqrt2}=\dfrac{\sqrt3\,i+1}{\sqrt2}=\dfrac{1+\sqrt3\,i}{\sqrt2}$, cujo módulo é $\dfrac2{\sqrt2}=\sqrt2$ e o argumento $\dfrac\pi3$. Então $\left(\sqrt2\operatorname{cis}\dfrac\pi3\right)^6=(\sqrt2)^6\operatorname{cis}(2\pi)=8$.</p>
+<p>Logo $z^3=8$: $z=\sqrt[3]8\operatorname{cis}\dfrac{2k\pi}3=2\operatorname{cis}\dfrac{2k\pi}3$, $k=0,1,2$:</p>
+<p>$z_0=2$; $z_1=2\operatorname{cis}\dfrac{2\pi}3=-1+\sqrt3\,i$ (2.º quadrante); $z_2=2\operatorname{cis}\dfrac{4\pi}3=-1-\sqrt3\,i$ (3.º quadrante).</p>
+<p>**Solução pedida: $z=-1-\sqrt3\,i$.**</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="12-t4-12">Marcar como concluída</button></div></article><nav class="lnav"><a href="11.html">← Anterior · 11</a><a href="index.html">☰ Índice</a><a href="13.html">Seguinte · 13 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

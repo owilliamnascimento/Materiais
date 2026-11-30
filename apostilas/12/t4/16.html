@@ -1,0 +1,68 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Grupo II – resposta aberta · Exame Nacional</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">12.ª Classe</a> <span>›</span> <a href="index.html">Exame Nacional</a> <span>›</span> <b>Lição 16</b></div></div></header><main class="wrap"><div class="hero"><small>Exame Nacional · lição 16 de 22</small><h1>Grupo II – resposta aberta</h1><p>2024 - 1.ª fase</p></div><nav class="lnav"><a href="15.html">← Anterior · 15</a><a href="index.html">☰ Índice</a><a href="17.html">Seguinte · 17 →</a></nav><article class="lesson"><p>Cotações (pontos): 1.1 – 10; 1.2 – 10; 1.3 – 8; 2.1 – 17; 2.2 – 13; 3.1 – 22; 4.1 – 20; 5.1 – 10; 5.2 – 20; 6.1 – 10. Total da prova: 200.</p>
+<div class="box ex"><b class="t">Questão 1</b>
+<p>Um camponês, após a colheita, detectou dois tipos de tomates: o tomate maduro e o tomate verde. Desta colheita, 75 % são maduros e, destes, 20 % apodrecem, enquanto que os verdes apenas 4 % apodrecem.</p>
+<p><b>1.1.</b> Qual é a probabilidade de o tomate apodrecer sabendo que é maduro?</p>
+<p><b>1.2.</b> Qual é a probabilidade de o tomate não apodrecer sabendo que é verde?</p>
+<p><b>1.3.</b> Os acontecimentos «ser maduro» e «apodrecer» são acontecimentos independentes?</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p>Sejam $M$: «o tomate é maduro», $V=\overline M$: «é verde», $A$: «apodrece». $P(M)=0{,}75$, $P(V)=0{,}25$, $P(A\mid M)=0{,}2$, $P(A\mid V)=0{,}04$.</p>
+<p><b>1.1.</b> $P(A\mid M)=0{,}2=20\,\%$ (é um dado do enunciado).</p>
+<p><b>1.2.</b> $P(\overline A\mid V)=1-P(A\mid V)=1-0{,}04=0{,}96$, isto é, $96\,\%$.</p>
+<p><b>1.3.</b> Pela probabilidade total: $P(A)=P(M)P(A\mid M)+P(V)P(A\mid V)=0{,}75\cdot0{,}2+0{,}25\cdot0{,}04=0{,}15+0{,}01=0{,}16$.</p>
+<p>Se $M$ e $A$ fossem independentes, ter-se-ia $P(A\mid M)=P(A)$. Mas $P(A\mid M)=0{,}2\ne0{,}16=P(A)$. Logo <b>não são independentes</b>.</p>
+</div>
+<div class="box ex"><b class="t">Questão 2</b>
+<p>Seja $f$ a função definida em $\mathbb R^+$ por $f(x)=8\log_4(3x+1)^3-8\log_4(3x+1)$.</p>
+<p><b>2.1.</b> Mostra que $f(x)=16\log_4(3x+1)$ para qualquer $x\in\mathbb R^+$.</p>
+<p><b>2.2.</b> Resolve em $\mathbb R^+$ a condição $f(x)\ge48$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>2.1.</b> Para $x\in\mathbb R^+$, $3x+1&gt;1&gt;0$, por isso $\log_4(3x+1)^3=3\log_4(3x+1)$. Então</p>
+<p>$f(x)=8\cdot3\log_4(3x+1)-8\log_4(3x+1)=24\log_4(3x+1)-8\log_4(3x+1)=16\log_4(3x+1)$. $\blacksquare$</p>
+<p><b>2.2.</b> $16\log_4(3x+1)\ge48\iff\log_4(3x+1)\ge3\iff3x+1\ge4^3=64$ (base maior do que 1) $\iff3x\ge63\iff x\ge21$.</p>
+<p>Como $21\in\mathbb R^+$: conjunto-solução $[21,+\infty[$.</p>
+</div>
+<div class="box ex"><b class="t">Questão 3</b>
+<p>Considera a função $g$, definida por</p>
+<p>$$g(x)=\begin{cases}\dfrac{x^2-7x+11}{4-x}&amp;\text{se }x&lt;2\\[4pt]\dfrac{x^3-7}{x^2-2}&amp;\text{se }x=2\\[4pt]\dfrac{\sqrt{x-1}-1}{x-2}&amp;\text{se }x&gt;2\end{cases}$$</p>
+<p><b>3.1.</b> Utiliza os métodos exclusivamente analíticos para averiguar se a função é contínua em $x=2$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p>$g(2)=\dfrac{2^3-7}{2^2-2}=\dfrac12$.</p>
+<p>À esquerda: $\displaystyle\lim_{x\to2^-}\dfrac{x^2-7x+11}{4-x}=\dfrac{4-14+11}{4-2}=\dfrac12$.</p>
+<p>À direita (indeterminação $\frac00$): $\displaystyle\lim_{x\to2^+}\dfrac{\sqrt{x-1}-1}{x-2}=\lim_{x\to2^+}\dfrac{(\sqrt{x-1}-1)(\sqrt{x-1}+1)}{(x-2)(\sqrt{x-1}+1)}=\lim_{x\to2^+}\dfrac{(x-1)-1}{(x-2)(\sqrt{x-1}+1)}=\lim_{x\to2^+}\dfrac1{\sqrt{x-1}+1}=\dfrac12$.</p>
+<p>Como $\displaystyle\lim_{x\to2^-}g(x)=\lim_{x\to2^+}g(x)=g(2)=\dfrac12$, a função $g$ <b>é contínua</b> em $x=2$.</p>
+</div>
+<div class="box ex"><b class="t">Questão 4</b>
+<p>Considera a função $h$ definida por</p>
+<p>$$h(x)=\begin{cases}2x+1+e^x&amp;\text{se }x\le0\\[4pt]\dfrac{3x+\ln x}{x}&amp;\text{se }x&gt;0\end{cases}$$</p>
+<p><b>4.1.</b> Estuda a função $h$ quanto à existência de assimptotas ao seu gráfico.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p>O domínio é $\mathbb R$.</p>
+<p><i>Assimptota vertical.</i> Em $x\le0$, $h$ é contínua (soma de funções contínuas), por isso só pode haver assimptota em $x=0$ pela direita:</p>
+<p>$\displaystyle\lim_{x\to0^+}\dfrac{3x+\ln x}x=\lim_{x\to0^+}\left(3+\dfrac{\ln x}x\right)=3+\dfrac{-\infty}{0^+}=-\infty$. A recta $x=0$ é assimptota vertical.</p>
+<p>*Quando $x\to+\infty$:* $\displaystyle\lim_{x\to+\infty}\left(3+\dfrac{\ln x}x\right)=3+0=3$ (limite notável). A recta $y=3$ é assimptota horizontal.</p>
+<p>*Quando $x\to-\infty$:* $m=\displaystyle\lim\dfrac{2x+1+e^x}x=\lim\left(2+\dfrac1x+\dfrac{e^x}x\right)=2$, e $b=\displaystyle\lim\big(h(x)-2x\big)=\lim(1+e^x)=1$. A recta $y=2x+1$ é assimptota oblíqua.</p>
+</div>
+<div class="box ex"><b class="t">Questão 5</b>
+<p>A partir do instante em que foi administrada uma certa medicação por via oral, a quantidade de medicamento existente no sangue (em mg/l) é dada por $f(t)=120\left(e^{-0{,}5t}-e^{-t}\right)$, sendo $t$ dado em horas.</p>
+<p><b>5.1.</b> Qual a quantidade de medicamento no sangue 30 minutos depois de ter sido administrada a medicação? Apresenta o resultado em mg/l, com os mg arredondados às décimas.</p>
+<p><b>5.2.</b> Por processos analíticos, mostra que a quantidade máxima de medicamento no sangue é aproximadamente $30$ mg/l.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>5.1.</b> $30$ minutos $=0{,}5$ h: $f(0{,}5)=120\left(e^{-0{,}25}-e^{-0{,}5}\right)\approx120(0{,}7788-0{,}6065)\approx20{,}7$ mg/l.</p>
+<p><b>5.2.</b> $f'(t)=120\left(-0{,}5e^{-0{,}5t}+e^{-t}\right)$. Com $y=e^{-0{,}5t}$ tem-se $e^{-t}=y^2$, e</p>
+<p>$f'(t)=0\iff y^2-0{,}5y=0\iff y(y-0{,}5)=0\iff e^{-0{,}5t}=0{,}5$ (pois $y&gt;0$) $\iff t=2\ln2\approx1{,}39$ h.</p>
+<div class="tw"><table><tr><th>$t$</th><th>$0$</th><th>$2\ln2$</th><th>$+\infty$</th></tr><tr><td>Sinal de $f'$</td><td>+</td><td>0</td><td>−</td></tr><tr><td>$f$</td><td>$0$ ↗</td><td>máx.</td><td>↘</td></tr></table></div>
+<p>(Em $t=0$: $f'(0)=120\cdot0{,}5&gt;0$; para $t$ grande, $f'&lt;0$.) O máximo é $f(2\ln2)=120\left(0{,}5-0{,}25\right)=30$ mg/l, pois $e^{-0{,}5\cdot2\ln2}=e^{-\ln2}=\dfrac12$ e $e^{-2\ln2}=\dfrac14$. Portanto a quantidade máxima é exactamente $30$ mg/l, atingida às $2\ln2\approx1{,}39$ h (cerca de $1$ h $23$ min) após a administração.</p>
+</div>
+<div class="box ex"><b class="t">Questão 6</b>
+<p>Resolve, em $\mathbb C$, a seguinte equação: $z^3-6z^2=-13z$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p>$z^3-6z^2+13z=0\iff z\,(z^2-6z+13)=0\iff z=0\ \vee\ z^2-6z+13=0$.</p>
+<p>$z=\dfrac{6\pm\sqrt{36-52}}2=\dfrac{6\pm4i}2=3\pm2i$.</p>
+<p>Conjunto-solução: $\{0,\ 3-2i,\ 3+2i\}$.</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="12-t4-16">Marcar como concluída</button></div></article><nav class="lnav"><a href="15.html">← Anterior · 15</a><a href="index.html">☰ Índice</a><a href="17.html">Seguinte · 17 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

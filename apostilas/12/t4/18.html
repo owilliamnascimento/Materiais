@@ -1,0 +1,57 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Grupo II – resposta aberta · Exame Nacional</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">12.ª Classe</a> <span>›</span> <a href="index.html">Exame Nacional</a> <span>›</span> <b>Lição 18</b></div></div></header><main class="wrap"><div class="hero"><small>Exame Nacional · lição 18 de 22</small><h1>Grupo II – resposta aberta</h1><p>2024 - 1.ª fase (Curso Nocturno)</p></div><nav class="lnav"><a href="17.html">← Anterior · 17</a><a href="index.html">☰ Índice</a><a href="19.html">Seguinte · 19 →</a></nav><article class="lesson"><p>Cotações (pontos): 1 – 20; 2.1 – 20; 3 – 25; 4.1 – 30; 4.2 – 25; 5.1 – 5; 5.2 – 12; 5.3 – 13. Total da prova: 200.</p>
+<p><b>Nota sobre a fotografia:</b> em 1, li o expoente de $x$ em $1-\sqrt{1-x^3}$ como $3$ e o de $e$ em $f(0)$ como $K+1$.</p>
+<div class="box ex"><b class="t">Questão 1</b>
+<p>Considera a função $f$, de domínio $\mathbb R$, definida por</p>
+<p>$$f(x)=\begin{cases}\dfrac{\operatorname{sen}x}{1-\sqrt{1-x^3}}&amp;\text{se }x&lt;0\\[4pt]1-e^{K+1}&amp;\text{se }x=0,\ K\in\mathbb R\\[4pt]\dfrac{1-e^{4x}}x&amp;\text{se }x&gt;0\end{cases}$$</p>
+<p>Determina $K$, de modo que $\displaystyle\lim_{x\to0^+}f(x)=f(0)$, recorrendo a métodos exclusivamente analíticos.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p>$\displaystyle\lim_{x\to0^+}\dfrac{1-e^{4x}}x=-4\lim_{x\to0^+}\dfrac{e^{4x}-1}{4x}=-4\cdot1=-4$ (limite notável $\dfrac{e^u-1}u\to1$ com $u=4x\to0$).</p>
+<p>Condição: $1-e^{K+1}=-4\iff e^{K+1}=5\iff K+1=\ln5\iff K=\ln5-1$.</p>
+</div>
+<div class="box ex"><b class="t">Questão 2</b>
+<p>Admite que, ao longo dos séculos XIX, XX, XXI, o número de habitantes, $N$, em milhões, de uma certa região do globo é dado aproximadamente por $N=\dfrac{200}{1+50e^{-0{,}25t}}$ $(t\ge0)$, em que $t$ é o tempo em décadas e em que o instante $t=0$ corresponde ao final do ano 1800.</p>
+<p><b>2.1.</b> Determina a taxa média de variação da função $N$ no intervalo $[10,20]$. Apresenta o resultado arredondado às unidades. Interpreta o resultado, no contexto da situação descrita.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p>$\text{t.m.v.}_{[10,20]}=\dfrac{N(20)-N(10)}{20-10}$, com $N(20)=\dfrac{200}{1+50e^{-5}}\approx149{,}6$ e $N(10)=\dfrac{200}{1+50e^{-2{,}5}}\approx39{,}2$.</p>
+<p>$\dfrac{149{,}6-39{,}2}{10}\approx11{,}04\approx\mathbf{11}$.</p>
+<p><b>Interpretação:</b> entre o final de 1900 ($t=10$) e o final de 2000 ($t=20$), a população da região aumentou, em média, cerca de $11$ milhões de habitantes por década.</p>
+</div>
+<div class="box ex"><b class="t">Questão 3</b>
+<p>Seja $g$ a função, de domínio $\mathbb R$, definida por</p>
+<p>$$g(x)=\begin{cases}1+xe^x&amp;\text{se }x\le3\\\ln(x-3)-\ln x&amp;\text{se }x&gt;3\end{cases}$$</p>
+<p>Resolve, em $]-\infty,3]$, a condição $g(x)-2x&gt;1$, recorrendo a métodos analíticos. Apresenta o conjunto-solução, usando a notação de intervalos de números reais.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p>(No enunciado a condição aparece escrita com $f$; interpretei como $g$, que é a função definida.)</p>
+<p>Em $]-\infty,3]$: $g(x)-2x&gt;1\iff1+xe^x-2x&gt;1\iff xe^x-2x&gt;0\iff x\,(e^x-2)&gt;0$.</p>
+<p>Zeros dos factores: $x=0$ e $e^x=2\iff x=\ln2$.</p>
+<div class="tw"><table><tr><th>$x$</th><th>$-\infty$</th><th>$0$</th><th>$\ln2$</th><th>$3$</th></tr><tr><td>$x$</td><td>−</td><td>0</td><td>+</td><td>+</td></tr><tr><td>$e^x-2$</td><td>−</td><td>−</td><td>0 +</td><td>+</td></tr><tr><td>Produto</td><td>+</td><td>0 −</td><td>0 +</td><td>+</td></tr></table></div>
+<p>O produto é positivo em $]-\infty,0[$ e em $]\ln2,3]$. Conjunto-solução: $]-\infty,0[\ \cup\ ]\ln2,3]$.</p>
+</div>
+<div class="box ex"><b class="t">Questão 4</b>
+<p>Seja $h$ a função de domínio $\mathbb R^+$, definida por $h(x)=x^2e^{1-x}$.</p>
+<p><b>4.1.</b> Estuda a função $h$ quanto à monotonia e quanto à existência de extremos relativos, recorrendo a métodos analíticos.</p>
+<p><b>4.2.</b> Estuda a função $h$ quanto à existência de assimptotas horizontais do seu gráfico, recorrendo a métodos analíticos.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>4.1.</b> $h'(x)=2xe^{1-x}-x^2e^{1-x}=x\,e^{1-x}(2-x)$. Em $\mathbb R^+$, $x&gt;0$ e $e^{1-x}&gt;0$, logo o sinal de $h'$ é o de $2-x$: $h'(x)=0\iff x=2$.</p>
+<div class="tw"><table><tr><th>$x$</th><th>$0$</th><th>$2$</th><th>$+\infty$</th></tr><tr><td>Sinal de $h'$</td><td>+</td><td>0</td><td>−</td></tr><tr><td>$h$</td><td>↗</td><td>$\dfrac4e$ máx.</td><td>↘</td></tr></table></div>
+<p>$h$ é estritamente crescente em $]0,2]$ e estritamente decrescente em $[2,+\infty[$. Tem um máximo relativo (e absoluto) em $x=2$, $h(2)=4e^{-1}=\dfrac4e$. Não tem mínimo relativo.</p>
+<p><b>4.2.</b> O domínio é $\mathbb R^+$, por isso só se estuda $x\to+\infty$:</p>
+<p>$\displaystyle\lim_{x\to+\infty}x^2e^{1-x}=e\lim_{x\to+\infty}\dfrac{x^2}{e^x}=e\cdot0=0$ (limite notável $\dfrac{e^x}{x^p}\to+\infty$). A recta $y=0$ é assimptota horizontal do gráfico (quando $x\to+\infty$).</p>
+</div>
+<div class="box ex"><b class="t">Questão 5</b>
+<p>De uma experiência aleatória que consiste em lançar um dado cúbico regular e verificar o número de face que fica voltada para cima, considera os seguintes acontecimentos: $A$: «sair número ímpar»; $B$: «sair número primo»; $C$: «sair múltiplo de 3».</p>
+<p><b>5.1.</b> Indica o espaço amostral.</p>
+<p><b>5.2.</b> Pela definição clássica de probabilidade, determina $P(B)$.</p>
+<p><b>5.3.</b> Representa os acontecimentos $(A,B,C)$ num diagrama de Venn.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>5.1.</b> $\Omega=\{1,2,3,4,5,6\}$.</p>
+<p><b>5.2.</b> $B=\{2,3,5\}$; $P(B)=\dfrac{\#B}{\#\Omega}=\dfrac36=\dfrac12$.</p>
+<p><b>5.3.</b> $A=\{1,3,5\}$, $B=\{2,3,5\}$, $C=\{3,6\}$. Num diagrama com três círculos que se intersectam dois a dois, cada região fica com os elementos:</p>
+<div class="tw"><table><tr><th>Região</th><th>Elementos</th></tr><tr><td>Só $A$</td><td>$1$</td></tr><tr><td>Só $B$</td><td>$2$</td></tr><tr><td>Só $C$</td><td>$6$</td></tr><tr><td>$A\cap B$ (sem $C$)</td><td>$5$</td></tr><tr><td>$A\cap C$ (sem $B$)</td><td>nenhum</td></tr><tr><td>$B\cap C$ (sem $A$)</td><td>nenhum</td></tr><tr><td>$A\cap B\cap C$</td><td>$3$</td></tr><tr><td>Fora dos três círculos</td><td>$4$</td></tr></table></div>
+<p>(Cada um dos seis números aparece uma só vez; $A\cap B=\{3,5\}$, $A\cap C=\{3\}$, $B\cap C=\{3\}$.)</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="12-t4-18">Marcar como concluída</button></div></article><nav class="lnav"><a href="17.html">← Anterior · 17</a><a href="index.html">☰ Índice</a><a href="19.html">Seguinte · 19 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>

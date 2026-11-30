@@ -1,0 +1,70 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Grupo II – resposta aberta · Exame Nacional</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/estilo.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><script defer src="../../assets/katex/katex.min.js"></script><script defer src="../../assets/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script></head><body><header class="top"><div class="in"><div class="crumb"><a href="../../../index.html">⌂ Materiais</a> <span>›</span> <a href="../index.html">12.ª Classe</a> <span>›</span> <a href="index.html">Exame Nacional</a> <span>›</span> <b>Lição 20</b></div></div></header><main class="wrap"><div class="hero"><small>Exame Nacional · lição 20 de 22</small><h1>Grupo II – resposta aberta</h1><p>2025 - 1.ª fase</p></div><nav class="lnav"><a href="19.html">← Anterior · 19</a><a href="index.html">☰ Índice</a><a href="21.html">Seguinte · 21 →</a></nav><article class="lesson"><p>Cotações (pontos): 1.1 – 10; 1.2 – 10; 2.1 – 15; 2.2 – 10; 3.1 – 18; 3.2 – 18; 4.1 – 17; 5.1 – 10; 5.2 – 10; 5.3 – 12; 6.1 – 10. Total da prova: 200.</p>
+<div class="box ex"><b class="t">Questão 1</b>
+<p>Numa certa escola, foi realizado um inquérito sobre o uso de telemóvel e de computador na realização de trabalho de investigação. Neste inquérito participaram 400 alunos e os resultados foram os seguintes: 225 usam telemóvel; 185 usam computador; 100 usam telemóvel e computador. Escolhendo, ao acaso, um dos alunos inquiridos, calcula a probabilidade de:</p>
+<p><b>1.1.</b> usar apenas telemóvel. (Apresenta o resultado na forma de fracção irredutível.)</p>
+<p><b>1.2.</b> não usar nenhum equipamento. (Apresenta o resultado na forma de fracção irredutível.)</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p>Seja $T$ «usa telemóvel» e $C$ «usa computador»: $|T|=225$, $|C|=185$, $|T\cap C|=100$.</p>
+<div class="tw"><table><tr><th>Região</th><th>Nº de alunos</th></tr><tr><td>Só telemóvel ($T\setminus C$)</td><td>$225-100=125$</td></tr><tr><td>Telemóvel e computador</td><td>$100$</td></tr><tr><td>Só computador ($C\setminus T$)</td><td>$185-100=85$</td></tr><tr><td>Nenhum dos dois</td><td>$400-(125+100+85)=90$</td></tr><tr><td>Total</td><td>$400$</td></tr></table></div>
+<p><b>1.1.</b> $P(\text{só telemóvel})=\dfrac{125}{400}=\dfrac5{16}$.</p>
+<p><b>1.2.</b> $P(\text{nenhum})=\dfrac{90}{400}=\dfrac9{40}$.</p>
+</div>
+<div class="box ex"><b class="t">Questão 2</b>
+<p>Considera a função $f$ definida em $\mathbb R^+$ por $f(x)=2\log_2(x^2-1)-\log_2(x+1)^2$.</p>
+<p><b>2.1.</b> Mostra que $f(x)=2\log_2(x-1)$ para qualquer $x\in\mathbb R^+$.</p>
+<p><b>2.2.</b> Determina os zeros da função $f(x)$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>2.1.</b> Para $x&gt;1$ (condição de existência de $\log_2(x^2-1)$ e de $\log_2(x-1)$):</p>
+<p>$f(x)=2\log_2\big[(x-1)(x+1)\big]-2\log_2(x+1)=2\log_2(x-1)+2\log_2(x+1)-2\log_2(x+1)=2\log_2(x-1)$. $\blacksquare$</p>
+<p><b>Nota:</b> a igualdade só tem sentido para $x&gt;1$; para $0&lt;x\le1$ a expressão $\log_2(x^2-1)$ não está definida. O enunciado diz «$x\in\mathbb R^+$», o que é uma imprecisão: o domínio real de $f$ é $]1,+\infty[$.</p>
+<p><b>2.2.</b> $f(x)=0\iff2\log_2(x-1)=0\iff\log_2(x-1)=0\iff x-1=1\iff x=2$ (e $2&gt;1$ ✓).</p>
+<p>O único zero de $f$ é $x=2$. (Verificação na expressão original: $2\log_23-\log_29=2\log_23-2\log_23=0$ ✓.)</p>
+</div>
+<div class="box ex"><b class="t">Questão 3</b>
+<p>Seja $f$ a função, de domínio $\mathbb R$, definida por</p>
+<p>$$f(x)=\begin{cases}\dfrac{\sqrt{x^2+3}-2}{x-1}&amp;\text{se }x&lt;1\\[4pt]\dfrac12&amp;\text{se }x=1\\[4pt]\dfrac{x^2+2x-3}{8x-8}&amp;\text{se }x&gt;1\end{cases}$$</p>
+<p>Utiliza os métodos exclusivamente analíticos e:</p>
+<p><b>3.1.</b> Estuda a continuidade da função $f$ em $x=1$.</p>
+<p><b>3.2.</b> Estuda a função $f$ quanto à existência de assimptotas não verticais quando $x$ tende para $+\infty$ e, caso exista, escreve a sua equação.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>3.1.</b> $f(1)=\dfrac12$.</p>
+<p>À esquerda: $\displaystyle\lim_{x\to1^-}\dfrac{\sqrt{x^2+3}-2}{x-1}=\lim_{x\to1^-}\dfrac{(x^2+3)-4}{(x-1)\left(\sqrt{x^2+3}+2\right)}=\lim_{x\to1^-}\dfrac{(x-1)(x+1)}{(x-1)\left(\sqrt{x^2+3}+2\right)}=\dfrac{2}{2+2}=\dfrac12$.</p>
+<p>À direita: $x^2+2x-3=(x-1)(x+3)$ e $8x-8=8(x-1)$, logo $\displaystyle\lim_{x\to1^+}\dfrac{(x-1)(x+3)}{8(x-1)}=\lim_{x\to1^+}\dfrac{x+3}8=\dfrac48=\dfrac12$.</p>
+<p>Como $\displaystyle\lim_{x\to1^-}f(x)=\lim_{x\to1^+}f(x)=f(1)=\dfrac12$, $f$ <b>é contínua</b> em $x=1$.</p>
+<p><b>3.2.</b> Para $x\to+\infty$ usa-se o ramo $f(x)=\dfrac{x^2+2x-3}{8x-8}=\dfrac{x+3}8$ (para $x&gt;1$).</p>
+<p>$m=\displaystyle\lim_{x\to+\infty}\dfrac{f(x)}x=\lim\dfrac{x+3}{8x}=\dfrac18$ e $b=\displaystyle\lim_{x\to+\infty}\left(f(x)-\dfrac x8\right)=\lim\dfrac38=\dfrac38$.</p>
+<p>Não há assimptota horizontal ($m\ne0$); há assimptota oblíqua de equação $y=\dfrac18x+\dfrac38$ (isto é, $y=\dfrac{x+3}8$). (Neste caso, o gráfico coincide com a própria recta para $x&gt;1$.)</p>
+</div>
+<div class="box ex"><b class="t">Questão 4</b>
+<p>Seja $g$ a função, de domínio $\mathbb R$, definida por $g(x)=3x^2-4x-1$.</p>
+<p><b>4.1.</b> Determina $g'(1)$, recorrendo à definição de derivada de uma função num ponto, e interpreta o resultado geometricamente.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p>$g(1)=3-4-1=-2$.</p>
+<p>$g'(1)=\displaystyle\lim_{x\to1}\dfrac{g(x)-g(1)}{x-1}=\lim_{x\to1}\dfrac{3x^2-4x-1+2}{x-1}=\lim_{x\to1}\dfrac{3x^2-4x+1}{x-1}=\lim_{x\to1}\dfrac{(x-1)(3x-1)}{x-1}=\lim_{x\to1}(3x-1)=2$.</p>
+<p><b>Interpretação geométrica:</b> $g'(1)=2$ é o declive da recta tangente ao gráfico de $g$ no ponto de abcissa $1$, isto é, no ponto $(1,-2)$. A tangente é $y+2=2(x-1)\iff y=2x-4$.</p>
+</div>
+<div class="box ex"><b class="t">Questão 5</b>
+<p>Um botânico estudou o crescimento de uma determinada espécie de árvores. O crescimento de uma dessas árvores é modelado pela função $h(t)=\dfrac{120}{1+200e^{-0{,}2t}}$, onde $t$ representa o tempo em anos após a primeira medição e $h$ a altura da árvore, em metros.</p>
+<p><b>5.1.</b> Determina a altura da árvore quando foi medida pela primeira vez.</p>
+<p><b>5.2.</b> Qual será a altura da árvore passados 20 anos?</p>
+<p><b>5.3.</b> Determina $\displaystyle\lim_{t\to+\infty}h(t)$ e interpreta o resultado no contexto da situação descrita.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p><b>5.1.</b> Na primeira medição $t=0$: $h(0)=\dfrac{120}{1+200}=\dfrac{120}{201}=\dfrac{40}{67}\approx0{,}60$ m.</p>
+<p><b>5.2.</b> $h(20)=\dfrac{120}{1+200e^{-4}}\approx\dfrac{120}{1+3{,}663}\approx25{,}7$ m.</p>
+<p><b>5.3.</b> $\displaystyle\lim_{t\to+\infty}\dfrac{120}{1+200e^{-0{,}2t}}=\dfrac{120}{1+200\cdot0}=120$, porque $e^{-0{,}2t}\to0$.</p>
+<p>Interpretação: com o passar do tempo, a altura da árvore aproxima-se de $120$ metros, sem nunca (segundo o modelo) a ultrapassar; $120$ m é a altura máxima que o modelo prevê (a recta $h=120$ é assimptota horizontal do gráfico).</p>
+</div>
+<div class="box ex"><b class="t">Questão 6</b>
+<p>Considera a equação $x^3-3x^2+6x-4=0$. Resolve-a em $\mathbb C$, sabendo que uma das soluções é $1$.</p>
+</div>
+<div class="box res"><b class="t">Resolução</b>
+<p>Como $1$ é solução ($1-3+6-4=0$ ✓), o polinómio é divisível por $x-1$. Pela regra de Ruffini:</p>
+<div class="tw"><table><tr><th></th><th>$1$</th><th>$-3$</th><th>$6$</th><th>$-4$</th></tr><tr><td>$1$</td><td></td><td>$1$</td><td>$-2$</td><td>$4$</td></tr><tr><td></td><td>$1$</td><td>$-2$</td><td>$4$</td><td>$0$</td></tr></table></div>
+<p>Então $x^3-3x^2+6x-4=(x-1)(x^2-2x+4)$. $x^2-2x+4=0\iff x=\dfrac{2\pm\sqrt{4-16}}2=\dfrac{2\pm2\sqrt3\,i}2=1\pm\sqrt3\,i$.</p>
+<p>Conjunto-solução: $\{1,\ 1-\sqrt3\,i,\ 1+\sqrt3\,i\}$.</p>
+</div><div class="markbar"><button class="btn" id="mark" data-lid="12-t4-20">Marcar como concluída</button></div></article><nav class="lnav"><a href="19.html">← Anterior · 19</a><a href="index.html">☰ Índice</a><a href="21.html">Seguinte · 21 →</a></nav></main><footer>Prof. William T. Nascimento · Texto de apoio do Ministério da Educação, reorganizado para estudo.</footer><script src="../../assets/app.js"></script></body></html>
