@@ -79,3 +79,4 @@ if(!document.querySelector('link[rel~="icon"]')){L('icon',base+'logo.svg',{type:
 if(!document.querySelector('link[rel="apple-touch-icon"]'))L('apple-touch-icon',base+'apple-touch-icon.png');
 if(!document.querySelector('meta[name="apple-mobile-web-app-title"]')){var m=document.createElement('meta');m.name='apple-mobile-web-app-title';m.content='Materiais';h.appendChild(m)}})();
 ;(function(){[].slice.call(document.querySelectorAll('.lesson table')).forEach(function(t){var rows=t.rows,ok=rows.length>1,i;for(i=0;i<rows.length&&ok;i++){var c=rows[i].cells[0];if(!c||c.textContent.replace(/\s+/g,'').length>4)ok=false}if(ok&&rows[0].cells.length>3)t.classList.add('nm')})})();
+;(function(){[].slice.call(document.querySelectorAll('.lesson table')).forEach(function(t){var r=t.rows,i,j,w=false;for(i=0;i<r.length;i++)for(j=0;j<r[i].cells.length;j++)if(r[i].cells[j].textContent.length>28)w=true;if(w)t.classList.add('wr')})})();

@@ -95,3 +95,6 @@ html[data-tam="-2"] body{font-size:14.5px}html[data-tam="-1"] body{font-size:15.
 .vid-x small{opacity:.65;font-size:.8em}
 .lesson table.nm td:first-child,.lesson table.nm th:first-child{min-width:0;text-align:center;position:static}
 .lesson table.nm td,.lesson table.nm th{padding-left:.55em;padding-right:.55em}
+.lesson table.wr td,.lesson table.wr th{white-space:normal;min-width:7em;text-align:left}
+.lesson table.wr td:first-child,.lesson table.wr th:first-child{position:static;min-width:3.2em}
+.katex{text-transform:none}
