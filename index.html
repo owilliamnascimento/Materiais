@@ -414,7 +414,7 @@ html:not([data-modo]){color-scheme:dark;--ink:#E7E3DA;--ink-soft:#A9A498;--paper
   <label class="search">
     <span class="sr" style="position:absolute;left:-9999px">Pesquisar</span>
     <svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-    <input id="q" type="search" placeholder="Pesquisar disciplina, lição, exercício, livro ou vídeo" autocomplete="off">
+    <input id="q" type="search" placeholder="Pesquisar disciplina, livro, slide ou vídeo" autocomplete="off">
   </label>
   <a class="btn-share" id="btnCont" href="#" hidden>Continuar a estudar</a>
   <button class="btn-icon" id="btnLink" type="button" title="Partilhar o site" aria-label="Partilhar o site"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5l6.8-4M8.6 13.5l6.8 4"/></svg></button>
@@ -29377,9 +29377,9 @@ const UCS = [
   {
     nome: "Estatística Descritiva", quiz: QUIZ_ESTATISTICA,
     livros: [
-      { titulo: "Curso de Estatística - Jairo fonseca e Gilberto Martins", drive: "1zaapZ7k_lDzeRxQqDm38a6XEa2T5XlGI" },
-      { titulo: "Estatística Descritiva - E. Reis", drive: "1TPpOzZLu7dH-bJPE_2V_vvb2BUG8iWHT" },
-      { titulo: "Introdução à Estatística - Bento Murteira et al", drive: "1eVsu5wJBWgUQiWhbFf9cL_qilJDcu69h" }
+      { titulo: "Jairo fonseca e Gilberto Martins- Curso de Estatística", drive: "1zaapZ7k_lDzeRxQqDm38a6XEa2T5XlGI" },
+      { titulo: "E. Reis - Estatística Descritiva", drive: "1TPpOzZLu7dH-bJPE_2V_vvb2BUG8iWHT" },
+      { titulo: "Morettin e Bussab - Estatística Básica", drive: "1IGNG9DHqrWzz9B4XjF7H5RhDLT-jegS7" }
     ],
     slides: [
       { titulo: "Apresentação", drive: "1jPfEsnpwDrvIItTMqFgFKYzLBIjeDq5X" },
@@ -29400,7 +29400,9 @@ const UCS = [
       { titulo: "07 Boxplot e Outliers", drive: "1zwBxXan58UQr975jrfliKA3qhuotbKDy" },
       { titulo: "Exercicios 07 Boxplot e Outliers", drive: "196kR2Cly5aOSh413qFZcaza7Ay5Wkjrt" },
       { titulo: "08 Medidas de Concentração", drive: "1DNu1FQ6Eza8bRZ7Jl34pq8Xu_kjmgPxH" },
-      { titulo: "Exercicios 08 Medidas de Concentração", drive: "1g-j3V_TX2W-eJC97pd5vtunAkV8aFCdH" }
+      { titulo: "Exercicios 08 Medidas de Concentração", drive: "1g-j3V_TX2W-eJC97pd5vtunAkV8aFCdH" },
+      { titulo: "09 Medidas de Associação", drive: "1GxlxIeCYqG1AoqyAmfZF0xCStx4XhS4X" },
+      { titulo: "Exercicios 09 Medidas de Associação", drive: "1d5d4Cny7NHJjr0MZo4wcfvz9vcsY_zyj" }
     ],
     videos: [
        { titulo: "Introdução à Estatística Descritiva", youtube: "https://youtu.be/KTD_8sW7lI0?si=w0FHKxlZtL3LtFhX" },
@@ -29428,7 +29430,13 @@ const UCS = [
       { titulo: "Coeficiente de Variação", youtube: "https://youtu.be/OOW1ZdP_gkw?si=2h80brzikzZ-_EdQ" },
       { titulo: "Box-Plot e Outliers", youtube: "https://youtu.be/S6x__fjofxM?si=yXrzwOP2LOyYRQyO" },
       { titulo: "Como medir a concentração de renda? Índice de Gini", youtube: "https://www.youtube.com/watch?v=XyyJVfyY1nA" },
-      { titulo: "Índice de Gini", youtube: "https://www.youtube.com/watch?v=C5bf-NmnJ4Y" }
+      { titulo: "Índice de Gini", youtube: "https://www.youtube.com/watch?v=C5bf-NmnJ4Y" },
+      { titulo: "Análise Bidimensional", youtube: "https://youtu.be/z8TKXjA8VWc?si=2TyKLz1t3UMZHiG6" },
+      { titulo: "Distribuição Conjunta", youtube: "https://youtu.be/hdKf5XeUY4w?si=vHyVnqmfo0mKuluS" },
+      { titulo: "Cálculo do Qui-quadrado e Coeficiente de Contingência", youtube: "https://youtu.be/N9ijjYJRXF0?si=DbD95Fgk87XkL_SE" },
+      { titulo: "Coeficiente Entre Variáveis Quantitativas", youtube: "https://youtu.be/j36fq4AcHvg?si=uohDOVW7-hnXM_FF" },
+      { titulo: "Coeficiente de Correlação de Pearson", youtube: "https://youtu.be/TWV6T3GLZT8?si=9uMx8H-HNatbG8NZ" },
+      { titulo: "Cálculo do Qui-quadrado e Coeficiente de Contingência", youtube: "https://youtu.be/N9ijjYJRXF0?si=DbD95Fgk87XkL_SE" }
     ],
     avaliacoes: [
     { titulo: "1ª Avaliação (2024/2025)", drive: "1_NgUs5ozw9Ykc-nN0miE0YXsug4E0pQu" },
@@ -29440,9 +29448,9 @@ const UCS = [
   
   { nome: "Estatística I", quiz: QUIZ_ESTATISTICA,
   livros: [
-      { titulo: "Curso de Estatística - Jairo fonseca e Gilberto Martins", drive: "1zaapZ7k_lDzeRxQqDm38a6XEa2T5XlGI" },
-      { titulo: "Estatística Descritiva - E. Reis", drive: "1TPpOzZLu7dH-bJPE_2V_vvb2BUG8iWHT" },
-      { titulo: "Introdução à Estatística - Bento Murteira et al", drive: "1eVsu5wJBWgUQiWhbFf9cL_qilJDcu69h" }
+      { titulo: "Jairo fonseca e Gilberto Martins- Curso de Estatística", drive: "1zaapZ7k_lDzeRxQqDm38a6XEa2T5XlGI" },
+      { titulo: "E. Reis - Estatística Descritiva", drive: "1TPpOzZLu7dH-bJPE_2V_vvb2BUG8iWHT" },
+      { titulo: "Morettin e Bussab - Estatística Básica", drive: "1IGNG9DHqrWzz9B4XjF7H5RhDLT-jegS7" }
     ],
     slides: [
       { titulo: "Apresentação", drive: "1jPfEsnpwDrvIItTMqFgFKYzLBIjeDq5X" },
@@ -29463,7 +29471,9 @@ const UCS = [
       { titulo: "07 Boxplot e Outliers", drive: "1zwBxXan58UQr975jrfliKA3qhuotbKDy" },
       { titulo: "Exercicios 07 Boxplot e Outliers", drive: "196kR2Cly5aOSh413qFZcaza7Ay5Wkjrt" },
       { titulo: "08 Medidas de Concentração", drive: "1DNu1FQ6Eza8bRZ7Jl34pq8Xu_kjmgPxH" },
-      { titulo: "Exercicios 08 Medidas de Concentração", drive: "1g-j3V_TX2W-eJC97pd5vtunAkV8aFCdH" } 
+      { titulo: "Exercicios 08 Medidas de Concentração", drive: "1g-j3V_TX2W-eJC97pd5vtunAkV8aFCdH" },
+      { titulo: "09 Medidas de Associação", drive: "1GxlxIeCYqG1AoqyAmfZF0xCStx4XhS4X" },
+      { titulo: "Exercicios 09 Medidas de Associação", drive: "1d5d4Cny7NHJjr0MZo4wcfvz9vcsY_zyj" }
     ],
     videos: [
        { titulo: "Introdução à Estatística Descritiva", youtube: "https://youtu.be/KTD_8sW7lI0?si=w0FHKxlZtL3LtFhX" },
@@ -29491,7 +29501,13 @@ const UCS = [
       { titulo: "Coeficiente de Variação", youtube: "https://youtu.be/OOW1ZdP_gkw?si=2h80brzikzZ-_EdQ" },
       { titulo: "Box-Plot e Outliers", youtube: "https://youtu.be/S6x__fjofxM?si=yXrzwOP2LOyYRQyO" },
       { titulo: "Como medir a concentração de renda? Índice de Gini", youtube: "https://www.youtube.com/watch?v=XyyJVfyY1nA" },
-      { titulo: "Índice de Gini", youtube: "https://www.youtube.com/watch?v=C5bf-NmnJ4Y" }
+      { titulo: "Índice de Gini", youtube: "https://www.youtube.com/watch?v=C5bf-NmnJ4Y" },
+      { titulo: "Análise Bidimensional", youtube: "https://youtu.be/z8TKXjA8VWc?si=2TyKLz1t3UMZHiG6" },
+      { titulo: "Distribuição Conjunta", youtube: "https://youtu.be/hdKf5XeUY4w?si=vHyVnqmfo0mKuluS" },
+      { titulo: "Cálculo do Qui-quadrado e Coeficiente de Contingência", youtube: "https://youtu.be/N9ijjYJRXF0?si=DbD95Fgk87XkL_SE" },
+      { titulo: "Coeficiente Entre Variáveis Quantitativas", youtube: "https://youtu.be/j36fq4AcHvg?si=uohDOVW7-hnXM_FF" },
+      { titulo: "Coeficiente de Correlação de Pearson", youtube: "https://youtu.be/TWV6T3GLZT8?si=9uMx8H-HNatbG8NZ" },
+      { titulo: "Cálculo do Qui-quadrado e Coeficiente de Contingência", youtube: "https://youtu.be/N9ijjYJRXF0?si=DbD95Fgk87XkL_SE" }
     ]
   },
   { nome: "Estatística II", quiz: QUIZ_ESTATISTICA_II,
@@ -29504,9 +29520,9 @@ const UCS = [
     livros: [], slides: [], videos: [] },
   { nome: "Estatística e Probabilidades", quiz: QUIZ_EST_PROB, tabelas: [],
    livros: [
-      { titulo: "Curso de Estatística - Jairo fonseca e Gilberto Martins", drive: "1zaapZ7k_lDzeRxQqDm38a6XEa2T5XlGI" },
-      { titulo: "Estatística Descritiva - E. Reis", drive: "1TPpOzZLu7dH-bJPE_2V_vvb2BUG8iWHT" },
-      { titulo: "Introdução à Estatística - Bento Murteira et al", drive: "1eVsu5wJBWgUQiWhbFf9cL_qilJDcu69h" }
+      { titulo: "Jairo fonseca e Gilberto Martins- Curso de Estatística", drive: "1zaapZ7k_lDzeRxQqDm38a6XEa2T5XlGI" },
+      { titulo: "E. Reis - Estatística Descritiva", drive: "1TPpOzZLu7dH-bJPE_2V_vvb2BUG8iWHT" },
+      { titulo: "Morettin e Bussab - Estatística Básica", drive: "1IGNG9DHqrWzz9B4XjF7H5RhDLT-jegS7" }
     ],
     slides: [
       { titulo: "Apresentação", drive: "1jPfEsnpwDrvIItTMqFgFKYzLBIjeDq5X" },
@@ -29527,7 +29543,9 @@ const UCS = [
       { titulo: "07 Boxplot e Outliers", drive: "1zwBxXan58UQr975jrfliKA3qhuotbKDy" },
       { titulo: "Exercicios 07 Boxplot e Outliers", drive: "196kR2Cly5aOSh413qFZcaza7Ay5Wkjrt" },
       { titulo: "08 Medidas de Concentração", drive: "1DNu1FQ6Eza8bRZ7Jl34pq8Xu_kjmgPxH" },
-      { titulo: "Exercicios 08 Medidas de Concentração", drive: "1g-j3V_TX2W-eJC97pd5vtunAkV8aFCdH" }
+      { titulo: "Exercicios 08 Medidas de Concentração", drive: "1g-j3V_TX2W-eJC97pd5vtunAkV8aFCdH" },
+      { titulo: "09 Medidas de Associação", drive: "1GxlxIeCYqG1AoqyAmfZF0xCStx4XhS4X" },
+      { titulo: "Exercicios 09 Medidas de Associação", drive: "1d5d4Cny7NHJjr0MZo4wcfvz9vcsY_zyj" }
       
     ],
     videos: [
@@ -29556,7 +29574,13 @@ const UCS = [
       { titulo: "Coeficiente de Variação", youtube: "https://youtu.be/OOW1ZdP_gkw?si=2h80brzikzZ-_EdQ" },
       { titulo: "Box-Plot e Outliers", youtube: "https://youtu.be/S6x__fjofxM?si=yXrzwOP2LOyYRQyO" },
       { titulo: "Como medir a concentração de renda? Índice de Gini", youtube: "https://www.youtube.com/watch?v=XyyJVfyY1nA" },
-      { titulo: "Índice de Gini", youtube: "https://www.youtube.com/watch?v=C5bf-NmnJ4Y" }
+      { titulo: "Índice de Gini", youtube: "https://www.youtube.com/watch?v=C5bf-NmnJ4Y" },
+      { titulo: "Análise Bidimensional", youtube: "https://youtu.be/z8TKXjA8VWc?si=2TyKLz1t3UMZHiG6" },
+      { titulo: "Distribuição Conjunta", youtube: "https://youtu.be/hdKf5XeUY4w?si=vHyVnqmfo0mKuluS" },
+      { titulo: "Cálculo do Qui-quadrado e Coeficiente de Contingência", youtube: "https://youtu.be/N9ijjYJRXF0?si=DbD95Fgk87XkL_SE" },
+      { titulo: "Coeficiente Entre Variáveis Quantitativas", youtube: "https://youtu.be/j36fq4AcHvg?si=uohDOVW7-hnXM_FF" },
+      { titulo: "Coeficiente de Correlação de Pearson", youtube: "https://youtu.be/TWV6T3GLZT8?si=9uMx8H-HNatbG8NZ" },
+      { titulo: "Cálculo do Qui-quadrado e Coeficiente de Contingência", youtube: "https://youtu.be/N9ijjYJRXF0?si=DbD95Fgk87XkL_SE" }
     ]
   },
   { nome: "Matemática Discreta", quiz: QUIZ_MAT_DISCRETA,
@@ -29671,7 +29695,9 @@ const UCS = [
      { titulo: "Apresentação", drive: "1XBQ04Ht5rWWwrj1H_mBBfAUBxZN12D-V" },
      { titulo: "Cap. I: Raciocínio Lógico Matemático", drive: "1IECN01ytJvbchFlVtpxfUuuw4o9a1T_-" },
      { titulo: "Cap. II: Conjuntos", drive: "1R-0UGKxQG_uhUN_4nfnNfH252hWIvYin" },
-     { titulo: "Cap. I e II: Atividades de Aplicação", drive: "1NNrTX3xb7Us51PEcUIH71ll-Q9hE8Sjl" }
+     { titulo: "Atividades de Aplicação: Cap. I e II", drive: "1NNrTX3xb7Us51PEcUIH71ll-Q9hE8Sjl" },
+     { titulo: "Cap. III: Conjunto Numérico", drive: "1t2b4LfLXQ6KRT7aSRkc0Xc-hoLCGUvtx" },
+     { titulo: "Atividades de Aplicação: Cap. III", drive: "1awIUJdTNXjUiDFOZiWoMHjmOLO5kl-fa" }
    ],
    videos: [
      { titulo: "O que são proposições? Como identificar elas?", youtube: "https://youtu.be/myRbP7Dgg9U?si=_6oIk0z0jSCeN4gS" },
@@ -29825,7 +29851,7 @@ function destaque(texto, q) {
 function acoesFicheiro(it) {
   if (it.drive) {
     const id = encodeURIComponent(it.drive);
-    return `<a class="baixar" href="https://drive.usercontent.google.com/download?id=${id}&export=download&confirm=t" rel="noopener">Descarregar</a>
+    return `<a class="baixar" href="https://drive.google.com/uc?export=download&id=${id}" rel="noopener">Descarregar</a>
             <a class="abrir" href="https://drive.google.com/file/d/${id}/view" target="_blank" rel="noopener">Abrir</a>`;
   }
   if (it.url) return `<a class="baixar" href="${esc(it.url)}" target="_blank" rel="noopener">Descarregar</a>`;
@@ -29860,52 +29886,7 @@ function grupoTemas(itens, q) {
   </section>`;
 }
 
-/* Pesquisa dentro das lições e exercícios (ficheiro apostilas/assets/busca.js, carregado só quando se pesquisa) */
-let BUSCA_ESTADO = 0;
-function carregarBusca(depois) {
-  if (window.BUSCA) { depois && depois(); return; }
-  if (BUSCA_ESTADO === 1) return;
-  BUSCA_ESTADO = 1;
-  const s = document.createElement("script");
-  s.src = "apostilas/assets/busca.js";
-  s.onload = () => { BUSCA_ESTADO = 2; for (const k in window.BUSCA) window.BUSCA[k].forEach(r => { r[6] = norm(r[3] + " " + r[1] + " " + r[0]); r[7] = norm(r[5]); }); depois && depois(); };
-  s.onerror = () => { BUSCA_ESTADO = 0; };
-  document.head.appendChild(s);
-}
-function pastaDaUC(uc) {
-  const u = uc.temas && uc.temas[0] && uc.temas[0].url;
-  const m = u && u.match(/apostilas\/([^/]+)\//);
-  return m ? m[1] : null;
-}
-function licoesDaUC(uc, q) {
-  if (!window.BUSCA || q.length < 3) return [];
-  const f = pastaDaUC(uc); const L = f && window.BUSCA[f]; if (!L) return [];
-  const a = [], b = [];
-  for (const r of L) {
-    if (r[6].includes(q)) a.push(r);
-    else if (r[7].includes(q)) b.push(r);
-  }
-  return a.concat(b).slice(0, 30);
-}
-function grupoLicoes(lic, q) {
-  if (!lic.length) return "";
-  const lis = lic.map(r => {
-    let sn = "";
-    if (!r[6].includes(q)) {
-      const i = r[7].indexOf(q);
-      if (i >= 0) { const ini = Math.max(0, i - 45); sn = (ini ? "… " : "") + r[5].slice(ini, i + q.length + 70).trim() + " …"; }
-    }
-    const rot = (r[2] ? r[2] + " · " : "") + r[3];
-    return `<li class="item">
-      <span class="titulo">${destaque(rot, q)}<small style="display:block;color:var(--mute,#9a958b);font-weight:400;font-size:.82rem;margin-top:2px">${esc(r[0])}${sn ? " — " + destaque(sn, q) : ""}</small></span>
-      <div class="acoes"><a class="baixar" href="${esc(r[4])}">Abrir</a></div>
-    </li>`;
-  }).join("");
-  return `<section class="grupo livros"><h3>Lições e exercícios</h3><ul>${lis}</ul></section>`;
-}
-
 function desenharBusca(q) {
-  if (q.length >= 3 && !window.BUSCA) carregarBusca(() => { if (norm($("q").value.trim()) === q) desenharBusca(q); });
   const lista = $("lista");
   let total = 0, ucsVisiveis = 0;
   const html = UCS.map((uc, ix) => {
@@ -29914,8 +29895,7 @@ function desenharBusca(q) {
     const livros = filtra(uc.livros), slides = filtra(uc.slides), videos = filtra(uc.videos);
     const tabelas = filtra(uc.tabelas || []), fichas = filtra(uc.fichas || []), trabalhos = filtra(uc.trabalhos || []), avaliacoes = filtra(uc.avaliacoes || []);
     const temas = filtra(uc.temas || []);
-    const licoes = licoesDaUC(uc, q);
-    const n = temas.length + livros.length + slides.length + videos.length + tabelas.length + fichas.length + trabalhos.length + avaliacoes.length + licoes.length;
+    const n = temas.length + livros.length + slides.length + videos.length + tabelas.length + fichas.length + trabalhos.length + avaliacoes.length;
     const quizBate = q.length >= 2 && "quiz".includes(q) && (uc.quiz || []).length > 0;
     if (q && !ucBate && !quizBate && n === 0) return "";
     ucsVisiveis++; total += n;
@@ -29923,8 +29903,7 @@ function desenharBusca(q) {
     return `<details class="uc"${abre}>
       <summary><span class="uc-nome">${destaque(uc.nome, q)}${uc.temas ? "" : `<span class="uc-info">${esc(uc.info || "")}</span>`}</span></summary>
       <div class="uc-corpo">
-        ${uc.temas ? `${!q || temas.length ? grupoTemas(temas, q) : ""}
-        ${grupoLicoes(licoes, q)}
+        ${uc.temas ? `${grupoTemas(temas, q)}
         ${grupo("videos", "Vídeos", videos, q, "video")}` : `${grupo("livros", "Livros", livros, q, "ficheiro")}
         ${grupo("slides", "Slides", slides, q, "ficheiro")}
         ${grupo("videos", "Vídeos", videos, q, "video")}
@@ -30417,7 +30396,7 @@ function vBotoes(it) {
   if (it.drive) {
     const id = encodeURIComponent(it.drive);
     return `<a class="v-b v-b1" href="https://drive.google.com/file/d/${id}/view" target="_blank" rel="noopener">Abrir</a>` +
-           `<a class="v-b v-b2" href="https://drive.usercontent.google.com/download?id=${id}&export=download&confirm=t" rel="noopener">Descarregar</a>`;
+           `<a class="v-b v-b2" href="https://drive.google.com/uc?export=download&id=${id}" rel="noopener">Descarregar</a>`;
   }
   if (it.url) return `<a class="v-b v-b1" href="${esc(it.url)}" target="_blank" rel="noopener">Abrir</a>` +
                      `<a class="v-b v-b2" href="${esc(it.url)}" target="_blank" rel="noopener">Descarregar</a>`;
